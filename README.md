@@ -1,224 +1,224 @@
 # 📰 Daily News Summaries
 
-- INDIA bid in vain; Stalin says DMK has no option but to support Delimitation Bill - The Hindu
-  <ol><li><a href="https://news.google.com/rss/articles/CBMi8AFBVV95cUxQblpjZjRPQ0F1a1p6LS1aRlBBSW45aEF3Zmd4RXJDUjNWeVhxS1dFbDI5dDhWUkwzNXE0VDlibjQ3TWlXWkJMeW05MTB6VzMtMXdfamV3QU1rSERaRTJwN3hxc0VUS05hc3
-  🔗 https://news.google.com/rss/articles/CBMi8AFBVV95cUxQblpjZjRPQ0F1a1p6LS1aRlBBSW45aEF3Zmd4RXJDUjNWeVhxS1dFbDI5dDhWUkwzNXE0VDlibjQ3TWlXWkJMeW05MTB6VzMtMXdfamV3QU1rSERaRTJwN3hxc0VUS05hc3liQXhyV1JPYmtXbUxEVW01TWwxUWNPZFR2aENQeU5pbW1HVXR2X3F0Z3BMREZzN3VTcWRITUJya3R6aXpuakcxVTI1ZGo3d1FzR21OeURJaGstS0NhQVdNTmJrazVIb2pBYWVUMHdvbkxod29rSkNMNGt0RXFaRmpOcEFvMkVZcWVqdEtBdFfSAfcBQVVfeXFMT1BXdU1yYzc2bXJNVS1hMTQ3SjZILUY0Z1pHQ1VlYnZUTHhlU1Z4RmpKWTIyRDA1NFNFMW9tRWlvUzZrSnp2eVJka3hOVVJmQXdIcjhaV0k3NjFYbG1rajJtNUIxaGFaS2prcTIzeC1yaVhOTEhKNVA3dTlWaS1FRGI2TllZbGF0M0JQcE82VjY0M0pxTnNsZjU3VE45T3hNMVRWOEx6MzJDX25tek0zUV9HTDE0bUJkRGJ0ZHBBdkFYMXhMRUlDWE9NWXRZVnRHUk1saTZ3RFVtam9XT1lUcE9DNWFreUZxTGdFUWRIeFpyeTd0M1czSQ?oc=5
+- After SCO, Pakistan minister’s wife misses flight; India facilitates return via Attari - The Indian Express
+  The Indian Express reports that Pakistan's foreign minister's wife
+  🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxPUlZxT0V3RWpCampxS090ZnVVSkNXRTdWYm9UX1l4UGFleFJUUFlRc3NpUUY0dTRwV0hqMlgwb0ZzN3puZ09mdnpVQlFZWXdFQTgtNHpBMVZEMmMta21jbXVrMUtzTkl0YXJPSGxfTjRxUFlfMG9DWUdMbG10OVpQcjB2WmV5Ylh2X0p6Zk1fUHdtX0VwREtWRENPeWs5dVdXSGZZQ0NXNW91MkVsQkdyTUhvQdIBugFBVV95cUxPZC1KSE00bUlKTk9icUFDRFU5M21idF9WU2dzb1pYZGJDNTBGaTJIWWo2R0lzTXhldmpNSFZLYzBZUmdKZDVsZDRlX0RlWjFhUVRtSlIzNFhMb3hZZlZ3YmljQVZUeDQ4Z0RlSUtzYkotbFFYalRUX24wT0VVOGtHZTFBNU1Nb2Y5SE0tcGZKUEM4aG9TQ0NuNDcwQ3ppb2pmTFVkU3E1RmdueDk4R0JvbDRBTk5LNVhSX2c?oc=5
 
-- India defeat China 3-1 to win Women’s Asian Champions Trophy for fourth time - News On AIR
-  India defeat China 3-1 to win Women's Asian Champions Trophy
-  🔗 https://news.google.com/rss/articles/CBMiowFBVV95cUxPTUExQkZvS1VDMXAwdndxWVNldldnVDZ2N0tlLVVacUVmVlFOQXdMZklfazJQejlvM2R3U09fODVCWW4yUnVHTE5QUUhZOTZrUnIzalVOZEVzRWdqOWxuY0RXX0U5M3ZlbDh2RkkzNXVWQjNjWnhoOWtxVS1ic2tKSGpJa1NhNnEwZ0JLMVI2d0lWbTZnaWx1Qm1jamZnWFJDQ1hj?oc=5
+- Lok Sabha May Get Bigger But Rajya Sabha Won't. What This Means - NDTV
+  <ol><li><a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxQUGZlMVUzVUhFQnBIQkhWeGlmWFBIOWMwNE9GVk40Um9ZMG5jbGNZZF9pcTRhQVdfNjh1eEVLS2xEc2Y3NHRWaDQwX0k5ZmpaSjRQNzdDUEhtNHM1aWFmSVB4Z1d6MFRXbT
+  🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxQUGZlMVUzVUhFQnBIQkhWeGlmWFBIOWMwNE9GVk40Um9ZMG5jbGNZZF9pcTRhQVdfNjh1eEVLS2xEc2Y3NHRWaDQwX0k5ZmpaSjRQNzdDUEhtNHM1aWFmSVB4Z1d6MFRXbTNEazA1dkVKTE1lbXFJNnRIWUtHcS1GdHhQX3NNYnlxN3Bid0JZWnJMdTB0MnFSV0tWNEw0dVllT2lnMGg5UFliMGtDbVZtVWUyeUZIZ9IBvgFBVV95cUxPM2JUWGJqcU45RWRtY1Q1djF4cThGQ193WVJ3V25KelRsQUJoUDhtajlqYTNkZWFHRG1hVFBmTFR3Um9NeEhCLTYtdVJFX3U3UGlRbmxHaWdxSUhJeWdhbUdnLXpIcmYyMk1SYkh5aXQ2bFNZNkZmcTU2cGtIblpiZWZKZDBfRG4ycVRwMWc3N3VoLWZ0LURoQkJRYk5SdVdmaTA1R0ZVU2IycHJOTmxNcFpxazVzcEhXM3hIMDNn?oc=5
 
-- Hemant Soren's JMM May Support Delimitation Push In Big Blow To Congress: Sources - NDTV
-  Hemant Soren's JMM May Support Del
-  🔗 https://news.google.com/rss/articles/CBMizAFBVV95cUxNOFVwb2RzYlJ1NkgtN0NrS080VTY3bXZwM0JmWXN2dy1qc2x6MGtPQngtZXJMOFRSVlk4QjlMdkpqTlhoNld2aHJKbVV6RVBJNUtpb0txVW5LVndiSHI0VkF3bVpDV3hyNVd6NzZqeF9YbWc3N0VlUTBEX0ZjX2ZoSlNKZVV4OVh5dER4dTE1UUc0RXJRcTd1dXB3MkpxaWlWQTVVbmdrcndGOC1oajU4Qm1iTGIwTXhkcjRVS3BHdlBhTDFfTnpiX3dibUnSAdQBQVVfeXFMTnM1ZXRiMWJ2d2pfTzM3SGVPOTMycThPMVlmT2Q3SGNJaTE3UVp1RnFhT1Vnb01VQmJsRi1tVDdRZTRYcWY5STFCenVKUHBKRzdESlQwODhqaThJb1V0YWxva1RjQ3ZCaXJfN3dfZGZMZm9oaUQ4ZF9CUzlOaEhwU1ZPajdENmthbnJyLVcwWXRnbk1nNlNHcXNacWxTeXBsYndhaWlQd01lWmpBYU1LcVVDMEVPWktXODBPazg2S3RGVnBKbExXbmNxWlRRaDRNeDloWEY?oc=5
+- At Meet, Sharad Pawar Explained Bill Decision To Allies In Handwritten Notes: Sources - NDTV
+  " target="_blank">At Meet, Shar
+  🔗 https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUTZ1ZjBoSmJrT1VHZTdkQ21EWGZ4SUxmay1KVHRxRnRSdmF0Z0J5YUxycWFwblZIczJhcEpKeUNkZ2ZUUmVYSlc0SDh6cm1zVWtLOXBHbW9pWWlJM1RjQUdiNVVxWWdsYkxfdHNfQWRUZ2Z2YkpxdHBvS1M3bHdLX1NMNGczSnFBN0ttRDR3U1RpbThuUjlGZjIya1laRUFZeWxrVmtvSjNFMVB1WGNqQ0RwUDEwdWFqNjZ5dVd6alpvaVVwZ1RUOXE1UFpnV1pCMTZhZmtYMFDSAeABQVVfeXFMUGxGMTJOa3pvRmRNY2pTRWdtTHJPa21yelNPS1VCbkQxR0N3Z0FNTnNUM0JqekZyV3FmdmRxVnJtX05Nd0JLMl9JME1uZDFwckxoNGt5OVV0eld4Y1YyOWd4UXowR1NzdV9scmlOT2YxNHc2YnJYUEtCYVlkZmNIQXA5cWJSSUNWZEJnSG0xcm03RkVoQjVzbUkzb2hFdG9sTDlUWXZGNDFFOF9zMHdYNFYzVERGdWtkd3UzcjVQZ2lsZ0lraFNhdlJGN2UyWWl0bTRsODVsYjVoNjFBV0VLRlI?oc=5
 
-- ‘Last local militant’: India declares victory but Kashmir’s rebels adapt - Al Jazeera
-  ‘Last local militant’: India
-  🔗 https://news.google.com/rss/articles/CBMirwFBVV95cUxPUlRsS2Z6UDBGeG0ydDJKN1VNM2RzRE9ta3JLVmpaZHpUbkJZSGMxLWhUbkU0RzVkU3BLVkIwVHU1dDFiQmd3VnNtQnVFTVBiY21fQVVTc0ZfZHl3Zy1seGpwUWJaZmhkOTAxN0JxOHpiamtXNC1CeUQ3eWVxalZZMDdWZy1GRzY2d05zS0ZlczBpbGhjYy1rbktDbTNSMjFKZmF5WEh4bEhqZ2FJZmtj0gG0AUFVX3lxTE5BTEk2WjZxWnZ2NXdaYm1YTTh1bHZzZ0ZyS0xNRnhZRlJTNFBNeFVOUzVVQ0xpWTduejNTUVFYZFI1eEJQNXdkbUFfbU5zemZhdUxlVUNMTGNSYTFQdi14S29wSGF4ZGVNVzVGNGVURXA4b2VoZFczMkpvd0FpekZSa0FNWDdCUEZhWW1rYVVyMHlJVjhvYkRIZDFEekxjT2pPNXlIUkd2RGx1N3o0RjNwZkNrXw?oc=5
+- INDIA bloc’s outreach fails to convince Stalin, Pawar against delimitation Bills - The Hindu
+  The Hindu has published a report on India’
+  🔗 https://news.google.com/rss/articles/CBMivgFBVV95cUxQRF9IVEVHUERqOVBjTFpRekFKRjZXUm5kSEpYdXhDQjcweUVKMVppeUwzQXJ5MUc0bEtVYnhEajNtMzg3UzBRUzQ0TjZDTW5aOWJteW51eGF0SzVzRl9TcmYyYTFqU1FPZXFsUlRSSzNEeWZjeVNUUXpMRmhkX3VwQWNDb0piek5idHVhU2hVb0EtMnpiMUN3YUhmbVZOazVYMWFRam5ad2I1RHZZWDdfQTdtMkQ3STMtVFF3NDZB0gHEAUFVX3lxTE05U1l2b2tlSGF3TW9LQW9nNWpuaUY3SkE4Z2JkQXBkM1lTQ2FmRU8zemJnaTlOSjBnV3A3THlIYmZnNkozOVpiWHN2OEdZRTVnRkdNbzRTSFpPZk85YmtKVG1rNzBSamtoQTFqdUsyVFlVYk1nRGtoSlVaT2hqRFZtbGdaOGhpbDZKVEV4bmFqR0JJaU8tazEzNmhibHNvSVYwMWxWa2EtZjJmNDRLdUwxWlhzNXdJZG14eUFHQWRidmVYa2c?oc=5
 
-- India, Denmark adopt five-year action plan to boost ties, focus on elevating Green partnership - DW.com
-  India, Denmark adopt five-year action plan to boost ties
-  🔗 https://news.google.com/rss/articles/CBMilgFBVV95cUxOQkRFMjVEeURzRmtXOWxfTnNxMTdfaW01NTdIcUFXMWN0c3o5Q2RSVXBuczBMb1h3N3MtcjBTV0QzSHBPWmJsLUdGbVpDWS1FWC01TVdaU0xPS1laNEpOUi12ZGlLV21RZFJrTG51amdoUWhDZGhRUk1SWFh3Rl9DQ0hVYU1MWGlPSlVkcF9BeWxCM1RuUWc?oc=5
+- Delimitation: Rohit Pawar says no word yet as Sule skips INDIA leaders' meet - Rediff.com
+  Rohit Pawar says no word yet as Su
+  🔗 https://news.google.com/rss/articles/CBMivwFBVV95cUxObHJMZnVtX2c0a3BDWTZ5NlZsbkF0emFCSEFUek1hMjY2MmozZE1uMzM3NU9xRVlQcXRIU2tSTXBXRnRDTkFpVmUyYmstMUdCc2h4OG9FU2pzX1paVGlsVHFOdzdOODFncFFDc3VpRWFidlJiU2xaOFpVSGRPSmQ5RXUxMHItLWJFaGUzcGpzMGl3djBnb3dkUnd4eXNZdzFfR1VIMzRvMEhWbHB3cTVvYW1YaGlxMzRWQXp2REtKb9IBwgFBVV95cUxPamEwOUpNbF81cHNlNjZ0ZFVVSTZTMWczQTZEbVlVb0lQeTNBSFRBN2JXNncydThFb1dDVTZHaFZsbkJVWktDbjQ3cmN3NVIxT1VJYmgzREFUclQyXzRpVkdzSVBpaWI0X3VhVFp0SGtfLWp1T1otOG1fWF93ZzZ5RmZUUFdCOXg0TU42V056VjQtbkx3a1lBNDdSS1dZRTZHTGZScWk3ZllsUExadVhPaDctWl8zWVFvM1BJS0czelcyZw?oc=5
 
-- Changing demographics, evolving warfare demand greater use of technology: Rajnath to NDA cadets - The Times of India
-  The Times of India reported that Rajnath Singh is to be
-  🔗 https://news.google.com/rss/articles/CBMi-AFBVV95cUxNYnBSTlNhWWhiamZiQlZUUmV5eFB0S1pDUDVxNmNFdGxNZW50VmFrYUI0c1FOUzVTbFFmZEF3b2lNc0xqMmEwLVBYWVdXQURmZEh6UlVLc3ZPZmNvMmlWeWpGRFAyUkxfY3ZGSXNZNnloMXRSLUlYQnF3MUtHNXh3MWs4LXloTHJkTXFnbVJYWkk5YkxidjlPb1F0azNsR2F3bjZwam5XNUd0MEUxZmRQVG1XVHVUQjdaSHRMaTZBOWtFZllkVWNRZWVJSm5xX3ZReU5nV0NEWmp6VkxtcjAtUUZlcXBBQ3kzY1N0Q2VhUjh4NWprX2lFTNIB_gFBVV95cUxOZDhNNEIxS1d6OHdHY3NfSlpnYmJoeEhsUW9VM21pSlBoSDRWeHNKY2lLcnFXZDVLWWwyYzg1UnJ0YjcxN2VBTUhFMVVQLUFXNU00YkhORG9yX2x4RVktSVE1WkxHUnRGeEdlX0F1MnJHT3ZVVktlX0tPYXA4YUJ4OFQtLUtRZVlWbFNWZ1Q5N3BTWlFqd1JvOTFYaDFKNEZMUmh6aWhqQTlGLUlfakduWXRSQmdWWHNkUkxQQ19halF4SzJTZ2UxeXRITkJqaUFpYXJpV09QdDNfdUJ4eE1GVHJkVzRNRkJVdVhUemFUVC1fVUtMZzF3VkY5SlJGdw?oc=5
+- Markets extend gains as technology firms build on recovery - Euronews.com
+  &nbsp;&n
+  🔗 https://news.google.com/rss/articles/CBMimgFBVV95cUxPV0s3STBselFpczgwNEVRSDRKR01BT0dxaHZOMTJ1NFA0ZVVodHdMRVhNeVgtYnBZeUtJRFVnc25BVmxUY0lNZ0RISWpaSm50VUNhS3J3dlA3OTlSN1RQejlFM1BWcFk2YmNsRG9GOVVhamp5aFFNWkItRWtHY19wTWRKbmhHNUJQaGdtdUhBbHpFZ3J2LTJyZy13?oc=5
 
-- Dr Jitendra calls for judicious balance between clinical medicine, technology driven practices - Daily Excelsior
-  Dr Jitendra calls for judicious balance between clinical
-  🔗 https://news.google.com/rss/articles/CBMiwwFBVV95cUxQT0M5TVg3SWdsT054ZTBmbnBRXy1vRDJDcmtlYzN5YTBWd0JVRVA3ZS1oMDZlWmN1ejdFeTBfNFItVkJaYktNeG1CT1E2anYxVkNneHI1TmpNMmpxY25WVHJCMUxxZWdGTWpUalpNdWp0UlozM0tvUUl5ajRWZnZqZUFSdmtZR215NERkV1AxcEl2NXZSdm5UeFl4RVdfWGZ6N0MtM1gzdWdVUU1YT0RjOExRUUlPOEtXaE9fQktrUE9wckHSAccBQVVfeXFMTVluNjA5OE9DdDJicFAzTWh6UmRzTEYwNXZ4aU9JblpBTG1zZXp1WURTYXl0bXNtZU51MXA0UW1HOEVQMW05bkg0U2NWaC1WZU5feE04YnlIamQzenEtSG5XSmVzZXc2QWNyZTBqclV1ZXkzRWRYSE4wNFV1RWF2WXBENk8tbmtrMk5MUHEtXzFHOWk3QkpWMnduMUV5Zzh1SUJ4UG9vSkhuSVhTdVY5QkxNRWptZjNYY1BWdzFNQURXQ1R1M1lEVQ?oc=5
+- Puneet Kala appointed as Chief Technology Officer at PhysicsWallah - Exchange4Media
+  Puneet Kala appointed as
+  🔗 https://news.google.com/rss/articles/CBMiygFBVV95cUxOZ3JMc29LZWlLbklnMUc0NEJ0Nm43SHJNMlU4M29GUEVGVVFpLV9NY2VBeno5SlUyVmF0TGF5dWYydHo3Vml3V1IwVnliNkVLaUJKeTMwcEFVRDgzNHA0eGJVZFJmbmJwVFFQN0dsT0NyeW5aMF8tVUZVQ0pXalJfUmpOWFhqNE5BQ2JMRU4tdjJuQmNPT3YxVThvNmZFa2FiTEpkTWswQTVra3h0NUM0YWE5cVFvNWhoS2U3M2R2OW5YVGg2VUlBUC1B?oc=5
 
-- Denmark's foreign minister visits Bengaluru to strengthen technology ties, attract Indian talent - Moneycontrol.com
-  Denmark's foreign minister visits Bengaluru to strengthen
-  🔗 https://news.google.com/rss/articles/CBMi5wFBVV95cUxPN1FMVVFGRmVBNUkzaVFCaWVNSXJpQjVEVHRIRE50WElpS3RWd0lMYzRXRFI0cXNxRkRTWmxWMDh0X3hEc2tzYU40Q1FiYVJHekVWTzMtb0E5SkhQYmpUNmU5dUlYR2RTSi15UWV6TVI1d1FmMWlKRlpZTDlBWVJwcDJNNjFTdm03RXkzQnhUNmF3UFRUTkhWbHFDQjY4bmRrMUFsa0JtcDFfM3k3YkNfYVZDNVBnM2VHa2s2THMxRnVqSVNEcmw3T2VhMHRZN1V5enJqdHlUd19jRVJ1WmpXZWNNbTRWOUU?oc=5
+- Microchip Technology to Spin Off, List Data Center-Focused Unit - Bloomberg
+  Microchip Technology to Spin Off,
+  🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxNNzhEeHVBeWQ2RTRjV0oxM1ZHb2l6Vy1kSFptZkRSejdaM1FraG45ZGJuZ0p5RHBPd3FCeU1UOUxIaC1KZW1tOGlhVTBINXFEbHpQbjZibk41MDlBdzZIeXlnUi0tX1ViVUJwUmRaNVVfOTEwMHZndXV1a2w4TGhpckZCbjEyN0FRLVlJd2YyTHpLTnh4a1FRU0xVRHpoOHBZeVhUMUlwUXNDd0JpcjdTU1BKSQ?oc=5
 
-- Nuclear technology becoming new ‘name card’ for Chinese science and technology - Global Times
-  Nuclear technology becoming new ‘name card�
-  🔗 https://news.google.com/rss/articles/CBMiYkFVX3lxTE91WWhXVml6S3JSSmYtbC1aenhOdU9uU0pwSUdPOFE5cjU5b0puWHlJZWdyTXpuYUoxN1pleFJLSnVXNlU2OU5iSnBhRXRpVll3TXduN2RnaGY3Sjc1SHdrWVpn?oc=5
+- China-ASEAN technology co-op: from products to joint capacity building - Global Times
+  China-ASEAN technology co-op
+  🔗 https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJc0FOUktHT1NZNlF4dUtaZ1VTUG5INDZjWTc5VzMwZlNoM2xKWWtaNmpWdnUyY0xFZlJHdWlWdXRNenRiUmlaV25kS3dEeGpMX1lmRUxZWHc2TVJyMlRfUW5n?oc=5
 
 - How Iran and its proxies use Western technology to wage wars - Arab News
   How Iran and its proxies use Western technology to wage
   🔗 https://news.google.com/rss/articles/CBMiqAFBVV95cUxQX09CVFd4cjNkc0NYbG94OTlvMURDemp2SHBwY2dmWHYxeTVkZ1ZCcXNyQkYtNmFsZVN6SUJ1T3R2bHQ5U2pfVnNJNzBBWk0tSkhocUd3VFNRNG9TUXdjYTZOVE1tYWo4dzZQRGk0cGVXSVFFOWZjUERXcjFGaFpnRlNsVjduTXR4emQ5QkFlUGZHcVpDd2gtNTRhbjZ1RHFZdXhIYU9qSmE?oc=5
 
-- Centrica Issues Jobs Warning as UK Rejects Gas-Storage Deal
-  Centrica Plc told staff it’s seeking urgent talks with the UK government. The latter rejected a short-term arrangement for
-  🔗 https://www.livemint.com/companies/centrica-issues-jobs-warning-as-uk-rejects-gas-storage-deal-11795989038623.html
+- Coal India enters the race for Actis-owned BluPine Energy in $1.8 billion deal
+  Coal India is vying for Actis-owned BluPine Energy alongside Blackstone, Brook
+  🔗 https://www.livemint.com/companies/news/coal-india-blupine-energy-actis-blackstone-renewable-energy-acquisitions-solar-power-battery-energy-storage-11796009928427.html
 
-- Who is Sam Liang? The man behind AI startup Otter.ai that generates $100 million in revenue
-  Sam Liang's journey reflects how a personal challenge evolved into a multimillion-dollar business opportunity. From recording university lectures on a Sony Walkman to building
-  🔗 https://www.livemint.com/companies/people/who-is-sam-liang-the-man-behind-ai-startup-otter-ai-that-generates-100-million-in-revenue-11795971604231.html
+- Astrobase raises $75 million in Series A to scale rocket manufacturing; Peak XV leads round
+  Astrobase is the second-largest funding recipient among space-tech startups so far this year.
+  🔗 https://www.livemint.com/companies/start-ups/astrobase-space-technologies-raises-75-million-series-a-rocket-engine-manufacturing-11795928239929.html
 
-- This woman wanted 50 chicks but got 500; what she did next? Unusual story behind a  ₹8.56 lakh crore poultry industry
-  In 1923, farmer Cecile Steele ordered 50 chicks to expand her egg-producing flock. However, she received 500 chicks instead. Rather than
-  🔗 https://www.livemint.com/companies/people/this-woman-wanted-50-chicks-but-got-500-what-she-did-next-unusual-story-behind-a-8-56-lakh-crore-poultry-industry-11795969888928.html
+- SP Group asks Tata Sons for  ₹25,000-crore buyback to allow stake sale | Inside Shapoor Mistry’s Nov 23 letter
+  Tata Sons said a buyback by Tata Sons was its preferred mechanism. The Board could also consider a direct sale to one or more purchasers acceptable.
+  🔗 https://www.livemint.com/companies/sp-group-asks-tata-sons-for-25-000-crore-buyback-to-allow-stake-sale-inside-shapoor-mistry-s-nov-23-letter-11796010917506.html
 
-- Tata Steel board to weigh changes to APL Apollo deal; open offer extended
-  The move comes amid shareholder backlash, proxy firm objections and Sebi scrutiny.
-  🔗 https://www.livemint.com/companies/news/tata-steel-board-to-weigh-changes-to-apl-apollo-deal-open-offer-extended-11795968567282.html
+- Indian vibe coding startup Rocket to shut down on December 31 after funding plans collapse: What happened?
+  Indian AI vibe coding startup Rocket will shut down its platform on December 31. Users have until then to export projects and data, with building features disabled from December 6
+  🔗 https://www.livemint.com/companies/news/indian-vibe-coding-startup-rocket-to-shut-down-on-december-31-after-funding-plans-collapse-what-happened-11796008669475.html
 
-- Tata Sons board meeting: Why Nov 30 matters for N Chandrasekaran, Noel Tata &amp; every shareholder - Top discussion points
-  Tata Sons faces key decisions on its IPO, leadership and shareholder disputes. Noel Tata and N Chand
-  🔗 https://www.livemint.com/companies/news/tata-sons-board-meeting-why-nov-30-matters-for-n-chandrasekaran-noel-tata-and-every-shareholder-top-discussion-points-11795965431906.html
+- Meet Astrobase — Bengaluru space startup that raised $75 million to build SpaceX-style reusable rockets
+  'Everest' is an 800-kilonewton cry
+  🔗 https://www.livemint.com/companies/start-ups/meet-astrobase-bengaluru-space-startup-that-raised-75-million-to-build-spacex-style-reusable-rockets-11796008106044.html
 
-- Hong Kong’s Bear Turn Leaves Mega Stock Listings Under Water
-  Long slump in Hong Kong shares is casting a shadow over the city’s biggest wave of stock listings in six years. Most of its largest
-  🔗 https://www.livemint.com/market/hong-kong-s-bear-turn-leaves-mega-stock-listings-under-water-11795995161689.html
+- Should you buy Tata Steel, APL Apollo Tubes shares? Stocks jump ahead of important board meeting amid SEBI review news
+  Tata Steel shares exteded the rally for third day in a row. APL Apollo Tubes share price ascended 5
+  🔗 https://www.livemint.com/market/stock-market-news/should-you-buy-tata-steel-apl-apollo-tubes-shares-stocks-jump-ahead-of-important-board-meeting-amid-sebi-review-news-11796013214382.html
 
-- BlackRock Japan Upbeat on JGBs as Global Buyers Eye Lofty Yields
-  BlackRock Inc.’s Japan team sees higher Japanese government bond yields drawing greater global investor
-  🔗 https://www.livemint.com/market/blackrock-japan-upbeat-on-jgbs-as-global-buyers-eye-lofty-yields-11795989037189.html
+- ITC Hotels shares jump 7% as BAT eyes full exit via  ₹2,288-cr block deal; stock up 28% in 6 months; Buy, sell or hold?
+  ITC Hotels shares rose more than 7% after reports that British American Tobacco may sell its remaining 6.3% stake through a block deal. The proposed sale, priced at a 5.2%
+  🔗 https://www.livemint.com/market/itc-hotels-shares-jump-7-as-bat-eyes-full-exit-via-rs-2-288-cr-block-deal-stock-up-28-in-6-months-buy-sell-or-hold-11796011495374.html
 
-- TCS, Tata Steel, Tata Motors shares in top focus on Mon, Nov 30 amid important Tata Sons board meeting - Agenda details
-  Tata Sons board will consider roadmap for market listing, re-appointment of N Chandrasek
-  🔗 https://www.livemint.com/market/stock-market-news/tcs-tata-steel-tata-motors-shares-in-top-focus-on-mon-nov-30-amid-important-tata-sons-board-meeting-agenda-details-11795963156999.html
+- Gold, silver rates today: 50 bps or 25 bps — how may US Fed rate hike impact MCX gold, silver prices in India? Explained
+  Market experts are convinced about a US Fed rate hike in the upcoming US Fed meeting. But they are split on a 25 bps or 50
+  🔗 https://www.livemint.com/market/commodities/gold-silver-rates-today-50-bps-or-25-bps-how-may-us-fed-rate-hike-impact-mcx-gold-silver-prices-in-india-explained-11796009288967.html
 
-- Zee Entertainment share buyback: Here's the date, buyback price and other details; should you participate or not?
-  Zee Entertainment share buyback will open on December 1, 2026. The buyback price represents a premium of around 35.8%, making the offer attractive for existing shareholders.
-  🔗 https://www.livemint.com/market/stock-market-news/zee-entertainment-share-buyback-heres-the-date-buyback-price-and-other-details-should-you-participate-or-not-11795961510625.html
+- Time to buy gold or bet on silver’s recovery as Gold-Silver ratio crosses 80 amid crash and rebound? What does it signal
+  The gold-silver ratio has risen above 80 after silver’s sharper fall. Analysts say silver could outperform if the gap narrows, but the ratio is not a buy signal.
+  🔗 https://www.livemint.com/market/commodities/time-to-buy-gold-or-bet-on-silver-s-recovery-as-gold-silver-ratio-crosses-80-amid-crash-and-rebound-what-does-it-signal-11796005856035.html
 
-- Wall St Week Ahead-Volatile stock market confronts jobs data, rate view as next tests
-  U.S. stock market faces volatile jobs data, rate view as
-  🔗 https://www.livemint.com/market/wall-st-week-ahead-volatile-stock-market-confronts-jobs-data-rate-view-as-next-tests-11795960894762.html
+- Indian shares may open higher as markets head for best month in six years
+  The GIFT Nifty futures were at 25,831 points, as of 7:46 a.m.
+  🔗 https://www.livemint.com/market/indian-shares-may-open-higher-as-markets-head-for-best-month-in-six-years-11796005548734.html
 
-- Samsung Galaxy S27 may get Siri-style Vision camera mode with Gemini support and a new Auto portrait feature
-  Samsung is reportedly working on two new camera features for its Galaxy phones. Vision mode could use AI and Gemini to explain what the camera sees. Auto portrait may add background blur when
-  🔗 https://www.livemint.com/technology/samsung-galaxy-s27-may-get-siri-style-vision-camera-mode-with-gemini-support-and-a-new-auto-portrait-feature-11795959905393.html
+- Markets extend gains as technology firms build on recovery - Euronews.com
+  &nbsp;&n
+  🔗 https://news.google.com/rss/articles/CBMimgFBVV95cUxPV0s3STBselFpczgwNEVRSDRKR01BT0dxaHZOMTJ1NFA0ZVVodHdMRVhNeVgtYnBZeUtJRFVnc25BVmxUY0lNZ0RISWpaSm50VUNhS3J3dlA3OTlSN1RQejlFM1BWcFk2YmNsRG9GOVVhamp5aFFNWkItRWtHY19wTWRKbmhHNUJQaGdtdUhBbHpFZ3J2LTJyZy13?oc=5
 
-- Memory shortage splits device market: phone, laptop prices rise, earbuds, appliances fall: Report
-  Memory shortage splits device market: phone,
-  🔗 https://www.livemint.com/technology/memory-shortage-splits-device-market-phone-laptop-prices-rise-earbuds-appliances-fall-report-11795951362205.html
+- Puneet Kala appointed as Chief Technology Officer at PhysicsWallah - Exchange4Media
+  Puneet Kala appointed as
+  🔗 https://news.google.com/rss/articles/CBMiygFBVV95cUxOZ3JMc29LZWlLbklnMUc0NEJ0Nm43SHJNMlU4M29GUEVGVVFpLV9NY2VBeno5SlUyVmF0TGF5dWYydHo3Vml3V1IwVnliNkVLaUJKeTMwcEFVRDgzNHA0eGJVZFJmbmJwVFFQN0dsT0NyeW5aMF8tVUZVQ0pXalJfUmpOWFhqNE5BQ2JMRU4tdjJuQmNPT3YxVThvNmZFa2FiTEpkTWswQTVra3h0NUM0YWE5cVFvNWhoS2U3M2R2OW5YVGg2VUlBUC1B?oc=5
 
-- Worried about misuse of your WhatsApp? Here’s a list of precautions to keep your account safe from cybercriminals
-  The Centre has warned WhatsApp users about the potential misuse of active WhatsApp Web sessions by cybercriminals. From avoiding public computers and unknown QR codes to enabling two-step verification,
-  🔗 https://www.livemint.com/technology/tech-news/worried-about-misuse-of-your-whatsapp-here-s-a-list-of-precautions-to-keep-your-account-safe-from-cybercriminals-11795937686242.html
+- Microchip Technology to Spin Off, List Data Center-Focused Unit - Bloomberg
+  Microchip Technology to Spin Off,
+  🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxNNzhEeHVBeWQ2RTRjV0oxM1ZHb2l6Vy1kSFptZkRSejdaM1FraG45ZGJuZ0p5RHBPd3FCeU1UOUxIaC1KZW1tOGlhVTBINXFEbHpQbjZibk41MDlBdzZIeXlnUi0tX1ViVUJwUmRaNVVfOTEwMHZndXV1a2w4TGhpckZCbjEyN0FRLVlJd2YyTHpLTnh4a1FRU0xVRHpoOHBZeVhUMUlwUXNDd0JpcjdTU1BKSQ?oc=5
 
-- Samay Raina becomes 1st YouTube creator globally to cross 10 lakh paid channel memberships — How is it different
-  YouTube calls it an extraordinary milestone for Samay.
-  🔗 https://www.livemint.com/technology/tech-news/samay-raina-becomes-1st-youtube-creator-globally-to-cross-10-lakh-paid-channel-memberships-how-is-it-different-11795930476693.html
+- China-ASEAN technology co-op: from products to joint capacity building - Global Times
+  China-ASEAN technology co-op
+  🔗 https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJc0FOUktHT1NZNlF4dUtaZ1VTUG5INDZjWTc5VzMwZlNoM2xKWWtaNmpWdnUyY0xFZlJHdWlWdXRNenRiUmlaV25kS3dEeGpMX1lmRUxZWHc2TVJyMlRfUW5n?oc=5
 
-- Hackers got into the Air Force cloud computing system but critical parts not impacted
-  Hackers got into the Air Force cloud computing
-  🔗 https://www.livemint.com/technology/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted-11795887335722.html
+- How Iran and its proxies use Western technology to wage wars - Arab News
+  How Iran and its proxies use Western technology to wage
+  🔗 https://news.google.com/rss/articles/CBMiqAFBVV95cUxQX09CVFd4cjNkc0NYbG94OTlvMURDemp2SHBwY2dmWHYxeTVkZ1ZCcXNyQkYtNmFsZVN6SUJ1T3R2bHQ5U2pfVnNJNzBBWk0tSkhocUd3VFNRNG9TUXdjYTZOVE1tYWo4dzZQRGk0cGVXSVFFOWZjUERXcjFGaFpnRlNsVjduTXR4emQ5QkFlUGZHcVpDd2gtNTRhbjZ1RHFZdXhIYU9qSmE?oc=5
 
-- 4 big things we're watching in the stock market in the week ahead - CNBC
-  4 big things we're watching in the stock market in
-  🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxOcVFxZ19PZFpzR1RzcVVaZUZKM2FxZnZRYTV0M3NtcnhhN05iR3pRTi1vaFh3OFI3TDQ5dG1tUHYxVVFzWGVlVGZHMVNBTGFucnp0MV9Oc2RPMllHYTZhVU80dTJqWEJqS3haMFRaTGIxVTlhcFZZV0tkdDdrc1RKV2NIR0FjTWZZdW9MMGR3cnR6ZDF1TTFRRmc0RkdUYzU0TFJ6SVNmbWhocWpudGd6ZlZmM2pGZw?oc=5
+- Nasdaq futures rise as Wall Street tries to build on last week’s bounce: Live updates - CNBC
+  Nasdaq futures rise as Wall Street tries to build on last
+  🔗 https://news.google.com/rss/articles/CBMid0FVX3lxTE42SDBUUFlReDVySHNDbjRsYklwZzZFT3oxN1E1bVJBNlFhdTB0Y1Q5Y2lGUnBaTmtaTVF3OXM4OGctUzJ0REh0WFIwT0p0T1pjLWlER3c3enU0ODJvcEhtcWxpR0tqQ2dTVFJTU2xxaGJaVE54alc00gF8QVVfeXFMTmtrYXVNWThNVmNkUmlua0Z0MTRubTVCY1h0NjhmWnM4VEhtM2hVbDgySm45ZnhiZGRIX3hFUUxzS2lXLWUzQU5Oa0tEY0NhT3AwZGFKclloclZjVEEtdk5XeWNrNTJPMjEtSjNMT1NFTW1rd1RqR3lGMU04Tg?oc=5
 
-- Oil Set for First Monthly Drop Since June as Global Supply Rises - Bloomberg.com
-  Oil Set for First Monthly Drop Since June as Global
-  🔗 https://news.google.com/rss/articles/CBMingFBVV95cUxNeHhxa3Fib0ZQUS14QXdlN0RBZXBJTnBqQ1diY0gwZ29iTmNrTDBCVDlibjd3T2ZLc3lhZFBjbHNKOUVqNVphSlJjVE9ySG1CLXk0czNqbkt0VjJvMjVMcllzeDVHOHgtcEZOVnN4NTFTZmFCQWxTQjR2S3Z6cEVOSVZpamJPc0xaeVR0Z3RWbkpTUGFSS21VTV9saXh1UQ?oc=5
-
-- Asian Stocks Set to Gain With AI Rebound in Focus: Markets Wrap - Bloomberg.com
-  Asian Stocks Set to Gain With AI Rebound
+- Asian Stocks, Nasdaq Futures Rise With AI in Focus: Markets Wrap - Bloomberg
+  Asian Stocks, Nasdaq Futures Rise
   🔗 https://news.google.com/rss/articles/CBMilAFBVV95cUxPVHNvMndKSWJRSklyMW01NmZlOVVfRkVyR05HS0pvT3VEVzNldmM1dmc3UG5vQV94S2F2SkVDVWZrdHBnZXNFQ3hwNVFEZjZjbTBXOVR0dTdQOXlfVDdXTmFyd2hoRThFVlNkX2tfb3hrV0hGU2Y4TFFFRXNaa1NaZG93TGdybFlvZnl4WHhERjdKdXVV?oc=5
+
+- Stock Market Today Live, Nov. 30: Sensex, Nifty trade higher on global cues, FII buying; GDP data in focus - BusinessLine
+  <ol><li><a href="https://news.google.com/rss/articles/CBMixwFBVV95cUxOQ3VHdWo2S0NnYmd2VjEzTXFxX0NyMTNwdjZkeUw2RzBEYWVrel9VSTM0eXJ1bmVPSHcwNk00ZF81MURFdV83MzMxYzJQMjdqRVljQXBycGd3WUZESGktYnRPRXFSaVZGZD
+  🔗 https://news.google.com/rss/articles/CBMixwFBVV95cUxOQ3VHdWo2S0NnYmd2VjEzTXFxX0NyMTNwdjZkeUw2RzBEYWVrel9VSTM0eXJ1bmVPSHcwNk00ZF81MURFdV83MzMxYzJQMjdqRVljQXBycGd3WUZESGktYnRPRXFSaVZGZDFiNUxNbmlta2NwVHBsME9feFJXZXQ1TDVCNTgtQ2dVb2tvYVZzVTJ5VlJvblFFZmw5YndpVG44YWxPNmRJZ3VnYmdtX3VTdWdGUllUb3liSlNhUF8tMllFdWZGa0dv0gHOAUFVX3lxTE9taEExYURBZVp5TW1MSXVuZTJRY01fcVNWWnNTX01qLVNzWVFhYzJ5cDBjRzNlQmlSS1BlTEtXT050WklqMDFObjNBSWdfREhUNXZJMmhWOG0xN0dTUlF0azFrV05DbjF0X0pGWUJaOC1YWGhacVRIRklIejEyN2xnTDJsUWpZOFpNd2NyREZjMHVmdEdZbThaY0lhZ01jbjZHRVFfR0RSbFQzS01UUGRLWWx2Sk80WHQwX2RJd0VlM2lVLWxxUUZvbG9qa1hR?oc=5
 
 - OPEC, Allies Extend Oil Output Review to 2027 Amid Disputes, War Uncertainty - WSJ
   OPEC, Allies Extend Oil Output Review to 20
   🔗 https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYS04NnhqaEJacTVIVlA4Y21VRElPTm0xcDJUajZiaFNqTl9QQ3NhblpTMThRN3BnUW5FdXdZNjJpS2dTWjU2RnZRZV9LMVp1ZW16cVVyRzhqZGw2WXBRTTFUX0t5dWJWVU1na0FGTUptN3ZONGtEamhTcEpIdDdNdlE5bHUzWE1mS0pWQVh4Uk9jbVNsb3VYNEFqT1U1OE1aLVV4em5NVzg?oc=5
 
-- WFP Libya Market Price Monitoring, October 2026 - ReliefWeb
-  WFP Libya Market Price
-  🔗 https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOVZiZXZMNXFFbW0yMHV0eDNEcmdUZlZRTkY0MmpILWZUeUR5WThjUjl3ZmRqcVdCenpVajI2bkVRT0tabFB1RHIwcTQ3dGlyMzd6bk1uWXVMS0QtUTdfekhnaHpjTU5kVk1KZjExUVdKSFJNXzhyUEtIUlJDcXV5VER1WVpodE5a?oc=5
+- How is Apple winning in a shrinking smartphone market? - Finshots
+  How is Apple winning in a shrinking
+  🔗 https://news.google.com/rss/articles/CBMiigFBVV95cUxQUUhvazg0aTFGYkotZ1NySVFaTjRmeVA4OFg5YWktV05lanFOQ2ZPeWYxSWpZdFRxdFR4UV8zbXlscXNEdXhkMERuMU51UThNZVVMSTB3WThralpTSVVJZmZ3TnpJcHBsOUY0TFY5ajhYclRzVkZtX0kxNFJCTDMtUlN2RDRCT2xjb1E?oc=5
 
-- RBI likely to raise rates by 50 bps in December policy: SBI Research
-  A jumbo 50 bps rate hike call for December policy by the Reserve Bank of India (RBI) now looks certain, a report by SBI Research said. A 25 bps hike is an outlier amid inflation hitting 6
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/rbi-likely-to-raise-rates-by-50-bps-in-december-policy-sbi-research/articleshow/136263746.cms
+- Trident among 7 stocks showing RSI trending up
+  Seven Nifty500 stocks that gained over 4% on November 30 featured in StockEdge’s RSI Trending Up scan.
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/trident-among-7-stocks-showing-rsi-trending-up/slideshow/136281810.cms
 
-- BSE, Hindustan Zinc among 5 stocks with revenue growth of up to 170% in 1 year. Check details
+- Gold, silver rise up to 1% on MCX. Check key levels, estimates: Gold Silver Rates Live Updates
   
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/bse-hindustan-zinc-among-5-stocks-with-revenue-growth-of-up-to-170-in-1-year-check-details/slideshow/136262632.cms
+  🔗 https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-30th-november-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise-title/liveblog/136281557.cms
 
-- Options show scepticism in world’s best stock market this month
-  Rising options activity and increased demand for downside protection suggest traders remain cautious. Higher derivatives turnover, renewed foreign investor inflows and upcoming changes to closing-auction rules are shaping market sentiment.
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/options-show-scepticism-in-worlds-best-stock-market-this-month/articleshow/136262387.cms
+- Balrampur Chini Mills among 6 stocks showing White Marubozu pattern
+  Six Nifty500 stocks featured in StockEdge’s White Maruboz
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/balrampur-chini-mills-among-6-stocks-showing-white-marubozu-pattern/slideshow/136281648.cms
 
-- From refiners to hotels: 7 offbeat stocks Jefferies says buy for up to 28% returns
-  Jefferies sees opportunities across India's banking, oil refining, hospitality, textile and real estate sectors. Its stock recommendations include BPCL, Indian Oil, IDFC First Bank, Chalet Hotels and Wels
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/from-refiners-to-hotels-7-offbeat-stocks-jefferies-says-buy-for-up-to-28-returns/slideshow/136261869.cms
+- Paytm among 8 stocks that close more than 1.5% below VWAP
+  Eight Nifty 500 stocks close more than 1.5% below their respective volume-weighted average prices (VWAPs) on November 27. The technical scan identifies stocks that end the session below their average
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/paytm-among-8-stocks-that-close-more-than-1-5-below-vwap/slideshow/136281643.cms
 
-- FPIs make record Rs 1.54 lakh cr investment in Indian equities in Nov
-  November witnessed a remarkable rebound in foreign portfolio investments, with FPIs injecting a staggering Rs 1.54 lakh crore into Indian equities. Strong domestic earnings and the impact of AI-related stock dynamics played key roles in revitalizing investor confidence
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/fpis-make-record-rs-1-54-lakh-cr-investment-in-indian-equities-in-nov/articleshow/136261495.cms
+- FIIs pare stakes in 18 smallcaps for 4 straight quarters, but shares soar up to 98% in 6 months. Here are the chart toppers
+  FIIs trimmed their stakes in around 18 companies with market capitalisations above Rs 20,000 crore. Yet, these stocks gained as much as 98% over the past
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/fiis-pare-stakes-in-18-smallcaps-for-4-straight-quarters-but-shares-soar-up-to-98-in-6-months-here-are-the-chart-toppers/slideshow/136280872.cms
 
-- INDIA bid in vain; Stalin says DMK has no option but to support Delimitation Bill - The Hindu
-  <ol><li><a href="https://news.google.com/rss/articles/CBMi8AFBVV95cUxQblpjZjRPQ0F1a1p6LS1aRlBBSW45aEF3Zmd4RXJDUjNWeVhxS1dFbDI5dDhWUkwzNXE0VDlibjQ3TWlXWkJMeW05MTB6VzMtMXdfamV3QU1rSERaRTJwN3hxc0VUS05hc3
-  🔗 https://news.google.com/rss/articles/CBMi8AFBVV95cUxQblpjZjRPQ0F1a1p6LS1aRlBBSW45aEF3Zmd4RXJDUjNWeVhxS1dFbDI5dDhWUkwzNXE0VDlibjQ3TWlXWkJMeW05MTB6VzMtMXdfamV3QU1rSERaRTJwN3hxc0VUS05hc3liQXhyV1JPYmtXbUxEVW01TWwxUWNPZFR2aENQeU5pbW1HVXR2X3F0Z3BMREZzN3VTcWRITUJya3R6aXpuakcxVTI1ZGo3d1FzR21OeURJaGstS0NhQVdNTmJrazVIb2pBYWVUMHdvbkxod29rSkNMNGt0RXFaRmpOcEFvMkVZcWVqdEtBdFfSAfcBQVVfeXFMT1BXdU1yYzc2bXJNVS1hMTQ3SjZILUY0Z1pHQ1VlYnZUTHhlU1Z4RmpKWTIyRDA1NFNFMW9tRWlvUzZrSnp2eVJka3hOVVJmQXdIcjhaV0k3NjFYbG1rajJtNUIxaGFaS2prcTIzeC1yaVhOTEhKNVA3dTlWaS1FRGI2TllZbGF0M0JQcE82VjY0M0pxTnNsZjU3VE45T3hNMVRWOEx6MzJDX25tek0zUV9HTDE0bUJkRGJ0ZHBBdkFYMXhMRUlDWE9NWXRZVnRHUk1saTZ3RFVtam9XT1lUcE9DNWFreUZxTGdFUWRIeFpyeTd0M1czSQ?oc=5
+- After SCO, Pakistan minister’s wife misses flight; India facilitates return via Attari - The Indian Express
+  The Indian Express reports that Pakistan's foreign minister's wife
+  🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxPUlZxT0V3RWpCampxS090ZnVVSkNXRTdWYm9UX1l4UGFleFJUUFlRc3NpUUY0dTRwV0hqMlgwb0ZzN3puZ09mdnpVQlFZWXdFQTgtNHpBMVZEMmMta21jbXVrMUtzTkl0YXJPSGxfTjRxUFlfMG9DWUdMbG10OVpQcjB2WmV5Ylh2X0p6Zk1fUHdtX0VwREtWRENPeWs5dVdXSGZZQ0NXNW91MkVsQkdyTUhvQdIBugFBVV95cUxPZC1KSE00bUlKTk9icUFDRFU5M21idF9WU2dzb1pYZGJDNTBGaTJIWWo2R0lzTXhldmpNSFZLYzBZUmdKZDVsZDRlX0RlWjFhUVRtSlIzNFhMb3hZZlZ3YmljQVZUeDQ4Z0RlSUtzYkotbFFYalRUX24wT0VVOGtHZTFBNU1Nb2Y5SE0tcGZKUEM4aG9TQ0NuNDcwQ3ppb2pmTFVkU3E1RmdueDk4R0JvbDRBTk5LNVhSX2c?oc=5
 
-- India defeat China 3-1 to win Women’s Asian Champions Trophy for fourth time - News On AIR
-  India defeat China 3-1 to win Women's Asian Champions Trophy
-  🔗 https://news.google.com/rss/articles/CBMiowFBVV95cUxPTUExQkZvS1VDMXAwdndxWVNldldnVDZ2N0tlLVVacUVmVlFOQXdMZklfazJQejlvM2R3U09fODVCWW4yUnVHTE5QUUhZOTZrUnIzalVOZEVzRWdqOWxuY0RXX0U5M3ZlbDh2RkkzNXVWQjNjWnhoOWtxVS1ic2tKSGpJa1NhNnEwZ0JLMVI2d0lWbTZnaWx1Qm1jamZnWFJDQ1hj?oc=5
+- Lok Sabha May Get Bigger But Rajya Sabha Won't. What This Means - NDTV
+  <ol><li><a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxQUGZlMVUzVUhFQnBIQkhWeGlmWFBIOWMwNE9GVk40Um9ZMG5jbGNZZF9pcTRhQVdfNjh1eEVLS2xEc2Y3NHRWaDQwX0k5ZmpaSjRQNzdDUEhtNHM1aWFmSVB4Z1d6MFRXbT
+  🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxQUGZlMVUzVUhFQnBIQkhWeGlmWFBIOWMwNE9GVk40Um9ZMG5jbGNZZF9pcTRhQVdfNjh1eEVLS2xEc2Y3NHRWaDQwX0k5ZmpaSjRQNzdDUEhtNHM1aWFmSVB4Z1d6MFRXbTNEazA1dkVKTE1lbXFJNnRIWUtHcS1GdHhQX3NNYnlxN3Bid0JZWnJMdTB0MnFSV0tWNEw0dVllT2lnMGg5UFliMGtDbVZtVWUyeUZIZ9IBvgFBVV95cUxPM2JUWGJqcU45RWRtY1Q1djF4cThGQ193WVJ3V25KelRsQUJoUDhtajlqYTNkZWFHRG1hVFBmTFR3Um9NeEhCLTYtdVJFX3U3UGlRbmxHaWdxSUhJeWdhbUdnLXpIcmYyMk1SYkh5aXQ2bFNZNkZmcTU2cGtIblpiZWZKZDBfRG4ycVRwMWc3N3VoLWZ0LURoQkJRYk5SdVdmaTA1R0ZVU2IycHJOTmxNcFpxazVzcEhXM3hIMDNn?oc=5
 
-- Hemant Soren's JMM May Support Delimitation Push In Big Blow To Congress: Sources - NDTV
-  Hemant Soren's JMM May Support Del
-  🔗 https://news.google.com/rss/articles/CBMizAFBVV95cUxNOFVwb2RzYlJ1NkgtN0NrS080VTY3bXZwM0JmWXN2dy1qc2x6MGtPQngtZXJMOFRSVlk4QjlMdkpqTlhoNld2aHJKbVV6RVBJNUtpb0txVW5LVndiSHI0VkF3bVpDV3hyNVd6NzZqeF9YbWc3N0VlUTBEX0ZjX2ZoSlNKZVV4OVh5dER4dTE1UUc0RXJRcTd1dXB3MkpxaWlWQTVVbmdrcndGOC1oajU4Qm1iTGIwTXhkcjRVS3BHdlBhTDFfTnpiX3dibUnSAdQBQVVfeXFMTnM1ZXRiMWJ2d2pfTzM3SGVPOTMycThPMVlmT2Q3SGNJaTE3UVp1RnFhT1Vnb01VQmJsRi1tVDdRZTRYcWY5STFCenVKUHBKRzdESlQwODhqaThJb1V0YWxva1RjQ3ZCaXJfN3dfZGZMZm9oaUQ4ZF9CUzlOaEhwU1ZPajdENmthbnJyLVcwWXRnbk1nNlNHcXNacWxTeXBsYndhaWlQd01lWmpBYU1LcVVDMEVPWktXODBPazg2S3RGVnBKbExXbmNxWlRRaDRNeDloWEY?oc=5
+- At Meet, Sharad Pawar Explained Bill Decision To Allies In Handwritten Notes: Sources - NDTV
+  " target="_blank">At Meet, Shar
+  🔗 https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUTZ1ZjBoSmJrT1VHZTdkQ21EWGZ4SUxmay1KVHRxRnRSdmF0Z0J5YUxycWFwblZIczJhcEpKeUNkZ2ZUUmVYSlc0SDh6cm1zVWtLOXBHbW9pWWlJM1RjQUdiNVVxWWdsYkxfdHNfQWRUZ2Z2YkpxdHBvS1M3bHdLX1NMNGczSnFBN0ttRDR3U1RpbThuUjlGZjIya1laRUFZeWxrVmtvSjNFMVB1WGNqQ0RwUDEwdWFqNjZ5dVd6alpvaVVwZ1RUOXE1UFpnV1pCMTZhZmtYMFDSAeABQVVfeXFMUGxGMTJOa3pvRmRNY2pTRWdtTHJPa21yelNPS1VCbkQxR0N3Z0FNTnNUM0JqekZyV3FmdmRxVnJtX05Nd0JLMl9JME1uZDFwckxoNGt5OVV0eld4Y1YyOWd4UXowR1NzdV9scmlOT2YxNHc2YnJYUEtCYVlkZmNIQXA5cWJSSUNWZEJnSG0xcm03RkVoQjVzbUkzb2hFdG9sTDlUWXZGNDFFOF9zMHdYNFYzVERGdWtkd3UzcjVQZ2lsZ0lraFNhdlJGN2UyWWl0bTRsODVsYjVoNjFBV0VLRlI?oc=5
 
-- ‘Last local militant’: India declares victory but Kashmir’s rebels adapt - Al Jazeera
-  ‘Last local militant’: India
-  🔗 https://news.google.com/rss/articles/CBMirwFBVV95cUxPUlRsS2Z6UDBGeG0ydDJKN1VNM2RzRE9ta3JLVmpaZHpUbkJZSGMxLWhUbkU0RzVkU3BLVkIwVHU1dDFiQmd3VnNtQnVFTVBiY21fQVVTc0ZfZHl3Zy1seGpwUWJaZmhkOTAxN0JxOHpiamtXNC1CeUQ3eWVxalZZMDdWZy1GRzY2d05zS0ZlczBpbGhjYy1rbktDbTNSMjFKZmF5WEh4bEhqZ2FJZmtj0gG0AUFVX3lxTE5BTEk2WjZxWnZ2NXdaYm1YTTh1bHZzZ0ZyS0xNRnhZRlJTNFBNeFVOUzVVQ0xpWTduejNTUVFYZFI1eEJQNXdkbUFfbU5zemZhdUxlVUNMTGNSYTFQdi14S29wSGF4ZGVNVzVGNGVURXA4b2VoZFczMkpvd0FpekZSa0FNWDdCUEZhWW1rYVVyMHlJVjhvYkRIZDFEekxjT2pPNXlIUkd2RGx1N3o0RjNwZkNrXw?oc=5
+- INDIA bloc’s outreach fails to convince Stalin, Pawar against delimitation Bills - The Hindu
+  The Hindu has published a report on India’
+  🔗 https://news.google.com/rss/articles/CBMivgFBVV95cUxQRF9IVEVHUERqOVBjTFpRekFKRjZXUm5kSEpYdXhDQjcweUVKMVppeUwzQXJ5MUc0bEtVYnhEajNtMzg3UzBRUzQ0TjZDTW5aOWJteW51eGF0SzVzRl9TcmYyYTFqU1FPZXFsUlRSSzNEeWZjeVNUUXpMRmhkX3VwQWNDb0piek5idHVhU2hVb0EtMnpiMUN3YUhmbVZOazVYMWFRam5ad2I1RHZZWDdfQTdtMkQ3STMtVFF3NDZB0gHEAUFVX3lxTE05U1l2b2tlSGF3TW9LQW9nNWpuaUY3SkE4Z2JkQXBkM1lTQ2FmRU8zemJnaTlOSjBnV3A3THlIYmZnNkozOVpiWHN2OEdZRTVnRkdNbzRTSFpPZk85YmtKVG1rNzBSamtoQTFqdUsyVFlVYk1nRGtoSlVaT2hqRFZtbGdaOGhpbDZKVEV4bmFqR0JJaU8tazEzNmhibHNvSVYwMWxWa2EtZjJmNDRLdUwxWlhzNXdJZG14eUFHQWRidmVYa2c?oc=5
 
-- India, Denmark adopt five-year action plan to boost ties, focus on elevating Green partnership - DW.com
-  India, Denmark adopt five-year action plan to boost ties
-  🔗 https://news.google.com/rss/articles/CBMilgFBVV95cUxOQkRFMjVEeURzRmtXOWxfTnNxMTdfaW01NTdIcUFXMWN0c3o5Q2RSVXBuczBMb1h3N3MtcjBTV0QzSHBPWmJsLUdGbVpDWS1FWC01TVdaU0xPS1laNEpOUi12ZGlLV21RZFJrTG51amdoUWhDZGhRUk1SWFh3Rl9DQ0hVYU1MWGlPSlVkcF9BeWxCM1RuUWc?oc=5
+- Delimitation: Rohit Pawar says no word yet as Sule skips INDIA leaders' meet - Rediff.com
+  Rohit Pawar says no word yet as Su
+  🔗 https://news.google.com/rss/articles/CBMivwFBVV95cUxObHJMZnVtX2c0a3BDWTZ5NlZsbkF0emFCSEFUek1hMjY2MmozZE1uMzM3NU9xRVlQcXRIU2tSTXBXRnRDTkFpVmUyYmstMUdCc2h4OG9FU2pzX1paVGlsVHFOdzdOODFncFFDc3VpRWFidlJiU2xaOFpVSGRPSmQ5RXUxMHItLWJFaGUzcGpzMGl3djBnb3dkUnd4eXNZdzFfR1VIMzRvMEhWbHB3cTVvYW1YaGlxMzRWQXp2REtKb9IBwgFBVV95cUxPamEwOUpNbF81cHNlNjZ0ZFVVSTZTMWczQTZEbVlVb0lQeTNBSFRBN2JXNncydThFb1dDVTZHaFZsbkJVWktDbjQ3cmN3NVIxT1VJYmgzREFUclQyXzRpVkdzSVBpaWI0X3VhVFp0SGtfLWp1T1otOG1fWF93ZzZ5RmZUUFdCOXg0TU42V056VjQtbkx3a1lBNDdSS1dZRTZHTGZScWk3ZllsUExadVhPaDctWl8zWVFvM1BJS0czelcyZw?oc=5
+
+- Accel-Backed Vibe Coding Startup Rocket To Shut Down On December 31
+  Accel-backed vibe coding startup Rocket will shut down operations on December 31 following the collapse of a proposed funding round.
+  🔗 https://inc42.com/buzz/accel-backed-vibe-coding-startup-rocket-to-shut-down-on-december-31/
+
+- CoinDCX Cofounder’s Astrobase Raises $75 Mn To Build Reusable Rockets
+  Bengaluru-based spacetech startup Astrobase Space Technologies has raised $75 Mn (about ₹700 Cr) in a Series A
+  🔗 https://inc42.com/buzz/coindcx-cofounders-astrobase-raises-75-mn-to-build-reusable-rockets/
+
+- The Agentic Commerce Catch-22, Weekly Funding Rundown & More
+  Two Sides Of The Agentic Commerce Coin. From ordering groceries to booking tickets, AI&#8230; is here.
+  🔗 https://inc42.com/buzz/the-agentic-commerce-catch-22-weekly-funding-rundown-more/
+
+- IRDAI’s Bitter Pill For Insurtechs
+  Here&#8217;s a paradox: What if making insurance cheaper to distribute ends up making it harder to sell? India’s insurance industry.
+  🔗 https://inc42.com/features/irdais-bitter-pill-for-insurtechs/
 
 - Flipkart’s Losing Its Edge, And Walmart’s Patience
   Earlier this month, Kalyan Krishnamurthy flew from Bengaluru to Walmart&#8217;s headquarters in Bentonville
   🔗 https://inc42.com/features/flipkarts-losing-its-edge-and-walmarts-patience/
 
-- Indian Startup IPO Tracker 2026
-  Dalal Street emerged as a founder’s paradise in 2025. 18 Indian startups listing on the bourses.
-  🔗 https://inc42.com/features/indian-startup-ipo-tracker-2026/
+- After SCO, Pakistan minister’s wife misses flight; India facilitates return via Attari - The Indian Express
+  The Indian Express reports that Pakistan's foreign minister's wife
+  🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxPUlZxT0V3RWpCampxS090ZnVVSkNXRTdWYm9UX1l4UGFleFJUUFlRc3NpUUY0dTRwV0hqMlgwb0ZzN3puZ09mdnpVQlFZWXdFQTgtNHpBMVZEMmMta21jbXVrMUtzTkl0YXJPSGxfTjRxUFlfMG9DWUdMbG10OVpQcjB2WmV5Ylh2X0p6Zk1fUHdtX0VwREtWRENPeWs5dVdXSGZZQ0NXNW91MkVsQkdyTUhvQdIBugFBVV95cUxPZC1KSE00bUlKTk9icUFDRFU5M21idF9WU2dzb1pYZGJDNTBGaTJIWWo2R0lzTXhldmpNSFZLYzBZUmdKZDVsZDRlX0RlWjFhUVRtSlIzNFhMb3hZZlZ3YmljQVZUeDQ4Z0RlSUtzYkotbFFYalRUX24wT0VVOGtHZTFBNU1Nb2Y5SE0tcGZKUEM4aG9TQ0NuNDcwQ3ppb2pmTFVkU3E1RmdueDk4R0JvbDRBTk5LNVhSX2c?oc=5
 
-- Warning Labels To Put D2C Food Brands’ ‘Healthier’ Pitch To The Test
-  A packet of millet chips marketed as guilt-free could carry a warning for high salt. A snack claiming “no added&#8230;;
-  🔗 https://inc42.com/buzz/warning-labels-to-put-d2c-food-brands-healthier-pitch-to-the-test/
+- Lok Sabha May Get Bigger But Rajya Sabha Won't. What This Means - NDTV
+  <ol><li><a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxQUGZlMVUzVUhFQnBIQkhWeGlmWFBIOWMwNE9GVk40Um9ZMG5jbGNZZF9pcTRhQVdfNjh1eEVLS2xEc2Y3NHRWaDQwX0k5ZmpaSjRQNzdDUEhtNHM1aWFmSVB4Z1d6MFRXbT
+  🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxQUGZlMVUzVUhFQnBIQkhWeGlmWFBIOWMwNE9GVk40Um9ZMG5jbGNZZF9pcTRhQVdfNjh1eEVLS2xEc2Y3NHRWaDQwX0k5ZmpaSjRQNzdDUEhtNHM1aWFmSVB4Z1d6MFRXbTNEazA1dkVKTE1lbXFJNnRIWUtHcS1GdHhQX3NNYnlxN3Bid0JZWnJMdTB0MnFSV0tWNEw0dVllT2lnMGg5UFliMGtDbVZtVWUyeUZIZ9IBvgFBVV95cUxPM2JUWGJqcU45RWRtY1Q1djF4cThGQ193WVJ3V25KelRsQUJoUDhtajlqYTNkZWFHRG1hVFBmTFR3Um9NeEhCLTYtdVJFX3U3UGlRbmxHaWdxSUhJeWdhbUdnLXpIcmYyMk1SYkh5aXQ2bFNZNkZmcTU2cGtIblpiZWZKZDBfRG4ycVRwMWc3N3VoLWZ0LURoQkJRYk5SdVdmaTA1R0ZVU2IycHJOTmxNcFpxazVzcEhXM3hIMDNn?oc=5
 
-- PB Fintech Leads Weekly New-Age Tech Stock Gains, Nazara Falls The Most
-  New-age tech stocks ended November’s final trading week on a mixed note. PB Fintech led the gainers, while Nazara fell the most.
-  🔗 https://inc42.com/buzz/pb-fintech-leads-weekly-new-age-tech-stock-gains-nazara-falls-the-most/
+- At Meet, Sharad Pawar Explained Bill Decision To Allies In Handwritten Notes: Sources - NDTV
+  " target="_blank">At Meet, Shar
+  🔗 https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUTZ1ZjBoSmJrT1VHZTdkQ21EWGZ4SUxmay1KVHRxRnRSdmF0Z0J5YUxycWFwblZIczJhcEpKeUNkZ2ZUUmVYSlc0SDh6cm1zVWtLOXBHbW9pWWlJM1RjQUdiNVVxWWdsYkxfdHNfQWRUZ2Z2YkpxdHBvS1M3bHdLX1NMNGczSnFBN0ttRDR3U1RpbThuUjlGZjIya1laRUFZeWxrVmtvSjNFMVB1WGNqQ0RwUDEwdWFqNjZ5dVd6alpvaVVwZ1RUOXE1UFpnV1pCMTZhZmtYMFDSAeABQVVfeXFMUGxGMTJOa3pvRmRNY2pTRWdtTHJPa21yelNPS1VCbkQxR0N3Z0FNTnNUM0JqekZyV3FmdmRxVnJtX05Nd0JLMl9JME1uZDFwckxoNGt5OVV0eld4Y1YyOWd4UXowR1NzdV9scmlOT2YxNHc2YnJYUEtCYVlkZmNIQXA5cWJSSUNWZEJnSG0xcm03RkVoQjVzbUkzb2hFdG9sTDlUWXZGNDFFOF9zMHdYNFYzVERGdWtkd3UzcjVQZ2lsZ0lraFNhdlJGN2UyWWl0bTRsODVsYjVoNjFBV0VLRlI?oc=5
 
-- Last Rites, Booked in Advance: India’s New Funeral Business
-  “No time for relationships, no company for parents. After hospitals, even ‘final farewells’ have now become a business
-  🔗 https://inc42.com/buzz/last-rites-booked-in-advance-indias-new-funeral-business/
+- INDIA bloc’s outreach fails to convince Stalin, Pawar against delimitation Bills - The Hindu
+  The Hindu has published a report on India’
+  🔗 https://news.google.com/rss/articles/CBMivgFBVV95cUxQRF9IVEVHUERqOVBjTFpRekFKRjZXUm5kSEpYdXhDQjcweUVKMVppeUwzQXJ5MUc0bEtVYnhEajNtMzg3UzBRUzQ0TjZDTW5aOWJteW51eGF0SzVzRl9TcmYyYTFqU1FPZXFsUlRSSzNEeWZjeVNUUXpMRmhkX3VwQWNDb0piek5idHVhU2hVb0EtMnpiMUN3YUhmbVZOazVYMWFRam5ad2I1RHZZWDdfQTdtMkQ3STMtVFF3NDZB0gHEAUFVX3lxTE05U1l2b2tlSGF3TW9LQW9nNWpuaUY3SkE4Z2JkQXBkM1lTQ2FmRU8zemJnaTlOSjBnV3A3THlIYmZnNkozOVpiWHN2OEdZRTVnRkdNbzRTSFpPZk85YmtKVG1rNzBSamtoQTFqdUsyVFlVYk1nRGtoSlVaT2hqRFZtbGdaOGhpbDZKVEV4bmFqR0JJaU8tazEzNmhibHNvSVYwMWxWa2EtZjJmNDRLdUwxWlhzNXdJZG14eUFHQWRidmVYa2c?oc=5
 
-- INDIA bid in vain; Stalin says DMK has no option but to support Delimitation Bill - The Hindu
-  <ol><li><a href="https://news.google.com/rss/articles/CBMi8AFBVV95cUxQblpjZjRPQ0F1a1p6LS1aRlBBSW45aEF3Zmd4RXJDUjNWeVhxS1dFbDI5dDhWUkwzNXE0VDlibjQ3TWlXWkJMeW05MTB6VzMtMXdfamV3QU1rSERaRTJwN3hxc0VUS05hc3
-  🔗 https://news.google.com/rss/articles/CBMi8AFBVV95cUxQblpjZjRPQ0F1a1p6LS1aRlBBSW45aEF3Zmd4RXJDUjNWeVhxS1dFbDI5dDhWUkwzNXE0VDlibjQ3TWlXWkJMeW05MTB6VzMtMXdfamV3QU1rSERaRTJwN3hxc0VUS05hc3liQXhyV1JPYmtXbUxEVW01TWwxUWNPZFR2aENQeU5pbW1HVXR2X3F0Z3BMREZzN3VTcWRITUJya3R6aXpuakcxVTI1ZGo3d1FzR21OeURJaGstS0NhQVdNTmJrazVIb2pBYWVUMHdvbkxod29rSkNMNGt0RXFaRmpOcEFvMkVZcWVqdEtBdFfSAfcBQVVfeXFMT1BXdU1yYzc2bXJNVS1hMTQ3SjZILUY0Z1pHQ1VlYnZUTHhlU1Z4RmpKWTIyRDA1NFNFMW9tRWlvUzZrSnp2eVJka3hOVVJmQXdIcjhaV0k3NjFYbG1rajJtNUIxaGFaS2prcTIzeC1yaVhOTEhKNVA3dTlWaS1FRGI2TllZbGF0M0JQcE82VjY0M0pxTnNsZjU3VE45T3hNMVRWOEx6MzJDX25tek0zUV9HTDE0bUJkRGJ0ZHBBdkFYMXhMRUlDWE9NWXRZVnRHUk1saTZ3RFVtam9XT1lUcE9DNWFreUZxTGdFUWRIeFpyeTd0M1czSQ?oc=5
+- Delimitation: Rohit Pawar says no word yet as Sule skips INDIA leaders' meet - Rediff.com
+  Rohit Pawar says no word yet as Su
+  🔗 https://news.google.com/rss/articles/CBMivwFBVV95cUxObHJMZnVtX2c0a3BDWTZ5NlZsbkF0emFCSEFUek1hMjY2MmozZE1uMzM3NU9xRVlQcXRIU2tSTXBXRnRDTkFpVmUyYmstMUdCc2h4OG9FU2pzX1paVGlsVHFOdzdOODFncFFDc3VpRWFidlJiU2xaOFpVSGRPSmQ5RXUxMHItLWJFaGUzcGpzMGl3djBnb3dkUnd4eXNZdzFfR1VIMzRvMEhWbHB3cTVvYW1YaGlxMzRWQXp2REtKb9IBwgFBVV95cUxPamEwOUpNbF81cHNlNjZ0ZFVVSTZTMWczQTZEbVlVb0lQeTNBSFRBN2JXNncydThFb1dDVTZHaFZsbkJVWktDbjQ3cmN3NVIxT1VJYmgzREFUclQyXzRpVkdzSVBpaWI0X3VhVFp0SGtfLWp1T1otOG1fWF93ZzZ5RmZUUFdCOXg0TU42V056VjQtbkx3a1lBNDdSS1dZRTZHTGZScWk3ZllsUExadVhPaDctWl8zWVFvM1BJS0czelcyZw?oc=5
 
-- India defeat China 3-1 to win Women’s Asian Champions Trophy for fourth time - News On AIR
-  India defeat China 3-1 to win Women's Asian Champions Trophy
-  🔗 https://news.google.com/rss/articles/CBMiowFBVV95cUxPTUExQkZvS1VDMXAwdndxWVNldldnVDZ2N0tlLVVacUVmVlFOQXdMZklfazJQejlvM2R3U09fODVCWW4yUnVHTE5QUUhZOTZrUnIzalVOZEVzRWdqOWxuY0RXX0U5M3ZlbDh2RkkzNXVWQjNjWnhoOWtxVS1ic2tKSGpJa1NhNnEwZ0JLMVI2d0lWbTZnaWx1Qm1jamZnWFJDQ1hj?oc=5
+- After SCO, Pakistan minister’s wife misses flight; India facilitates return via Attari - The Indian Express
+  The Indian Express reports that Pakistan's foreign minister's wife
+  🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxPUlZxT0V3RWpCampxS090ZnVVSkNXRTdWYm9UX1l4UGFleFJUUFlRc3NpUUY0dTRwV0hqMlgwb0ZzN3puZ09mdnpVQlFZWXdFQTgtNHpBMVZEMmMta21jbXVrMUtzTkl0YXJPSGxfTjRxUFlfMG9DWUdMbG10OVpQcjB2WmV5Ylh2X0p6Zk1fUHdtX0VwREtWRENPeWs5dVdXSGZZQ0NXNW91MkVsQkdyTUhvQdIBugFBVV95cUxPZC1KSE00bUlKTk9icUFDRFU5M21idF9WU2dzb1pYZGJDNTBGaTJIWWo2R0lzTXhldmpNSFZLYzBZUmdKZDVsZDRlX0RlWjFhUVRtSlIzNFhMb3hZZlZ3YmljQVZUeDQ4Z0RlSUtzYkotbFFYalRUX24wT0VVOGtHZTFBNU1Nb2Y5SE0tcGZKUEM4aG9TQ0NuNDcwQ3ppb2pmTFVkU3E1RmdueDk4R0JvbDRBTk5LNVhSX2c?oc=5
 
-- Hemant Soren's JMM May Support Delimitation Push In Big Blow To Congress: Sources - NDTV
-  Hemant Soren's JMM May Support Del
-  🔗 https://news.google.com/rss/articles/CBMizAFBVV95cUxNOFVwb2RzYlJ1NkgtN0NrS080VTY3bXZwM0JmWXN2dy1qc2x6MGtPQngtZXJMOFRSVlk4QjlMdkpqTlhoNld2aHJKbVV6RVBJNUtpb0txVW5LVndiSHI0VkF3bVpDV3hyNVd6NzZqeF9YbWc3N0VlUTBEX0ZjX2ZoSlNKZVV4OVh5dER4dTE1UUc0RXJRcTd1dXB3MkpxaWlWQTVVbmdrcndGOC1oajU4Qm1iTGIwTXhkcjRVS3BHdlBhTDFfTnpiX3dibUnSAdQBQVVfeXFMTnM1ZXRiMWJ2d2pfTzM3SGVPOTMycThPMVlmT2Q3SGNJaTE3UVp1RnFhT1Vnb01VQmJsRi1tVDdRZTRYcWY5STFCenVKUHBKRzdESlQwODhqaThJb1V0YWxva1RjQ3ZCaXJfN3dfZGZMZm9oaUQ4ZF9CUzlOaEhwU1ZPajdENmthbnJyLVcwWXRnbk1nNlNHcXNacWxTeXBsYndhaWlQd01lWmpBYU1LcVVDMEVPWktXODBPazg2S3RGVnBKbExXbmNxWlRRaDRNeDloWEY?oc=5
+- Lok Sabha May Get Bigger But Rajya Sabha Won't. What This Means - NDTV
+  <ol><li><a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxQUGZlMVUzVUhFQnBIQkhWeGlmWFBIOWMwNE9GVk40Um9ZMG5jbGNZZF9pcTRhQVdfNjh1eEVLS2xEc2Y3NHRWaDQwX0k5ZmpaSjRQNzdDUEhtNHM1aWFmSVB4Z1d6MFRXbT
+  🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxQUGZlMVUzVUhFQnBIQkhWeGlmWFBIOWMwNE9GVk40Um9ZMG5jbGNZZF9pcTRhQVdfNjh1eEVLS2xEc2Y3NHRWaDQwX0k5ZmpaSjRQNzdDUEhtNHM1aWFmSVB4Z1d6MFRXbTNEazA1dkVKTE1lbXFJNnRIWUtHcS1GdHhQX3NNYnlxN3Bid0JZWnJMdTB0MnFSV0tWNEw0dVllT2lnMGg5UFliMGtDbVZtVWUyeUZIZ9IBvgFBVV95cUxPM2JUWGJqcU45RWRtY1Q1djF4cThGQ193WVJ3V25KelRsQUJoUDhtajlqYTNkZWFHRG1hVFBmTFR3Um9NeEhCLTYtdVJFX3U3UGlRbmxHaWdxSUhJeWdhbUdnLXpIcmYyMk1SYkh5aXQ2bFNZNkZmcTU2cGtIblpiZWZKZDBfRG4ycVRwMWc3N3VoLWZ0LURoQkJRYk5SdVdmaTA1R0ZVU2IycHJOTmxNcFpxazVzcEhXM3hIMDNn?oc=5
 
-- ‘Last local militant’: India declares victory but Kashmir’s rebels adapt - Al Jazeera
-  ‘Last local militant’: India
-  🔗 https://news.google.com/rss/articles/CBMirwFBVV95cUxPUlRsS2Z6UDBGeG0ydDJKN1VNM2RzRE9ta3JLVmpaZHpUbkJZSGMxLWhUbkU0RzVkU3BLVkIwVHU1dDFiQmd3VnNtQnVFTVBiY21fQVVTc0ZfZHl3Zy1seGpwUWJaZmhkOTAxN0JxOHpiamtXNC1CeUQ3eWVxalZZMDdWZy1GRzY2d05zS0ZlczBpbGhjYy1rbktDbTNSMjFKZmF5WEh4bEhqZ2FJZmtj0gG0AUFVX3lxTE5BTEk2WjZxWnZ2NXdaYm1YTTh1bHZzZ0ZyS0xNRnhZRlJTNFBNeFVOUzVVQ0xpWTduejNTUVFYZFI1eEJQNXdkbUFfbU5zemZhdUxlVUNMTGNSYTFQdi14S29wSGF4ZGVNVzVGNGVURXA4b2VoZFczMkpvd0FpekZSa0FNWDdCUEZhWW1rYVVyMHlJVjhvYkRIZDFEekxjT2pPNXlIUkd2RGx1N3o0RjNwZkNrXw?oc=5
+- At Meet, Sharad Pawar Explained Bill Decision To Allies In Handwritten Notes: Sources - NDTV
+  " target="_blank">At Meet, Shar
+  🔗 https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUTZ1ZjBoSmJrT1VHZTdkQ21EWGZ4SUxmay1KVHRxRnRSdmF0Z0J5YUxycWFwblZIczJhcEpKeUNkZ2ZUUmVYSlc0SDh6cm1zVWtLOXBHbW9pWWlJM1RjQUdiNVVxWWdsYkxfdHNfQWRUZ2Z2YkpxdHBvS1M3bHdLX1NMNGczSnFBN0ttRDR3U1RpbThuUjlGZjIya1laRUFZeWxrVmtvSjNFMVB1WGNqQ0RwUDEwdWFqNjZ5dVd6alpvaVVwZ1RUOXE1UFpnV1pCMTZhZmtYMFDSAeABQVVfeXFMUGxGMTJOa3pvRmRNY2pTRWdtTHJPa21yelNPS1VCbkQxR0N3Z0FNTnNUM0JqekZyV3FmdmRxVnJtX05Nd0JLMl9JME1uZDFwckxoNGt5OVV0eld4Y1YyOWd4UXowR1NzdV9scmlOT2YxNHc2YnJYUEtCYVlkZmNIQXA5cWJSSUNWZEJnSG0xcm03RkVoQjVzbUkzb2hFdG9sTDlUWXZGNDFFOF9zMHdYNFYzVERGdWtkd3UzcjVQZ2lsZ0lraFNhdlJGN2UyWWl0bTRsODVsYjVoNjFBV0VLRlI?oc=5
 
-- India, Denmark adopt five-year action plan to boost ties, focus on elevating Green partnership - DW.com
-  India, Denmark adopt five-year action plan to boost ties
-  🔗 https://news.google.com/rss/articles/CBMilgFBVV95cUxOQkRFMjVEeURzRmtXOWxfTnNxMTdfaW01NTdIcUFXMWN0c3o5Q2RSVXBuczBMb1h3N3MtcjBTV0QzSHBPWmJsLUdGbVpDWS1FWC01TVdaU0xPS1laNEpOUi12ZGlLV21RZFJrTG51amdoUWhDZGhRUk1SWFh3Rl9DQ0hVYU1MWGlPSlVkcF9BeWxCM1RuUWc?oc=5
+- INDIA bloc’s outreach fails to convince Stalin, Pawar against delimitation Bills - The Hindu
+  The Hindu has published a report on India’
+  🔗 https://news.google.com/rss/articles/CBMivgFBVV95cUxQRF9IVEVHUERqOVBjTFpRekFKRjZXUm5kSEpYdXhDQjcweUVKMVppeUwzQXJ5MUc0bEtVYnhEajNtMzg3UzBRUzQ0TjZDTW5aOWJteW51eGF0SzVzRl9TcmYyYTFqU1FPZXFsUlRSSzNEeWZjeVNUUXpMRmhkX3VwQWNDb0piek5idHVhU2hVb0EtMnpiMUN3YUhmbVZOazVYMWFRam5ad2I1RHZZWDdfQTdtMkQ3STMtVFF3NDZB0gHEAUFVX3lxTE05U1l2b2tlSGF3TW9LQW9nNWpuaUY3SkE4Z2JkQXBkM1lTQ2FmRU8zemJnaTlOSjBnV3A3THlIYmZnNkozOVpiWHN2OEdZRTVnRkdNbzRTSFpPZk85YmtKVG1rNzBSamtoQTFqdUsyVFlVYk1nRGtoSlVaT2hqRFZtbGdaOGhpbDZKVEV4bmFqR0JJaU8tazEzNmhibHNvSVYwMWxWa2EtZjJmNDRLdUwxWlhzNXdJZG14eUFHQWRidmVYa2c?oc=5
 
-- INDIA bid in vain; Stalin says DMK has no option but to support Delimitation Bill - The Hindu
-  <ol><li><a href="https://news.google.com/rss/articles/CBMi8AFBVV95cUxQblpjZjRPQ0F1a1p6LS1aRlBBSW45aEF3Zmd4RXJDUjNWeVhxS1dFbDI5dDhWUkwzNXE0VDlibjQ3TWlXWkJMeW05MTB6VzMtMXdfamV3QU1rSERaRTJwN3hxc0VUS05hc3
-  🔗 https://news.google.com/rss/articles/CBMi8AFBVV95cUxQblpjZjRPQ0F1a1p6LS1aRlBBSW45aEF3Zmd4RXJDUjNWeVhxS1dFbDI5dDhWUkwzNXE0VDlibjQ3TWlXWkJMeW05MTB6VzMtMXdfamV3QU1rSERaRTJwN3hxc0VUS05hc3liQXhyV1JPYmtXbUxEVW01TWwxUWNPZFR2aENQeU5pbW1HVXR2X3F0Z3BMREZzN3VTcWRITUJya3R6aXpuakcxVTI1ZGo3d1FzR21OeURJaGstS0NhQVdNTmJrazVIb2pBYWVUMHdvbkxod29rSkNMNGt0RXFaRmpOcEFvMkVZcWVqdEtBdFfSAfcBQVVfeXFMT1BXdU1yYzc2bXJNVS1hMTQ3SjZILUY0Z1pHQ1VlYnZUTHhlU1Z4RmpKWTIyRDA1NFNFMW9tRWlvUzZrSnp2eVJka3hOVVJmQXdIcjhaV0k3NjFYbG1rajJtNUIxaGFaS2prcTIzeC1yaVhOTEhKNVA3dTlWaS1FRGI2TllZbGF0M0JQcE82VjY0M0pxTnNsZjU3VE45T3hNMVRWOEx6MzJDX25tek0zUV9HTDE0bUJkRGJ0ZHBBdkFYMXhMRUlDWE9NWXRZVnRHUk1saTZ3RFVtam9XT1lUcE9DNWFreUZxTGdFUWRIeFpyeTd0M1czSQ?oc=5
-
-- India defeat China 3-1 to win Women’s Asian Champions Trophy for fourth time - News On AIR
-  India defeat China 3-1 to win Women's Asian Champions Trophy
-  🔗 https://news.google.com/rss/articles/CBMiowFBVV95cUxPTUExQkZvS1VDMXAwdndxWVNldldnVDZ2N0tlLVVacUVmVlFOQXdMZklfazJQejlvM2R3U09fODVCWW4yUnVHTE5QUUhZOTZrUnIzalVOZEVzRWdqOWxuY0RXX0U5M3ZlbDh2RkkzNXVWQjNjWnhoOWtxVS1ic2tKSGpJa1NhNnEwZ0JLMVI2d0lWbTZnaWx1Qm1jamZnWFJDQ1hj?oc=5
-
-- Hemant Soren's JMM May Support Delimitation Push In Big Blow To Congress: Sources - NDTV
-  Hemant Soren's JMM May Support Del
-  🔗 https://news.google.com/rss/articles/CBMizAFBVV95cUxNOFVwb2RzYlJ1NkgtN0NrS080VTY3bXZwM0JmWXN2dy1qc2x6MGtPQngtZXJMOFRSVlk4QjlMdkpqTlhoNld2aHJKbVV6RVBJNUtpb0txVW5LVndiSHI0VkF3bVpDV3hyNVd6NzZqeF9YbWc3N0VlUTBEX0ZjX2ZoSlNKZVV4OVh5dER4dTE1UUc0RXJRcTd1dXB3MkpxaWlWQTVVbmdrcndGOC1oajU4Qm1iTGIwTXhkcjRVS3BHdlBhTDFfTnpiX3dibUnSAdQBQVVfeXFMTnM1ZXRiMWJ2d2pfTzM3SGVPOTMycThPMVlmT2Q3SGNJaTE3UVp1RnFhT1Vnb01VQmJsRi1tVDdRZTRYcWY5STFCenVKUHBKRzdESlQwODhqaThJb1V0YWxva1RjQ3ZCaXJfN3dfZGZMZm9oaUQ4ZF9CUzlOaEhwU1ZPajdENmthbnJyLVcwWXRnbk1nNlNHcXNacWxTeXBsYndhaWlQd01lWmpBYU1LcVVDMEVPWktXODBPazg2S3RGVnBKbExXbmNxWlRRaDRNeDloWEY?oc=5
-
-- ‘Last local militant’: India declares victory but Kashmir’s rebels adapt - Al Jazeera
-  ‘Last local militant’: India
-  🔗 https://news.google.com/rss/articles/CBMirwFBVV95cUxPUlRsS2Z6UDBGeG0ydDJKN1VNM2RzRE9ta3JLVmpaZHpUbkJZSGMxLWhUbkU0RzVkU3BLVkIwVHU1dDFiQmd3VnNtQnVFTVBiY21fQVVTc0ZfZHl3Zy1seGpwUWJaZmhkOTAxN0JxOHpiamtXNC1CeUQ3eWVxalZZMDdWZy1GRzY2d05zS0ZlczBpbGhjYy1rbktDbTNSMjFKZmF5WEh4bEhqZ2FJZmtj0gG0AUFVX3lxTE5BTEk2WjZxWnZ2NXdaYm1YTTh1bHZzZ0ZyS0xNRnhZRlJTNFBNeFVOUzVVQ0xpWTduejNTUVFYZFI1eEJQNXdkbUFfbU5zemZhdUxlVUNMTGNSYTFQdi14S29wSGF4ZGVNVzVGNGVURXA4b2VoZFczMkpvd0FpekZSa0FNWDdCUEZhWW1rYVVyMHlJVjhvYkRIZDFEekxjT2pPNXlIUkd2RGx1N3o0RjNwZkNrXw?oc=5
-
-- India, Denmark adopt five-year action plan to boost ties, focus on elevating Green partnership - DW.com
-  India, Denmark adopt five-year action plan to boost ties
-  🔗 https://news.google.com/rss/articles/CBMilgFBVV95cUxOQkRFMjVEeURzRmtXOWxfTnNxMTdfaW01NTdIcUFXMWN0c3o5Q2RSVXBuczBMb1h3N3MtcjBTV0QzSHBPWmJsLUdGbVpDWS1FWC01TVdaU0xPS1laNEpOUi12ZGlLV21RZFJrTG51amdoUWhDZGhRUk1SWFh3Rl9DQ0hVYU1MWGlPSlVkcF9BeWxCM1RuUWc?oc=5
+- Delimitation: Rohit Pawar says no word yet as Sule skips INDIA leaders' meet - Rediff.com
+  Rohit Pawar says no word yet as Su
+  🔗 https://news.google.com/rss/articles/CBMivwFBVV95cUxObHJMZnVtX2c0a3BDWTZ5NlZsbkF0emFCSEFUek1hMjY2MmozZE1uMzM3NU9xRVlQcXRIU2tSTXBXRnRDTkFpVmUyYmstMUdCc2h4OG9FU2pzX1paVGlsVHFOdzdOODFncFFDc3VpRWFidlJiU2xaOFpVSGRPSmQ5RXUxMHItLWJFaGUzcGpzMGl3djBnb3dkUnd4eXNZdzFfR1VIMzRvMEhWbHB3cTVvYW1YaGlxMzRWQXp2REtKb9IBwgFBVV95cUxPamEwOUpNbF81cHNlNjZ0ZFVVSTZTMWczQTZEbVlVb0lQeTNBSFRBN2JXNncydThFb1dDVTZHaFZsbkJVWktDbjQ3cmN3NVIxT1VJYmgzREFUclQyXzRpVkdzSVBpaWI0X3VhVFp0SGtfLWp1T1otOG1fWF93ZzZ5RmZUUFdCOXg0TU42V056VjQtbkx3a1lBNDdSS1dZRTZHTGZScWk3ZllsUExadVhPaDctWl8zWVFvM1BJS0czelcyZw?oc=5
 
 - Buy HDFC Bank; target of Rs 1,850: ICICI Securities
   ICICI Securities is bullish on HDFC Bank has recommended buy rating on the stock with a target price of Rs 1,850.
@@ -249,4 +249,4 @@
   🔗 https://www.moneycontrol.com/news/technology/india-travel-trends-search-for-spiritual-destinations-surges-97-delhi-scores-highinquiries_17530161.html
 
 
-_Last updated: 2026-11-29 23:42:00 UTC_
+_Last updated: 2026-11-30 05:48:38 UTC_
