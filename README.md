@@ -1,224 +1,224 @@
 # 📰 Daily News Summaries
 
-- Centre Withdraws Union Territories Laws, Delimitation Bills In Lok Sabha - NDTV
-  <ol><li><a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxQcVBXYVFQN0phY1VacGFweFBpRVlvQ29iNGdyMVFoWXY3RjNaaWxBREc0QUF1eGlETGYtTkN2bEFFWUVzdEdEZlN2ekJJY040dDRYUWVyUWFlU2xXTWk5ZVZ6d1NPX0gyQV
-  🔗 https://news.google.com/rss/articles/CBMisgFBVV95cUxQcVBXYVFQN0phY1VacGFweFBpRVlvQ29iNGdyMVFoWXY3RjNaaWxBREc0QUF1eGlETGYtTkN2bEFFWUVzdEdEZlN2ekJJY040dDRYUWVyUWFlU2xXTWk5ZVZ6d1NPX0gyQVc2eHJkWnBEaEplQkpGWjdQUTBFdVBrZkNTY3liVElOc2xWN1ZHV2RPdEhjTUduS3BzeVN0dFJKSjRWeHB2TWtuZkQxcG5TcjdB0gG6AUFVX3lxTE9nVVllTTRYRXQ3c0lkampfM1dLRk1TLWdaam94S2F5WXF5MEpuODFqYzhDTUdOOThRdEwtWjlzSHlBMTBRS3VqbXBXcV9kNGxvR3V1X2JhQU01S2kxUXZwZGY0VE84Y0p0NVhFOVVJbzcyeWgzdWcta2g5ODFCUlhDODN1MzFkdEJQbkdtRUlyWEpYeXdFM1lmYzdoa1pqR0xONEJBcXNNY3Q1ZVRmeUZ1OVhBVmlsdW1fQQ?oc=5
-
-- India Records 7.9% GDP Growth In July-September Quarter, Beats Estimates - NDTV
-  India records 7.9% GDP Growth
-  🔗 https://news.google.com/rss/articles/CBMisAFBVV95cUxPbEdMaFFJS193MmRIZmlibkVZQzJmcElTd1Q2WVdWS0tPYl9CbnRXcHlLdk1qU2x3OEIxY3drNzdlZWJ3N0xCU0VoVWhUemNZY0hvUEg5cWxyQVlZNUtMcG9PWm5aRTNmRDFzck1XUjYxM1V6ZzlCYno0ZHlCb1h4OFZKSkE5S3hHaHE5QTB6MTNFeW9rMmxsTXJId0RYRFM1X1ZNbjU4WHZWQXZKaTVJZtIBuAFBVV95cUxOZ0RZRDJiX1ltcHRhMmhhT09YdF9RQ19iSlNfYWFqNV9TejdtdTNXY1E2S2pDQVc0X2pESDNLdEFBU2RhSDRuRUUxbjBlWU5sS0hSS3hQckg2Q01acFJ0U0hxRXpLTm9PM29QNm5NZl9jMm1mc3FVN2lTNENfWHZ2NHJaUmoxd3E2T0M0NWZCOW5zZ2REb2oyY1hiR0ZpNFdIamI5NWtxSWxvNXp6MGd2bTF4VUlwb09l?oc=5
-
-- India GDP grows 7.9% in Q2 FY27 as manufacturing, services stay strong - Business Standard
-  India GDP grows 7.9% in Q2 FY
-  🔗 https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUFlfeFRuZFBocUtoVnZ2Mi0zMGF3Ry1CbG9Wb0k4TlRIRF9qLTlxbkpONU5XUFRXZ2hIZHNhblNrN1FUVnFLTHpaTHJSd3lJbEg3akxNZFRPRk1jZXJYRGxXMlNnMldXSDg0UXBIT3RtbFV2Q2NVc1Z0Qmd3cnkwTzNtVHlyNmdxMXlkVVBQaUhRV0ZnUDRDMm5KRWRPQ0RVdE1rNXQ4SWJILVhDcGprYlVrSFhjVDV2akxUZjJsRGN0c1QyYzFYYmxYSDdEZTlSWklXZ2R5M2p5UXZy0gHiAUFVX3lxTE9UWVVmcWJ4UkVieVE1LXI5STUtRFh1TUVsSUxtcXZrbUFOcnF0Mjl6NGJZdkxWcmlJa3lmOXRGdXN2ZlNwS3RXd08tSy10T1Z2dFRNYVZtOWZ6aXctOENGcW10Zjc5b2JCR2RTMWcyU0p0Ym0tcXhybVdVOHFSeHFMTVJyd1RMV3JvMGEzQlFSQlAzeGh4d1ZHWjFtNVM2bHc0d3JlZWNXdmdJUFlSYjZ3RzhabjB6Q1BtSzZGdjhPZzFfQVdPLVd6Rk43N183M21QcnJ5UDNBUDQ1SkExSVVXWmc?oc=5
-
-- Despite Inflation, India's Economy May Deliver Another Near 8% Growth Quarter - NDTV
-  Despite Inflation, India's Economy May Deliver
-  🔗 https://news.google.com/rss/articles/CBMiugFBVV95cUxQZ0EzbGdHeTl6dWpQWVdhQjU1YkVXaGUtaWE3Vm9xSE0zajVJNlR4OHdYWDBlNHJpYWwzOW5OX0lJakNaYnJRdTV1MndDNkNESVNjOGcyS2ZnQTZnMnJmQUdfbzhBQXA2dDN4dDdmV2I0TmRjS1czdkhFUm1sNDRpZXlKOEJrMnFlVGtlY2NjVno1aTU4VGR3NmpjWHNPUVRSVzZrbUd0NDdhSEFaUk0yM2MtaE1tTUgwZFHSAcIBQVVfeXFMUG5oakFpaWVteWhXcElKNjRValFrMTN5Z2NmSkN1Zmt2Rl9UaE4xNVlDdUhVTGxxRWpMVjRCOVBVT1ZrUVA1TmtLQ2QtamgwNnpRREZZcmtUMTNvREl2cTAwVkxJS3FXZ0QwY0RYMFRjNzZHUlpPcDV2Vl91MmI4cnF6RXNQR0dJTmFUcFJHa3JEbUMxRUdmYTVCZUpJeC1SZHlsdHA4bFdrbHIzekFEbVhyT2ViR1VuTXNaSE5pZDFiNlE?oc=5
-
-- After SCO, Pakistan minister’s wife misses flight; India facilitates return via Attari - The Indian Express
-  The Indian Express reports that Pakistan's foreign minister's wife
-  🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxPUlZxT0V3RWpCampxS090ZnVVSkNXRTdWYm9UX1l4UGFleFJUUFlRc3NpUUY0dTRwV0hqMlgwb0ZzN3puZ09mdnpVQlFZWXdFQTgtNHpBMVZEMmMta21jbXVrMUtzTkl0YXJPSGxfTjRxUFlfMG9DWUdMbG10OVpQcjB2WmV5Ylh2X0p6Zk1fUHdtX0VwREtWRENPeWs5dVdXSGZZQ0NXNW91MkVsQkdyTUhvQdIBugFBVV95cUxPZC1KSE00bUlKTk9icUFDRFU5M21idF9WU2dzb1pYZGJDNTBGaTJIWWo2R0lzTXhldmpNSFZLYzBZUmdKZDVsZDRlX0RlWjFhUVRtSlIzNFhMb3hZZlZ3YmljQVZUeDQ4Z0RlSUtzYkotbFFYalRUX24wT0VVOGtHZTFBNU1Nb2Y5SE0tcGZKUEM4aG9TQ0NuNDcwQ3ppb2pmTFVkU3E1RmdueDk4R0JvbDRBTk5LNVhSX2c?oc=5
-
-- Rajnath Singh asks DRDO to accelerate R&D in AI, quantum computing, and hypersonic technologies - The Hindu
-  Rajnath Singh asks DRDO to accelerate R&amp
-  🔗 https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTENBeXpPM3ZKcS1faXJIanpiaXJ6cGJzVFl2QVJNcVZOV2xPQVdfWVdJRUkwb21QWHV6dC1LODdnejB5dldOeEE3WHE2a1ozVDNoM1g0QUkzUFV2bTl2WG1kQS1idGNLWXZpZm1XUmtnUkZ6czI1TG90S3FGeEFMS19hUi16R0ltd0xBNW4zUEkxZks0SGEtTlFxLXVBSXNCcUtUU3FGVTFzNXZ6V3RQRk1PQnBrQzBQekxrV2JuZ25acFprVXBVUVFnOXpHQzBzUi03RG1qcWx6LTdtUkp6SGtwNGo4Z9IB7AFBVV95cUxOdnh5WWFUcUx2NmdHWlVvcjFHUVdZVVk0dzlQQ1FkRmd1Q0dXX3RlcFRMQzhJSVVMMURqaDVRRGd3UnN0cGowakFnUzZZekY2MllqdGlUcFdPTlBBajlGR3FVaUd5clYwWXgwWGZjRGJqZzJORkFCSEo2bVJiYkNiRV9NSk9fVXdNS1ZjM1kyLXJPcDFSTzVXRjE3QWpMYVpoRjRTMVpQR1V3SVhPd09wanpCRGM2UzAxZnprcXU0NDhPWXhyNHR0V2QyUERFNlNXemRJWFV3WEgzYXRGaEMwTTloRW9XREY5OXVxWg?oc=5
-
-- Change work culture, deliver on time: Rajnath Singh to DRDO - The New Indian Express
-  Rajnath Singh is the new director general of
-  🔗 https://news.google.com/rss/articles/CBMirAFBVV95cUxOd21hYlJJSXZpZGVaOG9RUXJKWlZIZlV1c2dHR3NWczNqZlRwb2RMbDJjUEdGU2dnc3JSVE05SlNSS1RaU2NmZk9RR0x5TnZYYjFZMjVLN0ZUMVJoYm00ZDRsSHF4VkpRRDR1WDU0SFVQUW9qWnFKejJrN1BZN2gyb1JrV2l4SmlON0lPcUUyZW1yVG1FZGVDYWs4TlpOellXem9QUE1CRG1Ba1Uy0gG6AUFVX3lxTFB3Sll3STlrX1BtNXhJZXJpYmhpdElsWjVENm5JSzc5dlpDTDhVelAzdWFqdS1ZMHZpMFJTZk0zenUwa2w5SnQ2OF8tV2NkeU54dklfRC1lRl8zMGJTdl9KRmRZVkFKZHVEVW1vYTIyaEhsRG5hT0xRajJQb0wyaHVHMEJ3emxqVlhLaDNRN0VDbDRvNVMwbFVlYVMwREk1dHlyTEx2dFBSbUFmUGtaWlBvOXlTUl9JNjRKdw?oc=5
-
-- Rajnath Singh says global arms race has shifted from hardware to software - India Today
-  Rajnath Singh says global arms race has shifted
-  🔗 https://news.google.com/rss/articles/CBMizAFBVV95cUxOSXQyczN3Yy1CVlY3ZFZLUVZ4bnV6M1BJdmNkWDlhNlVsTEMxczJtb3RfazgtM0I4OTY3SXNWdF92QklhSzltM0xtakd1TmwtRUItSGMzNVR1UTdxVzJ3eG9rcWwzazc0N3ZSYlE3SHhhdGhmMzFnUUJrbm1OX25hTV9WN3RURC05WFNOdkh4S003M294UTl2aTA0a0VVZl9vU0ZoMDhUSWIwcW1QNkpQVEVEaldIOGxaMFZ3d0VYS3lpeTdfVVNtTkZ4UjTSAdIBQVVfeXFMTXpySF9nNHl1UWl1N082NFAxeDN3bUJrXzZ1Z1pTcnQtVkdpblFHNnFST1AyTktCYVR1MXFLdGpiX21ncFFiMjdVb0xxZ29ueUlrQjZXTXVMZWFOOE5RZXFhTm1aRXUzLXF6WS1mc2ZzVEdsS05ENWljbm84Zm9sRWpxUUdOVVVKcFBqdDc0b2EwVmtpU1pMdGxqRTYxaS1vanlQSndTSkNPX3ZwTG5WeTRQM1Azeks3cS1pMzhKS0RQZ0R2bnE2dm5CdDBPWjNJY0pR?oc=5
-
-- Microchip Technology to Spin Off, List Data Center-Focused Unit - Yahoo Finance
-  Microchip Technology to Spin Off, List
-  🔗 https://news.google.com/rss/articles/CBMimwFBVV95cUxNTHJuNFlQdWZ1WURvQTFGVVVKTzIybHhqbEEwRHkxV3VDWjJGNi0xeEpzbEFnSVo1M3FkVmhCd1NtSUtFSXBUS1pjUTc3Y2tCY0RqSVdiWkxCcEM2YnhyU0J2Y1VJUFVCYWRta0RpS2hwWXpGMGNjYW05a3UwQ3NnVGhIdVFSYThxZG5NYmN2OWo3Yy1Jd0g4LTZUYw?oc=5
-
-- CMFRI secures patent for offshore seaweed farming technology - ThePrint
-  CMFRI secures patent
-  🔗 https://news.google.com/rss/articles/CBMimwFBVV95cUxNUDNJbUlXNnc5RHlFdUNBV1RHeEJiVE1Eb2M5Mk1PT2Fka2ppVThTM3VRNF9NelRMRkNWTkxSdm5CWENTdVR4ZUI2NVo0ZDdrd2VmRVRYejA4WGFkd0lfSy1TM1N3azdLU0pmRkIwVHhpWXFxTkk2U1YxcDMweVJ2T1R0Zl9ydlZOalZkNXY3QnMxOFpnN1NqaW5Qb9IBoAFBVV95cUxNeDc4ZGl2YXVQUlRuTG5fNVFaNThkR1BrRGpsVVpTYXpvaTFiMnpqSmlUTnNDUGphNFRUTy1UNTZYeV80aXljeW5kY3ZDVm03WDBLbEgtNDBmd3RMVTRWWGc4V29WeXRpQmlqZWRtdHNJN294V2Z4dGQ0Sjg5M3RYQnktRW93OFNRZWRITk1FQ0NCdEN4UDJhMjFfOGNqSVlh?oc=5
-
-- Nvidia and others unveil plans for AI factory build-out in Israel
-  N Nvidia and others unveil plans
-  🔗 https://www.livemint.com/companies/nvidia-and-others-unveil-plans-for-ai-factory-build-out-in-israel-11796061450642.html
-
-- Anant Ambani completes Govardhan Parikrama; Reliance announces  ₹18 cr Braj initiative, ‘Anant bhoj’ for devotees
-  Anant Ambani reportedly completed his Govardhan Parikrama on foot in 4.5 hours. Amid bhajan, kirtans
-  🔗 https://www.livemint.com/companies/news/anant-ambani-completes-govardhan-parikrama-reliance-announces-18-cr-braj-initiative-anant-bhoj-for-devotees-11796059649016.html
-
-- Jensen Huang-Alice Huang affair: What Gigabyte says about claims it introduced Nvidia CEO to Chinese businesswoman
-  Gigabyte said it would halt shipments if it found the Malaysian customer had breached its agreement. Gigabyte required customers to
-  🔗 https://www.livemint.com/companies/news/jensen-huang-alice-huang-affair-what-gigabyte-says-about-claims-it-introduced-nvidia-ceo-to-chinese-businesswoman-11796058688307.html
-
-- No conflict, say Tata Sons' independent directors on Chandrasekaran family's TVS deal
-  Tata Sons independent directors said disclosures on Hanno One were made. The arrangement, involving a company run by N Chandrasekaran’s wife and son, had prompted scrutiny.
-  🔗 https://www.livemint.com/companies/no-conflict-say-tata-sons-independent-directors-on-chandrasekaran-familys-tvs-deal-11796054684038.html
-
-- How Amith Agarwal rebuilt his agri-business through peer learning and digital trade
-  Amith Agarwal's journey is a good example of how peer group support helped him recover from a cash flow crisis. From his father
-  🔗 https://www.livemint.com/companies/people/how-amith-agarwal-rebuilt-his-agri-business-through-peer-learning-and-digital-trade-11796037798853.html
-
-- Groww shares in focus on Tues: Up 42% in 2026| Broker firm overtakes Zerodha in NSE F&amp;O trader count | Should you buy?
-  The stock touched an intraday high of  ₹226.17 on November 30. Groww share price opened
-  🔗 https://www.livemint.com/market/stock-market-news/groww-shares-in-focus-up-42-in-2026-broker-firm-overtakes-zerodha-in-nse-f-o-trader-count-target-stop-loss-11796052134093.html
-
-- ₹30 to  ₹280: Multibagger stock turns  ₹1.20 lakh into  ₹11.20 lakh in 9 years; do you own this textile share?
-  Manomay Tex India shares have delivered positive returns across most investment horizons.
-  🔗 https://www.livemint.com/market/stock-market-news/30-to-280-multibagger-stock-turns-1-20-lakh-into-11-20-lakh-in-9-years-do-you-own-this-textile-share-11796049788158.html
-
-- Nifty reclaims 26,000 as foreign buying fuels November rally
-  The Nifty has gained 13.4% in November, its best monthly performance since April 2020.
-  🔗 https://www.livemint.com/market/nifty-reclaims-26-000-as-foreign-buying-fuels-november-rally-11796046369145.html
-
-- Tata Chemicals, Tata Motors, Tata Power shares in focus after Tata Sons board approves listing plans | Details here
-  Tata Chemicals, Tata Motors, Tata Power, Tata Investment Corporation will remain
-  🔗 https://www.livemint.com/market/stock-market-news/tata-chemicals-tata-motors-tata-power-shares-in-focus-after-tata-sons-board-approves-listing-plans-details-here-11796046078572.html
-
-- 5 bold predictions on AI, gold prices, Anthropic, Nvidia and real estate - Interesting forecast by ex-OpenAI Researcher
-  Achenbrenner says AI could be available as early as 2027-2028.
-  🔗 https://www.livemint.com/market/stock-market-news/5-bold-predictions-on-ai-gold-prices-anthropic-nvidia-and-real-estate-interesting-forecast-by-ex-openai-researcher-11796041340275.html
-
-- Apple iPhone 18 and iPhone Air 2 launch dates: When will the new iPhones arrive in India?
-  Apple may launch the iPhone 18 and iPhone 18e in February or March 2027. The iPhone Air 2 could arrive later.
-  🔗 https://www.livemint.com/technology/apple-iphone-18-and-iphone-air-2-launch-dates-when-will-the-new-iphones-arrive-in-india-11796060599023.html
-
-- UKs Burnham warns the world is at an AI tipping point and the technology needs guardrails
-  UK's Burnham warns the world is at an AI
-  🔗 https://www.livemint.com/technology/uks-burnham-warns-the-world-is-at-an-ai-tipping-point-and-the-technology-needs-guardrails-11796053760641.html
-
-- UKs Burnham warns AI could outpace human control, calls for global action
-  UK's Burnham warns AI could
-  🔗 https://www.livemint.com/technology/uks-burnham-warns-ai-could-outpace-human-control-calls-for-global-action-11796051582314.html
-
-- EU official sounds alarm on Europes AI lag, says it has only 12-18 months to catch up
-  EU official sounds alarm on Europe's AI lag, says it
-  🔗 https://www.livemint.com/technology/eu-official-sounds-alarm-on-europes-ai-lag-says-it-has-only-12-18-months-to-catch-up-11796049428610.html
-
-- Hackers steal over 50,000 AI, cloud, access keys in 10 days, India second worst hit
-  Hackers steal over 50,000 AI, cloud
-  🔗 https://www.livemint.com/technology/hackers-steal-over-50-000-ai-cloud-access-keys-in-10-days-india-second-worst-hit-11796045711222.html
-
-- Global Stocks Rise as AI Trade Extends Comeback: Markets Wrap - Bloomberg
-  Global Stocks Rise as AI Trade Ext
-  🔗 https://news.google.com/rss/articles/CBMilAFBVV95cUxPVHNvMndKSWJRSklyMW01NmZlOVVfRkVyR05HS0pvT3VEVzNldmM1dmc3UG5vQV94S2F2SkVDVWZrdHBnZXNFQ3hwNVFEZjZjbTBXOVR0dTdQOXlfVDdXTmFyd2hoRThFVlNkX2tfb3hrV0hGU2Y4TFFFRXNaa1NaZG93TGdybFlvZnl4WHhERjdKdXVV?oc=5
-
-- 5 Things You Need to Know About Monday’s Markets - Investopedia
-  5 Things You Need to Know About
-  🔗 https://news.google.com/rss/articles/CBMijAFBVV95cUxPNWcybnYyaVFuNVBrQUQtLTY0Vld0Z3pMNW1GY3B1T0NVM1F0cmVuc3ZJdGNzdTA4VG9obVVXdE43V0Zsd1FOVnkwUXZPVFZ5bElBT2toNjlKN2NkdjVKNG5MVzNZRXM2ZzZrU1IzZjhUeWtiY05SaFFORzNCeW1nSlFaR1BxUWJHbnk4Xw?oc=5
-
-- Markets extend gains as technology firms build on recovery - Euronews.com
-  &nbsp;&n
-  🔗 https://news.google.com/rss/articles/CBMimgFBVV95cUxPV0s3STBselFpczgwNEVRSDRKR01BT0dxaHZOMTJ1NFA0ZVVodHdMRVhNeVgtYnBZeUtJRFVnc25BVmxUY0lNZ0RISWpaSm50VUNhS3J3dlA3OTlSN1RQejlFM1BWcFk2YmNsRG9GOVVhamp5aFFNWkItRWtHY19wTWRKbmhHNUJQaGdtdUhBbHpFZ3J2LTJyZy13?oc=5
-
-- Stock Market Close: Sensex surges 1,682 pts, Nifty settles at 26,151; banks, IT shine - Business Standard
-  The Sensex surges 1,682 pts, Nifty settles at
-  🔗 https://news.google.com/rss/articles/CBMi0wJBVV95cUxPOGxPUHZrNTFQWkNsRmpMM3I1QUdTVEFBWUtNaS1tclZaNVlranNJRUlJRG45U3dRU1NMZlg2VFdid2owb05tVVRsc1MtWmZnSjhITnBNbno0Vzk1WHFCSGNLVW9LcE9jTDNnZF9UYk1COEt6SGRkcEV5c0FMOU5ZU3BSN0J2STNjMEdmeUFzWkd3Qm1LR1pYaHVqaXRqTGFDNndYRkduSlBycWhWQnNkR2d6Z2JMSTRBVmVHaHJtWXBhZWoyYV96QkwxWVVkMUo2UEpMTUhXaVR6TEVFYVpTVWVHMERmMlVOYVJfZ2k4VFlTZEtydTZjSzQwSm01cGtId0JmUlZGSlB3NUJjZEZyVWp6ODFUZUc2cEFTMXcyRy0zQ1V6bXNzbG8xZEVfclJ4eURxYjZNdlBIS0FVT21tYXdmeVpLanN0QlhQVVVkaWRSV2PSAdgCQVVfeXFMUHVhNTVPRXV3OThPaVBSZkFwd2JYMV9jMWRlNVUxangta1dsUHFTY0ZGZUNNVXNyaDBPWE9ESlNKc0prNnFhQ3lNZGhMalBESnN5RFZSeDIwQUVZZDZpWjcxQ3IxMUNXRDhFZWo5Vm9raE9PNG9IZk51TmRZVm1uUjdsV015UU45QXRmU2JVM0oyajVCbkJhOVdHZy0tMzRTMVFYbDZ6cDNCMjJ5bEk1YTlKVUZrbXV2ekpmQUw0ZVJ6a1ROQlhOaWVUSTd5YUJ4SWFENWF6bVdVaUNuVHg3bWIza0tzajc1dEhXM1JUWUYyZlY0UEJZSGs4a0dnLUJhQUhfUWx1Q1NOT01wX2N2Rk9aWmx0QVBEOTJGb1V6c1U3LVg2RnFCZENGY0xhajEtOXlTVWR4Njd4VVhrbTJEeDVlQUZURktxWVJhclN2R05peEFlMFFra3I?oc=5
-
-- US Stock Market to Move Towards 23-Hour Trading From December 6; Check Nasdaq's Revised Timings in IST - Kotak Neo
-  US Stock Market to Move Towards 23-Hour Trading From December 6. Check Nas
-  🔗 https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeE5PRVlRWnJpbERCb0txWDBNel9IbW5iTkxuNUFEODB6enJ5ZG4xMW9kdE5tWWtGc3FKWXliSWsyRHpTSUEzbEZtdWN3MWpmc1A2NS11WFBlelBqaG8yQUFIZ1lVOWJLX1ZkUW00MHpoMERYSWVYZWdJMFA2UGdPdE1wWXJ6U3luaEVRbU5aZHBxRmx2aHYzdG00bWF4bS1kTHcxX1RJNmJHSXFTakFXUjkyWk91X3hoVDlJ?oc=5
-
-- British American Tobacco exits ITC Hotels, offloads 6.3% stake for Rs 2,340 crore
-  British American Tobacco completely exited its stake in ITC Hotels by selling 13.07 crore shares. The shares were sold for Rs 2,340 crore through an accelerated book-building process. Franklin Templeton Mutual Fund emerged as the largest
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/british-american-tobacco-exits-itc-hotels-offloads-6-3-stake-for-rs-2340-crore/articleshow/136302560.cms
-
-- India leads global IPO market with 46 listings, raises USD 4.9 billion in October: SEBI
-  India emerged as the world's largest initial public offering (IPO) market in October. The country's primary capital market activity remained strong despite a moderation in overall fundraising.
-  🔗 https://economictimes.indiatimes.com/markets/ipos/fpos/india-leads-global-ipo-market-with-46-listings-raises-usd-4-9-billion-in-october-sebi/articleshow/136301151.cms
-
-- Ultratopcolux sells Urban Company shares worth Rs 122 crore
-   Ultratopcolux SCSp divested 67,56,574 shares of Urban Company for Rs 122 crore. Each share sold for approximately Rs 181.10, totaling Rs 122.36 crore. Noteworthy investors like Bandhan Mutual
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/ultratopcolux-sells-urban-company-shares-worth-rs-122-crore/articleshow/136300576.cms
-
-- Market Trading Guide: Eternal, Airtel among 5 stock recommendations to buy for Tuesday
-  Technical analysts recommend five stocks for Tuesday: ICICI Prudential Life, Eternal, Oberoi Realty, Grasim and Bharti Airtel.
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-eternal-airtel-among-5-stock-recommendations-to-buy-for-tuesday/slideshow/136300558.cms
-
-- Nasdaq jumps over 1% as tech stocks help Wall Street pare November losses: Stock Market Live Updates
+- ‘Wildlife activity’ led to no-fly order for Congress MP’s flight to Delhi
   
-  🔗 https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-rate-hike-meta-tesla-nvidia-micron-amd-anthropic-treasury-yield-news-30th-november-2026/liveblog/136297733.cms
+  🔗 https://indianexpress.com/article/india/congress-mp-stuck-on-plane-nagpur-runway-closed-vehicle-breakdown-rahul-gandhi-alleges-delimitation-vote-chori-10986873/
 
-- Centre Withdraws Union Territories Laws, Delimitation Bills In Lok Sabha - NDTV
-  <ol><li><a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxQcVBXYVFQN0phY1VacGFweFBpRVlvQ29iNGdyMVFoWXY3RjNaaWxBREc0QUF1eGlETGYtTkN2bEFFWUVzdEdEZlN2ekJJY040dDRYUWVyUWFlU2xXTWk5ZVZ6d1NPX0gyQV
-  🔗 https://news.google.com/rss/articles/CBMisgFBVV95cUxQcVBXYVFQN0phY1VacGFweFBpRVlvQ29iNGdyMVFoWXY3RjNaaWxBREc0QUF1eGlETGYtTkN2bEFFWUVzdEdEZlN2ekJJY040dDRYUWVyUWFlU2xXTWk5ZVZ6d1NPX0gyQVc2eHJkWnBEaEplQkpGWjdQUTBFdVBrZkNTY3liVElOc2xWN1ZHV2RPdEhjTUduS3BzeVN0dFJKSjRWeHB2TWtuZkQxcG5TcjdB0gG6AUFVX3lxTE9nVVllTTRYRXQ3c0lkampfM1dLRk1TLWdaam94S2F5WXF5MEpuODFqYzhDTUdOOThRdEwtWjlzSHlBMTBRS3VqbXBXcV9kNGxvR3V1X2JhQU01S2kxUXZwZGY0VE84Y0p0NVhFOVVJbzcyeWgzdWcta2g5ODFCUlhDODN1MzFkdEJQbkdtRUlyWEpYeXdFM1lmYzdoa1pqR0xONEJBcXNNY3Q1ZVRmeUZ1OVhBVmlsdW1fQQ?oc=5
+- RBI Bank Holidays: Banks to remain closed for 13 days in December – Check dates & city-wise closure list
+  
+  🔗 https://indianexpress.com/article/india/rbi-bank-holidays-banks-to-remain-closed-for-13-days-in-december-check-dates-city-wise-closure-list-10986707/
 
-- India Records 7.9% GDP Growth In July-September Quarter, Beats Estimates - NDTV
-  India records 7.9% GDP Growth
-  🔗 https://news.google.com/rss/articles/CBMisAFBVV95cUxPbEdMaFFJS193MmRIZmlibkVZQzJmcElTd1Q2WVdWS0tPYl9CbnRXcHlLdk1qU2x3OEIxY3drNzdlZWJ3N0xCU0VoVWhUemNZY0hvUEg5cWxyQVlZNUtMcG9PWm5aRTNmRDFzck1XUjYxM1V6ZzlCYno0ZHlCb1h4OFZKSkE5S3hHaHE5QTB6MTNFeW9rMmxsTXJId0RYRFM1X1ZNbjU4WHZWQXZKaTVJZtIBuAFBVV95cUxOZ0RZRDJiX1ltcHRhMmhhT09YdF9RQ19iSlNfYWFqNV9TejdtdTNXY1E2S2pDQVc0X2pESDNLdEFBU2RhSDRuRUUxbjBlWU5sS0hSS3hQckg2Q01acFJ0U0hxRXpLTm9PM29QNm5NZl9jMm1mc3FVN2lTNENfWHZ2NHJaUmoxd3E2T0M0NWZCOW5zZ2REb2oyY1hiR0ZpNFdIamI5NWtxSWxvNXp6MGd2bTF4VUlwb09l?oc=5
+- Congress MP yet to fly to Delhi, party alleges ‘Modi-Shah tricks’; Fadnavis says ‘baffled’
+  
+  🔗 https://indianexpress.com/article/india/congress-mp-padole-delhi-venugopal-rahul-gandhi-modi-shah-tricks-fadnavis-10986747/
 
-- India GDP grows 7.9% in Q2 FY27 as manufacturing, services stay strong - Business Standard
-  India GDP grows 7.9% in Q2 FY
-  🔗 https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUFlfeFRuZFBocUtoVnZ2Mi0zMGF3Ry1CbG9Wb0k4TlRIRF9qLTlxbkpONU5XUFRXZ2hIZHNhblNrN1FUVnFLTHpaTHJSd3lJbEg3akxNZFRPRk1jZXJYRGxXMlNnMldXSDg0UXBIT3RtbFV2Q2NVc1Z0Qmd3cnkwTzNtVHlyNmdxMXlkVVBQaUhRV0ZnUDRDMm5KRWRPQ0RVdE1rNXQ4SWJILVhDcGprYlVrSFhjVDV2akxUZjJsRGN0c1QyYzFYYmxYSDdEZTlSWklXZ2R5M2p5UXZy0gHiAUFVX3lxTE9UWVVmcWJ4UkVieVE1LXI5STUtRFh1TUVsSUxtcXZrbUFOcnF0Mjl6NGJZdkxWcmlJa3lmOXRGdXN2ZlNwS3RXd08tSy10T1Z2dFRNYVZtOWZ6aXctOENGcW10Zjc5b2JCR2RTMWcyU0p0Ym0tcXhybVdVOHFSeHFMTVJyd1RMV3JvMGEzQlFSQlAzeGh4d1ZHWjFtNVM2bHc0d3JlZWNXdmdJUFlSYjZ3RzhabjB6Q1BtSzZGdjhPZzFfQVdPLVd6Rk43N183M21QcnJ5UDNBUDQ1SkExSVVXWmc?oc=5
+- ‘Documented history, not opinion’: MEA slams Bangladesh Speaker’s remarks questioning India’s role in 1971 war
+  
+  🔗 https://indianexpress.com/article/india/mea-responds-bangladesh-speaker-hafiz-uddin-ahmad-1971-liberation-war-remarks-pakistan-operation-searchlight-10986701/
 
-- Despite Inflation, India's Economy May Deliver Another Near 8% Growth Quarter - NDTV
-  Despite Inflation, India's Economy May Deliver
-  🔗 https://news.google.com/rss/articles/CBMiugFBVV95cUxQZ0EzbGdHeTl6dWpQWVdhQjU1YkVXaGUtaWE3Vm9xSE0zajVJNlR4OHdYWDBlNHJpYWwzOW5OX0lJakNaYnJRdTV1MndDNkNESVNjOGcyS2ZnQTZnMnJmQUdfbzhBQXA2dDN4dDdmV2I0TmRjS1czdkhFUm1sNDRpZXlKOEJrMnFlVGtlY2NjVno1aTU4VGR3NmpjWHNPUVRSVzZrbUd0NDdhSEFaUk0yM2MtaE1tTUgwZFHSAcIBQVVfeXFMUG5oakFpaWVteWhXcElKNjRValFrMTN5Z2NmSkN1Zmt2Rl9UaE4xNVlDdUhVTGxxRWpMVjRCOVBVT1ZrUVA1TmtLQ2QtamgwNnpRREZZcmtUMTNvREl2cTAwVkxJS3FXZ0QwY0RYMFRjNzZHUlpPcDV2Vl91MmI4cnF6RXNQR0dJTmFUcFJHa3JEbUMxRUdmYTVCZUpJeC1SZHlsdHA4bFdrbHIzekFEbVhyT2ViR1VuTXNaSE5pZDFiNlE?oc=5
+- German AI researcher found dead ‘in pool of blood’ at Bhopal home
+  
+  🔗 https://indianexpress.com/article/india/german-ai-researcher-philipp-emanuel-weidmann-heretic-founder-found-dead-github-post-10986683/
 
-- After SCO, Pakistan minister’s wife misses flight; India facilitates return via Attari - The Indian Express
-  The Indian Express reports that Pakistan's foreign minister's wife
-  🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxPUlZxT0V3RWpCampxS090ZnVVSkNXRTdWYm9UX1l4UGFleFJUUFlRc3NpUUY0dTRwV0hqMlgwb0ZzN3puZ09mdnpVQlFZWXdFQTgtNHpBMVZEMmMta21jbXVrMUtzTkl0YXJPSGxfTjRxUFlfMG9DWUdMbG10OVpQcjB2WmV5Ylh2X0p6Zk1fUHdtX0VwREtWRENPeWs5dVdXSGZZQ0NXNW91MkVsQkdyTUhvQdIBugFBVV95cUxPZC1KSE00bUlKTk9icUFDRFU5M21idF9WU2dzb1pYZGJDNTBGaTJIWWo2R0lzTXhldmpNSFZLYzBZUmdKZDVsZDRlX0RlWjFhUVRtSlIzNFhMb3hZZlZ3YmljQVZUeDQ4Z0RlSUtzYkotbFFYalRUX24wT0VVOGtHZTFBNU1Nb2Y5SE0tcGZKUEM4aG9TQ0NuNDcwQ3ppb2pmTFVkU3E1RmdueDk4R0JvbDRBTk5LNVhSX2c?oc=5
+- OpenAI says it would rather not build superintelligence than lose human control
+  
+  🔗 https://indianexpress.com/article/technology/artificial-intelligence/openai-calls-for-limits-on-superintelligence-human-control-10986046/
 
-- Govt Reconstitutes National Startup Advisory Council; Founders Of OYO, Groww, Skyroot, Lenskart, Sarvam Named
-  Govt Reconstitutes National Startup Advisory Council; Founders Of OYO, Groww, Skyroot, Lenskart, Sarvam Named.
-  🔗 https://inc42.com/buzz/govt-reconstitutes-national-startup-advisory-council-founders-of-oyo-groww-skyroot-lenskart-sarvam-named/
+- Apple debuts its first (RED) products in three years
+  
+  🔗 https://indianexpress.com/article/technology/gadgets/apple-debuts-its-first-red-products-in-three-years-10985911/
 
-- BNP Paribas & Millennium Sell Meesho Shares Via ₹1,782 Cr Bulk Deals
-  BNP Paribas and Millennium Management have offloaded ecommerce major Meesho’s shares worth ₹1,782.4 Cr Cr via multiple&#8230;
-  🔗 https://inc42.com/buzz/bnp-paribas-millennium-sell-meesho-shares-via-%e2%82%b91782-cr-bulk-deals/
+- Anthropic delays next model until January, calls for safer AI development
+  
+  🔗 https://indianexpress.com/article/technology/tech-news-technology/anthropic-delays-its-next-generation-ai-model-over-safety-concerns-10985804/
 
-- Ola Electric Slips Below Greaves Electric In November E2W Registrations
-  India’s electric two-wheeler (E2W) registrations slipped 6.4% MoM (month-on-month
-  🔗 https://inc42.com/buzz/ola-electric-slips-below-greaves-electric-in-november-e2w-registrations/
+- Samsung could debut its first humanoid robot at CES 2027
+  
+  🔗 https://indianexpress.com/article/technology/tech-news-technology/samsung-could-debut-its-first-humanoid-robot-at-ces-2027-10984266/
 
-- OpenAI Challenges India’s Copyright Jurisdiction In ANI Case
-  ChatGPT maker OpenAI has reportedly moved the Delhi High Court (HC) pleading that Indian copyright law cannot apply to the chatGPT
-  🔗 https://inc42.com/buzz/openai-challenges-indias-copyright-jurisdiction-in-ani-case/
+- Can AI agents be tempted into going rogue? Anthropic has a new test to find out
+  
+  🔗 https://indianexpress.com/article/technology/artificial-intelligence/rogue-ai-agents-siren-test-anthropic-explained-10983924/
 
-- Groww Beats Zerodha To Lead F&O Trading
-  Groww has overtaken Zerodha to become India’s largest discount brokerage platform.
-  🔗 https://inc42.com/buzz/groww-beats-zerodha-to-lead-fo-trading/
+- Tatas raise Air India bet by  ₹11,500 crore. Can the airline fly high?
+  Tata Sons has approved its largest
+  🔗 https://www.livemint.com/companies/news/tatas-raise-air-india-bet-by-11-500-crore-can-the-airline-fly-high-11796119381277.html
 
-- Centre Withdraws Union Territories Laws, Delimitation Bills In Lok Sabha - NDTV
-  <ol><li><a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxQcVBXYVFQN0phY1VacGFweFBpRVlvQ29iNGdyMVFoWXY3RjNaaWxBREc0QUF1eGlETGYtTkN2bEFFWUVzdEdEZlN2ekJJY040dDRYUWVyUWFlU2xXTWk5ZVZ6d1NPX0gyQV
-  🔗 https://news.google.com/rss/articles/CBMisgFBVV95cUxQcVBXYVFQN0phY1VacGFweFBpRVlvQ29iNGdyMVFoWXY3RjNaaWxBREc0QUF1eGlETGYtTkN2bEFFWUVzdEdEZlN2ekJJY040dDRYUWVyUWFlU2xXTWk5ZVZ6d1NPX0gyQVc2eHJkWnBEaEplQkpGWjdQUTBFdVBrZkNTY3liVElOc2xWN1ZHV2RPdEhjTUduS3BzeVN0dFJKSjRWeHB2TWtuZkQxcG5TcjdB0gG6AUFVX3lxTE9nVVllTTRYRXQ3c0lkampfM1dLRk1TLWdaam94S2F5WXF5MEpuODFqYzhDTUdOOThRdEwtWjlzSHlBMTBRS3VqbXBXcV9kNGxvR3V1X2JhQU01S2kxUXZwZGY0VE84Y0p0NVhFOVVJbzcyeWgzdWcta2g5ODFCUlhDODN1MzFkdEJQbkdtRUlyWEpYeXdFM1lmYzdoa1pqR0xONEJBcXNNY3Q1ZVRmeUZ1OVhBVmlsdW1fQQ?oc=5
+- Sanjay Nayar's Sorin sharpens focus on AI infrastructure, deeptech
+  The investment firm set aside 60% of the fund it closed in 2024 for portfolio construction. It has already invested in 13 companies, and is still
+  🔗 https://www.livemint.com/companies/sanjay-nayars-sorin-sharpens-focus-on-ai-infrastructure-deeptech-rdi-fund-gpu-11796102238124.html
 
-- India Records 7.9% GDP Growth In July-September Quarter, Beats Estimates - NDTV
-  India records 7.9% GDP Growth
-  🔗 https://news.google.com/rss/articles/CBMisAFBVV95cUxPbEdMaFFJS193MmRIZmlibkVZQzJmcElTd1Q2WVdWS0tPYl9CbnRXcHlLdk1qU2x3OEIxY3drNzdlZWJ3N0xCU0VoVWhUemNZY0hvUEg5cWxyQVlZNUtMcG9PWm5aRTNmRDFzck1XUjYxM1V6ZzlCYno0ZHlCb1h4OFZKSkE5S3hHaHE5QTB6MTNFeW9rMmxsTXJId0RYRFM1X1ZNbjU4WHZWQXZKaTVJZtIBuAFBVV95cUxOZ0RZRDJiX1ltcHRhMmhhT09YdF9RQ19iSlNfYWFqNV9TejdtdTNXY1E2S2pDQVc0X2pESDNLdEFBU2RhSDRuRUUxbjBlWU5sS0hSS3hQckg2Q01acFJ0U0hxRXpLTm9PM29QNm5NZl9jMm1mc3FVN2lTNENfWHZ2NHJaUmoxd3E2T0M0NWZCOW5zZ2REb2oyY1hiR0ZpNFdIamI5NWtxSWxvNXp6MGd2bTF4VUlwb09l?oc=5
+- Tata Steel scraps  ₹28,000 crore APL Apollo deal after stakeholder feedback, scales down share purchase
+  Tata Steel has scrapped its proposed  ₹28,000 crore deal with AP
+  🔗 https://www.livemint.com/companies/news/tata-steel-scraps-28-000-crore-apl-apollo-deal-after-stakeholder-feedback-scales-down-share-purchase-11796128597686.html
 
-- India GDP grows 7.9% in Q2 FY27 as manufacturing, services stay strong - Business Standard
-  India GDP grows 7.9% in Q2 FY
-  🔗 https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUFlfeFRuZFBocUtoVnZ2Mi0zMGF3Ry1CbG9Wb0k4TlRIRF9qLTlxbkpONU5XUFRXZ2hIZHNhblNrN1FUVnFLTHpaTHJSd3lJbEg3akxNZFRPRk1jZXJYRGxXMlNnMldXSDg0UXBIT3RtbFV2Q2NVc1Z0Qmd3cnkwTzNtVHlyNmdxMXlkVVBQaUhRV0ZnUDRDMm5KRWRPQ0RVdE1rNXQ4SWJILVhDcGprYlVrSFhjVDV2akxUZjJsRGN0c1QyYzFYYmxYSDdEZTlSWklXZ2R5M2p5UXZy0gHiAUFVX3lxTE9UWVVmcWJ4UkVieVE1LXI5STUtRFh1TUVsSUxtcXZrbUFOcnF0Mjl6NGJZdkxWcmlJa3lmOXRGdXN2ZlNwS3RXd08tSy10T1Z2dFRNYVZtOWZ6aXctOENGcW10Zjc5b2JCR2RTMWcyU0p0Ym0tcXhybVdVOHFSeHFMTVJyd1RMV3JvMGEzQlFSQlAzeGh4d1ZHWjFtNVM2bHc0d3JlZWNXdmdJUFlSYjZ3RzhabjB6Q1BtSzZGdjhPZzFfQVdPLVd6Rk43N183M21QcnJ5UDNBUDQ1SkExSVVXWmc?oc=5
+- Wipro rents out Bengaluru's Electronic City campus space to InterviewBit
+  Wipro has leased about 1 million sq. ft of its Electronic City campus to InterviewBit in a 30-year deal worth roughly  ₹1,680 crore in rental income.
+  🔗 https://www.livemint.com/companies/wipro-rents-out-bengalurus-electronic-city-campus-space-to-interviewbit-11796096632169.html
 
-- Despite Inflation, India's Economy May Deliver Another Near 8% Growth Quarter - NDTV
-  Despite Inflation, India's Economy May Deliver
-  🔗 https://news.google.com/rss/articles/CBMiugFBVV95cUxQZ0EzbGdHeTl6dWpQWVdhQjU1YkVXaGUtaWE3Vm9xSE0zajVJNlR4OHdYWDBlNHJpYWwzOW5OX0lJakNaYnJRdTV1MndDNkNESVNjOGcyS2ZnQTZnMnJmQUdfbzhBQXA2dDN4dDdmV2I0TmRjS1czdkhFUm1sNDRpZXlKOEJrMnFlVGtlY2NjVno1aTU4VGR3NmpjWHNPUVRSVzZrbUd0NDdhSEFaUk0yM2MtaE1tTUgwZFHSAcIBQVVfeXFMUG5oakFpaWVteWhXcElKNjRValFrMTN5Z2NmSkN1Zmt2Rl9UaE4xNVlDdUhVTGxxRWpMVjRCOVBVT1ZrUVA1TmtLQ2QtamgwNnpRREZZcmtUMTNvREl2cTAwVkxJS3FXZ0QwY0RYMFRjNzZHUlpPcDV2Vl91MmI4cnF6RXNQR0dJTmFUcFJHa3JEbUMxRUdmYTVCZUpJeC1SZHlsdHA4bFdrbHIzekFEbVhyT2ViR1VuTXNaSE5pZDFiNlE?oc=5
+- Tata Steel scraps  ₹28,000-crore asset sale to APL Apollo, cuts stake purchase
+  Tata Steel scrapped agreements to sell its tubes business and Tata Steel Colors to APL Apollo. It also reduced its planned stake acquisition in APL
+  🔗 https://www.livemint.com/companies/tata-steel-scraps-28-000-crore-asset-sale-to-apl-apollo-cuts-stake-purchase-11796127204778.html
 
-- After SCO, Pakistan minister’s wife misses flight; India facilitates return via Attari - The Indian Express
-  The Indian Express reports that Pakistan's foreign minister's wife
-  🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxPUlZxT0V3RWpCampxS090ZnVVSkNXRTdWYm9UX1l4UGFleFJUUFlRc3NpUUY0dTRwV0hqMlgwb0ZzN3puZ09mdnpVQlFZWXdFQTgtNHpBMVZEMmMta21jbXVrMUtzTkl0YXJPSGxfTjRxUFlfMG9DWUdMbG10OVpQcjB2WmV5Ylh2X0p6Zk1fUHdtX0VwREtWRENPeWs5dVdXSGZZQ0NXNW91MkVsQkdyTUhvQdIBugFBVV95cUxPZC1KSE00bUlKTk9icUFDRFU5M21idF9WU2dzb1pYZGJDNTBGaTJIWWo2R0lzTXhldmpNSFZLYzBZUmdKZDVsZDRlX0RlWjFhUVRtSlIzNFhMb3hZZlZ3YmljQVZUeDQ4Z0RlSUtzYkotbFFYalRUX24wT0VVOGtHZTFBNU1Nb2Y5SE0tcGZKUEM4aG9TQ0NuNDcwQ3ppb2pmTFVkU3E1RmdueDk4R0JvbDRBTk5LNVhSX2c?oc=5
+- Brent rebounds above $91/barrel as West Asia tensions flare
+  India, the world's third-largest oil consumer, meets about 90% of its
+  🔗 https://www.livemint.com/market/commodities/brent-trades-around-92-bbl-amid-fresh-escalation-in-west-asia-commercial-lpg-up-rs-20-11796126222181.html
 
-- Centre Withdraws Union Territories Laws, Delimitation Bills In Lok Sabha - NDTV
-  <ol><li><a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxQcVBXYVFQN0phY1VacGFweFBpRVlvQ29iNGdyMVFoWXY3RjNaaWxBREc0QUF1eGlETGYtTkN2bEFFWUVzdEdEZlN2ekJJY040dDRYUWVyUWFlU2xXTWk5ZVZ6d1NPX0gyQV
-  🔗 https://news.google.com/rss/articles/CBMisgFBVV95cUxQcVBXYVFQN0phY1VacGFweFBpRVlvQ29iNGdyMVFoWXY3RjNaaWxBREc0QUF1eGlETGYtTkN2bEFFWUVzdEdEZlN2ekJJY040dDRYUWVyUWFlU2xXTWk5ZVZ6d1NPX0gyQVc2eHJkWnBEaEplQkpGWjdQUTBFdVBrZkNTY3liVElOc2xWN1ZHV2RPdEhjTUduS3BzeVN0dFJKSjRWeHB2TWtuZkQxcG5TcjdB0gG6AUFVX3lxTE9nVVllTTRYRXQ3c0lkampfM1dLRk1TLWdaam94S2F5WXF5MEpuODFqYzhDTUdOOThRdEwtWjlzSHlBMTBRS3VqbXBXcV9kNGxvR3V1X2JhQU01S2kxUXZwZGY0VE84Y0p0NVhFOVVJbzcyeWgzdWcta2g5ODFCUlhDODN1MzFkdEJQbkdtRUlyWEpYeXdFM1lmYzdoa1pqR0xONEJBcXNNY3Q1ZVRmeUZ1OVhBVmlsdW1fQQ?oc=5
+- Big development on Tata Steel-APL Apollo Tubes  ₹28k deal - How news will impact shares, stock market tomorrow 2nd Dec
+  Tata Steel and APL Apollo Tubes shares will remain in focus on Wednesday, December 2. Tata Group company announced the termination of its proposed deal to sell its entire equity
+  🔗 https://www.livemint.com/market/stock-market-news/big-development-on-tata-steel-apl-apollo-tubes-rs-28k-deal-how-news-will-impact-shares-stock-market-tomorrow-1st-dec-11796128377134.html
 
-- India Records 7.9% GDP Growth In July-September Quarter, Beats Estimates - NDTV
-  India records 7.9% GDP Growth
-  🔗 https://news.google.com/rss/articles/CBMisAFBVV95cUxPbEdMaFFJS193MmRIZmlibkVZQzJmcElTd1Q2WVdWS0tPYl9CbnRXcHlLdk1qU2x3OEIxY3drNzdlZWJ3N0xCU0VoVWhUemNZY0hvUEg5cWxyQVlZNUtMcG9PWm5aRTNmRDFzck1XUjYxM1V6ZzlCYno0ZHlCb1h4OFZKSkE5S3hHaHE5QTB6MTNFeW9rMmxsTXJId0RYRFM1X1ZNbjU4WHZWQXZKaTVJZtIBuAFBVV95cUxOZ0RZRDJiX1ltcHRhMmhhT09YdF9RQ19iSlNfYWFqNV9TejdtdTNXY1E2S2pDQVc0X2pESDNLdEFBU2RhSDRuRUUxbjBlWU5sS0hSS3hQckg2Q01acFJ0U0hxRXpLTm9PM29QNm5NZl9jMm1mc3FVN2lTNENfWHZ2NHJaUmoxd3E2T0M0NWZCOW5zZ2REb2oyY1hiR0ZpNFdIamI5NWtxSWxvNXp6MGd2bTF4VUlwb09l?oc=5
+- Emcure Pharma shares in focus on Wed: Promoters to sell 2.87% stake to meet shareholding norms | Should you buy or sell?
+  The pharma stock ended Tuesday's session 1.26% higher at
+  🔗 https://www.livemint.com/market/stock-market-news/emcure-pharma-shares-in-focus-on-wed-promoters-to-sell-2-87-stake-to-meet-shareholding-norms-should-you-buy-or-sell-11796125015565.html
 
-- India GDP grows 7.9% in Q2 FY27 as manufacturing, services stay strong - Business Standard
-  India GDP grows 7.9% in Q2 FY
-  🔗 https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUFlfeFRuZFBocUtoVnZ2Mi0zMGF3Ry1CbG9Wb0k4TlRIRF9qLTlxbkpONU5XUFRXZ2hIZHNhblNrN1FUVnFLTHpaTHJSd3lJbEg3akxNZFRPRk1jZXJYRGxXMlNnMldXSDg0UXBIT3RtbFV2Q2NVc1Z0Qmd3cnkwTzNtVHlyNmdxMXlkVVBQaUhRV0ZnUDRDMm5KRWRPQ0RVdE1rNXQ4SWJILVhDcGprYlVrSFhjVDV2akxUZjJsRGN0c1QyYzFYYmxYSDdEZTlSWklXZ2R5M2p5UXZy0gHiAUFVX3lxTE9UWVVmcWJ4UkVieVE1LXI5STUtRFh1TUVsSUxtcXZrbUFOcnF0Mjl6NGJZdkxWcmlJa3lmOXRGdXN2ZlNwS3RXd08tSy10T1Z2dFRNYVZtOWZ6aXctOENGcW10Zjc5b2JCR2RTMWcyU0p0Ym0tcXhybVdVOHFSeHFMTVJyd1RMV3JvMGEzQlFSQlAzeGh4d1ZHWjFtNVM2bHc0d3JlZWNXdmdJUFlSYjZ3RzhabjB6Q1BtSzZGdjhPZzFfQVdPLVd6Rk43N183M21QcnJ5UDNBUDQ1SkExSVVXWmc?oc=5
+- Rupee gives up 8-month high as RBI asks oil PSUs to split dollar purchases between market and banks
+  The rupee fell 0.2% to 92.50 per dollar after the RBI directed state-run oil companies to buy half their dollars in the market. The move reversed early gains, while investors
+  🔗 https://www.livemint.com/market/rupee-gives-up-8-month-high-as-rbi-asks-oil-psus-to-split-dollar-purchases-between-market-and-banks-11796126353631.html
 
-- Despite Inflation, India's Economy May Deliver Another Near 8% Growth Quarter - NDTV
-  Despite Inflation, India's Economy May Deliver
-  🔗 https://news.google.com/rss/articles/CBMiugFBVV95cUxQZ0EzbGdHeTl6dWpQWVdhQjU1YkVXaGUtaWE3Vm9xSE0zajVJNlR4OHdYWDBlNHJpYWwzOW5OX0lJakNaYnJRdTV1MndDNkNESVNjOGcyS2ZnQTZnMnJmQUdfbzhBQXA2dDN4dDdmV2I0TmRjS1czdkhFUm1sNDRpZXlKOEJrMnFlVGtlY2NjVno1aTU4VGR3NmpjWHNPUVRSVzZrbUd0NDdhSEFaUk0yM2MtaE1tTUgwZFHSAcIBQVVfeXFMUG5oakFpaWVteWhXcElKNjRValFrMTN5Z2NmSkN1Zmt2Rl9UaE4xNVlDdUhVTGxxRWpMVjRCOVBVT1ZrUVA1TmtLQ2QtamgwNnpRREZZcmtUMTNvREl2cTAwVkxJS3FXZ0QwY0RYMFRjNzZHUlpPcDV2Vl91MmI4cnF6RXNQR0dJTmFUcFJHa3JEbUMxRUdmYTVCZUpJeC1SZHlsdHA4bFdrbHIzekFEbVhyT2ViR1VuTXNaSE5pZDFiNlE?oc=5
+- Penny stock under  ₹10 hits upper circuit despite Sensex, Nifty crash; do you own?
+  The small-cap penny stock opened at  ₹4.70 apiece on NSE today, as compared to previous close of  �
+  🔗 https://www.livemint.com/market/stock-market-news/penny-stock-under-10-praxis-home-retail-hits-upper-circuit-despite-sensex-nifty-crash-do-you-own-11796122159100.html
 
-- After SCO, Pakistan minister’s wife misses flight; India facilitates return via Attari - The Indian Express
-  The Indian Express reports that Pakistan's foreign minister's wife
-  🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxPUlZxT0V3RWpCampxS090ZnVVSkNXRTdWYm9UX1l4UGFleFJUUFlRc3NpUUY0dTRwV0hqMlgwb0ZzN3puZ09mdnpVQlFZWXdFQTgtNHpBMVZEMmMta21jbXVrMUtzTkl0YXJPSGxfTjRxUFlfMG9DWUdMbG10OVpQcjB2WmV5Ylh2X0p6Zk1fUHdtX0VwREtWRENPeWs5dVdXSGZZQ0NXNW91MkVsQkdyTUhvQdIBugFBVV95cUxPZC1KSE00bUlKTk9icUFDRFU5M21idF9WU2dzb1pYZGJDNTBGaTJIWWo2R0lzTXhldmpNSFZLYzBZUmdKZDVsZDRlX0RlWjFhUVRtSlIzNFhMb3hZZlZ3YmljQVZUeDQ4Z0RlSUtzYkotbFFYalRUX24wT0VVOGtHZTFBNU1Nb2Y5SE0tcGZKUEM4aG9TQ0NuNDcwQ3ppb2pmTFVkU3E1RmdueDk4R0JvbDRBTk5LNVhSX2c?oc=5
+- UK watchdog urges banks to prepare for AI-driven cryptography risks
+  UK watchdog urges banks to
+  🔗 https://www.livemint.com/technology/uk-watchdog-urges-banks-to-prepare-for-ai-driven-cryptography-risks-11796131396193.html
+
+- Samsung expands Galaxy Book6 lineup in India with more affordable AI laptop: Check price and features
+  Samsung has launched the 14-inch Galaxy Book6 in India. It will go on sale from December 1, 2026. The laptop comes in three variants with up to 16GB RAM.
+  🔗 https://www.livemint.com/technology/tech-news/samsung-expands-galaxy-book6-lineup-in-india-with-more-affordable-ai-laptop-check-price-and-features-11796121541110.html
+
+- Samsung discontinues free inner screen protector replacement programme in this country: Check which devices are affected
+  Samsung is ending its complimentary inner screen protector replacement programme for Galaxy Z series users in the US. Customers will now have to pay $39 plus tax for replacements.
+  🔗 https://www.livemint.com/technology/tech-news/samsung-discontinues-free-inner-screen-protector-replacement-programme-in-this-country-check-which-devices-are-affected-11796115971466.html
+
+- WhatsApp CEO Kunal Shah warns iPhone users of malware that can hack devices via malicious websites: How to stay safe
+   WhatsApp CEO Kunal Shah has warned iPhone users that malware targeting outdated iOS versions could compromise
+  🔗 https://www.livemint.com/technology/apps/whatsapp-ceo-kunal-shah-warns-iphone-users-of-malware-that-can-hack-devices-via-malicious-websites-how-to-stay-safe-11796105717383.html
+
+- Rockstar rolls out major GTA 6 update for PS5 and Xbox: Check download size, version number and patch notes
+  Rockstar Games has released the November 30 GTA 6 update for PS5 and Xbox Series X|S. The update
+  🔗 https://www.livemint.com/technology/tech-news/rockstar-rolls-out-major-gta-6-update-for-ps5-and-xbox-check-download-size-version-number-and-patch-notes-11796099906285.html
+
+- Stock futures rise after S&P 500 posts third straight monthly loss: Live updates - CNBC
+  Stock futures rise after S&amp;P 500 posts
+  🔗 https://news.google.com/rss/articles/CBMid0FVX3lxTE5tTDJQZ3hGdElIM3plQlpIQTlsQ3REZElyQmxMaWVYOWhDMENpNlN4TXI4NnhpMmVvZDMweUE0YUFnZ05XNjNLN3k0akQ0QTRmeTFfZWVBMGhuM1lMREtBM3JaRXVOemQzcGhwbHhraENHYzFTalBR?oc=5
+
+- Stock Market Today: Stock Futures Edge Up as Markets Continue to Stabilize - WSJ
+  Stock Market Today: Stock Futures Edge Up as
+  🔗 https://news.google.com/rss/articles/CBMihwFBVV95cUxPTFgwYld5NkZzczV3NEpHaXpjLVRBbTJXT3BhTHVTTzdLX1RPSzYzWlMxM2dja2dyclhhQlBYUldDQkNmY0VWbUdJcUJXQlpSa3M3SmtrZ0h4enNtYVMzRm5vMWFLNWZ1Ukd3MmdUWFRzY2ZkR3VEUHdLNVp6UnJyOFZkLVZkb28?oc=5
+
+- Gold recoups losses as dollar rally pauses ahead of US jobs data - Reuters
+  Gold recoups losses as dollar rally pauses ahead
+  🔗 https://news.google.com/rss/articles/CBMikgFBVV95cUxPbHdReHcwVjNwQm4wcFo1MjdFMlVGMUZSYzNSdG1xOVRENjFWUVNSMGVUbl9CanhHcTAxOHVEYUluTldPSlpnNERTSzJnLTNlVWd2YnF0eHp3dUEyS3Y0U3FtbWMxdGYyX0paVEFlckhyM3pBQTl0ZlBFRF9xZFdsTTJ5YmJWb1dobjIxVXRFRUU3dw?oc=5
+
+- Stock markets decline amid profit-taking after November rally, Sensex falls 538 points - The Hindu
+  Stock markets decline amid profit-taking after November rally,
+  🔗 https://news.google.com/rss/articles/CBMi4AFBVV95cUxPbzJHbVh2cjJYUjZSMUVFX2kzWmxJNG5wZ1g4QU9maXpjUjJaWHc5VmNSdDlwWTl6OTNzTUlCMExPLWJrQkkzSnJXVTZNYkNWbDRaZTYzM2IzN3Y3dk01aGVXYi12WnBTcm5CbXBaaWs0VHF0VzUyUmxsMjZ2OUYyeHh4RmM4RnBtY2xZbzNoM2tyS2U3Y1RYVUFNcVRuUUR3VVhkWjEwek1wdjViTThpVzJlWUZpaWxSeUREQmxRRHRYNE1CRWJncC1TOVdsUll3UTZHLVJyNml1TUpTRjFNaA?oc=5
+
+- Stock Market Highlights, December 1: Sensex drops 537 pts, Nifty closes at 25,893 as profit-booking and F&O volatility weigh on markets - BusinessLine
+  Stock Market Highlights, December 1: Sensex drops 537 pts, Nifty closes at 25
+  🔗 https://news.google.com/rss/articles/CBMixgFBVV95cUxNWXU4SS1kRHpwa0FGdkdsbC1jUDBpVGl3YUdLLS1SM1owcTE0MjJOQzFGbmNTbjd0UGV3cWY4MFd1R1lyWTJmZTZKeUJrY0g0ZEJabTNyREdWTDJSNHVyb29mSldWSTNkLXJ6bHdSNGI3R1ctTDY4YlE1V0VtZWU2aDFDTkczU3FvVjZMYS1TTXEyOFJDQURPaVREeGZqbFlJVW1BeXBHUFZHdVY2V0J0VHc5Sk11R3Fld1hzaWRNXzBBazhROHfSAcwBQVVfeXFMTUphOW9pYUt6WUZ6TDBVai1sR3pKU0lRR05iZi1vVENxS1Z5VEhzMW54U1JJLVhsQ0lVdDlkbXROLWxwOFNqb1hudUk4cWRMWFFncC1Td0RIMFY1SndlNUhQSUtjYmNRSVgyUHdDTTdZaHAxcE05TDFXTldwX2FBajhVN0xRTWJPZ05zdmRXZDkxYXdOa0xVR2d1SThYeTBxNTNuSFhZb1pkdkFFZ3RvWllWZFY5d3V1YVZDMjFLdUFVQUNrRmpHNEE4TG9x?oc=5
+
+- Transparent margin models crucial for market participants to plan liquidity: SEBI Chairman
+  Greater transparency and predictability of margin models help market participants plan their liquidity requirements better, says SEBI.
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/transparent-margin-models-crucial-for-market-participants-to-plan-liquidity-sebi-chairman/articleshow/136333050.cms
+
+- Varun Beverages settles disclosure violation case with Sebi; pays Rs 22 lakh
+  Varun Beverages Ltd has successfully resolved its case with the Securities and Exchange Board of India. The firm agreed to a settlement of Rs 21.94 lakh in light of allegations concerning delays in providing information.
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/varun-beverages-settles-disclosure-violation-case-with-sebi-pays-rs-22-lakh/articleshow/136332921.cms
+
+- Foreign inflows to India stocks should stretch into 2027, BlackRock Investment Institute says
+  BlackRock Investment Institute expects the recent return of foreign investors to Indian equities to continue into 2027. resilient growth in Asia's third-largest economy provides a
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/foreign-inflows-to-india-stocks-should-stretch-into-2027-blackrock-investment-institute-says/articleshow/136332808.cms
+
+- Indian bonds inch up in thin trade ahead of RBI meet
+  Indian government bonds saw a modest rise as investors awaited the Reserve Bank of India's upcoming decision. Economists remain divided on whether the RBI will implement a 25 or 50-basis-point rate hike.
+  🔗 https://economictimes.indiatimes.com/markets/bonds/indian-bonds-inch-up-in-thin-trade-ahead-of-rbi-meet/articleshow/136331785.cms
+
+- IIFCL provides initial price guidance for debut dollar debt sale: Report
+  India Infrastructure Finance Company plans to issue its debut US dollar-denominated bonds. The company has provided price guidance at 165 basis points above US Treasuries for these five-year bonds.
+  🔗 https://economictimes.indiatimes.com/markets/bonds/iifcl-provides-initial-price-guidance-for-debut-dollar-debt-sale-report/articleshow/136331654.cms
+
+- Pan-India cycling expedition arrives in Adilabad, amplifies message of a drug-free nation - The Hindu
+  Pan-India cycling expedition arrives in Adilabad,
+  🔗 https://news.google.com/rss/articles/CBMi7gFBVV95cUxON0gtcThrNElrTll3NEN1N08xZERmU3JMOWhWX1VwamxLQXpMRW8wOUlhVGN5eUVSSjJldEFWZ3ZpSlRUcDBVN2lfU2hOMjBYcVJ1bUdFSU5RaXR0Q0d6eF94S05oR0xLTGRBNjJTWS1uQnVpd2xCS1VBRGlSbkw2MDFGZTEybi1RWlZfRlM0clY3TE91NmVvQkhhclBDNVZRMWxXY0pOVXpfdlFhbmNNWlhaMFI4V1QxSkI1N3FRV0E5VWR4LVNqUWJfeVJibkNhdnRwUTBBckprdHpfczgzU0trN1kzTXNNNGtCVEJB0gH0AUFVX3lxTFBVbXNpS2loR2tMRW43b1NRdHF0eGd2bU9ySUh4NTFOWTVwdDJUdGRVcDIzN2V1V1JaTU1PZHFDYXJvLWQ4LWpzVWozbUVTWm83dU5iOFhHNlgyaTVlcHhJcnkwYVU2WTZPUk9KSm4xWFUtLWxWTG1YS3hpU3NvRGRZOE5fR0Jka0duaVFtekwtM3JVZUxuNl9nXzhjalJCS3ZxQVR3UmlrN0dXOTNtUXRxcXVBb2VZS0FNcVhObDZGQ01rYTRaRjhRdHpKTGZ0Z0NwU1NsbzVwUTdkdWtNd21BbW5hWFlDY1h0Sjd6MFlsalh0dWM?oc=5
+
+- India, Taiwan resume direct flights after six years - The Hindu
+  India, Taiwan resume direct flights after
+  🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxNNmhCWjAzVDJIRWxPcExJQ19yM0w3b0pYbWJsMW1ndklKd29YVDVFZkVrV2FRWEhBR19GdUc4UkVrcHdBMDFZMy16MmFYdktmNDAzUlBwRk5VaU9EekpKcVZiUUduY0psNHNfa3VOXzE2em1sWG55T2o5UWFxWkxZQWRDMFRBbVpZMUVWTHJzcHpFR19Kb2w4WUlQY3BqS2VDT0o3VU1nR3FfUTIzYkdqejRNY2_SAbsBQVVfeXFMTWxkSDZOSWNnUGZOcklLVzNfek9PUF9xWDZBOTl1cWlldm5Fa0FDM01haU9zUEpHOURQQU5aUEdxQkdybTBIZ3I4OVRiSGMyWEFBQ25sNUFsVlJpSTk0TG9tT3BvbXljYjl0OEtZc1NENWlJUkJSVEtQcTdFQUNSNEM2Q3J1QnNGNUFxb1R5NXVzQl9zY1FiTTM1bmpyZk1yNnJ3QWlScXNlRW4xMWwxS05jYXB0NjBEcEI2cw?oc=5
+
+- Delimitation Bill LIVE Updates: Delimitation Bill Goes Through Lok Sabha With Two-Thirds Majority - NDTV
+  Delimitation Bill Goes Through Lok Sabha With Two-
+  🔗 https://news.google.com/rss/articles/CBMimwJBVV95cUxQeUVPSHBpNUJIMEljek1vYWZOU0NkN19aMFcyVjhodlFJcldkNDh0eDgtOEtta1h4Vnp6V2lFNWZYOXBMdWJmMzZjaFFaSEpQc3VVZzJRQ3NSZkdOeHdER2ZhcXRvenBNMEc0YTBoOUpWY2NTMDE4VDJLNHZVLV9tRHhrb1ZNbWhaTEk1V2xWMm95d1ZQSjBBUW16eVdERDJrbjFQT1J1VmtwZzc0d3M3M3VpY3ZNRU5taktYb3Q4d2JHSGFxLVZaeDZZZFVuUVhvNHRkdjlkYzdtZVNwcXdDeWV2OEFYV2FMN0pMY3hRODNrYnBZZHpwWDBPWFZZSzlvVk1ib0VlVEY4SW9vWHhVWmdsZ2pMd2tHNDZN0gGjAkFVX3lxTE9JTHhWLWNNX3JEV0duLVUweDVETHVPTzRJTmhxY0x3MWJCMEFvQXpyeWVEYm9wRGFoOGV4RWU4UkdsVjRROG51bTN1VG5uaWxaZTk5cUQtaWhEWENwTmZUNkt6UmZibGY0d0pINWdEUXd2SUViZ1duTGFBOWVBVEhyck0yLXNNcU9mZjIxVXJuak5WR3ZHYS1ndFZGSEwtcW9oT25WV2NPU0piaDZmYzhjYjdvclFfb2tXQlB1dkxKSjZkWkdNTmxIZVFfMGxxaU9UMnMwZG9DcHJod05IZ1lKMFNfV196c0ZUb2xna0Nvc19IMFliZW9iRnRnYXZKbkxCa200NVhuNFBCVG85N1hfS2toakJZNXp1cGxnbHdLWk5Qcw?oc=5
+
+- India could get a bigger parliament - but will that make democracy stronger? - BBC
+  India could get a bigger parliament - but will that make
+  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2Q2Z5RjJhdlE1eEtpTU04MDZvTjF0MmtaN09QOG1lLWVRU0Fac1RwRkFZLXUtWFNLeWNEcV9vY0FFaVRLZDJ6VlBMTkVXNWFFcFV2QUNCZklRTWs?oc=5
+
+- Delimitation bill: Narendra Modi revives bill to expand parliament and redraw India's electoral map - BBC
+  Narendra Modi revives bill to expand parliament and red
+  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XQzdvcmF3TlowUVNFNXdhbkk0NkVicXlvZXNOVFdrWXczVFEyN1d3bTJ5WHEyMDFmUWJyYTlKSFI5Yk9DU1lmakRKWWRQVW5PaHpCSEwtX1NVNE0?oc=5
+
+- OZiva’s Aarti Gill Joins Shark Tank India Season 6 As A Judge
+  OZiva’s cofounder Aarti Gill is set to join the sixth season of Shark Tank India as a judge.
+  🔗 https://inc42.com/buzz/ozivas-aarti-gill-joins-shark-tank-india-season-6-as-a-judge/
+
+- Swiggy Instamart Faces Regulatory Heat Over Stock Violations In Vizag: Report
+  A joint team of Andhra Pradesh&#8217;s Vigilance and Enforcement Department and Civil Supplies Department has seized 69,8
+  🔗 https://inc42.com/buzz/582947/
+
+- Ixana Nets $16 Mn To Build A New Wireless Layer For Wearables
+  Semiconductor startup Ixana is building human body-based wireless communication chips. The company says that it has raised $16 Mn in
+  🔗 https://inc42.com/buzz/ixana-nets-16-mn-to-build-a-new-wireless-layer-for-wearables/
+
+- Fame, Fortune & Fresh Bets: The Stars Who Backed Indian Startups In 2026
+  For some celebrities, 2026 brought a new stake in a familiar brand. After years of endorsing footwear brand Fizzy Goblet,&#8230
+  🔗 https://inc42.com/buzz/fame-fortune-fresh-bets-the-stars-who-backed-indian-startups-in-2026/
+
+- 30 Startups To Watch: Startups That Caught Our Eye In November 2026
+  AI, deeptech and advanced manufacturing took centre stage in India’s startup ecosystem last month.
+  🔗 https://inc42.com/startups/30-startups-to-watch-startups-that-caught-our-eye-in-november-2026/
+
+- Pan-India cycling expedition arrives in Adilabad, amplifies message of a drug-free nation - The Hindu
+  Pan-India cycling expedition arrives in Adilabad,
+  🔗 https://news.google.com/rss/articles/CBMi7gFBVV95cUxON0gtcThrNElrTll3NEN1N08xZERmU3JMOWhWX1VwamxLQXpMRW8wOUlhVGN5eUVSSjJldEFWZ3ZpSlRUcDBVN2lfU2hOMjBYcVJ1bUdFSU5RaXR0Q0d6eF94S05oR0xLTGRBNjJTWS1uQnVpd2xCS1VBRGlSbkw2MDFGZTEybi1RWlZfRlM0clY3TE91NmVvQkhhclBDNVZRMWxXY0pOVXpfdlFhbmNNWlhaMFI4V1QxSkI1N3FRV0E5VWR4LVNqUWJfeVJibkNhdnRwUTBBckprdHpfczgzU0trN1kzTXNNNGtCVEJB0gH0AUFVX3lxTFBVbXNpS2loR2tMRW43b1NRdHF0eGd2bU9ySUh4NTFOWTVwdDJUdGRVcDIzN2V1V1JaTU1PZHFDYXJvLWQ4LWpzVWozbUVTWm83dU5iOFhHNlgyaTVlcHhJcnkwYVU2WTZPUk9KSm4xWFUtLWxWTG1YS3hpU3NvRGRZOE5fR0Jka0duaVFtekwtM3JVZUxuNl9nXzhjalJCS3ZxQVR3UmlrN0dXOTNtUXRxcXVBb2VZS0FNcVhObDZGQ01rYTRaRjhRdHpKTGZ0Z0NwU1NsbzVwUTdkdWtNd21BbW5hWFlDY1h0Sjd6MFlsalh0dWM?oc=5
+
+- India, Taiwan resume direct flights after six years - The Hindu
+  India, Taiwan resume direct flights after
+  🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxNNmhCWjAzVDJIRWxPcExJQ19yM0w3b0pYbWJsMW1ndklKd29YVDVFZkVrV2FRWEhBR19GdUc4UkVrcHdBMDFZMy16MmFYdktmNDAzUlBwRk5VaU9EekpKcVZiUUduY0psNHNfa3VOXzE2em1sWG55T2o5UWFxWkxZQWRDMFRBbVpZMUVWTHJzcHpFR19Kb2w4WUlQY3BqS2VDT0o3VU1nR3FfUTIzYkdqejRNY2_SAbsBQVVfeXFMTWxkSDZOSWNnUGZOcklLVzNfek9PUF9xWDZBOTl1cWlldm5Fa0FDM01haU9zUEpHOURQQU5aUEdxQkdybTBIZ3I4OVRiSGMyWEFBQ25sNUFsVlJpSTk0TG9tT3BvbXljYjl0OEtZc1NENWlJUkJSVEtQcTdFQUNSNEM2Q3J1QnNGNUFxb1R5NXVzQl9zY1FiTTM1bmpyZk1yNnJ3QWlScXNlRW4xMWwxS05jYXB0NjBEcEI2cw?oc=5
+
+- Delimitation Bill LIVE Updates: Delimitation Bill Goes Through Lok Sabha With Two-Thirds Majority - NDTV
+  Delimitation Bill Goes Through Lok Sabha With Two-
+  🔗 https://news.google.com/rss/articles/CBMimwJBVV95cUxQeUVPSHBpNUJIMEljek1vYWZOU0NkN19aMFcyVjhodlFJcldkNDh0eDgtOEtta1h4Vnp6V2lFNWZYOXBMdWJmMzZjaFFaSEpQc3VVZzJRQ3NSZkdOeHdER2ZhcXRvenBNMEc0YTBoOUpWY2NTMDE4VDJLNHZVLV9tRHhrb1ZNbWhaTEk1V2xWMm95d1ZQSjBBUW16eVdERDJrbjFQT1J1VmtwZzc0d3M3M3VpY3ZNRU5taktYb3Q4d2JHSGFxLVZaeDZZZFVuUVhvNHRkdjlkYzdtZVNwcXdDeWV2OEFYV2FMN0pMY3hRODNrYnBZZHpwWDBPWFZZSzlvVk1ib0VlVEY4SW9vWHhVWmdsZ2pMd2tHNDZN0gGjAkFVX3lxTE9JTHhWLWNNX3JEV0duLVUweDVETHVPTzRJTmhxY0x3MWJCMEFvQXpyeWVEYm9wRGFoOGV4RWU4UkdsVjRROG51bTN1VG5uaWxaZTk5cUQtaWhEWENwTmZUNkt6UmZibGY0d0pINWdEUXd2SUViZ1duTGFBOWVBVEhyck0yLXNNcU9mZjIxVXJuak5WR3ZHYS1ndFZGSEwtcW9oT25WV2NPU0piaDZmYzhjYjdvclFfb2tXQlB1dkxKSjZkWkdNTmxIZVFfMGxxaU9UMnMwZG9DcHJod05IZ1lKMFNfV196c0ZUb2xna0Nvc19IMFliZW9iRnRnYXZKbkxCa200NVhuNFBCVG85N1hfS2toakJZNXp1cGxnbHdLWk5Qcw?oc=5
+
+- India could get a bigger parliament - but will that make democracy stronger? - BBC
+  India could get a bigger parliament - but will that make
+  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2Q2Z5RjJhdlE1eEtpTU04MDZvTjF0MmtaN09QOG1lLWVRU0Fac1RwRkFZLXUtWFNLeWNEcV9vY0FFaVRLZDJ6VlBMTkVXNWFFcFV2QUNCZklRTWs?oc=5
+
+- Delimitation bill: Narendra Modi revives bill to expand parliament and redraw India's electoral map - BBC
+  Narendra Modi revives bill to expand parliament and red
+  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XQzdvcmF3TlowUVNFNXdhbkk0NkVicXlvZXNOVFdrWXczVFEyN1d3bTJ5WHEyMDFmUWJyYTlKSFI5Yk9DU1lmakRKWWRQVW5PaHpCSEwtX1NVNE0?oc=5
+
+- Pan-India cycling expedition arrives in Adilabad, amplifies message of a drug-free nation - The Hindu
+  Pan-India cycling expedition arrives in Adilabad,
+  🔗 https://news.google.com/rss/articles/CBMi7gFBVV95cUxON0gtcThrNElrTll3NEN1N08xZERmU3JMOWhWX1VwamxLQXpMRW8wOUlhVGN5eUVSSjJldEFWZ3ZpSlRUcDBVN2lfU2hOMjBYcVJ1bUdFSU5RaXR0Q0d6eF94S05oR0xLTGRBNjJTWS1uQnVpd2xCS1VBRGlSbkw2MDFGZTEybi1RWlZfRlM0clY3TE91NmVvQkhhclBDNVZRMWxXY0pOVXpfdlFhbmNNWlhaMFI4V1QxSkI1N3FRV0E5VWR4LVNqUWJfeVJibkNhdnRwUTBBckprdHpfczgzU0trN1kzTXNNNGtCVEJB0gH0AUFVX3lxTFBVbXNpS2loR2tMRW43b1NRdHF0eGd2bU9ySUh4NTFOWTVwdDJUdGRVcDIzN2V1V1JaTU1PZHFDYXJvLWQ4LWpzVWozbUVTWm83dU5iOFhHNlgyaTVlcHhJcnkwYVU2WTZPUk9KSm4xWFUtLWxWTG1YS3hpU3NvRGRZOE5fR0Jka0duaVFtekwtM3JVZUxuNl9nXzhjalJCS3ZxQVR3UmlrN0dXOTNtUXRxcXVBb2VZS0FNcVhObDZGQ01rYTRaRjhRdHpKTGZ0Z0NwU1NsbzVwUTdkdWtNd21BbW5hWFlDY1h0Sjd6MFlsalh0dWM?oc=5
+
+- India, Taiwan resume direct flights after six years - The Hindu
+  India, Taiwan resume direct flights after
+  🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxNNmhCWjAzVDJIRWxPcExJQ19yM0w3b0pYbWJsMW1ndklKd29YVDVFZkVrV2FRWEhBR19GdUc4UkVrcHdBMDFZMy16MmFYdktmNDAzUlBwRk5VaU9EekpKcVZiUUduY0psNHNfa3VOXzE2em1sWG55T2o5UWFxWkxZQWRDMFRBbVpZMUVWTHJzcHpFR19Kb2w4WUlQY3BqS2VDT0o3VU1nR3FfUTIzYkdqejRNY2_SAbsBQVVfeXFMTWxkSDZOSWNnUGZOcklLVzNfek9PUF9xWDZBOTl1cWlldm5Fa0FDM01haU9zUEpHOURQQU5aUEdxQkdybTBIZ3I4OVRiSGMyWEFBQ25sNUFsVlJpSTk0TG9tT3BvbXljYjl0OEtZc1NENWlJUkJSVEtQcTdFQUNSNEM2Q3J1QnNGNUFxb1R5NXVzQl9zY1FiTTM1bmpyZk1yNnJ3QWlScXNlRW4xMWwxS05jYXB0NjBEcEI2cw?oc=5
+
+- Delimitation Bill LIVE Updates: Delimitation Bill Goes Through Lok Sabha With Two-Thirds Majority - NDTV
+  Delimitation Bill Goes Through Lok Sabha With Two-
+  🔗 https://news.google.com/rss/articles/CBMimwJBVV95cUxQeUVPSHBpNUJIMEljek1vYWZOU0NkN19aMFcyVjhodlFJcldkNDh0eDgtOEtta1h4Vnp6V2lFNWZYOXBMdWJmMzZjaFFaSEpQc3VVZzJRQ3NSZkdOeHdER2ZhcXRvenBNMEc0YTBoOUpWY2NTMDE4VDJLNHZVLV9tRHhrb1ZNbWhaTEk1V2xWMm95d1ZQSjBBUW16eVdERDJrbjFQT1J1VmtwZzc0d3M3M3VpY3ZNRU5taktYb3Q4d2JHSGFxLVZaeDZZZFVuUVhvNHRkdjlkYzdtZVNwcXdDeWV2OEFYV2FMN0pMY3hRODNrYnBZZHpwWDBPWFZZSzlvVk1ib0VlVEY4SW9vWHhVWmdsZ2pMd2tHNDZN0gGjAkFVX3lxTE9JTHhWLWNNX3JEV0duLVUweDVETHVPTzRJTmhxY0x3MWJCMEFvQXpyeWVEYm9wRGFoOGV4RWU4UkdsVjRROG51bTN1VG5uaWxaZTk5cUQtaWhEWENwTmZUNkt6UmZibGY0d0pINWdEUXd2SUViZ1duTGFBOWVBVEhyck0yLXNNcU9mZjIxVXJuak5WR3ZHYS1ndFZGSEwtcW9oT25WV2NPU0piaDZmYzhjYjdvclFfb2tXQlB1dkxKSjZkWkdNTmxIZVFfMGxxaU9UMnMwZG9DcHJod05IZ1lKMFNfV196c0ZUb2xna0Nvc19IMFliZW9iRnRnYXZKbkxCa200NVhuNFBCVG85N1hfS2toakJZNXp1cGxnbHdLWk5Qcw?oc=5
+
+- India could get a bigger parliament - but will that make democracy stronger? - BBC
+  India could get a bigger parliament - but will that make
+  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2Q2Z5RjJhdlE1eEtpTU04MDZvTjF0MmtaN09QOG1lLWVRU0Fac1RwRkFZLXUtWFNLeWNEcV9vY0FFaVRLZDJ6VlBMTkVXNWFFcFV2QUNCZklRTWs?oc=5
+
+- Delimitation bill: Narendra Modi revives bill to expand parliament and redraw India's electoral map - BBC
+  Narendra Modi revives bill to expand parliament and red
+  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XQzdvcmF3TlowUVNFNXdhbkk0NkVicXlvZXNOVFdrWXczVFEyN1d3bTJ5WHEyMDFmUWJyYTlKSFI5Yk9DU1lmakRKWWRQVW5PaHpCSEwtX1NVNE0?oc=5
 
 - Buy HDFC Bank; target of Rs 1,850: ICICI Securities
   ICICI Securities is bullish on HDFC Bank has recommended buy rating on the stock with a target price of Rs 1,850.
@@ -249,4 +249,4 @@
   🔗 https://www.moneycontrol.com/news/technology/india-travel-trends-search-for-spiritual-destinations-surges-97-delhi-scores-highinquiries_17530161.html
 
 
-_Last updated: 2026-11-30 18:07:54 UTC_
+_Last updated: 2026-12-01 13:46:18 UTC_
