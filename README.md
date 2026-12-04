@@ -1,204 +1,264 @@
 # 📰 Daily News Summaries
 
-- World Chess Championship: India’s D Gukesh and Uzbekistan’s Sindarov play out a draw in the 7th game - News On AIR
-  World Chess Championship: India’s D Gukesh and Uzbekistan’
-  🔗 https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQXNQeDZZSldJSFo3RFZDVWZ6OVpMc2MwdWw1aEp6cVV5MFRHMjFKZkZQNTNlcjB1YjNFTE51OEV2MVZpMjVPbnN2VVVsVnFUUXRPSld5ajh1UVREczFtVzMwdlhYM0ZKdjdIUVh2ZmRtZ3MwMkFNclZwelo4UUhuWDZCSjdORmFzTkJXanJZZTRBYXJiQnIyaWt0TGlUb2xCZEhWTm5fUGhmbGhNRzExVlZBVTBBb1R2ajBTVjZ6dmU?oc=5
+- India needs comprehensive action plan to achieve net-zero emissions: Montek Singh Ahluwalia - The Hindu
+  India needs comprehensive action plan to achieve net-zero emissions
+  🔗 https://news.google.com/rss/articles/CBMi6wFBVV95cUxQMTEyWmZiZ2FMNXFSbUx5Z2pKOEE3Sk1xMTgzaW1NWVlGZF9rOHg4RjhpNklhbFZJWHFnOTdDRmhLNVM1RWFtSGxIbGtISENkbGFxcUVNMzFDd2N5YXo1a2x2ME81ZUlUcEkzSXVveDJ5QjNWc290RTU1OG1xZnMxVzZmYzl5XzJtU2lyUzN6RkRvWWJWMVZnTmJJTFdPdGZKLXl0UUJoZGk2V1dyLVN4RkhxbGhGaHVoMGhvaE5jS1BxWVJQd2pZVVgtdlVKclNzZ0RGd3I1ME1rQ1R1SjJHV3IwdE4zR0tvaXhr0gHyAUFVX3lxTE1CZUNQTFRrMUo5ZVd5OHRzY2ttdy00VzdMNWx6WXU4TU51YlJWTjNQdlB3VDVVUUVMM0ppR0Ffc0dlUzVEM29qRGROVGdhUGJrU1BSc3p0b1RUVWdNS2x6VXFGSjc2NmdwU1NxRHQ0b25aZFcyakNLcTVrMWFFSEJXUUlWRmNCMGxoRFYwWms2U0o4RjFfa3BsOWNVb0YyLU9YWXNZd1RqQUpEUTdvVTFicTIwRnd0OTV3VkVkZy00Sjl4bTdaZl9BWElzSTR1R0N0OUxTUG5Gb1ItN25jazlxTkg1QVZQeEphSkJwdGdJNDVn?oc=5
 
-- Amit Shah vs Asaduddin Owaisi Over "Kathmulla" Remark In Parliament - NDTV
-  Amit Shah vs Asaduddin O
-  🔗 https://news.google.com/rss/articles/CBMixAFBVV95cUxQMV9Ud2dDaWU0VmFMUEhTVVFwTzlDRjFfbDlaTHN1QURpSkthbl81c2lRMXJ2TWxGb1VhMGZHa0d2ZjcxVnBTX3ZWS3NROVY4ZVNMdlFJYmhhRnRzbWVtVG81OGw0Nk1adDFLZGo3MnBpU1Y4d3hnSFdFRkZrbjhwQTdrSmV6dXlodTNaX1l1WE84M1VBS01NUk91SFo2d1JFeVJINEl5eFJWS0hMa3VPWV9lNm94dko3cEVtZm5qTW1WU2tI0gHMAUFVX3lxTE51MUJjUEV0eG9TYU04UjM4NzV3ZV84S25GM1hyYXh1OUp3dGdrQTdCUUVkNS1Va0lpM0kxNFduWTdUeUlsdWU4Y203cVhSMDZJZEpEZ0Y1WTJhVjhoMmxGUVM3VTBCT2libGYtMWFJSXdRcURpQVNoUEZIcE1PYWw3WVJWZ054NzBJeUhqbFVYN2FKd0hyTENTTzZxMFJMTWM3LUQxRjJyZWozal9saGdUUWt5NWJFdTFhQ2l4VXdxMVJ2RU1kaVhyYnhtaw?oc=5
+- Gambhir's experiments with truth - Cricinfo
+  Gamb
+  🔗 https://news.google.com/rss/articles/CBMi2gFBVV95cUxON0JMRC1nSTJkVTNtUWtwMk1vV3JCRWJqNnlmQjZXY2w3d3pzMGZBaG1CVjAyNDBRSVRwOURMX3VzMkoyUU5DUWY5RTJ4TVlnbVZMejBHLUZUMmJiSDdXdnBqbUdsRVpzSEZrU2hiV1ZmMk1Md3lEVkNCbU1VWjNQUVFVQlJGQ0pwLTlmay15T0Y1X2IxMUR4Q1dSanJuTkk4UGVVclphMk1vSExmMkoxUWM5NXFlZU1LRFBqV2sxNnRMeHFLZHZSOUtQSGJaUWI3eEJzR2VyNWppZ9IB6wFBVV95cUxQdjJkQ2YzdE9DOFB4NG1KZXJocnFqS3VxNVBYWVh5XzNaX01TUEFRd05fcmtaOTVPSU5qSHM1NWpPRWtZT2FQLXJjMEh5VUtiTXNOUjlxQnlsSXowd3FWOEZyWUN3UE5uYzFlZzdGR1BtRFpTMzJ2V2lZUHF4SDNjZFFHTDlfNHpOblZPSU1FVEp3c3dsRmJIZGZaUHc0MDN2Tlg5SXg2bXVWMWR5enZpdVhmUEtvMDdFZENDUUU0QmZjS25TalNlcTlueDVsanE5M2ZER3htZldEd0RKYkY3eDk2cmhJVjZrVlhV?oc=5
 
-- Nepal PM India visit highlights: PM Modi announces offshore campus of IIT in Nepal - The Hindu
-  PM Modi announces offshore campus of IIT in Nepal.
-  🔗 https://news.google.com/rss/articles/CBMiggJBVV95cUxPRi1rXzlya1hfdlVjcWRxYkFNdUF4d01CREF0cjhHUnJVTXBKeFp4b21kejVxdXVVcEt5M2pIdmhiM2hORUlHbWhFMVlSQi01VjlTLXkzRUh6Uy10UlZDeDdCU3laUVdINDJiWGwwQ2tTNVM3WFI0aU9xRUpZX3N1bDEyc1EzZURESHBUck84ajROajJmcC03R1JGbnpRd3haU3NYTWl6LVRISmtDT2NtQVpzSXBUaVBmWTFRUTdFSnVlRkFxdkZXXzZZQnlJYk9hdkVsMVB6ZHF4QWhhbUtIZ2VuQno2RlpkTlQ5dGRsdWdfcUVNRXQ4eDdSMFQ5RWVjdVHSAYgCQVVfeXFMT0c5UjlUaVBqN3IwcUhBQnhjTTk0OXJxakNEc3pDVEdkQ0RBVVlYQm9RMkhUQmZCYVlHVUMwSkRiZldxMC0zejJLNXA0aUh1bHdWdFlOSmRaZ2ZxNE9RanBrbFRZVGZkNTVkNWFwcEJfU1RPcllLWlB2d0s5T2pMcmdCbFpKSDRKd0hjTGVDZGxUdEFwTk9aeExhV3I1YU0zalZiSjd6VFJtTVlGcGFfcG9QMkhCNnlCRnpJYWVNQ2ZSLXd1cUV5eUZCeGlRRUExYlhmaDlncDBoRUN3WHFPR0x2SndYRXBZUm5hZzllZGt4Zzg5eUtKTmk5QzRvYmFpNTRZVUZLTjRa?oc=5
+- Rahul Gandhi Targets Amit Shah Over 'Kathmulla' Barb For Muslims In Parliament - NDTV
+  Rahul Gandhi Targets Amit Shah Over 'K
+  🔗 https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQVBiQkN3bk55U18xdWtGVFpiZjltZnR2OU9DRXg4QzN2SzM4TGQxS0xKSXlOMnI0MUZUY2ZNMXFRcGVZMjVtOWFBVU0xOG5LaEpnS0NZbmprbGpCYVdjNzFfVTg4dG5EcHFtT0g4cXNUeTZLeWFtbDV3LURrVlBaN1dLR1ZtdUFrRF9TVDBnZlhvQTU1RzhwVjBxZTNIMGktU0VncHE5S0dSYzI5ZmJ3RHdJU1Q4T1Na0gHAAUFVX3lxTE00d2JPWUhJNkFoOXpiVGp6ZDBkaVVoVDlMN2hNcmhQQWd6SFh3ZlRSd1VaSlNDNk91X1RQQmp5Ukx6TGdZWVFLeUNtcnhRSTZTdF9ZYWNpRkZuOWIzcTNEU0xIQXFtOVBVNmxGZFFZS2hVay01Q3NVb3lJUzhCRWRUb2NyR2RKblktbW9KOXBRS3pLQmMzcEtDUnYzZVhoUlZnVGNHUmpDZEFhVWVPaGJhZkR3ajM5cXlIQmNuaGlRSA?oc=5
 
-- "First Failure In My 12-Year Career": PM Modi On April Delimitation Bill - NDTV
-  <ol><li><a href="https://news.google.com/rss/articles/CBMi_gFBVV95cUxPWmVTRzk4Wlo2cVpQdFFTSjY3VkhTWlR3V3BncGk2RWNOTF9kU2FJQ0hRc3JTcUV0dlFPZFhzQ29NZmxkVGNUclp6Skd6M2s2Wll2T1RXUzc2NDZ0MGVhSms0Z1g3YW8yMk
-  🔗 https://news.google.com/rss/articles/CBMi_gFBVV95cUxPWmVTRzk4Wlo2cVpQdFFTSjY3VkhTWlR3V3BncGk2RWNOTF9kU2FJQ0hRc3JTcUV0dlFPZFhzQ29NZmxkVGNUclp6Skd6M2s2Wll2T1RXUzc2NDZ0MGVhSms0Z1g3YW8yMkRRazBaM0swSlp0U3RlN0JsQVFiLUpfdlpzVllqeDJGbk1zdHFsZTJRQ0hMYWp1LUhQQXc1dDdhSklrRm9WMTZZalRQWDZPZFJQY3NHaXVxRThkNzJZUEg2dFRmU1RjREdCbGFMNHpwVmpJMVJ0NUhDNkNLSzlwOGFVX2tRbnA4ZV9qa2NRd2pYaGN2a1drM0F6OWdEZ9IBhgJBVV95cUxNOVY0Tk9oM3RlVm5ZZHUxYWhyQ0gwWVhFSGkwYTVKdUYydHQzSlFDLXFVeFdENW9yeHRnRW9jSFJpZ1p6Tmd0dkNjbThzQ2ZfWWNBWEJTTTZlRGZ6OEtBMlRNai1XMkVMbEcwcmtXdGJZRk1BNnNMQjE1M2pNejhmczdWN21vN2RONW5OLUhmXy02Y1hNakl3cHA5M1VMckJBSHBOTnYyUEFNSmh5VmZ3WTNuM0t6d3pkRVJsQ050VEZEYlJoTUZtdmVFYjYwcVc0Y0ZBc0xNSXNBUXFZWldtb3dkdkNzQm56cTJpYkpqMEZoMW8zZlhkQ1pIRHBXbDRrSEx4UV9R?oc=5
+- India wants a bigger parliament – but who wins, who loses? - BBC
+  India wants a bigger parliament – but who wins
+  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oOFpqQ2U5Rkg5S003MU9rMzZtTUFLS3ZLWm5WOXA5U0VPZDlSeEpaRklOTy1vcV9OYVdlS3NvTXYxbVFhbG5QcTlsbGtBYnNuc0FlNldEOEtDbjA?oc=5
 
-- India enters high human development category for the first time, ranks 127 out of 193 countries - United Nations Development Programme
-  India enters high human development category for the first time, ranks 127 out of 193 countries
-  🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxNVnlZbVNEQWlfa0NFSXA0enZIeVJaU2trQy00aUtZSWdQN3Q4Ui1weHJwbXc3VVZqRkViandTelJXVDRfQy11U0ZuM3RVS3oxU05jQlB2a2s0RG1NaENTZm1XMlY3UHJqeTFxMWFQdkxwSEtjY0o2Ql91NG9EbnRNZl96ZHpiR01MZjNhTGFHbnVUeFlRYnExdkd0djNuQzdaZmRRUVY4eFI5Rm1ONDRDNlBuQVJyQQ?oc=5
+- India news: Rajya Sabha approves delimitation bill after fiery debate - DW.com
+  Rajya Sabha approves delimitation bill
+  🔗 https://news.google.com/rss/articles/CBMipwFBVV95cUxNQlgxRk5GY0lfMlNaVVE0R1hSZ3QzV3Y5U1pEdFo0eWJLa1N4Z2xmVG9TbXhNY2RhenpkOWhJeFBua09VOWxJbVBTSm1NTnQ4UXM3UjIxM05zOVpxMWxoS09RYzhQZThrc3dYU2VrV2pST3lMSkx4RUZiWHVwY1V0eHE3aV9MZU9OLXpZMkdPRDZRVjg2TV9KS3lOYmJ3eWpyVl9sN2FnZw?oc=5
 
-- Tech companies issue urgent call for advanced security over AI threat - BBC
-  Tech companies issue urgent call for advanced security over
-  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE14LURyVGRyUHdHNlEtM3BzNlVCVjFLMDd2YWN0emxVcUFGSy00Skp3b2FqcFh1Y3N4c2EwYlpod1dfZFdPaGpPODZOTGVuVG9WQ3EtUHJIZmNTcDA?oc=5
+- Art Basel Miami 2026: artists confront onset of AI and advanced technology - The Guardian
+  Art Basel Miami 2026: Artists confront onset of
+  🔗 https://news.google.com/rss/articles/CBMiigFBVV95cUxOLWYybmFvMlF0M2hrbzJ4UlkyLWtGUWx0X0JvVFJTY1ROUEVWR3Q3S1lRTnI3Snp1MmY2WDBPWU9NTEZDTTE0LW9zSU5nZXBBRW1iazlOdWc2YXlpbUljUHhWRDBFVFNUSV93cll6SmFkVmJjRGwtazU4cGFYYXBVVUtzdFlBSTF5Z2c?oc=5
 
-- ‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption - The Guardian
-  ‘No longer a drill’: OpenAI, Anthropic
-  🔗 https://news.google.com/rss/articles/CBMi3gFBVV95cUxQX1FSZ09tVjg4ZHNFUDhuMEZTSGtUSktLLXhwNTBpTWw3Uk5iR2F3Z1paTzVJUmZNTWlsMjI4Nml5eXVJclVNT2R5ZHNoTDM0NFhoLXFrN0RDY1R3b1pKS0JRYU5Ed3NIYk5aRDJpcTNhT1F0QzhJaGYyZ29VbENYbUFZZGtiTzl4cVFTenl4N20xUDFTMTZaYW5fVmVEZlBVSWpGQ3IwSGY1dXUtYzlpdlg1ZkhhZWcwS1g4aENZc0pvYmpmc083UGM1c0ZJYUIzbmN6MU5rRHphOTUwS3c?oc=5
+- India's JSW launches own-brand car leveraging Chinese technology - Reuters
+  India's JSW launches own
+  🔗 https://news.google.com/rss/articles/CBMisAFBVV95cUxOZm44UEtkN3l4XzFacm1rUkdObm9zVWNWWnMtNkRZdldreUZ4ZUw3WFN6MUlva3EzQjEzUWc1aEVzN0VsZlhnTnhWVDVTNnowdnM0eE11aE5KcndSSUJiVTYyX09CeG1vRkp5bmQtbG9GWFRsOWwtdm54N2pzbENCY1dWSGVkNlF4cDZUSFg1TWdPLWJvNW1wWnk0bU9xTG1Pbm44Wkx0Q183N1VZZ0ctUw?oc=5
 
-- Big Tech's encryption alarm spurs reset calls amid rising AI security risks - Business Standard
-  Big Tech's encryption alarm spurs reset calls amid rising
-  🔗 https://news.google.com/rss/articles/CBMi5AFBVV95cUxNV3l5RHFPaXMyVlJzWHpGakhodl9adkl6bjMtZ0FGcWhpYjktaXB0anowVkRwd0ZXaG9wbE0tZmg0dC00amlmN1ZEVlRVUW1HUVNRZ084eFFuYWVhWUxycXBwd3U4U1VKUlN5b0hIcjg1ck9KdGNpNE00Nmx1NHpzTEZzWEhSRElMOGkxYmpvd3VaREM2MFFnQWZZQ29Hc3U3SE9mRUgtYno2N1FEUHVnNkVIZ3otSFlpN19FMHduREhhMFppczhTNnBQUFZrUy0zazdNRElnT1dNX1l6ZUFTLWpCSnnSAeoBQVVfeXFMTVpBWXEwQkJWNjVzQmhOeGxVNmNwYUNoR01RWk1Ob2Q5UFpoS2VqaU4ycnNwb2VQTTRzczNmc0h4WjNEVG1pTkp2MTM3Q2xwbWx0NmtGVk14bFlib21oTXVlWWpGVnFOSks5QXRKSmROUTNWajhoZHR0dnY1eW1wT1gtcEN6MjBiZ1J6WlhhTDNRN2hMV281aGZaMUprcDA4ZDEzSjlkQ1hDbDFYWGhkOHJlV2lLR0NtZ0xPaUZOVUNqcldzc0lTZl9pbi1fYnU2U0FPLWsyUWpWNXRuRUNFcWp1XzRMUUYzdnpn?oc=5
+- China's Pursuit of Chip Technology: Espionage, Poaching and Acquisitions - orfonline.org
+  China's Pursuit of Chip Technology
+  🔗 https://news.google.com/rss/articles/CBMirgFBVV95cUxQRDB2SnBmbHkzTUd2NVRfaUU0bUhlSFl4TkpLVGZ0RHplN09xcEw1YWNodHByeGdnUzUzNW5xOUhYZEZjNjhxTDltVjNXa2FiTV9EdTdMa0JRN25FdGc3NzREaWh6ekRoMjdUOWt5dkhwUk5fb0hoei1PdUNJbHBQYmp3NnZ0bExOd2lUVllqNWxmSXBWazM5aFpLZVNOYXI4dVhjYW15Qk1aLTBVNkE?oc=5
 
-- Global tech companies issue joint encryption warning amid supercomputer fears - ABC News & Headlines – Australian Broadcasting Corporation
-  The Australian Broadcasting Corporation has released a report on supercomputers. The report
-  🔗 https://news.google.com/rss/articles/CBMilgFBVV95cUxPSnItdHU0YTJlRjBsQ2hBWjg4UzJxY0x0cHZ4Yzc1V2U3QllqOTJRUW04Y1pOak5qbGVQSlhyMzNmTTY0MFN0ZzU1S2wtblYxMkpZMFExVi1peHBIX1FYOGdzQVZ6aTFoWUF4RFI1Q3poWVI2d3JIa0puS2RsWkhxeFZWczk0ODNzc3lwVlVITVNscURWS0E?oc=5
+- What is the threat to online security and how worried should we be? - BBC
+  The BBC asks: What is the threat to online security
+  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXWGtFX0xoRDFudHA1QU1rYnl5TEhEMk1WWnRRQ2RRRHFVYmR6Z05zNG85Y1BwM3UxNE92SmpxX0gtaWZqWjBwSkhwc0JuZFpzdHd4UjM0S18xdlk?oc=5
 
-- What are the concerns about encryption and what secrets are at stake? - The Guardian
-  The Guardian asks: What are the concerns about encryption and
-  🔗 https://news.google.com/rss/articles/CBMirgFBVV95cUxPSXdRdXYzYXI3ekw0ZE13MmFzenBucWpaWkp5ci1HRGVkamN1eUVRcURyMFdKSHAyOEh1WE50aDNWOUZLRFp6YmNRVmRMblotTTRLWnJ4N0JFc1dWUTVSNkh0d2M1ZmZ0Rk9CRmIyNnBXcmVfUDhkYy1ONkduRkZ1N0hJSDk1TE9Qdllicjg3azI4alQ2STEyOU84UVVQMW5YUUo0LV9MWkdnNnJ0Unc?oc=5
+- Fujitsu accelerates transformer-based LLMs up to 10x with new AI architecture and model conversion technology - Fujitsu Global
+  Fujitsu accelerates transformer-based LLMs up to 10x
+  🔗 https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ieDlRcU1jV3J2VnV0clFCNlNkd01ocktMeGFFNG1ZRDh6eHVjT0ZpbWtFS05hbGx3ZTFoTk1uQzlScDNwUmx5Vkp0REkxeTVjUkhhemFheGRkeUxNNlE1WDVndnc?oc=5
 
-- AI Coding Startup Cognition Valued at $78 Billion in New Round
-  Cognition AI has raised more than $3 billion in funding at a $78 billion valuation. The round, set to be announced Thursday, was led by Avenir, Founders Fund, General Catalyst, Khosla Ventures.
-  🔗 https://www.livemint.com/companies/ai-coding-startup-cognition-valued-at-78-billion-in-new-round-11796323183963.html
+- Air India probes alleged irregularities in engineering contracts, procurement processes
+  Air India has flagged potential ethical and impropriety issues involving certain contracts. It is also intensifying scrutiny of engineering contracts, procurement procedures and other operational areas
+  🔗 https://www.livemint.com/companies/news/air-india-probes-alleged-irregularities-in-engineering-contracts-procurement-processes-11796381014569.html
 
-- Who will replace Jensen Huang? ‘Wrong person today’, Why Nvidia CEO refuses to name a successor
-  Nvidia CEO Jensen Huang explains why he won't name a successor. Huang says
-  🔗 https://www.livemint.com/companies/people/who-will-replace-jensen-huang-wrong-person-today-why-nvidia-ceo-refuses-to-name-a-successor-11796317031561.html
+- Walmart offers to buy back up to 14% of Flipkart employees' shares as IPO gets delayed
+  When an IPO is delayed, employees holding large amounts of stock have few ways to cash out. A buyback gives them a chance to convert at least part of their
+  🔗 https://www.livemint.com/companies/news/walmart-offers-to-buy-back-up-to-14-of-flipkart-employees-shares-as-ipo-gets-delayed-11796377577164.html
 
-- Jensen Huang admits he hid affair with Alice Huang as Nvidia’s October statement comes under scrutiny
-  Jensen Huang told a US Senate hearing that he did not disclose his sexual relationship with former Megaspeed executive Alice Huang. Nvidia CEO Jensen
-  🔗 https://www.livemint.com/companies/jensen-huang-admits-he-hid-affair-with-alice-huang-as-nvidia-s-october-statement-comes-under-scrutiny-11796315184108.html
+- Walmart offers ESOPs buyback to Flipkart employees as IPO delayed
+  The US retailer will buy back as much as 14% of the eligible shares. The relatively limited offer could disappoint Flipkart’s top leadership.
+  🔗 https://www.livemint.com/companies/news/walmart-offers-esops-buyback-to-flipkart-employees-as-ipo-delayed-11796379625000.html
 
-- Jensen Huang makes big admission on Nvidia chips smuggled into China. What he told US senators
-  Nvidia CEO Jensen Huang tells US lawmakers its chips are being smuggled into China. Huang also
-  🔗 https://www.livemint.com/companies/people/jensen-huang-makes-big-admission-on-nvidia-chips-smuggled-into-china-what-he-told-us-senators-11796313283747.html
+- Inside the Flipkart reset: Can Rohit Bhagat finally get Flipkart to deliver for Walmart?
+  Rohit Bhagat was announced as Kalyan Krishanmurthy’s successor as Flipkart CEO. We take a
+  🔗 https://www.livemint.com/companies/news/walmart-flipkart-rohit-bhagat-kalyan-krishnamurthy-india-reset-11796357492454.html
 
-- 2027 APEX Awards: Emirates, with Starlink-powered live TV service, named world’s best for inflight entertainment
-  Emirates won three 2027 APEX Awards, including Best Global Entertainment. Its ice system offers up to 6,500 channels, while Starlink is installed
-  🔗 https://www.livemint.com/companies/news/2027-apex-awards-emirates-with-starlink-powered-live-tv-service-named-world-s-best-for-inflight-entertainment-11796311655480.html
+- Reliance’s  ₹20 bet: Campa enters India’s prebiotic soda market to take on Paper Boat Zero, RAW POP and PLIX
+  Reliance has launched Campa POP, a prebiotic soda in cumin-lemon and cloudy lemon flavours. The low price and familiar Indian flavours set it
+  🔗 https://www.livemint.com/companies/news/reliances-20-bet-campa-enters-india-s-prebiotic-soda-market-to-take-on-paper-boat-zero-raw-pop-and-plix-11796369822138.html
 
-- Anthropic shares jump 10%, extend winning run to 6th day; recover all post-IPO losses, now up 48% from issue price
-  Anthropic shares rose 10.2% to a record intraday high of $123.20. Potential Nasdaq-100 inclusion could spur ETF demand.
-  🔗 https://www.livemint.com/market/stock-market-news/anthropic-shares-jump-10-extend-winning-run-to-6th-day-recover-all-post-ipo-losses-now-up-48-from-issue-price-11796321130899.html
+- Gold, silver rates today 4 Dec 2026: MCX gold falls  ₹3500, silver crashes  ₹9500 ahead of US Fed meeting; key levels
+  MCX gold rate today in India is around  ₹1,26,250 per
+  🔗 https://www.livemint.com/market/commodities/gold-silver-rates-today-4-dec-2026-mcx-gold-falls-rs-3500-silver-crashes-rs-9000-ahead-of-us-fed-meeting-key-levels-11796376553816.html
 
-- Coinbase shares plunge 12% as Bitcoin hits 2-year low; how are insider selling and AI fears hurting sentiment?
-  Coinbase shares fell 12% as a cryptocurrency sell-off, weak quarterly results and reported insider share sales weighed on the stock. Bitcoin also plunged amid concerns about encryption security,
-  🔗 https://www.livemint.com/market/stock-market-news/coinbase-shares-plunge-12-as-bitcoin-hits-2-year-low-how-are-insider-selling-and-ai-fears-hurting-sentiment-11796316382705.html
+- Shree Renuka Sugars shares jump 7% today, gain 10% this week; what's driving the rally despite long-term losses?
+  Shree Renuka Sugars rose 6.7% on Friday, extending its weekly gain to 10%. The rally came amid expectations of tighter sugar supplies after industry estimates forecast lower Indian production for 2026–
+  🔗 https://www.livemint.com/market/stock-market-news/shree-renuka-sugars-shares-jump-7-today-gain-10-this-week-whats-driving-the-rally-despite-long-term-losses-11796377797721.html
 
-- Upcoming IPOs: Gemini Edibles, Madhur Iron get Sebi nod for public issues – Fundraising, offer for sale &amp; other details
-  Both companies had filed their draft red herring prospectuses (DR
-  🔗 https://www.livemint.com/market/ipo/upcoming-ipos-gemini-edibles-madhur-iron-get-sebi-nod-for-public-issues-fundraising-offer-for-sale-other-deta-11796314467803.html
+- City Union Bank shares crash 6% despite Bank Nifty's big fly after RBI repo rate hike; what went wrong for the PSU bank?
+  City Union Bank shares fell 6.15% on December 4, extending a two-session decline to about 11%. Investors are weighing higher deposit costs and pressure on margins against the RBI’s proposed bond
+  🔗 https://www.livemint.com/market/stock-market-news/city-union-bank-shares-crash-6-despite-bank-niftys-big-fly-after-rbi-repo-rate-hike-what-went-wrong-for-the-psu-bank-11796375008503.html
 
-- Meta shares fall over 3% as EU escalates probe into Facebook, Instagram AI scams; could a hefty fine follow?
-  The European Commission accused Meta of failing to adequately protect Facebook and Instagram users from financial scams. The Commission
-  🔗 https://www.livemint.com/market/stock-market-news/meta-shares-fall-over-3-as-eu-escalates-probe-into-facebook-instagram-ai-scams-could-a-hefty-fine-follow-11796313001030.html
+- RBI's 50 bps rate hike impact: Will fintech lenders face higher funding costs? What it means for loan platforms, brokers
+  Fintech stocks traded mixed on 4 December after the RBI raised its repo rate to 6% and announced measures for the sector. Paytm, PB Fintech and Angel One fell, while Groww gained.
+  🔗 https://www.livemint.com/market/stock-market-news/rbis-50-bps-rate-hike-impact-will-fintech-lenders-face-higher-funding-costs-what-it-means-for-loan-platforms-brokers-11796373225842.html
 
-- US stock market to trade 23 hours a day from December 6: Will longer trading hours benefit Indian investors? Key details
-  Nasdaq and NYSE Arca plan to introduce 23-hour trading, five days a week, from December 2026.
-  🔗 https://www.livemint.com/market/stock-market-news/us-stock-market-to-trade-23-hours-a-day-from-december-6-will-longer-trading-hours-benefit-indian-investors-key-details-11796302990802.html
+- Dividend, stock split, bonus shares-bound multibagger stock hits upper circuit for 28 days in a row, up 515% in 6 months
+  Multibagger stock has been
+  🔗 https://www.livemint.com/market/stock-market-news/dividend-stock-split-bonus-shares-bound-multibagger-stock-hits-upper-circuit-for-28-days-in-a-row-up-515-in-6-months-11796371709083.html
 
-- Tech companies issue urgent call for advanced security over AI threat - BBC
-  Tech companies issue urgent call for advanced security over
-  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE14LURyVGRyUHdHNlEtM3BzNlVCVjFLMDd2YWN0emxVcUFGSy00Skp3b2FqcFh1Y3N4c2EwYlpod1dfZFdPaGpPODZOTGVuVG9WQ3EtUHJIZmNTcDA?oc=5
+- 14 million Australians affected by Woolworths cyberattack, Everyday Rewards app access restricted
+  Hackers accessed personal information of around 14 million Australian customers. Names, addresses, phone numbers and email IDs
+  🔗 https://www.livemint.com/technology/tech-news/14-million-australians-affected-by-woolworths-cyberattack-everyday-rewards-app-access-restricted-11796382403659.html
 
-- ‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption - The Guardian
-  ‘No longer a drill’: OpenAI, Anthropic
-  🔗 https://news.google.com/rss/articles/CBMi3gFBVV95cUxQX1FSZ09tVjg4ZHNFUDhuMEZTSGtUSktLLXhwNTBpTWw3Uk5iR2F3Z1paTzVJUmZNTWlsMjI4Nml5eXVJclVNT2R5ZHNoTDM0NFhoLXFrN0RDY1R3b1pKS0JRYU5Ed3NIYk5aRDJpcTNhT1F0QzhJaGYyZ29VbENYbUFZZGtiTzl4cVFTenl4N20xUDFTMTZaYW5fVmVEZlBVSWpGQ3IwSGY1dXUtYzlpdlg1ZkhhZWcwS1g4aENZc0pvYmpmc083UGM1c0ZJYUIzbmN6MU5rRHphOTUwS3c?oc=5
+- DoorDash data breach: Hackers use AI tools to steal customer names, phone numbers and delivery addresses
+  DoorDash has confirmed a data breach in which hackers allegedly used AI tools to access customer names, email addresses, phone numbers and delivery
+  🔗 https://www.livemint.com/technology/tech-news/doordash-data-breach-hackers-use-ai-tools-to-steal-customer-names-phone-numbers-and-delivery-addresses-11796381271576.html
 
-- Big Tech's encryption alarm spurs reset calls amid rising AI security risks - Business Standard
-  Big Tech's encryption alarm spurs reset calls amid rising
-  🔗 https://news.google.com/rss/articles/CBMi5AFBVV95cUxNV3l5RHFPaXMyVlJzWHpGakhodl9adkl6bjMtZ0FGcWhpYjktaXB0anowVkRwd0ZXaG9wbE0tZmg0dC00amlmN1ZEVlRVUW1HUVNRZ084eFFuYWVhWUxycXBwd3U4U1VKUlN5b0hIcjg1ck9KdGNpNE00Nmx1NHpzTEZzWEhSRElMOGkxYmpvd3VaREM2MFFnQWZZQ29Hc3U3SE9mRUgtYno2N1FEUHVnNkVIZ3otSFlpN19FMHduREhhMFppczhTNnBQUFZrUy0zazdNRElnT1dNX1l6ZUFTLWpCSnnSAeoBQVVfeXFMTVpBWXEwQkJWNjVzQmhOeGxVNmNwYUNoR01RWk1Ob2Q5UFpoS2VqaU4ycnNwb2VQTTRzczNmc0h4WjNEVG1pTkp2MTM3Q2xwbWx0NmtGVk14bFlib21oTXVlWWpGVnFOSks5QXRKSmROUTNWajhoZHR0dnY1eW1wT1gtcEN6MjBiZ1J6WlhhTDNRN2hMV281aGZaMUprcDA4ZDEzSjlkQ1hDbDFYWGhkOHJlV2lLR0NtZ0xPaUZOVUNqcldzc0lTZl9pbi1fYnU2U0FPLWsyUWpWNXRuRUNFcWp1XzRMUUYzdnpn?oc=5
+- Starlink India launch explained: SpaceX answers key questions on security clearance, pricing and availability
+  SpaceX says Starlink has accepted India's security requirements, completed compliance demonstrations and established local infrastructure.
+  🔗 https://www.livemint.com/technology/tech-news/starlink-india-launch-explained-spacex-answers-key-questions-on-security-clearance-pricing-and-availability-11796376824744.html
 
-- Global tech companies issue joint encryption warning amid supercomputer fears - ABC News & Headlines – Australian Broadcasting Corporation
-  The Australian Broadcasting Corporation has released a report on supercomputers. The report
-  🔗 https://news.google.com/rss/articles/CBMilgFBVV95cUxPSnItdHU0YTJlRjBsQ2hBWjg4UzJxY0x0cHZ4Yzc1V2U3QllqOTJRUW04Y1pOak5qbGVQSlhyMzNmTTY0MFN0ZzU1S2wtblYxMkpZMFExVi1peHBIX1FYOGdzQVZ6aTFoWUF4RFI1Q3poWVI2d3JIa0puS2RsWkhxeFZWczk0ODNzc3lwVlVITVNscURWS0E?oc=5
+- AI agents may reshape consumer internet as they move from answers to actions: Jefferies
+   AI agents could change how consumers interact with the internet by moving beyond answering questions and recommendations to completing tasks. Jefferies sees the technology emerging as a new interface between consumer intent and online platforms.
+  🔗 https://www.livemint.com/technology/ai-agents-may-reshape-consumer-internet-as-they-move-from-answers-to-actions-jefferies-11796372402474.html
 
-- What are the concerns about encryption and what secrets are at stake? - The Guardian
-  The Guardian asks: What are the concerns about encryption and
-  🔗 https://news.google.com/rss/articles/CBMirgFBVV95cUxPSXdRdXYzYXI3ekw0ZE13MmFzenBucWpaWkp5ci1HRGVkamN1eUVRcURyMFdKSHAyOEh1WE50aDNWOUZLRFp6YmNRVmRMblotTTRLWnJ4N0JFc1dWUTVSNkh0d2M1ZmZ0Rk9CRmIyNnBXcmVfUDhkYy1ONkduRkZ1N0hJSDk1TE9Qdllicjg3azI4alQ2STEyOU84UVVQMW5YUUo0LV9MWkdnNnJ0Unc?oc=5
+- Xbox CLI, Playtest, AMD FSR 4.1.2: Everything Microsoft announced for game developers
+  Microsoft has introduced new Xbox developer tools, including AMD FSR 4.1.2 support. The tools will
+  🔗 https://www.livemint.com/technology/tech-news/xbox-cli-playtest-and-amd-fsr-4-1-2-everything-microsoft-announced-for-game-developers-11796360292804.html
 
-- Mapping the Market: Goldman shares ready to rebound
-  Goldman Sachs shares fell more than 30%, peak to trough, from the all-time high hit in July.
-  🔗 https://economictimes.indiatimes.com/markets/us-stocks/news/mapping-the-market-goldman-shares-ready-to-rebound/articleshow/136424728.cms
+- South Korea's Kospi reverses course to plunge after flirting with bull market territory - CNBC
+  South Korea's Kospi reverses course to plunge
+  🔗 https://news.google.com/rss/articles/CBMidkFVX3lxTE83UW9JT0ZNdkNKRzYxTXFsTFMyanU1UGtvTHBjVUpyYXFqM0J6ZzAtRWtoangtcDlvTGo3Zm14dlVtXzd0OFBRdmRVSENQV0k5a2JROW82azB3elBFbnZHVlVOZEtoS3ZwUUhyMWU1RWtEY09Uc1HSAXtBVV95cUxNbFJxVUMxNXZlWDhuZDdjUHR0b2dFYTNUc3BURms0RmZON1FJNkRqYmx4WHk0OGZMT2VtUXVKeFNpdDFrQ3B0Y2FwUkdaTHVyeTVFd2d4a0F0NnlRaGVKMVB1QVN0VTN3aFQ0VnFuU2g1b0ltMDVJY1p5dFE?oc=5
 
-- American Eagle falls as concerns around women's denim business linger
-  Shares of American Eagle Outfitters plunged 10% in premarket trading on Thursday. The apparel retailer missed
-  🔗 https://economictimes.indiatimes.com/markets/us-stocks/news/american-eagle-falls-as-concerns-around-womens-denim-business-linger/articleshow/136424640.cms
+- Stocks Fall as OpenAI Report Revives Payoff Fears: Markets Wrap - Bloomberg.com
+  &nbsp;&n
+  🔗 https://news.google.com/rss/articles/CBMilAFBVV95cUxPWWNya1Q2QnhYYTBSbXZDYzgwQzA4YktTaktBSEQ2WEhsUEFMRGs0ZGcxRWhudzVvZ0NBeE1Pa1hhMnNlMzBUXzdVQUJFRXBab1E5TU1XSHVmVDdPRFFtSFdOUzhBaXotQ2lEVUJKZ1E1Mm04WkF0bnR1SC1WMURkZ3RVT0U2Q2NmYURIVjJSQU50Tm9Z?oc=5
 
-- IEX incorporates wholly-owned subsidiary for mineral trading
-  The incorporated entity belongs to the financial services industry, under the division 'activities auxiliary to financial service activities' IEX
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/iex-incorporates-wholly-owned-subsidiary-for-mineral-trading/articleshow/136421938.cms
+- Bitcoin (BTC) price tests $50,000, eyes ninth weekly loss as AI stock selloff spreads - CoinDesk
+  Bitcoin (BTC) price tests $50,000, eyes
+  🔗 https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMG9sc2hsQUp6RWRvaUpjTkh6Z3MyTjZFeWVmc1d0Z3ltcDVnYTE3eWstZ0FFV1F5dUk2aXVKckd1a3ZGNzhWYUc4TTdKYmdIclpDWFJsRThCZjQ5TmsxUFNhdXVnYV9vRkZvTmJZM1JwUlZCVGxMa0RuUm10YlRNeUQzU1pDZTRXOWVudlpJT3dURFlKRGJxQUF2UXMyUzJCdzNPc3hfQ3FBYWh0Zzd2OWhfTXZmbEJ6c3VzenR3ZXBYNE1BekZPRFRBZU53eVlnckE?oc=5
 
-- Morgan Stanley raises NSE target price by 20% to Rs 2,785; raises FY27-FY29 EPS estimates
-  Morgan Stanley has raised its FY27-FY29 earnings per share (EPS) estimates for the National Stock Exchange (NSE) by 7-10 per cent and increased its price target by 20 per cent to Rs 2,785
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/morgan-stanley-raises-nse-target-price-by-20-to-rs-2785-raises-fy27-fy29-eps-estimates/articleshow/136421834.cms
+- Oil Markets Torn Between Tanker Attacks and Record U.S. Production - Crude Oil Prices Today | OilPrice.com
+  Oil Markets Torn Between Tanker Attacks and Record U.S.
+  🔗 https://news.google.com/rss/articles/CBMisgFBVV95cUxPQjZFSmVmaDJjaHBPLThqcTBCcXlTbWxSNFlJRGIxX0hNY0t0Y2hvZG0wVnNKUzAyc0Fkb0pVek42ank3VzNsVnB0TlNEQXhuRGFPZHZoLW9GcjhZZllwa1VqWUhrUWFjWDZTUFk1OUVrLTlxM2pyQkdPU3FnY1JHRko1VzgyZVR0SzBVY1BIcUdzMVg3cDkyT1QxV3BtZENVTFJjNjh6RmpzdHF2SXZiRTZn0gG3AUFVX3lxTFBQQzAza1B2X2Z6ZWx1VjV3UzhoY2JWWktjZ2lFRGJTbGpmZHVWekRmb1U1MklpT24xS01yMVBqeXhxeUsxazl6YTU3bXFzZjdYWHJua3dyMVkyN3c4UlZReVFYN0dhR3VjWG1KZU0zWkRVeVRSLUNPNk1IMDRLaW8zQnZMMDJld29XX2NlOWRac1NLY3I2VW1zbVJDS0NOMG9OV2Y0S210bFZkV1hDY01KZW1YT1JuNA?oc=5
 
-- SEBI eases approval norms for conversion of privately listed InvITs into public InvITs
-  SEBI eased unitholder approval norms for the conversion of Infrastructure Investment Trusts (InvITs) into public InvITs.
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/sebi-eases-approval-norms-for-conversion-of-privately-listed-invits-into-public-invits/articleshow/136421771.cms
+- Gold prices are high, but are sellers getting a fair deal? - BBC
+  Gold prices are high, but are sellers getting
+  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xTWRDNWpXUWF6b1ltM0pjS2pYQzdhcUhYVUVmNk8wTVViNnpfdUFmSkVvcURnVEpKc01TNkNJX1pzalNRYUNuLURSNDRPbm9JR3ctWFE4eWF2Rlk?oc=5
 
-- World Chess Championship: India’s D Gukesh and Uzbekistan’s Sindarov play out a draw in the 7th game - News On AIR
-  World Chess Championship: India’s D Gukesh and Uzbekistan’
-  🔗 https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQXNQeDZZSldJSFo3RFZDVWZ6OVpMc2MwdWw1aEp6cVV5MFRHMjFKZkZQNTNlcjB1YjNFTE51OEV2MVZpMjVPbnN2VVVsVnFUUXRPSld5ajh1UVREczFtVzMwdlhYM0ZKdjdIUVh2ZmRtZ3MwMkFNclZwelo4UUhuWDZCSjdORmFzTkJXanJZZTRBYXJiQnIyaWt0TGlUb2xCZEhWTm5fUGhmbGhNRzExVlZBVTBBb1R2ajBTVjZ6dmU?oc=5
+- RBI hikes rates, opens corporate debt market to FPIs: 7 big takeaways from MPC
+  The RBI raised the repo rate by 50 basis points to 6%, upgraded FY27 GDP growth projections and revised inflation estimates. Key policy changes aim to strengthen bank fundraising, expand overseas investor
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/rbi-hikes-rates-opens-corporate-debt-market-to-fpis-7-big-takeaways-from-mpc/slideshow/136452982.cms
 
-- Amit Shah vs Asaduddin Owaisi Over "Kathmulla" Remark In Parliament - NDTV
-  Amit Shah vs Asaduddin O
-  🔗 https://news.google.com/rss/articles/CBMixAFBVV95cUxQMV9Ud2dDaWU0VmFMUEhTVVFwTzlDRjFfbDlaTHN1QURpSkthbl81c2lRMXJ2TWxGb1VhMGZHa0d2ZjcxVnBTX3ZWS3NROVY4ZVNMdlFJYmhhRnRzbWVtVG81OGw0Nk1adDFLZGo3MnBpU1Y4d3hnSFdFRkZrbjhwQTdrSmV6dXlodTNaX1l1WE84M1VBS01NUk91SFo2d1JFeVJINEl5eFJWS0hMa3VPWV9lNm94dko3cEVtZm5qTW1WU2tI0gHMAUFVX3lxTE51MUJjUEV0eG9TYU04UjM4NzV3ZV84S25GM1hyYXh1OUp3dGdrQTdCUUVkNS1Va0lpM0kxNFduWTdUeUlsdWU4Y203cVhSMDZJZEpEZ0Y1WTJhVjhoMmxGUVM3VTBCT2libGYtMWFJSXdRcURpQVNoUEZIcE1PYWw3WVJWZ054NzBJeUhqbFVYN2FKd0hyTENTTzZxMFJMTWM3LUQxRjJyZWozal9saGdUUWt5NWJFdTFhQ2l4VXdxMVJ2RU1kaVhyYnhtaw?oc=5
+- Outsized RBI rate hike helps Indian rupee hold ground in face of firmer dollar
+  The Reserve Bank of India increased its benchmark repo rate by 50 basis points to 6%. This decision reflected ongoing inflationary pressures and an open-ended policy path moving forward.
+  🔗 https://economictimes.indiatimes.com/markets/forex/forex-news/outsized-rbi-rate-hike-helps-indian-rupee-hold-ground-in-face-of-firmer-dollar/articleshow/136449679.cms
 
-- Nepal PM India visit highlights: PM Modi announces offshore campus of IIT in Nepal - The Hindu
-  PM Modi announces offshore campus of IIT in Nepal.
-  🔗 https://news.google.com/rss/articles/CBMiggJBVV95cUxPRi1rXzlya1hfdlVjcWRxYkFNdUF4d01CREF0cjhHUnJVTXBKeFp4b21kejVxdXVVcEt5M2pIdmhiM2hORUlHbWhFMVlSQi01VjlTLXkzRUh6Uy10UlZDeDdCU3laUVdINDJiWGwwQ2tTNVM3WFI0aU9xRUpZX3N1bDEyc1EzZURESHBUck84ajROajJmcC03R1JGbnpRd3haU3NYTWl6LVRISmtDT2NtQVpzSXBUaVBmWTFRUTdFSnVlRkFxdkZXXzZZQnlJYk9hdkVsMVB6ZHF4QWhhbUtIZ2VuQno2RlpkTlQ5dGRsdWdfcUVNRXQ4eDdSMFQ5RWVjdVHSAYgCQVVfeXFMT0c5UjlUaVBqN3IwcUhBQnhjTTk0OXJxakNEc3pDVEdkQ0RBVVlYQm9RMkhUQmZCYVlHVUMwSkRiZldxMC0zejJLNXA0aUh1bHdWdFlOSmRaZ2ZxNE9RanBrbFRZVGZkNTVkNWFwcEJfU1RPcllLWlB2d0s5T2pMcmdCbFpKSDRKd0hjTGVDZGxUdEFwTk9aeExhV3I1YU0zalZiSjd6VFJtTVlGcGFfcG9QMkhCNnlCRnpJYWVNQ2ZSLXd1cUV5eUZCeGlRRUExYlhmaDlncDBoRUN3WHFPR0x2SndYRXBZUm5hZzllZGt4Zzg5eUtKTmk5QzRvYmFpNTRZVUZLTjRa?oc=5
+- RBI's first outsized rate hike in 4 years drags Indian bonds lower
+  RBI delivered a larger-than-expected 50-basis-point repo rate hike to 6%. The central bank also signalled that further increases remain possible.
+  🔗 https://economictimes.indiatimes.com/markets/bonds/rbis-first-outsized-rate-hike-in-4-years-drags-indian-bonds-lower/articleshow/136442114.cms
 
-- "First Failure In My 12-Year Career": PM Modi On April Delimitation Bill - NDTV
-  <ol><li><a href="https://news.google.com/rss/articles/CBMi_gFBVV95cUxPWmVTRzk4Wlo2cVpQdFFTSjY3VkhTWlR3V3BncGk2RWNOTF9kU2FJQ0hRc3JTcUV0dlFPZFhzQ29NZmxkVGNUclp6Skd6M2s2Wll2T1RXUzc2NDZ0MGVhSms0Z1g3YW8yMk
-  🔗 https://news.google.com/rss/articles/CBMi_gFBVV95cUxPWmVTRzk4Wlo2cVpQdFFTSjY3VkhTWlR3V3BncGk2RWNOTF9kU2FJQ0hRc3JTcUV0dlFPZFhzQ29NZmxkVGNUclp6Skd6M2s2Wll2T1RXUzc2NDZ0MGVhSms0Z1g3YW8yMkRRazBaM0swSlp0U3RlN0JsQVFiLUpfdlpzVllqeDJGbk1zdHFsZTJRQ0hMYWp1LUhQQXc1dDdhSklrRm9WMTZZalRQWDZPZFJQY3NHaXVxRThkNzJZUEg2dFRmU1RjREdCbGFMNHpwVmpJMVJ0NUhDNkNLSzlwOGFVX2tRbnA4ZV9qa2NRd2pYaGN2a1drM0F6OWdEZ9IBhgJBVV95cUxNOVY0Tk9oM3RlVm5ZZHUxYWhyQ0gwWVhFSGkwYTVKdUYydHQzSlFDLXFVeFdENW9yeHRnRW9jSFJpZ1p6Tmd0dkNjbThzQ2ZfWWNBWEJTTTZlRGZ6OEtBMlRNai1XMkVMbEcwcmtXdGJZRk1BNnNMQjE1M2pNejhmczdWN21vN2RONW5OLUhmXy02Y1hNakl3cHA5M1VMckJBSHBOTnYyUEFNSmh5VmZ3WTNuM0t6d3pkRVJsQ050VEZEYlJoTUZtdmVFYjYwcVc0Y0ZBc0xNSXNBUXFZWldtb3dkdkNzQm56cTJpYkpqMEZoMW8zZlhkQ1pIRHBXbDRrSEx4UV9R?oc=5
+- Goldman Sachs, JPMorgan and other Wall Street banks see more upside in Jio Platforms after its bumper IPO
+  At least eight Wall Street banks have initiated buy ratings on Jio Platforms. Analysts see further upside, supported by earnings growth, improving profitability and potential tariff hikes.
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/goldman-sachs-jpmorgan-and-other-wall-street-banks-see-more-upside-in-jio-platforms-after-its-bumper-ipo/articleshow/136442012.cms
 
-- India enters high human development category for the first time, ranks 127 out of 193 countries - United Nations Development Programme
-  India enters high human development category for the first time, ranks 127 out of 193 countries
-  🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxNVnlZbVNEQWlfa0NFSXA0enZIeVJaU2trQy00aUtZSWdQN3Q4Ui1weHJwbXc3VVZqRkViandTelJXVDRfQy11U0ZuM3RVS3oxU05jQlB2a2s0RG1NaENTZm1XMlY3UHJqeTFxMWFQdkxwSEtjY0o2Ql91NG9EbnRNZl96ZHpiR01MZjNhTGFHbnVUeFlRYnExdkd0djNuQzdaZmRRUVY4eFI5Rm1ONDRDNlBuQVJyQQ?oc=5
+- Why IBM shares are surging amid growing encryption concerns
+  IBM shares rally on rising demand for quantum-safe cybersecurity after NSA warnings. IBM highlights its post-quantum
+  🔗 https://economictimes.indiatimes.com/markets/us-stocks/news/why-ibm-shares-are-surging-amid-growing-encryption-concerns/slideshow/136442612.cms
 
-- World Chess Championship: India’s D Gukesh and Uzbekistan’s Sindarov play out a draw in the 7th game - News On AIR
-  World Chess Championship: India’s D Gukesh and Uzbekistan’
-  🔗 https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQXNQeDZZSldJSFo3RFZDVWZ6OVpMc2MwdWw1aEp6cVV5MFRHMjFKZkZQNTNlcjB1YjNFTE51OEV2MVZpMjVPbnN2VVVsVnFUUXRPSld5ajh1UVREczFtVzMwdlhYM0ZKdjdIUVh2ZmRtZ3MwMkFNclZwelo4UUhuWDZCSjdORmFzTkJXanJZZTRBYXJiQnIyaWt0TGlUb2xCZEhWTm5fUGhmbGhNRzExVlZBVTBBb1R2ajBTVjZ6dmU?oc=5
+- India needs comprehensive action plan to achieve net-zero emissions: Montek Singh Ahluwalia - The Hindu
+  India needs comprehensive action plan to achieve net-zero emissions
+  🔗 https://news.google.com/rss/articles/CBMi6wFBVV95cUxQMTEyWmZiZ2FMNXFSbUx5Z2pKOEE3Sk1xMTgzaW1NWVlGZF9rOHg4RjhpNklhbFZJWHFnOTdDRmhLNVM1RWFtSGxIbGtISENkbGFxcUVNMzFDd2N5YXo1a2x2ME81ZUlUcEkzSXVveDJ5QjNWc290RTU1OG1xZnMxVzZmYzl5XzJtU2lyUzN6RkRvWWJWMVZnTmJJTFdPdGZKLXl0UUJoZGk2V1dyLVN4RkhxbGhGaHVoMGhvaE5jS1BxWVJQd2pZVVgtdlVKclNzZ0RGd3I1ME1rQ1R1SjJHV3IwdE4zR0tvaXhr0gHyAUFVX3lxTE1CZUNQTFRrMUo5ZVd5OHRzY2ttdy00VzdMNWx6WXU4TU51YlJWTjNQdlB3VDVVUUVMM0ppR0Ffc0dlUzVEM29qRGROVGdhUGJrU1BSc3p0b1RUVWdNS2x6VXFGSjc2NmdwU1NxRHQ0b25aZFcyakNLcTVrMWFFSEJXUUlWRmNCMGxoRFYwWms2U0o4RjFfa3BsOWNVb0YyLU9YWXNZd1RqQUpEUTdvVTFicTIwRnd0OTV3VkVkZy00Sjl4bTdaZl9BWElzSTR1R0N0OUxTUG5Gb1ItN25jazlxTkg1QVZQeEphSkJwdGdJNDVn?oc=5
 
-- Amit Shah vs Asaduddin Owaisi Over "Kathmulla" Remark In Parliament - NDTV
-  Amit Shah vs Asaduddin O
-  🔗 https://news.google.com/rss/articles/CBMixAFBVV95cUxQMV9Ud2dDaWU0VmFMUEhTVVFwTzlDRjFfbDlaTHN1QURpSkthbl81c2lRMXJ2TWxGb1VhMGZHa0d2ZjcxVnBTX3ZWS3NROVY4ZVNMdlFJYmhhRnRzbWVtVG81OGw0Nk1adDFLZGo3MnBpU1Y4d3hnSFdFRkZrbjhwQTdrSmV6dXlodTNaX1l1WE84M1VBS01NUk91SFo2d1JFeVJINEl5eFJWS0hMa3VPWV9lNm94dko3cEVtZm5qTW1WU2tI0gHMAUFVX3lxTE51MUJjUEV0eG9TYU04UjM4NzV3ZV84S25GM1hyYXh1OUp3dGdrQTdCUUVkNS1Va0lpM0kxNFduWTdUeUlsdWU4Y203cVhSMDZJZEpEZ0Y1WTJhVjhoMmxGUVM3VTBCT2libGYtMWFJSXdRcURpQVNoUEZIcE1PYWw3WVJWZ054NzBJeUhqbFVYN2FKd0hyTENTTzZxMFJMTWM3LUQxRjJyZWozal9saGdUUWt5NWJFdTFhQ2l4VXdxMVJ2RU1kaVhyYnhtaw?oc=5
+- Gambhir's experiments with truth - Cricinfo
+  Gamb
+  🔗 https://news.google.com/rss/articles/CBMi2gFBVV95cUxON0JMRC1nSTJkVTNtUWtwMk1vV3JCRWJqNnlmQjZXY2w3d3pzMGZBaG1CVjAyNDBRSVRwOURMX3VzMkoyUU5DUWY5RTJ4TVlnbVZMejBHLUZUMmJiSDdXdnBqbUdsRVpzSEZrU2hiV1ZmMk1Md3lEVkNCbU1VWjNQUVFVQlJGQ0pwLTlmay15T0Y1X2IxMUR4Q1dSanJuTkk4UGVVclphMk1vSExmMkoxUWM5NXFlZU1LRFBqV2sxNnRMeHFLZHZSOUtQSGJaUWI3eEJzR2VyNWppZ9IB6wFBVV95cUxQdjJkQ2YzdE9DOFB4NG1KZXJocnFqS3VxNVBYWVh5XzNaX01TUEFRd05fcmtaOTVPSU5qSHM1NWpPRWtZT2FQLXJjMEh5VUtiTXNOUjlxQnlsSXowd3FWOEZyWUN3UE5uYzFlZzdGR1BtRFpTMzJ2V2lZUHF4SDNjZFFHTDlfNHpOblZPSU1FVEp3c3dsRmJIZGZaUHc0MDN2Tlg5SXg2bXVWMWR5enZpdVhmUEtvMDdFZENDUUU0QmZjS25TalNlcTlueDVsanE5M2ZER3htZldEd0RKYkY3eDk2cmhJVjZrVlhV?oc=5
 
-- Nepal PM India visit highlights: PM Modi announces offshore campus of IIT in Nepal - The Hindu
-  PM Modi announces offshore campus of IIT in Nepal.
-  🔗 https://news.google.com/rss/articles/CBMiggJBVV95cUxPRi1rXzlya1hfdlVjcWRxYkFNdUF4d01CREF0cjhHUnJVTXBKeFp4b21kejVxdXVVcEt5M2pIdmhiM2hORUlHbWhFMVlSQi01VjlTLXkzRUh6Uy10UlZDeDdCU3laUVdINDJiWGwwQ2tTNVM3WFI0aU9xRUpZX3N1bDEyc1EzZURESHBUck84ajROajJmcC03R1JGbnpRd3haU3NYTWl6LVRISmtDT2NtQVpzSXBUaVBmWTFRUTdFSnVlRkFxdkZXXzZZQnlJYk9hdkVsMVB6ZHF4QWhhbUtIZ2VuQno2RlpkTlQ5dGRsdWdfcUVNRXQ4eDdSMFQ5RWVjdVHSAYgCQVVfeXFMT0c5UjlUaVBqN3IwcUhBQnhjTTk0OXJxakNEc3pDVEdkQ0RBVVlYQm9RMkhUQmZCYVlHVUMwSkRiZldxMC0zejJLNXA0aUh1bHdWdFlOSmRaZ2ZxNE9RanBrbFRZVGZkNTVkNWFwcEJfU1RPcllLWlB2d0s5T2pMcmdCbFpKSDRKd0hjTGVDZGxUdEFwTk9aeExhV3I1YU0zalZiSjd6VFJtTVlGcGFfcG9QMkhCNnlCRnpJYWVNQ2ZSLXd1cUV5eUZCeGlRRUExYlhmaDlncDBoRUN3WHFPR0x2SndYRXBZUm5hZzllZGt4Zzg5eUtKTmk5QzRvYmFpNTRZVUZLTjRa?oc=5
+- Rahul Gandhi Targets Amit Shah Over 'Kathmulla' Barb For Muslims In Parliament - NDTV
+  Rahul Gandhi Targets Amit Shah Over 'K
+  🔗 https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQVBiQkN3bk55U18xdWtGVFpiZjltZnR2OU9DRXg4QzN2SzM4TGQxS0xKSXlOMnI0MUZUY2ZNMXFRcGVZMjVtOWFBVU0xOG5LaEpnS0NZbmprbGpCYVdjNzFfVTg4dG5EcHFtT0g4cXNUeTZLeWFtbDV3LURrVlBaN1dLR1ZtdUFrRF9TVDBnZlhvQTU1RzhwVjBxZTNIMGktU0VncHE5S0dSYzI5ZmJ3RHdJU1Q4T1Na0gHAAUFVX3lxTE00d2JPWUhJNkFoOXpiVGp6ZDBkaVVoVDlMN2hNcmhQQWd6SFh3ZlRSd1VaSlNDNk91X1RQQmp5Ukx6TGdZWVFLeUNtcnhRSTZTdF9ZYWNpRkZuOWIzcTNEU0xIQXFtOVBVNmxGZFFZS2hVay01Q3NVb3lJUzhCRWRUb2NyR2RKblktbW9KOXBRS3pLQmMzcEtDUnYzZVhoUlZnVGNHUmpDZEFhVWVPaGJhZkR3ajM5cXlIQmNuaGlRSA?oc=5
 
-- "First Failure In My 12-Year Career": PM Modi On April Delimitation Bill - NDTV
-  <ol><li><a href="https://news.google.com/rss/articles/CBMi_gFBVV95cUxPWmVTRzk4Wlo2cVpQdFFTSjY3VkhTWlR3V3BncGk2RWNOTF9kU2FJQ0hRc3JTcUV0dlFPZFhzQ29NZmxkVGNUclp6Skd6M2s2Wll2T1RXUzc2NDZ0MGVhSms0Z1g3YW8yMk
-  🔗 https://news.google.com/rss/articles/CBMi_gFBVV95cUxPWmVTRzk4Wlo2cVpQdFFTSjY3VkhTWlR3V3BncGk2RWNOTF9kU2FJQ0hRc3JTcUV0dlFPZFhzQ29NZmxkVGNUclp6Skd6M2s2Wll2T1RXUzc2NDZ0MGVhSms0Z1g3YW8yMkRRazBaM0swSlp0U3RlN0JsQVFiLUpfdlpzVllqeDJGbk1zdHFsZTJRQ0hMYWp1LUhQQXc1dDdhSklrRm9WMTZZalRQWDZPZFJQY3NHaXVxRThkNzJZUEg2dFRmU1RjREdCbGFMNHpwVmpJMVJ0NUhDNkNLSzlwOGFVX2tRbnA4ZV9qa2NRd2pYaGN2a1drM0F6OWdEZ9IBhgJBVV95cUxNOVY0Tk9oM3RlVm5ZZHUxYWhyQ0gwWVhFSGkwYTVKdUYydHQzSlFDLXFVeFdENW9yeHRnRW9jSFJpZ1p6Tmd0dkNjbThzQ2ZfWWNBWEJTTTZlRGZ6OEtBMlRNai1XMkVMbEcwcmtXdGJZRk1BNnNMQjE1M2pNejhmczdWN21vN2RONW5OLUhmXy02Y1hNakl3cHA5M1VMckJBSHBOTnYyUEFNSmh5VmZ3WTNuM0t6d3pkRVJsQ050VEZEYlJoTUZtdmVFYjYwcVc0Y0ZBc0xNSXNBUXFZWldtb3dkdkNzQm56cTJpYkpqMEZoMW8zZlhkQ1pIRHBXbDRrSEx4UV9R?oc=5
+- India wants a bigger parliament – but who wins, who loses? - BBC
+  India wants a bigger parliament – but who wins
+  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oOFpqQ2U5Rkg5S003MU9rMzZtTUFLS3ZLWm5WOXA5U0VPZDlSeEpaRklOTy1vcV9OYVdlS3NvTXYxbVFhbG5QcTlsbGtBYnNuc0FlNldEOEtDbjA?oc=5
 
-- India enters high human development category for the first time, ranks 127 out of 193 countries - United Nations Development Programme
-  India enters high human development category for the first time, ranks 127 out of 193 countries
-  🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxNVnlZbVNEQWlfa0NFSXA0enZIeVJaU2trQy00aUtZSWdQN3Q4Ui1weHJwbXc3VVZqRkViandTelJXVDRfQy11U0ZuM3RVS3oxU05jQlB2a2s0RG1NaENTZm1XMlY3UHJqeTFxMWFQdkxwSEtjY0o2Ql91NG9EbnRNZl96ZHpiR01MZjNhTGFHbnVUeFlRYnExdkd0djNuQzdaZmRRUVY4eFI5Rm1ONDRDNlBuQVJyQQ?oc=5
+- India news: Rajya Sabha approves delimitation bill after fiery debate - DW.com
+  Rajya Sabha approves delimitation bill
+  🔗 https://news.google.com/rss/articles/CBMipwFBVV95cUxNQlgxRk5GY0lfMlNaVVE0R1hSZ3QzV3Y5U1pEdFo0eWJLa1N4Z2xmVG9TbXhNY2RhenpkOWhJeFBua09VOWxJbVBTSm1NTnQ4UXM3UjIxM05zOVpxMWxoS09RYzhQZThrc3dYU2VrV2pST3lMSkx4RUZiWHVwY1V0eHE3aV9MZU9OLXpZMkdPRDZRVjg2TV9KS3lOYmJ3eWpyVl9sN2FnZw?oc=5
 
-- World Chess Championship: India’s D Gukesh and Uzbekistan’s Sindarov play out a draw in the 7th game - News On AIR
-  World Chess Championship: India’s D Gukesh and Uzbekistan’
-  🔗 https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQXNQeDZZSldJSFo3RFZDVWZ6OVpMc2MwdWw1aEp6cVV5MFRHMjFKZkZQNTNlcjB1YjNFTE51OEV2MVZpMjVPbnN2VVVsVnFUUXRPSld5ajh1UVREczFtVzMwdlhYM0ZKdjdIUVh2ZmRtZ3MwMkFNclZwelo4UUhuWDZCSjdORmFzTkJXanJZZTRBYXJiQnIyaWt0TGlUb2xCZEhWTm5fUGhmbGhNRzExVlZBVTBBb1R2ajBTVjZ6dmU?oc=5
+- Travelstack IPO Subscribed 15% On Day 1 Till Now
+  FabHotels’ parent Travelstack Tech’s IPO opened today to a muted reception from investors. The ₹662.65 Cr IPO was subscribed just.
+  🔗 https://inc42.com/buzz/travelstack-ipo-subscribed-15-on-day-1-till-now/
 
-- Amit Shah vs Asaduddin Owaisi Over "Kathmulla" Remark In Parliament - NDTV
-  Amit Shah vs Asaduddin O
-  🔗 https://news.google.com/rss/articles/CBMixAFBVV95cUxQMV9Ud2dDaWU0VmFMUEhTVVFwTzlDRjFfbDlaTHN1QURpSkthbl81c2lRMXJ2TWxGb1VhMGZHa0d2ZjcxVnBTX3ZWS3NROVY4ZVNMdlFJYmhhRnRzbWVtVG81OGw0Nk1adDFLZGo3MnBpU1Y4d3hnSFdFRkZrbjhwQTdrSmV6dXlodTNaX1l1WE84M1VBS01NUk91SFo2d1JFeVJINEl5eFJWS0hMa3VPWV9lNm94dko3cEVtZm5qTW1WU2tI0gHMAUFVX3lxTE51MUJjUEV0eG9TYU04UjM4NzV3ZV84S25GM1hyYXh1OUp3dGdrQTdCUUVkNS1Va0lpM0kxNFduWTdUeUlsdWU4Y203cVhSMDZJZEpEZ0Y1WTJhVjhoMmxGUVM3VTBCT2libGYtMWFJSXdRcURpQVNoUEZIcE1PYWw3WVJWZ054NzBJeUhqbFVYN2FKd0hyTENTTzZxMFJMTWM3LUQxRjJyZWozal9saGdUUWt5NWJFdTFhQ2l4VXdxMVJ2RU1kaVhyYnhtaw?oc=5
+- Gaurav Munjal’s New Consumer AI Startup Magic Raises $11 Mn At $55 Mn Valuation
+  Unacademy cofounder Gaurav Munjal has secured $11 Mn (about ₹102 Cr) for his new consumer AI venture Magic Inc.
+  🔗 https://inc42.com/buzz/gaurav-munjals-new-consumer-ai-startup-magic-raises-11-mn-at-55-mn-valuation-_/
 
-- Nepal PM India visit highlights: PM Modi announces offshore campus of IIT in Nepal - The Hindu
-  PM Modi announces offshore campus of IIT in Nepal.
-  🔗 https://news.google.com/rss/articles/CBMiggJBVV95cUxPRi1rXzlya1hfdlVjcWRxYkFNdUF4d01CREF0cjhHUnJVTXBKeFp4b21kejVxdXVVcEt5M2pIdmhiM2hORUlHbWhFMVlSQi01VjlTLXkzRUh6Uy10UlZDeDdCU3laUVdINDJiWGwwQ2tTNVM3WFI0aU9xRUpZX3N1bDEyc1EzZURESHBUck84ajROajJmcC03R1JGbnpRd3haU3NYTWl6LVRISmtDT2NtQVpzSXBUaVBmWTFRUTdFSnVlRkFxdkZXXzZZQnlJYk9hdkVsMVB6ZHF4QWhhbUtIZ2VuQno2RlpkTlQ5dGRsdWdfcUVNRXQ4eDdSMFQ5RWVjdVHSAYgCQVVfeXFMT0c5UjlUaVBqN3IwcUhBQnhjTTk0OXJxakNEc3pDVEdkQ0RBVVlYQm9RMkhUQmZCYVlHVUMwSkRiZldxMC0zejJLNXA0aUh1bHdWdFlOSmRaZ2ZxNE9RanBrbFRZVGZkNTVkNWFwcEJfU1RPcllLWlB2d0s5T2pMcmdCbFpKSDRKd0hjTGVDZGxUdEFwTk9aeExhV3I1YU0zalZiSjd6VFJtTVlGcGFfcG9QMkhCNnlCRnpJYWVNQ2ZSLXd1cUV5eUZCeGlRRUExYlhmaDlncDBoRUN3WHFPR0x2SndYRXBZUm5hZzllZGt4Zzg5eUtKTmk5QzRvYmFpNTRZVUZLTjRa?oc=5
+- OYO Parent PRISM To Launch IPO Next Week
+  PRISM, the parent company of hospitality unicorn OYO, plans on launching its much awaited initial public offering (IPO) within next week.
+  🔗 https://inc42.com/buzz/oyo-parent-prism-to-launch-ipo-next-week/
 
-- "First Failure In My 12-Year Career": PM Modi On April Delimitation Bill - NDTV
-  <ol><li><a href="https://news.google.com/rss/articles/CBMi_gFBVV95cUxPWmVTRzk4Wlo2cVpQdFFTSjY3VkhTWlR3V3BncGk2RWNOTF9kU2FJQ0hRc3JTcUV0dlFPZFhzQ29NZmxkVGNUclp6Skd6M2s2Wll2T1RXUzc2NDZ0MGVhSms0Z1g3YW8yMk
-  🔗 https://news.google.com/rss/articles/CBMi_gFBVV95cUxPWmVTRzk4Wlo2cVpQdFFTSjY3VkhTWlR3V3BncGk2RWNOTF9kU2FJQ0hRc3JTcUV0dlFPZFhzQ29NZmxkVGNUclp6Skd6M2s2Wll2T1RXUzc2NDZ0MGVhSms0Z1g3YW8yMkRRazBaM0swSlp0U3RlN0JsQVFiLUpfdlpzVllqeDJGbk1zdHFsZTJRQ0hMYWp1LUhQQXc1dDdhSklrRm9WMTZZalRQWDZPZFJQY3NHaXVxRThkNzJZUEg2dFRmU1RjREdCbGFMNHpwVmpJMVJ0NUhDNkNLSzlwOGFVX2tRbnA4ZV9qa2NRd2pYaGN2a1drM0F6OWdEZ9IBhgJBVV95cUxNOVY0Tk9oM3RlVm5ZZHUxYWhyQ0gwWVhFSGkwYTVKdUYydHQzSlFDLXFVeFdENW9yeHRnRW9jSFJpZ1p6Tmd0dkNjbThzQ2ZfWWNBWEJTTTZlRGZ6OEtBMlRNai1XMkVMbEcwcmtXdGJZRk1BNnNMQjE1M2pNejhmczdWN21vN2RONW5OLUhmXy02Y1hNakl3cHA5M1VMckJBSHBOTnYyUEFNSmh5VmZ3WTNuM0t6d3pkRVJsQ050VEZEYlJoTUZtdmVFYjYwcVc0Y0ZBc0xNSXNBUXFZWldtb3dkdkNzQm56cTJpYkpqMEZoMW8zZlhkQ1pIRHBXbDRrSEx4UV9R?oc=5
+- RBI To Expand Account Aggregator Framework To Joint Accounts
+  The RBI plans to expand its account aggregator (AA) framework to enable sharing of financial information from deposit accounts.
+  🔗 https://inc42.com/buzz/rbi-to-expand-account-aggregator-framework-to-joint-legal-entity-accounts/
 
-- India enters high human development category for the first time, ranks 127 out of 193 countries - United Nations Development Programme
-  India enters high human development category for the first time, ranks 127 out of 193 countries
-  🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxNVnlZbVNEQWlfa0NFSXA0enZIeVJaU2trQy00aUtZSWdQN3Q4Ui1weHJwbXc3VVZqRkViandTelJXVDRfQy11U0ZuM3RVS3oxU05jQlB2a2s0RG1NaENTZm1XMlY3UHJqeTFxMWFQdkxwSEtjY0o2Ql91NG9EbnRNZl96ZHpiR01MZjNhTGFHbnVUeFlRYnExdkd0djNuQzdaZmRRUVY4eFI5Rm1ONDRDNlBuQVJyQQ?oc=5
+- Starlink Says It Meets India’s Security Norms, Awaits Approvals For Launch
+  Elon Musk-led satellite internet company Starlink has said it has demonstrated compliance with all security conditions imposed by the Indian government.
+  🔗 https://inc42.com/buzz/starlink-says-it-meets-indias-security-norms-awaits-approvals-for-launch/
 
-- Tech companies issue urgent call for advanced security over AI threat - BBC
-  Tech companies issue urgent call for advanced security over
-  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE14LURyVGRyUHdHNlEtM3BzNlVCVjFLMDd2YWN0emxVcUFGSy00Skp3b2FqcFh1Y3N4c2EwYlpod1dfZFdPaGpPODZOTGVuVG9WQ3EtUHJIZmNTcDA?oc=5
+- India needs comprehensive action plan to achieve net-zero emissions: Montek Singh Ahluwalia - The Hindu
+  India needs comprehensive action plan to achieve net-zero emissions
+  🔗 https://news.google.com/rss/articles/CBMi6wFBVV95cUxQMTEyWmZiZ2FMNXFSbUx5Z2pKOEE3Sk1xMTgzaW1NWVlGZF9rOHg4RjhpNklhbFZJWHFnOTdDRmhLNVM1RWFtSGxIbGtISENkbGFxcUVNMzFDd2N5YXo1a2x2ME81ZUlUcEkzSXVveDJ5QjNWc290RTU1OG1xZnMxVzZmYzl5XzJtU2lyUzN6RkRvWWJWMVZnTmJJTFdPdGZKLXl0UUJoZGk2V1dyLVN4RkhxbGhGaHVoMGhvaE5jS1BxWVJQd2pZVVgtdlVKclNzZ0RGd3I1ME1rQ1R1SjJHV3IwdE4zR0tvaXhr0gHyAUFVX3lxTE1CZUNQTFRrMUo5ZVd5OHRzY2ttdy00VzdMNWx6WXU4TU51YlJWTjNQdlB3VDVVUUVMM0ppR0Ffc0dlUzVEM29qRGROVGdhUGJrU1BSc3p0b1RUVWdNS2x6VXFGSjc2NmdwU1NxRHQ0b25aZFcyakNLcTVrMWFFSEJXUUlWRmNCMGxoRFYwWms2U0o4RjFfa3BsOWNVb0YyLU9YWXNZd1RqQUpEUTdvVTFicTIwRnd0OTV3VkVkZy00Sjl4bTdaZl9BWElzSTR1R0N0OUxTUG5Gb1ItN25jazlxTkg1QVZQeEphSkJwdGdJNDVn?oc=5
 
-- ‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption - The Guardian
-  ‘No longer a drill’: OpenAI, Anthropic
-  🔗 https://news.google.com/rss/articles/CBMi3gFBVV95cUxQX1FSZ09tVjg4ZHNFUDhuMEZTSGtUSktLLXhwNTBpTWw3Uk5iR2F3Z1paTzVJUmZNTWlsMjI4Nml5eXVJclVNT2R5ZHNoTDM0NFhoLXFrN0RDY1R3b1pKS0JRYU5Ed3NIYk5aRDJpcTNhT1F0QzhJaGYyZ29VbENYbUFZZGtiTzl4cVFTenl4N20xUDFTMTZaYW5fVmVEZlBVSWpGQ3IwSGY1dXUtYzlpdlg1ZkhhZWcwS1g4aENZc0pvYmpmc083UGM1c0ZJYUIzbmN6MU5rRHphOTUwS3c?oc=5
+- Gambhir's experiments with truth - Cricinfo
+  Gamb
+  🔗 https://news.google.com/rss/articles/CBMi2gFBVV95cUxON0JMRC1nSTJkVTNtUWtwMk1vV3JCRWJqNnlmQjZXY2w3d3pzMGZBaG1CVjAyNDBRSVRwOURMX3VzMkoyUU5DUWY5RTJ4TVlnbVZMejBHLUZUMmJiSDdXdnBqbUdsRVpzSEZrU2hiV1ZmMk1Md3lEVkNCbU1VWjNQUVFVQlJGQ0pwLTlmay15T0Y1X2IxMUR4Q1dSanJuTkk4UGVVclphMk1vSExmMkoxUWM5NXFlZU1LRFBqV2sxNnRMeHFLZHZSOUtQSGJaUWI3eEJzR2VyNWppZ9IB6wFBVV95cUxQdjJkQ2YzdE9DOFB4NG1KZXJocnFqS3VxNVBYWVh5XzNaX01TUEFRd05fcmtaOTVPSU5qSHM1NWpPRWtZT2FQLXJjMEh5VUtiTXNOUjlxQnlsSXowd3FWOEZyWUN3UE5uYzFlZzdGR1BtRFpTMzJ2V2lZUHF4SDNjZFFHTDlfNHpOblZPSU1FVEp3c3dsRmJIZGZaUHc0MDN2Tlg5SXg2bXVWMWR5enZpdVhmUEtvMDdFZENDUUU0QmZjS25TalNlcTlueDVsanE5M2ZER3htZldEd0RKYkY3eDk2cmhJVjZrVlhV?oc=5
 
-- Big Tech's encryption alarm spurs reset calls amid rising AI security risks - Business Standard
-  Big Tech's encryption alarm spurs reset calls amid rising
-  🔗 https://news.google.com/rss/articles/CBMi5AFBVV95cUxNV3l5RHFPaXMyVlJzWHpGakhodl9adkl6bjMtZ0FGcWhpYjktaXB0anowVkRwd0ZXaG9wbE0tZmg0dC00amlmN1ZEVlRVUW1HUVNRZ084eFFuYWVhWUxycXBwd3U4U1VKUlN5b0hIcjg1ck9KdGNpNE00Nmx1NHpzTEZzWEhSRElMOGkxYmpvd3VaREM2MFFnQWZZQ29Hc3U3SE9mRUgtYno2N1FEUHVnNkVIZ3otSFlpN19FMHduREhhMFppczhTNnBQUFZrUy0zazdNRElnT1dNX1l6ZUFTLWpCSnnSAeoBQVVfeXFMTVpBWXEwQkJWNjVzQmhOeGxVNmNwYUNoR01RWk1Ob2Q5UFpoS2VqaU4ycnNwb2VQTTRzczNmc0h4WjNEVG1pTkp2MTM3Q2xwbWx0NmtGVk14bFlib21oTXVlWWpGVnFOSks5QXRKSmROUTNWajhoZHR0dnY1eW1wT1gtcEN6MjBiZ1J6WlhhTDNRN2hMV281aGZaMUprcDA4ZDEzSjlkQ1hDbDFYWGhkOHJlV2lLR0NtZ0xPaUZOVUNqcldzc0lTZl9pbi1fYnU2U0FPLWsyUWpWNXRuRUNFcWp1XzRMUUYzdnpn?oc=5
+- Rahul Gandhi Targets Amit Shah Over 'Kathmulla' Barb For Muslims In Parliament - NDTV
+  Rahul Gandhi Targets Amit Shah Over 'K
+  🔗 https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQVBiQkN3bk55U18xdWtGVFpiZjltZnR2OU9DRXg4QzN2SzM4TGQxS0xKSXlOMnI0MUZUY2ZNMXFRcGVZMjVtOWFBVU0xOG5LaEpnS0NZbmprbGpCYVdjNzFfVTg4dG5EcHFtT0g4cXNUeTZLeWFtbDV3LURrVlBaN1dLR1ZtdUFrRF9TVDBnZlhvQTU1RzhwVjBxZTNIMGktU0VncHE5S0dSYzI5ZmJ3RHdJU1Q4T1Na0gHAAUFVX3lxTE00d2JPWUhJNkFoOXpiVGp6ZDBkaVVoVDlMN2hNcmhQQWd6SFh3ZlRSd1VaSlNDNk91X1RQQmp5Ukx6TGdZWVFLeUNtcnhRSTZTdF9ZYWNpRkZuOWIzcTNEU0xIQXFtOVBVNmxGZFFZS2hVay01Q3NVb3lJUzhCRWRUb2NyR2RKblktbW9KOXBRS3pLQmMzcEtDUnYzZVhoUlZnVGNHUmpDZEFhVWVPaGJhZkR3ajM5cXlIQmNuaGlRSA?oc=5
 
-- Global tech companies issue joint encryption warning amid supercomputer fears - ABC News & Headlines – Australian Broadcasting Corporation
-  The Australian Broadcasting Corporation has released a report on supercomputers. The report
-  🔗 https://news.google.com/rss/articles/CBMilgFBVV95cUxPSnItdHU0YTJlRjBsQ2hBWjg4UzJxY0x0cHZ4Yzc1V2U3QllqOTJRUW04Y1pOak5qbGVQSlhyMzNmTTY0MFN0ZzU1S2wtblYxMkpZMFExVi1peHBIX1FYOGdzQVZ6aTFoWUF4RFI1Q3poWVI2d3JIa0puS2RsWkhxeFZWczk0ODNzc3lwVlVITVNscURWS0E?oc=5
+- India wants a bigger parliament – but who wins, who loses? - BBC
+  India wants a bigger parliament – but who wins
+  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oOFpqQ2U5Rkg5S003MU9rMzZtTUFLS3ZLWm5WOXA5U0VPZDlSeEpaRklOTy1vcV9OYVdlS3NvTXYxbVFhbG5QcTlsbGtBYnNuc0FlNldEOEtDbjA?oc=5
 
-- What are the concerns about encryption and what secrets are at stake? - The Guardian
-  The Guardian asks: What are the concerns about encryption and
-  🔗 https://news.google.com/rss/articles/CBMirgFBVV95cUxPSXdRdXYzYXI3ekw0ZE13MmFzenBucWpaWkp5ci1HRGVkamN1eUVRcURyMFdKSHAyOEh1WE50aDNWOUZLRFp6YmNRVmRMblotTTRLWnJ4N0JFc1dWUTVSNkh0d2M1ZmZ0Rk9CRmIyNnBXcmVfUDhkYy1ONkduRkZ1N0hJSDk1TE9Qdllicjg3azI4alQ2STEyOU84UVVQMW5YUUo0LV9MWkdnNnJ0Unc?oc=5
+- India news: Rajya Sabha approves delimitation bill after fiery debate - DW.com
+  Rajya Sabha approves delimitation bill
+  🔗 https://news.google.com/rss/articles/CBMipwFBVV95cUxNQlgxRk5GY0lfMlNaVVE0R1hSZ3QzV3Y5U1pEdFo0eWJLa1N4Z2xmVG9TbXhNY2RhenpkOWhJeFBua09VOWxJbVBTSm1NTnQ4UXM3UjIxM05zOVpxMWxoS09RYzhQZThrc3dYU2VrV2pST3lMSkx4RUZiWHVwY1V0eHE3aV9MZU9OLXpZMkdPRDZRVjg2TV9KS3lOYmJ3eWpyVl9sN2FnZw?oc=5
+
+- India needs comprehensive action plan to achieve net-zero emissions: Montek Singh Ahluwalia - The Hindu
+  India needs comprehensive action plan to achieve net-zero emissions
+  🔗 https://news.google.com/rss/articles/CBMi6wFBVV95cUxQMTEyWmZiZ2FMNXFSbUx5Z2pKOEE3Sk1xMTgzaW1NWVlGZF9rOHg4RjhpNklhbFZJWHFnOTdDRmhLNVM1RWFtSGxIbGtISENkbGFxcUVNMzFDd2N5YXo1a2x2ME81ZUlUcEkzSXVveDJ5QjNWc290RTU1OG1xZnMxVzZmYzl5XzJtU2lyUzN6RkRvWWJWMVZnTmJJTFdPdGZKLXl0UUJoZGk2V1dyLVN4RkhxbGhGaHVoMGhvaE5jS1BxWVJQd2pZVVgtdlVKclNzZ0RGd3I1ME1rQ1R1SjJHV3IwdE4zR0tvaXhr0gHyAUFVX3lxTE1CZUNQTFRrMUo5ZVd5OHRzY2ttdy00VzdMNWx6WXU4TU51YlJWTjNQdlB3VDVVUUVMM0ppR0Ffc0dlUzVEM29qRGROVGdhUGJrU1BSc3p0b1RUVWdNS2x6VXFGSjc2NmdwU1NxRHQ0b25aZFcyakNLcTVrMWFFSEJXUUlWRmNCMGxoRFYwWms2U0o4RjFfa3BsOWNVb0YyLU9YWXNZd1RqQUpEUTdvVTFicTIwRnd0OTV3VkVkZy00Sjl4bTdaZl9BWElzSTR1R0N0OUxTUG5Gb1ItN25jazlxTkg1QVZQeEphSkJwdGdJNDVn?oc=5
+
+- Gambhir's experiments with truth - Cricinfo
+  Gamb
+  🔗 https://news.google.com/rss/articles/CBMi2gFBVV95cUxON0JMRC1nSTJkVTNtUWtwMk1vV3JCRWJqNnlmQjZXY2w3d3pzMGZBaG1CVjAyNDBRSVRwOURMX3VzMkoyUU5DUWY5RTJ4TVlnbVZMejBHLUZUMmJiSDdXdnBqbUdsRVpzSEZrU2hiV1ZmMk1Md3lEVkNCbU1VWjNQUVFVQlJGQ0pwLTlmay15T0Y1X2IxMUR4Q1dSanJuTkk4UGVVclphMk1vSExmMkoxUWM5NXFlZU1LRFBqV2sxNnRMeHFLZHZSOUtQSGJaUWI3eEJzR2VyNWppZ9IB6wFBVV95cUxQdjJkQ2YzdE9DOFB4NG1KZXJocnFqS3VxNVBYWVh5XzNaX01TUEFRd05fcmtaOTVPSU5qSHM1NWpPRWtZT2FQLXJjMEh5VUtiTXNOUjlxQnlsSXowd3FWOEZyWUN3UE5uYzFlZzdGR1BtRFpTMzJ2V2lZUHF4SDNjZFFHTDlfNHpOblZPSU1FVEp3c3dsRmJIZGZaUHc0MDN2Tlg5SXg2bXVWMWR5enZpdVhmUEtvMDdFZENDUUU0QmZjS25TalNlcTlueDVsanE5M2ZER3htZldEd0RKYkY3eDk2cmhJVjZrVlhV?oc=5
+
+- Rahul Gandhi Targets Amit Shah Over 'Kathmulla' Barb For Muslims In Parliament - NDTV
+  Rahul Gandhi Targets Amit Shah Over 'K
+  🔗 https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQVBiQkN3bk55U18xdWtGVFpiZjltZnR2OU9DRXg4QzN2SzM4TGQxS0xKSXlOMnI0MUZUY2ZNMXFRcGVZMjVtOWFBVU0xOG5LaEpnS0NZbmprbGpCYVdjNzFfVTg4dG5EcHFtT0g4cXNUeTZLeWFtbDV3LURrVlBaN1dLR1ZtdUFrRF9TVDBnZlhvQTU1RzhwVjBxZTNIMGktU0VncHE5S0dSYzI5ZmJ3RHdJU1Q4T1Na0gHAAUFVX3lxTE00d2JPWUhJNkFoOXpiVGp6ZDBkaVVoVDlMN2hNcmhQQWd6SFh3ZlRSd1VaSlNDNk91X1RQQmp5Ukx6TGdZWVFLeUNtcnhRSTZTdF9ZYWNpRkZuOWIzcTNEU0xIQXFtOVBVNmxGZFFZS2hVay01Q3NVb3lJUzhCRWRUb2NyR2RKblktbW9KOXBRS3pLQmMzcEtDUnYzZVhoUlZnVGNHUmpDZEFhVWVPaGJhZkR3ajM5cXlIQmNuaGlRSA?oc=5
+
+- India wants a bigger parliament – but who wins, who loses? - BBC
+  India wants a bigger parliament – but who wins
+  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oOFpqQ2U5Rkg5S003MU9rMzZtTUFLS3ZLWm5WOXA5U0VPZDlSeEpaRklOTy1vcV9OYVdlS3NvTXYxbVFhbG5QcTlsbGtBYnNuc0FlNldEOEtDbjA?oc=5
+
+- India news: Rajya Sabha approves delimitation bill after fiery debate - DW.com
+  Rajya Sabha approves delimitation bill
+  🔗 https://news.google.com/rss/articles/CBMipwFBVV95cUxNQlgxRk5GY0lfMlNaVVE0R1hSZ3QzV3Y5U1pEdFo0eWJLa1N4Z2xmVG9TbXhNY2RhenpkOWhJeFBua09VOWxJbVBTSm1NTnQ4UXM3UjIxM05zOVpxMWxoS09RYzhQZThrc3dYU2VrV2pST3lMSkx4RUZiWHVwY1V0eHE3aV9MZU9OLXpZMkdPRDZRVjg2TV9KS3lOYmJ3eWpyVl9sN2FnZw?oc=5
+
+- India needs comprehensive action plan to achieve net-zero emissions: Montek Singh Ahluwalia - The Hindu
+  India needs comprehensive action plan to achieve net-zero emissions
+  🔗 https://news.google.com/rss/articles/CBMi6wFBVV95cUxQMTEyWmZiZ2FMNXFSbUx5Z2pKOEE3Sk1xMTgzaW1NWVlGZF9rOHg4RjhpNklhbFZJWHFnOTdDRmhLNVM1RWFtSGxIbGtISENkbGFxcUVNMzFDd2N5YXo1a2x2ME81ZUlUcEkzSXVveDJ5QjNWc290RTU1OG1xZnMxVzZmYzl5XzJtU2lyUzN6RkRvWWJWMVZnTmJJTFdPdGZKLXl0UUJoZGk2V1dyLVN4RkhxbGhGaHVoMGhvaE5jS1BxWVJQd2pZVVgtdlVKclNzZ0RGd3I1ME1rQ1R1SjJHV3IwdE4zR0tvaXhr0gHyAUFVX3lxTE1CZUNQTFRrMUo5ZVd5OHRzY2ttdy00VzdMNWx6WXU4TU51YlJWTjNQdlB3VDVVUUVMM0ppR0Ffc0dlUzVEM29qRGROVGdhUGJrU1BSc3p0b1RUVWdNS2x6VXFGSjc2NmdwU1NxRHQ0b25aZFcyakNLcTVrMWFFSEJXUUlWRmNCMGxoRFYwWms2U0o4RjFfa3BsOWNVb0YyLU9YWXNZd1RqQUpEUTdvVTFicTIwRnd0OTV3VkVkZy00Sjl4bTdaZl9BWElzSTR1R0N0OUxTUG5Gb1ItN25jazlxTkg1QVZQeEphSkJwdGdJNDVn?oc=5
+
+- Gambhir's experiments with truth - Cricinfo
+  Gamb
+  🔗 https://news.google.com/rss/articles/CBMi2gFBVV95cUxON0JMRC1nSTJkVTNtUWtwMk1vV3JCRWJqNnlmQjZXY2w3d3pzMGZBaG1CVjAyNDBRSVRwOURMX3VzMkoyUU5DUWY5RTJ4TVlnbVZMejBHLUZUMmJiSDdXdnBqbUdsRVpzSEZrU2hiV1ZmMk1Md3lEVkNCbU1VWjNQUVFVQlJGQ0pwLTlmay15T0Y1X2IxMUR4Q1dSanJuTkk4UGVVclphMk1vSExmMkoxUWM5NXFlZU1LRFBqV2sxNnRMeHFLZHZSOUtQSGJaUWI3eEJzR2VyNWppZ9IB6wFBVV95cUxQdjJkQ2YzdE9DOFB4NG1KZXJocnFqS3VxNVBYWVh5XzNaX01TUEFRd05fcmtaOTVPSU5qSHM1NWpPRWtZT2FQLXJjMEh5VUtiTXNOUjlxQnlsSXowd3FWOEZyWUN3UE5uYzFlZzdGR1BtRFpTMzJ2V2lZUHF4SDNjZFFHTDlfNHpOblZPSU1FVEp3c3dsRmJIZGZaUHc0MDN2Tlg5SXg2bXVWMWR5enZpdVhmUEtvMDdFZENDUUU0QmZjS25TalNlcTlueDVsanE5M2ZER3htZldEd0RKYkY3eDk2cmhJVjZrVlhV?oc=5
+
+- Rahul Gandhi Targets Amit Shah Over 'Kathmulla' Barb For Muslims In Parliament - NDTV
+  Rahul Gandhi Targets Amit Shah Over 'K
+  🔗 https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQVBiQkN3bk55U18xdWtGVFpiZjltZnR2OU9DRXg4QzN2SzM4TGQxS0xKSXlOMnI0MUZUY2ZNMXFRcGVZMjVtOWFBVU0xOG5LaEpnS0NZbmprbGpCYVdjNzFfVTg4dG5EcHFtT0g4cXNUeTZLeWFtbDV3LURrVlBaN1dLR1ZtdUFrRF9TVDBnZlhvQTU1RzhwVjBxZTNIMGktU0VncHE5S0dSYzI5ZmJ3RHdJU1Q4T1Na0gHAAUFVX3lxTE00d2JPWUhJNkFoOXpiVGp6ZDBkaVVoVDlMN2hNcmhQQWd6SFh3ZlRSd1VaSlNDNk91X1RQQmp5Ukx6TGdZWVFLeUNtcnhRSTZTdF9ZYWNpRkZuOWIzcTNEU0xIQXFtOVBVNmxGZFFZS2hVay01Q3NVb3lJUzhCRWRUb2NyR2RKblktbW9KOXBRS3pLQmMzcEtDUnYzZVhoUlZnVGNHUmpDZEFhVWVPaGJhZkR3ajM5cXlIQmNuaGlRSA?oc=5
+
+- India wants a bigger parliament – but who wins, who loses? - BBC
+  India wants a bigger parliament – but who wins
+  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oOFpqQ2U5Rkg5S003MU9rMzZtTUFLS3ZLWm5WOXA5U0VPZDlSeEpaRklOTy1vcV9OYVdlS3NvTXYxbVFhbG5QcTlsbGtBYnNuc0FlNldEOEtDbjA?oc=5
+
+- India news: Rajya Sabha approves delimitation bill after fiery debate - DW.com
+  Rajya Sabha approves delimitation bill
+  🔗 https://news.google.com/rss/articles/CBMipwFBVV95cUxNQlgxRk5GY0lfMlNaVVE0R1hSZ3QzV3Y5U1pEdFo0eWJLa1N4Z2xmVG9TbXhNY2RhenpkOWhJeFBua09VOWxJbVBTSm1NTnQ4UXM3UjIxM05zOVpxMWxoS09RYzhQZThrc3dYU2VrV2pST3lMSkx4RUZiWHVwY1V0eHE3aV9MZU9OLXpZMkdPRDZRVjg2TV9KS3lOYmJ3eWpyVl9sN2FnZw?oc=5
+
+- Art Basel Miami 2026: artists confront onset of AI and advanced technology - The Guardian
+  Art Basel Miami 2026: Artists confront onset of
+  🔗 https://news.google.com/rss/articles/CBMiigFBVV95cUxOLWYybmFvMlF0M2hrbzJ4UlkyLWtGUWx0X0JvVFJTY1ROUEVWR3Q3S1lRTnI3Snp1MmY2WDBPWU9NTEZDTTE0LW9zSU5nZXBBRW1iazlOdWc2YXlpbUljUHhWRDBFVFNUSV93cll6SmFkVmJjRGwtazU4cGFYYXBVVUtzdFlBSTF5Z2c?oc=5
+
+- India's JSW launches own-brand car leveraging Chinese technology - Reuters
+  India's JSW launches own
+  🔗 https://news.google.com/rss/articles/CBMisAFBVV95cUxOZm44UEtkN3l4XzFacm1rUkdObm9zVWNWWnMtNkRZdldreUZ4ZUw3WFN6MUlva3EzQjEzUWc1aEVzN0VsZlhnTnhWVDVTNnowdnM0eE11aE5KcndSSUJiVTYyX09CeG1vRkp5bmQtbG9GWFRsOWwtdm54N2pzbENCY1dWSGVkNlF4cDZUSFg1TWdPLWJvNW1wWnk0bU9xTG1Pbm44Wkx0Q183N1VZZ0ctUw?oc=5
+
+- China's Pursuit of Chip Technology: Espionage, Poaching and Acquisitions - orfonline.org
+  China's Pursuit of Chip Technology
+  🔗 https://news.google.com/rss/articles/CBMirgFBVV95cUxQRDB2SnBmbHkzTUd2NVRfaUU0bUhlSFl4TkpLVGZ0RHplN09xcEw1YWNodHByeGdnUzUzNW5xOUhYZEZjNjhxTDltVjNXa2FiTV9EdTdMa0JRN25FdGc3NzREaWh6ekRoMjdUOWt5dkhwUk5fb0hoei1PdUNJbHBQYmp3NnZ0bExOd2lUVllqNWxmSXBWazM5aFpLZVNOYXI4dVhjYW15Qk1aLTBVNkE?oc=5
+
+- What is the threat to online security and how worried should we be? - BBC
+  The BBC asks: What is the threat to online security
+  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXWGtFX0xoRDFudHA1QU1rYnl5TEhEMk1WWnRRQ2RRRHFVYmR6Z05zNG85Y1BwM3UxNE92SmpxX0gtaWZqWjBwSkhwc0JuZFpzdHd4UjM0S18xdlk?oc=5
+
+- Fujitsu accelerates transformer-based LLMs up to 10x with new AI architecture and model conversion technology - Fujitsu Global
+  Fujitsu accelerates transformer-based LLMs up to 10x
+  🔗 https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ieDlRcU1jV3J2VnV0clFCNlNkd01ocktMeGFFNG1ZRDh6eHVjT0ZpbWtFS05hbGx3ZTFoTk1uQzlScDNwUmx5Vkp0REkxeTVjUkhhemFheGRkeUxNNlE1WDVndnc?oc=5
 
 
-_Last updated: 2026-12-03 19:17:33 UTC_
+_Last updated: 2026-12-04 12:36:00 UTC_
