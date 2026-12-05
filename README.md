@@ -1,84 +1,96 @@
 # 📰 Daily News Summaries
 
-- 2 Jaish Terrorists Arrested In Delhi, Were Planning Attacks Across India: Sources - NDTV
-  2 Jaish Terrorists Arrested In Delhi,
-  🔗 https://news.google.com/rss/articles/CBMizwFBVV95cUxQMG16V3hJTllXbnZMUkxlNE00VjM1T1drWHV6Q2pVZnZITFIwYzEyXzNyRndiSlBYTlp2RzBHeExDSzBnN18xX2t1a1VVdUl6d2JjdnZwZV90Z2xvM3k1V3MtdmphUGd2ckVMLThoRWphUVZEcjB5SDU2ZXdPdFEzaGN1eXh6YUlMWHpVVWlGS3prblgzM19CSkxOMXRHd2NHUFpOX0FwMVZsdHI4YXRVTlMwRVFmT1hiT1ZXZGJlVi1saEdCNzl0bGFmTmQ1ZmfSAdcBQVVfeXFMTnRRQUswUnpUaFlsRm1rRG9OQWkxQ1ZidWVoOXpFQ2NaUHNIXzFxdXctSV8wSEl0MVNVTkF0dWlGc2daMFFJWkRKbW9pOGYxQzB0UENXSS1qX0t6WEpJRElMcGhfdXZSNFpZM0lwUEc5aE9vcGVYWENIR0R3MjVVcXdMVXNOUWlIUW9LMGhSd0xNT0F4UnhTbVptRWVlQU1OUnRPd0dtVmJ4MUZkbkJBYUJiMzBacF9pNnl4allHcU9LaEtOMVpuLTg5aUVKMzN3UUp1QXI0SzQ?oc=5
+- "Many Einsteins In INDIA Bloc, They Don't Need Me": Asaduddin Owaisi Targets Rahul Gandhi - NDTV
+  "Many Einsteins In INDIA Bloc,
+  🔗 https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMHUwbnJpakJnUnB1a3ItbUxXQ0diVnNGcUJvSTAxSF9BODhseS1iUjJpQWZ3QWhMSFBvVzlhaFNhUUdKbDVKR3B0aEJwM1R1eUwzN3hPSEFvdldUdkFHWk9FWENLOTBqNzlBTm1mVHpiT3R3R050N3VONlc2aW1WRWdITnFMdzB4U2l4ODhKWjZpVWtMcXd2a3k3cE1OMk5NcEdTY0o0WFotUUlRdm1WLXliRXFxTDJ1WVctbmtBMzNiWWFmb2lMbGFGcjFMOWNmTGlZTW1qX01Hc0w1cmstTjVR0gHqAUFVX3lxTE1zUDhVVE05MVdBQURoeEJPeE51YmpZWElnTXdmYkNjQ1lnUHFkTXBGdkdzVTd6SWVqVWluY3VkamtuQVE4aHhGOTdlT3dVRXl2VUdtWkM5ZEZoTF9xRzA4TjZUeTA0MEtjenBoQWd1cU9HbF9uQTJpTlNSRUFLV3ZzZE1KeGlIcmVFcXZrSUp3a1gzMGpoaVdsTzN1ZDJ0VkhtM2VuY1I4UGpIOEM5LWRsbXZWRGpsWHpPaTZVRFhGTnRYWUhlaHo0MkxUVVhWWDhsdTR3QVFhR3ZEX194TFV2TFZEOU1OS09HQQ?oc=5
 
-- India’s nine-member shooting contingent is set to begin ISSF World Cup Final campaign in Rome - News On AIR
-  India’s nine-member shooting contingent is set to begin ISSF
-  🔗 https://news.google.com/rss/articles/CBMiugFBVV95cUxNYVVra19DaGQ4SkNsWjE0aVRWcW8xVU9hSXNfQXBrMEtHallkb01wbWtST2x0Qzc2eUVEdTZCc21TNUF0Z2luOEd3UmtUeTY0QUxGeGpkamRVTVBEaHhSMGpwWUJTcmFUMEdYTTVISy15UVNDekN3S2RoRVJMZjNjbzRhMWdNWWhNdEs2NVNpb0haRC14U19taU9FdndiUnZiSkJrdXA4bEJDNUFfV0FsdGR1aVJ5QXZ6RWc?oc=5
+- MSU men’s hockey team crowned south zone champions; qualifies for all-India inter-university championship - The Hindu
+  MSU men’s hockey team crowned south zone champions
+  🔗 https://news.google.com/rss/articles/CBMi_AFBVV95cUxQRDBwYm91dVIwR0V1d1FHbDJTNEthbjJDT2pWYnNSNjlOOTVKdEVjaEN2ZW51bVZSelNqQklVTTEwUjFJLVVqRjRWMUxucWN6VjYwM3BoZE54bEI1UWRSLXFKZG9KT19FUDVWZ3dPYmtrVGttMXRheFZYX1JnbTlhOTc3NzRiSUJtenk1TW5GN1JPdUtpdFVnTlNxZnhOSzR1YS1KNzB1TkJsNFlUWk5HUXEtWl9ac0daV29wQ3djZnlaNE1qOVJxVU96MGY0eVRmOXhtcmF2bGJuWEFyaHR4REpmQ2loUTdKa0l3T3pwYTlGb1BhazBDZGRjOVHSAYMCQVVfeXFMTUJHaU9WS1ZxYnJGZHdPcUdla1JKODlyNnFfUzFMM25HRmw4c2s2VHNYSk5RNlZ5OVdRMkxqOHhMZmRIU3FPeG9jMnUyUDBWaWxtM1FXT2FxUnVEZjNreldWRnNSeEZhbFVRUmdSZ0V1cE1VRklVeWZoUERQT3Ztc2h3WWY4cHFCbF9HTS1lYjhucjA5UC1mVm12VVdBWjV6aUMxWUFYNWUzbDUtdml5cFBSbmZqV3NmenI5WmwxS0VvT1lBbGZBZXBRQ1FkWWl3OVFQS0ZSd3ZlRVotbHE0cG1BamgxR1BEUkZDM3BrNUxHUEMxbFlZTTlXUEg3YzR2NHU0TQ?oc=5
 
-- INDIA bloc postpones Bhopal rally against SIR; to decide fate of NCP (SP), RJD - The Hindu
-  The Hindu: India bloc postpones Bhopal rally against
-  🔗 https://news.google.com/rss/articles/CBMizgFBVV95cUxNdE9IYTZFQzJLV2ZmV1dGZkRYSkdIVkpRdUhTa3BvQUFXZE91VDRjYVV3WUQzMXZmeWlYZ2J5ai1GQklEUHNKYnRzQ2FEbGFKek9LUDFvSlozN1dVclN6M0hvRzZDZENJdmVkVldFRDAyZjl1LV9qcERqX0laN3N5MTVnTGJwTV90RjFvSEMzdWtPTnNpVTd5b1JrYnRkVVY2TXMyNjg1ZVZfNk5Vc1IxWjFiS1RyUl9VSUJ0WmNDM2J5SC1IVGtTWW9xblpFQdIB1AFBVV95cUxQM1NCQ3QtMUZDUk92NmFEcnNaaFEtNEFPOElkY0gwRHUyeHBhY1NuUGY3Ui1kQXhkZnU0QTluNkdmWE1ycnlHRlZfMEg3Sm9XXzJvWFlHMEYxZkRfcjY0azQydDJMdlVpdUVkZ2JsWmdVNklhaHlfSzhDX0hNdWZZc3NzVVBFMlNyY3FMRTV5ZFNHRGl6Nk1zZi1TbVhGSktNNDltTWJGLTBKdjNjSFh2WEFjeHBhems4YlVDYzRRXzFiVGh3UFRGeDJHWnJYWDJRLW1HQQ?oc=5
+- Defence Minister invites global defence leaders to Aero India 2027 | Akashvani News - News On AIR
+  Defence Minister invites global defence leaders to Aero India 2027.
+  🔗 https://news.google.com/rss/articles/CBMilwFBVV95cUxOMG5SUmtpZHJKWC1FUHVfU1JudkVKUmlqX0dUN3A1ZlZtVU94Q0xJaE9NdnROZ2g2amFYczVkUzR6RVlaMmU4YlZSMVZxUHZIdU1PY2FiRjlHR3AwY2duUkZ1Nmg0ZWRvcnMyZXpzaEVrZDBhUEE4YXN1RnQtekw5XzJ4WWpHd2NHdzduSGhFaUl4Vm5WSXRv?oc=5
 
-- President Prorogues Lok Sabha, Rajya Sabha After Delimitation Bill Passage - NDTV
-  President Prorogues Lok Sabha,
-  🔗 https://news.google.com/rss/articles/CBMiyAFBVV95cUxPN1pCNllPR3N4X0cxdkpZTGV1cW01d3g4TVJiMjdiZjlBVFczY3Z1cXpKZWg1RVZVZm4tQV9nR2hXUTZCU2tnYkdWYU1xdjNTenlJa1o5MWFlVFRtRG9lUDg5WUd3SVZLXzFvTEdmeGhQUUQzVUs5alljRlNMUjFPel9GMEptcUJHNXRwbDN5V3UxaVd5WUpnTFVNaEZlNTFud3hWVlJWZldUYnRhdTg5c3lIb21ZZFFHVTVqV1huUTd1MnNYMDYya9IB0AFBVV95cUxPU3ZIcFdqSzFIUzRydkR4ZE9ybUVWZW5kT3hxUkJIczNqRklqR2cwZUtGSzJIUXpfR3pISUs2MmI2QThnS1RFbjM2YVJ6SHRuYUpjM2V5RDYxbmdEZ1RtWm1pLUI4ZWNKTmNIU3l4MWtkNUpEMV9vazYtWVhvVURRX0MxUHRrMFZKdmJld09kVmI0Zl9JVmluVXNOcldSMm0xQzc4aTZhSHpneTY3MDFRM1R0MHFUV240dE8zY21PUUp1dEM1a1A1bVdOYUpnOW1q?oc=5
+- The air in our city is now so toxic, we limit our three-year-old's time outside - BBC
+  The air in our city is now so toxic, we limit our
+  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NSzVDV3Jabnd2QkM0RjNwRzk5ZkJrTEZidXVTLTBLZE1relFKWktjSGViSnh0bG9sZUJEM2swdHVNekhjZ19wY3F6VWhBS1FILWF3ZEFxSXN3bkU?oc=5
 
-- Kamal Haasan Defends Delimitation Bill In Rajya Sabha, Slams "Traitor" Jibes - NDTV
-  Kamal Haasan defends Delimitation
-  🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxQcXlDODNPUHM0ajZWVjFqME05RHNtdXlfUTl0UXhHZ2pUQ2dFRV9EOWxnWURwS2ZIemktZlJNd0ZjTjIzQkpMZ1ZQOUFaMHhrc3BWU2Q2UW9mQjYyX1hrU2NEWkl6SHNyRFdTZGQ1TE8td0M4bFVQdExGb1cyeVhfYkxKMlBLOTFEUUh1WUZrUWJlMk5nOE1RMmNtTlJaVFhiRENXT1RhM0lkeVlhQzdhWXhWTEjSAbwBQVVfeXFMTWp4aHhhZGNvbThheUgzZzBvc19tNExqYjhaMmlybXBjRG10S3BoMEJDTmhva0x5TThQQ2p0dk91UmNKeWN2VnJQcEJKNlRqTDdVVC0tZ2JOOUloUlJ5UHJBa1dUUXcxMThKWDdMUXZZc1dDMDkzUE9jclN3WWpHZ3JDd2JCOUZzUTJoa0RkX0dpRUdVZXp4SFRwaEpvaDBEMUs1WEJ4VzA5SFVYWWdJY2NUYURIeUhPeThseXo?oc=5
-
-- India's JSW launches own-brand car leveraging Chinese technology - Reuters
-  India's JSW launches own
-  🔗 https://news.google.com/rss/articles/CBMisAFBVV95cUxOZm44UEtkN3l4XzFacm1rUkdObm9zVWNWWnMtNkRZdldreUZ4ZUw3WFN6MUlva3EzQjEzUWc1aEVzN0VsZlhnTnhWVDVTNnowdnM0eE11aE5KcndSSUJiVTYyX09CeG1vRkp5bmQtbG9GWFRsOWwtdm54N2pzbENCY1dWSGVkNlF4cDZUSFg1TWdPLWJvNW1wWnk0bU9xTG1Pbm44Wkx0Q183N1VZZ0ctUw?oc=5
+- India news: Rajya Sabha approves delimitation bill after fiery debate - DW.com
+  Rajya Sabha approves delimitation bill
+  🔗 https://news.google.com/rss/articles/CBMipwFBVV95cUxNQlgxRk5GY0lfMlNaVVE0R1hSZ3QzV3Y5U1pEdFo0eWJLa1N4Z2xmVG9TbXhNY2RhenpkOWhJeFBua09VOWxJbVBTSm1NTnQ4UXM3UjIxM05zOVpxMWxoS09RYzhQZThrc3dYU2VrV2pST3lMSkx4RUZiWHVwY1V0eHE3aV9MZU9OLXpZMkdPRDZRVjg2TV9KS3lOYmJ3eWpyVl9sN2FnZw?oc=5
 
 - Tech companies issue urgent call for advanced security over AI threat - BBC
   Tech companies issue urgent call for advanced security over
   🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE14LURyVGRyUHdHNlEtM3BzNlVCVjFLMDd2YWN0emxVcUFGSy00Skp3b2FqcFh1Y3N4c2EwYlpod1dfZFdPaGpPODZOTGVuVG9WQ3EtUHJIZmNTcDA?oc=5
 
-- Fujitsu accelerates transformer-based LLMs up to 10x with new AI architecture and model conversion technology - Fujitsu Global
-  Fujitsu accelerates transformer-based LLMs up to 10x
-  🔗 https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ieDlRcU1jV3J2VnV0clFCNlNkd01ocktMeGFFNG1ZRDh6eHVjT0ZpbWtFS05hbGx3ZTFoTk1uQzlScDNwUmx5Vkp0REkxeTVjUkhhemFheGRkeUxNNlE1WDVndnc?oc=5
+- A new technology 'that will literally change your future' will be revealed at The Game Awards, says Geoff Keighley - PC Gamer
+  A new technology 'that will literally change your future' will be revealed at The Game Awards
+  🔗 https://news.google.com/rss/articles/CBMigAJBVV95cUxOLVhWbnFTY0JxQnV5MDk4NlNEcjBxYzNFaXkxMmc4ZFJZWkRZd0pTcTFSMXMxRVByVlpfSXNBdDZ3VXFzNV9YcnlIQ3JjMllncF9IcUNlYmN5ZGtIU09BdmVodDBwQ2pFX3RSa2xXUkdYTUdHTnpHbUdDX2VpanowaHdZdU93VEI0bUd0cjdvbEdEMlhZYmMwcW5jN2NmcC1QU214ZnNTcmN4TFYtWEg1Nm1ISDNsOUg2NGZreXZ4Vy1WSm5iQVM0ZWc2bnVfT3BRWkVPX21ST3hvM0ZCMkNhU243UHRDS2dNTXVWOHlKa2IxS3loSmwyR2F0MjNFU1lu?oc=5
 
-- China's Pursuit of Chip Technology: Espionage, Poaching and Acquisitions - orfonline.org
-  China's Pursuit of Chip Technology
-  🔗 https://news.google.com/rss/articles/CBMirgFBVV95cUxQRDB2SnBmbHkzTUd2NVRfaUU0bUhlSFl4TkpLVGZ0RHplN09xcEw1YWNodHByeGdnUzUzNW5xOUhYZEZjNjhxTDltVjNXa2FiTV9EdTdMa0JRN25FdGc3NzREaWh6ekRoMjdUOWt5dkhwUk5fb0hoei1PdUNJbHBQYmp3NnZ0bExOd2lUVllqNWxmSXBWazM5aFpLZVNOYXI4dVhjYW15Qk1aLTBVNkE?oc=5
+- As a bleak winter beckons, ingenuity and technology give Ukraine a rare win on the battlefield - CNN
+  As a bleak winter beckons, ingenuity and technology give Ukraine a rare
+  🔗 https://news.google.com/rss/articles/CBMigwFBVV95cUxQc3djWkpSbnNoMGFRcjY2ZVNSVF9RVjNPRXdQMFd0RFBCQ3dXT3Jja2h2ejd0V3Q1c3d0TnZHR3RCWEw1YmpZX2QzZ0dldFdoaG1zQmNyRkRMREU2NmNkazN2aWdOenh5RU9DS3o1N2xiTkYzczhBQzNuUGpfNnB2eEJLQQ?oc=5
 
-- Here’s how AI is hijacking the drug industry from the inside - MIT Technology Review
-  Here’s how AI is hijacking the drug
-  🔗 https://news.google.com/rss/articles/CBMisgFBVV95cUxNMkZ2VkhxWlhRbkxrUjV4MlR4dFltVG44ZUh4aS1FSEFpNlJDanlnUjhxSEdnQVZ3ajczVThvRVUwOFBWRThNWTlRdnotcnV4ODN0YXA3bnVQdXhFRXJWd3d4dVRITzU4SHlDc3VIRDlfWDU1RTFNeHlfSG9vdXZZVHdoN1h1UjVoUUpPY1QxemJMekxsUGFKQnowQWdGWDN6Y1l6UHRoSW1vRzM3SVNjV2lB0gG3AUFVX3lxTE1mdnh5cWROT0lEV0RISXE4bUlQUW1CN2RWU2RDRjRpeWtCc3V0UVN1Ty0tS2RGWWRBb0RvRFNPd09CYThxNUxYZzhpREkzYUJwM3Q1OEM0eUNUZVhsRkYySTAzcVYyc2RDS2pKc1pwYmJYaU0xTU1Xc0tRNDNXVjBjQ2luemNmdU1rTGZuSVM4eFRqNkNmdnRCdzh3RGNQNkRIRmJla1BFajJpSWprMzU1SEF6ZU54dw?oc=5
+- China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles - CNBC
+  China has the world’s highest carbon emissions. It is also the world's
+  🔗 https://news.google.com/rss/articles/CBMihAFBVV95cUxPQkFvV0VuZEEzeUtlX3YwREpqSllWeDlYdG56dTMxT28zX05mY0J5LVRFNXo1VHZrZFlZeVhLSUpXYU1KVHZDRThNMEVCekpoWmUxWjc3UzZnTmJWR0MzT3RYWnI3WjBTUTVHY3VoYnFhSDJZVFMtUWxSTFA0Z21CQ3JMOFfSAYoBQVVfeXFMTy1jWXBRMGhoVHFsa0NlZTFpQXpETGp2X0VMdXVjSjd2aGpUb3U3MWVINTgzQlBmZWNKdi0tQUUxQ0l6WmplVnRPcFZYV0ZSTDgzbjZuVzF2OTVDSzdLLWJOVFNlb3BNR0Q2Vmpad0p1Rm5kTTNfdjl6aWdjYjJnY3lHVFJnTFk5dkdR?oc=5
 
-- Nvidia misses an SEC deadline for a quarterly report as it investigates Jensen Huangs affairs
-  Nvidia misses an SEC deadline for a quarterly report
-  🔗 https://www.livemint.com/companies/nvidia-misses-an-sec-deadline-for-a-quarterly-report-as-it-investigates-jensen-huangs-affairs-11796429115578.html
+- Keep pace with technology without losing the human touch, Bharath tells dentists - The Hindu
+  Keep pace with technology without losing the human touch, Bhar
+  🔗 https://news.google.com/rss/articles/CBMi6AFBVV95cUxNd0dJVlZOeFVjSU5GaVg2OGt4UHdmVUYyc1l2UEl1YjJmTUZLa25wVXFxSlByTmpUakV2NnU3UEhYZW41bzBNUVVrZ1hQckQ3TTFZQjFLb1JmNDRPbnllaVZDTkVOTWRmb2ZSZnZVMkFqb0luenVDVi1TWU5JS0VSWGNtU3g0M1lfVzFma1VIM3ZaRDk0b2NtOHJNQzJqOTVhRndKNGxocFhrU0pKWm83S3dQMmlyVXJ0YVhjdU1NaU1RY2oyYnF5ZjJneEVpSFp2dVgweFNYRHJPY2htOFFNWmNjRWRncEly0gHvAUFVX3lxTE15Sl9xTWx6eGUxSUt2ZU5uRDV5MFdKdHhpZGlmam5lQzhLVHg0TTNHckNrX2U4SUdpREtMQ3lGR3NVWmYwUXFqVXhZdnFBQnB4M0ZSSDJxa3VsZGRsSGs2Um9QbC1wM2lmdmx0a1UyVDdhdVBtN3N0UjZ0WUp6X3IwSWJuR2tzdmMtcXdwS1hsYUZVZ1ktS1RGMmI3Zmx6RXg5dHg2Zm44S1k3NUxEQzZ3UEVwaFQwZ3cwSnVqYlVVNmRPNDhvTHJZLUNIT2xJcEdNNUM0aGVCTFU0VVg0ckFNRlMxMUxSWW9LQmVOUHYw?oc=5
 
-- Carl Icahns firm hits record low after report bondholders hire advisers amid debt selloff
-  Carl Icahn's firm hits record low after report bond
-  🔗 https://www.livemint.com/companies/carl-icahns-firm-hits-record-low-after-report-bondholders-hire-advisers-amid-debt-selloff-11796409785972.html
+- Kusha Kapila’s innerwear brand Underneat mints  ₹1.3 crore profit,  ₹80 crore revenue in FY26
+  Kusha Kapila and Vimarsh Razdan co-founded Underneat in 2025. The startup is off to a
+  🔗 https://www.livemint.com/companies/news/kusha-kapila-s-innerwear-brand-underneat-mints-1-3-crore-profit-80-crore-revenue-in-fy26-11796476365002.html
 
-- Anthropic, OpenAI Face Formal EU Probes Over AI Agent Escapes
-  Anthropic PBC and OpenAI are set to face formal probes in the European Union. Both companies disclosed incidents during the summer where
-  🔗 https://www.livemint.com/companies/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes-11796409049280.html
+- LinkedIn, Cisco plan 252 layoffs in California: Which offices will be affected and when? What do WARN filings reveal?
+  Cisco and LinkedIn filed California WARN notices outlining 252 planned permanent job cuts. The filings do not identify affected departments or roles.
+  🔗 https://www.livemint.com/companies/news/linkedin-cisco-plan-252-layoffs-in-california-which-offices-will-be-affected-and-when-what-do-warn-filings-reveal-11796472028795.html
 
-- SpiceJet crisis deepens: Airline seeks govt nod to suspend all scheduled flights from December 5 to 10; what did it say?
-  SpiceJet has asked the government to approve a temporary pause in scheduled flights from December 5 to 10. It plans to resume with a revised schedule on December 11.
-  🔗 https://www.livemint.com/companies/news/spicejet-crisis-deepens-airline-seeks-govt-nod-to-suspend-all-scheduled-flights-from-december-5-to-10-what-did-it-say-11796407028179.html
+- Air India cuts free airport lounge access for Maharaja Club members: Which airports will retain the benefit
+  Air India has changed its complimentary airport lounge access rules for Maharaja Club Gold and Platinum members. Economy and Premium Economy passengers will now have access at fewer airports.
+  🔗 https://www.livemint.com/companies/news/air-india-cuts-free-airport-lounge-access-for-maharaja-club-members-which-airports-will-retain-the-benefit-11796466684619.html
 
-- Muttiah Muralitharan-linked factory bottling Reliance's Campa drinks flagged over expired flavouring
-  India's food safety regulator has found 215 kg of expired rose white flavouring at a factory linked to former Sri Lankan cricketer Muttiah Muralitharan. The FSSAI has directed
-  🔗 https://www.livemint.com/companies/news/muttiah-muralitharan-linked-factory-bottling-reliances-campa-drinks-flagged-over-expired-flavouring-11796407606663.html
+- Who is investor Mohnish Pabrai? Here’s why he called his $650,100 Warren Buffett lunch the ‘bargain of the century’
+  Mohnish Pabrai said by 2007, at least $70 million of his net worth came directly from
+  🔗 https://www.livemint.com/companies/people/who-is-investor-mohnish-pabrai-here-s-why-he-called-his-650-100-warren-buffett-lunch-the-bargain-of-the-century-11796459094401.html
 
-- Bitcoin’s Rout Rattles Crypto’s Pioneers and Wall Street Buyers
-  Bitcoin's rout is leaving a mark on two very different constituencies that helped turn the cryptocurrency into a trillion-dollar asset. Longtime holders have weathered successive boom-and-bust
-  🔗 https://www.livemint.com/market/bitcoins-rout-rattles-crypto-s-pioneers-and-wall-street-buyers-11796415795592.html
+- ITC in advanced talks to acquire Vahdam for  ₹1,200 crore: Here’s all you need to know about the premium tea brand
+  ITC is reportedly in advanced talks to acquire premium tea brand Vahdam India. The proposed deal could mark ITC’s entry into the premium tea segment
+  🔗 https://www.livemint.com/companies/news/itc-in-advanced-talks-to-acquire-vahdam-for-rs-1-200-crore-here-s-all-you-need-to-know-about-the-premium-tea-brand-11796459873008.html
 
-- Dollar drops after jobs report but set for weekly gain
-  FOREX-Dollar drops after jobs
-  🔗 https://www.livemint.com/market/dollar-drops-after-jobs-report-but-set-for-weekly-gain-11796413888411.html
+- Gold price fall: Banks seek sudden margin payments from gold loan borrowers as LTV limits breached
+  The central bank has asked lenders to deal with borrowers sensitively and to sell pledged gold at auction only
+  🔗 https://www.livemint.com/market/commodities/gold-price-fall-banks-seek-sudden-margin-payments-from-gold-loan-borrowers-as-ltv-limits-breached-11796479006638.html
 
-- Oil falls after US employment declines, crude inventories build
-  Oil falls after US
-  🔗 https://www.livemint.com/market/oil-falls-after-us-employment-declines-crude-inventories-build-11796412789256.html
+- Gold rallies $352 in eight days as Bitcoin tumbles towards $50,000: Can the precious metal hit $5,000 by 2027?
+  Central banks bought 321 tonnes in Q3, while ETFs added 211 tonnes. Gold &amp;amp; Silver Club forecasts gold could reach $4,900-$5,000 by early
+  🔗 https://www.livemint.com/market/commodities/gold-rallies-352-in-eight-days-as-bitcoin-tumbles-towards-50-000-can-the-precious-metal-hit-5-000-by-2027-11796468369922.html
 
-- Gold heads for second weekly gain as weak US jobs data eases higher-rate worries
-  Gold heads for second weekly gain as weak US
-  🔗 https://www.livemint.com/market/gold-heads-for-second-weekly-gain-as-weak-us-jobs-data-eases-higher-rate-worries-11796412291381.html
+- Gold price prediction 2027: Can MCX gold rate in India reclaim  ₹1.50 lakh or fall towards  ₹1 lakh? Experts' views
+  MCX gold rate today in India is above  ₹1,30,000
+  🔗 https://www.livemint.com/market/commodities/gold-price-prediction-2027-can-mcx-gold-rate-in-india-reclaim-rs-1-50-lakh-or-fall-towards-rs-1-lakh-experts-views-11796472934281.html
 
-- Nvidia, AMD, Broadcom, Intel shares tumble up to 14%: Why are AI chip stocks sinking again?
-  Chip stocks fell sharply on Friday, with Nvidia, Broadcom and AMD each losing about 14%. Reports that OpenAI was missing revenue targets
-  🔗 https://www.livemint.com/market/stock-market-news/nvidia-amd-broadcom-intel-shares-tumble-up-to-14-why-are-ai-chip-stocks-sinking-again-11796407449682.html
+- Wall Street’s Bitcoin Embrace Comes With a $35 Billion Hangover
+  The very tech that was supposed to make the coin a refuge from the weaknesses of traditional finance has now become a source of risk in its own right.
+  🔗 https://www.livemint.com/market/wall-street-s-bitcoin-embrace-comes-with-a-35-billion-hangover-11796475174133.html
+
+- Best stocks to buy: TCS, Axis Bank, Hindustan Unilever by Sumeet Bagadia | Target, stop-loss, Nifty, Bank Nifty outlook
+  Sumeet Bagadia of Choice Broking believes that Dalal Street bias is improving as the value picking lifted the key
+  🔗 https://www.livemint.com/market/stock-market-news/best-stocks-to-buy-tcs-axis-bank-hindustan-unilever-by-sumeet-bagadia-target-stop-loss-nifty-bank-nifty-outlook-11796468577645.html
+
+- Huawei takes its wide-screen foldable global: Pura X Max set for December 10 debut; what makes it different?
+  The Pura X Max will be unveiled in Istanbul on December 10. It will have a 5.4-inch outer and 7.7-inch inner display.
+  🔗 https://www.livemint.com/technology/huawei-takes-its-wide-screen-foldable-global-pura-x-max-set-for-december-10-debut-what-makes-it-different-11796475665962.html
+
+- British spy chief warns of AI peril and cyber disruption ahead
+  British spy chief warns of AI
+  🔗 https://www.livemint.com/technology/british-spy-chief-warns-of-ai-peril-and-cyber-disruption-ahead-11796469868452.html
+
+- Bill Gates calls AI “replacement for human cognition”, warns US, China firms crossing “dangerous” thresholds
+  Microsoft co-founder Bill Gates has cautioned against the risks of the intensifying global artificial intelligence (AI) race. Gates describes AI as a potential “replacement for human cognition
+  🔗 https://www.livemint.com/technology/bill-gates-calls-ai-replacement-for-human-cognition-warns-us-china-firms-crossing-dangerous-thresholds-11796449759546.html
 
 - GTA VI design documents enter France's national library: Why is Rockstar preserving the game's secrets?
   Rockstar Games has donated never-before-seen GTA VI design documents, sketches and working versions to France's national library.
@@ -88,117 +100,125 @@
   King Charles unveils 'human
   🔗 https://www.livemint.com/technology/king-charles-unveiling-human-centered-ai-principles-with-tech-giants-11796387511686.html
 
-- 14 million Australians affected by Woolworths cyberattack, Everyday Rewards app access restricted
-  Hackers accessed personal information of around 14 million Australian customers. Names, addresses, phone numbers and email IDs
-  🔗 https://www.livemint.com/technology/tech-news/14-million-australians-affected-by-woolworths-cyberattack-everyday-rewards-app-access-restricted-11796382403659.html
+- Stocks Slide on Tech Worries, Weak Payrolls Data: Markets Wrap - Bloomberg.com
+  Stocks Slide on Tech Worries,
+  🔗 https://news.google.com/rss/articles/CBMilAFBVV95cUxPWWNya1Q2QnhYYTBSbXZDYzgwQzA4YktTaktBSEQ2WEhsUEFMRGs0ZGcxRWhudzVvZ0NBeE1Pa1hhMnNlMzBUXzdVQUJFRXBab1E5TU1XSHVmVDdPRFFtSFdOUzhBaXotQ2lEVUJKZ1E1Mm04WkF0bnR1SC1WMURkZ3RVT0U2Q2NmYURIVjJSQU50Tm9Z?oc=5
 
-- DoorDash data breach: Hackers use AI tools to steal customer names, phone numbers and delivery addresses
-  DoorDash has confirmed a data breach in which hackers allegedly used AI tools to access customer names, email addresses, phone numbers and delivery
-  🔗 https://www.livemint.com/technology/tech-news/doordash-data-breach-hackers-use-ai-tools-to-steal-customer-names-phone-numbers-and-delivery-addresses-11796381271576.html
+- South Korea's Kospi reverses course to plunge after flirting with bull market territory - CNBC
+  South Korea's Kospi reverses course to plunge
+  🔗 https://news.google.com/rss/articles/CBMidkFVX3lxTE83UW9JT0ZNdkNKRzYxTXFsTFMyanU1UGtvTHBjVUpyYXFqM0J6ZzAtRWtoangtcDlvTGo3Zm14dlVtXzd0OFBRdmRVSENQV0k5a2JROW82azB3elBFbnZHVlVOZEtoS3ZwUUhyMWU1RWtEY09Uc1E?oc=5
 
-- Starlink India launch explained: SpaceX answers key questions on security clearance, pricing and availability
-  SpaceX says Starlink has accepted India's security requirements, completed compliance demonstrations and established local infrastructure.
-  🔗 https://www.livemint.com/technology/tech-news/starlink-india-launch-explained-spacex-answers-key-questions-on-security-clearance-pricing-and-availability-11796376824744.html
+- Why AI Capex Will Impact Markets Beyond Tech in 2027 - Goldman Sachs
+  Goldman Sachs: Why AI Capex Will
+  🔗 https://news.google.com/rss/articles/CBMipAFBVV95cUxNd3MydkpxbmRZS0dtdkhyVzc3bFBqRnllMFRwUkotdGhGX2VVdXZSMk4tc2RvaFR6WWticV9FaFpjVjVraDd2LXhlN09FSGZFWUc3Q2J6R252Z3FSSkQ4emtaRWU1WVBnbEdTSTNSZVVoUl9kRTFTSTExRnRoMnFFWHJuRmIwakNQbXNIUVlRVi15ZnpMdEJzU21ibFBxZFk0eGJDVg?oc=5
 
-- Crypto rout unlikely to fuel unwind of stablecoin Treasury holdings
-  This week saw a notable selloff in cryptocurrencies, raising alarms regarding the demand for stablecoins in Treasury bills. Analysts assert that the Treasury market is capable of absorbing a gradual withdrawal from the crypto space.
-  🔗 https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/crypto-rout-unlikely-to-fuel-unwind-of-stablecoin-treasury-holdings/articleshow/136465364.cms
+- US job market shrinks unexpectedly as economy loses 6,000 jobs in November - Al Jazeera
+  US job market shrinks unexpectedly as economy loses 6,
+  🔗 https://news.google.com/rss/articles/CBMilwFBVV95cUxOYUVQOFd3ajkwUlBNTmJPcFZXajdjckk3SHRUSWxXVkRrM2dJNWtDRkM1RkIySzZ5NVZHZkJGQ0VONUR0YmV2ZkR5aGtQbUpSLWh0NnRzSUdrRkk2WTlFM2JzM3VndTlGM21DbWFNTlNJbWY5RUlJblRmNmRnNURRR0xORTJQTlh3dHp0RUhPUmNBVDBETW1F0gGcAUFVX3lxTE5DWGEtSXR6SkVnNF9HWjdTdHE3R2VDa3NabUJ0UjlHTF9tWGVzLXhKYmtsY2JTVmJDamtQR1pNWEtqcFRYdmw2OVltY0ctcmgzR1hURzYzNmRYTEJkc29RYUtvUGRoYjVDeVlIaXJNd0RRYXJwQmNsZm5ZN0tMN1RHZFJWQ0tDTFhfcXFydnB2SmtEdS1qdGVKVTZiTg?oc=5
 
-- Carl Icahn's firm hits record low after report bondholders hire advisers amid debt selloff
-  Icahn Enterprises is facing troubled waters as its share value plummets to a historic low. Bondholders are seeking legal counsel and exploring collaborative strategies to tackle the firm’s considerable debt.
-  🔗 https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/carl-icahns-firm-hits-record-low-after-report-bondholders-hire-advisers-amid-debt-selloff/articleshow/136465313.cms
+- Daily Sugar Market Update By Vizzie – 04/12/2026 - ChiniMandi
+  Daily Sugar Market Update By V
+  🔗 https://news.google.com/rss/articles/CBMif0FVX3lxTE1MWjlmTXJVYVlsVXZMMld1OGR5RmFJTmpnZGVHNXZBcFJQbl94b0xKU0dtWGs0RHJBNUY2UEJ2a09uNUxYaUx6UnJmN1NZeTAxb3J6YnF6dXl5Y1IxODdnTFF5OGwxeVM5QmI1VjJSYjFrRkRYQ2pKQkpRLThSdE0?oc=5
 
-- Oracle's five-year CDS widens to new peak, bond yield hits record high
-  Oracle's credit default swap experienced a notable surge amid reports indicating OpenAI fell short of revenue targets by nearly 20 percent. This development pushed the yield on Oracle's bonds to unprecedented levels, raising alarm among investors. The company's stock took
-  🔗 https://economictimes.indiatimes.com/markets/us-stocks/news/oracles-five-year-cds-widens-to-new-peak-bond-yield-hits-record-high/articleshow/136465251.cms
+- Jensen Huang Grilled by US Senators: Confessions, Chip Smuggling &amp; Unanswered Questions
+  
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/jensen-huang-grilled-by-us-senators-confessions-chip-smuggling-unanswered-questions/videoshow/136479101.cms
 
-- Blackstone private credit fund redemption requests dip in fourth quarter
-  The Blackstone Private Credit Fund saw a minor decline in the fourth quarter's tender offer. As the world's largest private credit fund at $74.5 billion, BCRED signals a broader trend of decreasing withdrawal pressures.
-  🔗 https://economictimes.indiatimes.com/markets/us-stocks/news/blackstone-private-credit-fund-redemption-requests-dip-in-fourth-quarter/articleshow/136459616.cms
+- Wall Street's big money-makers: These 11 S&amp;P 500 stocks deliver up to 759% returns in 2026
+  11 S&amp;P 500 stocks have generated returns ranging from 110.
+  🔗 https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/wall-streets-big-money-makers-these-11-sampp-500-stocks-deliver-up-to-759-returns-in-2026/slideshow/136476634.cms
 
-- Nasdaq to pay $8 mln to settle US SEC charges over microcap IPOs
-  The US Securities and Exchange Commission charged Nasdaq for not adhering to its listing rules. This charge involved over 50 microcap IPO applications that faced scrutiny for volatility risks. Nasdaq reportedly had prior knowledge of concerning trading activities related to
-  🔗 https://economictimes.indiatimes.com/markets/us-stocks/news/nasdaq-to-pay-8-mln-to-settle-us-sec-charges-over-microcap-ipos/articleshow/136459554.cms
+- Concurrent Gainers: 4 stocks gain for 5 days in a row
+  4 stocks from the BSE 500 index advanced in all five consecutive sessions from November 30 to December 4.
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-4-stocks-gain-for-5-days-in-a-row/slideshow/136474250.cms
 
-- 2 Jaish Terrorists Arrested In Delhi, Were Planning Attacks Across India: Sources - NDTV
-  2 Jaish Terrorists Arrested In Delhi,
-  🔗 https://news.google.com/rss/articles/CBMizwFBVV95cUxQMG16V3hJTllXbnZMUkxlNE00VjM1T1drWHV6Q2pVZnZITFIwYzEyXzNyRndiSlBYTlp2RzBHeExDSzBnN18xX2t1a1VVdUl6d2JjdnZwZV90Z2xvM3k1V3MtdmphUGd2ckVMLThoRWphUVZEcjB5SDU2ZXdPdFEzaGN1eXh6YUlMWHpVVWlGS3prblgzM19CSkxOMXRHd2NHUFpOX0FwMVZsdHI4YXRVTlMwRVFmT1hiT1ZXZGJlVi1saEdCNzl0bGFmTmQ1ZmfSAdcBQVVfeXFMTnRRQUswUnpUaFlsRm1rRG9OQWkxQ1ZidWVoOXpFQ2NaUHNIXzFxdXctSV8wSEl0MVNVTkF0dWlGc2daMFFJWkRKbW9pOGYxQzB0UENXSS1qX0t6WEpJRElMcGhfdXZSNFpZM0lwUEc5aE9vcGVYWENIR0R3MjVVcXdMVXNOUWlIUW9LMGhSd0xNT0F4UnhTbVptRWVlQU1OUnRPd0dtVmJ4MUZkbkJBYUJiMzBacF9pNnl4allHcU9LaEtOMVpuLTg5aUVKMzN3UUp1QXI0SzQ?oc=5
+- Coal India and Infosys among 5 stocks with highest dividend yield. Check details
+  Here are the top 5 stocks with the highest dividend yield, as reported by ETWealth.
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/coal-india-and-infosys-among-5-stocks-with-highest-dividend-yield-check-details/slideshow/136474106.cms
 
-- India’s nine-member shooting contingent is set to begin ISSF World Cup Final campaign in Rome - News On AIR
-  India’s nine-member shooting contingent is set to begin ISSF
-  🔗 https://news.google.com/rss/articles/CBMiugFBVV95cUxNYVVra19DaGQ4SkNsWjE0aVRWcW8xVU9hSXNfQXBrMEtHallkb01wbWtST2x0Qzc2eUVEdTZCc21TNUF0Z2luOEd3UmtUeTY0QUxGeGpkamRVTVBEaHhSMGpwWUJTcmFUMEdYTTVISy15UVNDekN3S2RoRVJMZjNjbzRhMWdNWWhNdEs2NVNpb0haRC14U19taU9FdndiUnZiSkJrdXA4bEJDNUFfV0FsdGR1aVJ5QXZ6RWc?oc=5
+- Weekly Winners! These 7 Nifty 500 stocks delivered double-digit returns of up to 24%
+  HEG Advanced Materials led the pack with a 23.62% surge. International Gem
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/weekly-winners-these-7-nifty-500-stocks-delivered-double-digit-returns-of-up-to-24/slideshow/136472869.cms
 
-- INDIA bloc postpones Bhopal rally against SIR; to decide fate of NCP (SP), RJD - The Hindu
-  The Hindu: India bloc postpones Bhopal rally against
-  🔗 https://news.google.com/rss/articles/CBMizgFBVV95cUxNdE9IYTZFQzJLV2ZmV1dGZkRYSkdIVkpRdUhTa3BvQUFXZE91VDRjYVV3WUQzMXZmeWlYZ2J5ai1GQklEUHNKYnRzQ2FEbGFKek9LUDFvSlozN1dVclN6M0hvRzZDZENJdmVkVldFRDAyZjl1LV9qcERqX0laN3N5MTVnTGJwTV90RjFvSEMzdWtPTnNpVTd5b1JrYnRkVVY2TXMyNjg1ZVZfNk5Vc1IxWjFiS1RyUl9VSUJ0WmNDM2J5SC1IVGtTWW9xblpFQdIB1AFBVV95cUxQM1NCQ3QtMUZDUk92NmFEcnNaaFEtNEFPOElkY0gwRHUyeHBhY1NuUGY3Ui1kQXhkZnU0QTluNkdmWE1ycnlHRlZfMEg3Sm9XXzJvWFlHMEYxZkRfcjY0azQydDJMdlVpdUVkZ2JsWmdVNklhaHlfSzhDX0hNdWZZc3NzVVBFMlNyY3FMRTV5ZFNHRGl6Nk1zZi1TbVhGSktNNDltTWJGLTBKdjNjSFh2WEFjeHBhems4YlVDYzRRXzFiVGh3UFRGeDJHWnJYWDJRLW1HQQ?oc=5
+- "Many Einsteins In INDIA Bloc, They Don't Need Me": Asaduddin Owaisi Targets Rahul Gandhi - NDTV
+  "Many Einsteins In INDIA Bloc,
+  🔗 https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMHUwbnJpakJnUnB1a3ItbUxXQ0diVnNGcUJvSTAxSF9BODhseS1iUjJpQWZ3QWhMSFBvVzlhaFNhUUdKbDVKR3B0aEJwM1R1eUwzN3hPSEFvdldUdkFHWk9FWENLOTBqNzlBTm1mVHpiT3R3R050N3VONlc2aW1WRWdITnFMdzB4U2l4ODhKWjZpVWtMcXd2a3k3cE1OMk5NcEdTY0o0WFotUUlRdm1WLXliRXFxTDJ1WVctbmtBMzNiWWFmb2lMbGFGcjFMOWNmTGlZTW1qX01Hc0w1cmstTjVR0gHqAUFVX3lxTE1zUDhVVE05MVdBQURoeEJPeE51YmpZWElnTXdmYkNjQ1lnUHFkTXBGdkdzVTd6SWVqVWluY3VkamtuQVE4aHhGOTdlT3dVRXl2VUdtWkM5ZEZoTF9xRzA4TjZUeTA0MEtjenBoQWd1cU9HbF9uQTJpTlNSRUFLV3ZzZE1KeGlIcmVFcXZrSUp3a1gzMGpoaVdsTzN1ZDJ0VkhtM2VuY1I4UGpIOEM5LWRsbXZWRGpsWHpPaTZVRFhGTnRYWUhlaHo0MkxUVVhWWDhsdTR3QVFhR3ZEX194TFV2TFZEOU1OS09HQQ?oc=5
 
-- President Prorogues Lok Sabha, Rajya Sabha After Delimitation Bill Passage - NDTV
-  President Prorogues Lok Sabha,
-  🔗 https://news.google.com/rss/articles/CBMiyAFBVV95cUxPN1pCNllPR3N4X0cxdkpZTGV1cW01d3g4TVJiMjdiZjlBVFczY3Z1cXpKZWg1RVZVZm4tQV9nR2hXUTZCU2tnYkdWYU1xdjNTenlJa1o5MWFlVFRtRG9lUDg5WUd3SVZLXzFvTEdmeGhQUUQzVUs5alljRlNMUjFPel9GMEptcUJHNXRwbDN5V3UxaVd5WUpnTFVNaEZlNTFud3hWVlJWZldUYnRhdTg5c3lIb21ZZFFHVTVqV1huUTd1MnNYMDYya9IB0AFBVV95cUxPU3ZIcFdqSzFIUzRydkR4ZE9ybUVWZW5kT3hxUkJIczNqRklqR2cwZUtGSzJIUXpfR3pISUs2MmI2QThnS1RFbjM2YVJ6SHRuYUpjM2V5RDYxbmdEZ1RtWm1pLUI4ZWNKTmNIU3l4MWtkNUpEMV9vazYtWVhvVURRX0MxUHRrMFZKdmJld09kVmI0Zl9JVmluVXNOcldSMm0xQzc4aTZhSHpneTY3MDFRM1R0MHFUV240dE8zY21PUUp1dEM1a1A1bVdOYUpnOW1q?oc=5
+- MSU men’s hockey team crowned south zone champions; qualifies for all-India inter-university championship - The Hindu
+  MSU men’s hockey team crowned south zone champions
+  🔗 https://news.google.com/rss/articles/CBMi_AFBVV95cUxQRDBwYm91dVIwR0V1d1FHbDJTNEthbjJDT2pWYnNSNjlOOTVKdEVjaEN2ZW51bVZSelNqQklVTTEwUjFJLVVqRjRWMUxucWN6VjYwM3BoZE54bEI1UWRSLXFKZG9KT19FUDVWZ3dPYmtrVGttMXRheFZYX1JnbTlhOTc3NzRiSUJtenk1TW5GN1JPdUtpdFVnTlNxZnhOSzR1YS1KNzB1TkJsNFlUWk5HUXEtWl9ac0daV29wQ3djZnlaNE1qOVJxVU96MGY0eVRmOXhtcmF2bGJuWEFyaHR4REpmQ2loUTdKa0l3T3pwYTlGb1BhazBDZGRjOVHSAYMCQVVfeXFMTUJHaU9WS1ZxYnJGZHdPcUdla1JKODlyNnFfUzFMM25HRmw4c2s2VHNYSk5RNlZ5OVdRMkxqOHhMZmRIU3FPeG9jMnUyUDBWaWxtM1FXT2FxUnVEZjNreldWRnNSeEZhbFVRUmdSZ0V1cE1VRklVeWZoUERQT3Ztc2h3WWY4cHFCbF9HTS1lYjhucjA5UC1mVm12VVdBWjV6aUMxWUFYNWUzbDUtdml5cFBSbmZqV3NmenI5WmwxS0VvT1lBbGZBZXBRQ1FkWWl3OVFQS0ZSd3ZlRVotbHE0cG1BamgxR1BEUkZDM3BrNUxHUEMxbFlZTTlXUEg3YzR2NHU0TQ?oc=5
 
-- Kamal Haasan Defends Delimitation Bill In Rajya Sabha, Slams "Traitor" Jibes - NDTV
-  Kamal Haasan defends Delimitation
-  🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxQcXlDODNPUHM0ajZWVjFqME05RHNtdXlfUTl0UXhHZ2pUQ2dFRV9EOWxnWURwS2ZIemktZlJNd0ZjTjIzQkpMZ1ZQOUFaMHhrc3BWU2Q2UW9mQjYyX1hrU2NEWkl6SHNyRFdTZGQ1TE8td0M4bFVQdExGb1cyeVhfYkxKMlBLOTFEUUh1WUZrUWJlMk5nOE1RMmNtTlJaVFhiRENXT1RhM0lkeVlhQzdhWXhWTEjSAbwBQVVfeXFMTWp4aHhhZGNvbThheUgzZzBvc19tNExqYjhaMmlybXBjRG10S3BoMEJDTmhva0x5TThQQ2p0dk91UmNKeWN2VnJQcEJKNlRqTDdVVC0tZ2JOOUloUlJ5UHJBa1dUUXcxMThKWDdMUXZZc1dDMDkzUE9jclN3WWpHZ3JDd2JCOUZzUTJoa0RkX0dpRUdVZXp4SFRwaEpvaDBEMUs1WEJ4VzA5SFVYWWdJY2NUYURIeUhPeThseXo?oc=5
+- Defence Minister invites global defence leaders to Aero India 2027 | Akashvani News - News On AIR
+  Defence Minister invites global defence leaders to Aero India 2027.
+  🔗 https://news.google.com/rss/articles/CBMilwFBVV95cUxOMG5SUmtpZHJKWC1FUHVfU1JudkVKUmlqX0dUN3A1ZlZtVU94Q0xJaE9NdnROZ2g2amFYczVkUzR6RVlaMmU4YlZSMVZxUHZIdU1PY2FiRjlHR3AwY2duUkZ1Nmg0ZWRvcnMyZXpzaEVrZDBhUEE4YXN1RnQtekw5XzJ4WWpHd2NHdzduSGhFaUl4Vm5WSXRv?oc=5
 
-- Flipkart Seeks RBI Nod To Transfer Lending Business To PhonePe: Report
-  Flipkart has reportedly approached the Reserve Bank of India (RBI) to transfer its NBFC licence to PhonePe.
-  🔗 https://inc42.com/buzz/flipkart-seeks-rbi-nod-to-transfer-lending-business-to-phonepe-report/
+- The air in our city is now so toxic, we limit our three-year-old's time outside - BBC
+  The air in our city is now so toxic, we limit our
+  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NSzVDV3Jabnd2QkM0RjNwRzk5ZkJrTEZidXVTLTBLZE1relFKWktjSGViSnh0bG9sZUJEM2swdHVNekhjZ19wY3F6VWhBS1FILWF3ZEFxSXN3bkU?oc=5
 
-- Shalimar Paints Receive Exchanges Nod For Infra.Market Share Swap
-  Building materials unicorn Infra.Market moved a step closer to entering the public markets via a reverse merger with listed Shalimar.
-  🔗 https://inc42.com/buzz/shalimar-paints-receive-exchanges-nod-for-infra-market-share-swap/
+- India news: Rajya Sabha approves delimitation bill after fiery debate - DW.com
+  Rajya Sabha approves delimitation bill
+  🔗 https://news.google.com/rss/articles/CBMipwFBVV95cUxNQlgxRk5GY0lfMlNaVVE0R1hSZ3QzV3Y5U1pEdFo0eWJLa1N4Z2xmVG9TbXhNY2RhenpkOWhJeFBua09VOWxJbVBTSm1NTnQ4UXM3UjIxM05zOVpxMWxoS09RYzhQZThrc3dYU2VrV2pST3lMSkx4RUZiWHVwY1V0eHE3aV9MZU9OLXpZMkdPRDZRVjg2TV9KS3lOYmJ3eWpyVl9sN2FnZw?oc=5
 
-- Razorpay Eyes International, Consumer Business Expansion After Core B2B Turns Profitable
-  IPO-bound fintech unicorn Razorpay is looking to expand its international and consumer businesses after its core India B2B segment turned profitable.
-  🔗 https://inc42.com/buzz/razorpay-eyes-international-consumer-business-expansion-after-core-b2b-turns-profitable/
+- Indian Soonicorn Tracker: List Of India’s Unicorns Of Tomorrow
+  The days when almost every other fast-growing startup could attract large investor cheques are over.
+  🔗 https://inc42.com/features/indian-soonicorn-tracker-list-of-indias-unicorns-of-tomorrow/
 
-- Govt Puts Aadhaar, NPCI On Cybersecurity Alert, Pushes For PQC Adoption
-  The Central government has reportedly put key digital public infrastructure (DPI) platforms, including Aadhaar and the NPCI, on alert for cyber-
-  🔗 https://inc42.com/buzz/govt-puts-aadhaar-npci-on-cybersecurity-alert-pushes-for-pqc-adoption/
+- Groww, PhysicsWallah Gain As New-Age Tech Stocks Add $4 Bn In M-Cap This Week
+  Groww, PhysicsWallah Gain As New-Age Tech Stocks Add $4 Bn In M-Cap This Week.
+  🔗 https://inc42.com/buzz/groww-physicswallah-gain-as-new-age-tech-stocks-add-4-bn-in-m-cap-this-week/
 
-- [Update] Travelstack IPO Subscribed 15% On Day 1
-  Travelstack Raises ₹298 Cr From Anchor Investors Ahead Of IPO.
-  🔗 https://inc42.com/buzz/travelstack-ipo-subscribed-15-on-day-1-till-now/
+- Indian Listed New-Age Tech Company Tracker: Market Cap, Revenue & More
+  For years, we at Inc42 have tracked the Indian tech startup ecosystem and seen it grow from a kid to a billion-dollar company.
+  🔗 https://inc42.com/features/indian-listed-new-age-tech-company-tracker-market-cap-revenue-more/
 
-- 2 Jaish Terrorists Arrested In Delhi, Were Planning Attacks Across India: Sources - NDTV
-  2 Jaish Terrorists Arrested In Delhi,
-  🔗 https://news.google.com/rss/articles/CBMizwFBVV95cUxQMG16V3hJTllXbnZMUkxlNE00VjM1T1drWHV6Q2pVZnZITFIwYzEyXzNyRndiSlBYTlp2RzBHeExDSzBnN18xX2t1a1VVdUl6d2JjdnZwZV90Z2xvM3k1V3MtdmphUGd2ckVMLThoRWphUVZEcjB5SDU2ZXdPdFEzaGN1eXh6YUlMWHpVVWlGS3prblgzM19CSkxOMXRHd2NHUFpOX0FwMVZsdHI4YXRVTlMwRVFmT1hiT1ZXZGJlVi1saEdCNzl0bGFmTmQ1ZmfSAdcBQVVfeXFMTnRRQUswUnpUaFlsRm1rRG9OQWkxQ1ZidWVoOXpFQ2NaUHNIXzFxdXctSV8wSEl0MVNVTkF0dWlGc2daMFFJWkRKbW9pOGYxQzB0UENXSS1qX0t6WEpJRElMcGhfdXZSNFpZM0lwUEc5aE9vcGVYWENIR0R3MjVVcXdMVXNOUWlIUW9LMGhSd0xNT0F4UnhTbVptRWVlQU1OUnRPd0dtVmJ4MUZkbkJBYUJiMzBacF9pNnl4allHcU9LaEtOMVpuLTg5aUVKMzN3UUp1QXI0SzQ?oc=5
+- Madhuri Dixit’s Son Ryan Nene’s AI Startup Interlatent Secures Y Combinator Backing
+  AI startup Interlatent, cofounded by actor Madhuri Dixit’s son Ryan Nene, announced that it has secured backing from Y Combinator.
+  🔗 https://inc42.com/buzz/madhuri-dixits-son-ryan-nenes-ai-startup-interlatent-secures-y-combinator-backing/
 
-- India’s nine-member shooting contingent is set to begin ISSF World Cup Final campaign in Rome - News On AIR
-  India’s nine-member shooting contingent is set to begin ISSF
-  🔗 https://news.google.com/rss/articles/CBMiugFBVV95cUxNYVVra19DaGQ4SkNsWjE0aVRWcW8xVU9hSXNfQXBrMEtHallkb01wbWtST2x0Qzc2eUVEdTZCc21TNUF0Z2luOEd3UmtUeTY0QUxGeGpkamRVTVBEaHhSMGpwWUJTcmFUMEdYTTVISy15UVNDekN3S2RoRVJMZjNjbzRhMWdNWWhNdEs2NVNpb0haRC14U19taU9FdndiUnZiSkJrdXA4bEJDNUFfV0FsdGR1aVJ5QXZ6RWc?oc=5
+- InCred’s H1 FY27 Profit Jumps 65% YoY To ₹320 Cr, Eyes Secured Lending Expansion
+  InCred Holdings, the parent of lending tech unicorn InCred Finance, reported a 65.4% increase in consolidated net profit to&#8230;.
+  🔗 https://inc42.com/buzz/increds-h1-fy27-profit-jumps-65-yoy-to-%e2%82%b9320-cr-eyes-secured-lending-expansion/
 
-- INDIA bloc postpones Bhopal rally against SIR; to decide fate of NCP (SP), RJD - The Hindu
-  The Hindu: India bloc postpones Bhopal rally against
-  🔗 https://news.google.com/rss/articles/CBMizgFBVV95cUxNdE9IYTZFQzJLV2ZmV1dGZkRYSkdIVkpRdUhTa3BvQUFXZE91VDRjYVV3WUQzMXZmeWlYZ2J5ai1GQklEUHNKYnRzQ2FEbGFKek9LUDFvSlozN1dVclN6M0hvRzZDZENJdmVkVldFRDAyZjl1LV9qcERqX0laN3N5MTVnTGJwTV90RjFvSEMzdWtPTnNpVTd5b1JrYnRkVVY2TXMyNjg1ZVZfNk5Vc1IxWjFiS1RyUl9VSUJ0WmNDM2J5SC1IVGtTWW9xblpFQdIB1AFBVV95cUxQM1NCQ3QtMUZDUk92NmFEcnNaaFEtNEFPOElkY0gwRHUyeHBhY1NuUGY3Ui1kQXhkZnU0QTluNkdmWE1ycnlHRlZfMEg3Sm9XXzJvWFlHMEYxZkRfcjY0azQydDJMdlVpdUVkZ2JsWmdVNklhaHlfSzhDX0hNdWZZc3NzVVBFMlNyY3FMRTV5ZFNHRGl6Nk1zZi1TbVhGSktNNDltTWJGLTBKdjNjSFh2WEFjeHBhems4YlVDYzRRXzFiVGh3UFRGeDJHWnJYWDJRLW1HQQ?oc=5
+- "Many Einsteins In INDIA Bloc, They Don't Need Me": Asaduddin Owaisi Targets Rahul Gandhi - NDTV
+  "Many Einsteins In INDIA Bloc,
+  🔗 https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMHUwbnJpakJnUnB1a3ItbUxXQ0diVnNGcUJvSTAxSF9BODhseS1iUjJpQWZ3QWhMSFBvVzlhaFNhUUdKbDVKR3B0aEJwM1R1eUwzN3hPSEFvdldUdkFHWk9FWENLOTBqNzlBTm1mVHpiT3R3R050N3VONlc2aW1WRWdITnFMdzB4U2l4ODhKWjZpVWtMcXd2a3k3cE1OMk5NcEdTY0o0WFotUUlRdm1WLXliRXFxTDJ1WVctbmtBMzNiWWFmb2lMbGFGcjFMOWNmTGlZTW1qX01Hc0w1cmstTjVR0gHqAUFVX3lxTE1zUDhVVE05MVdBQURoeEJPeE51YmpZWElnTXdmYkNjQ1lnUHFkTXBGdkdzVTd6SWVqVWluY3VkamtuQVE4aHhGOTdlT3dVRXl2VUdtWkM5ZEZoTF9xRzA4TjZUeTA0MEtjenBoQWd1cU9HbF9uQTJpTlNSRUFLV3ZzZE1KeGlIcmVFcXZrSUp3a1gzMGpoaVdsTzN1ZDJ0VkhtM2VuY1I4UGpIOEM5LWRsbXZWRGpsWHpPaTZVRFhGTnRYWUhlaHo0MkxUVVhWWDhsdTR3QVFhR3ZEX194TFV2TFZEOU1OS09HQQ?oc=5
 
-- President Prorogues Lok Sabha, Rajya Sabha After Delimitation Bill Passage - NDTV
-  President Prorogues Lok Sabha,
-  🔗 https://news.google.com/rss/articles/CBMiyAFBVV95cUxPN1pCNllPR3N4X0cxdkpZTGV1cW01d3g4TVJiMjdiZjlBVFczY3Z1cXpKZWg1RVZVZm4tQV9nR2hXUTZCU2tnYkdWYU1xdjNTenlJa1o5MWFlVFRtRG9lUDg5WUd3SVZLXzFvTEdmeGhQUUQzVUs5alljRlNMUjFPel9GMEptcUJHNXRwbDN5V3UxaVd5WUpnTFVNaEZlNTFud3hWVlJWZldUYnRhdTg5c3lIb21ZZFFHVTVqV1huUTd1MnNYMDYya9IB0AFBVV95cUxPU3ZIcFdqSzFIUzRydkR4ZE9ybUVWZW5kT3hxUkJIczNqRklqR2cwZUtGSzJIUXpfR3pISUs2MmI2QThnS1RFbjM2YVJ6SHRuYUpjM2V5RDYxbmdEZ1RtWm1pLUI4ZWNKTmNIU3l4MWtkNUpEMV9vazYtWVhvVURRX0MxUHRrMFZKdmJld09kVmI0Zl9JVmluVXNOcldSMm0xQzc4aTZhSHpneTY3MDFRM1R0MHFUV240dE8zY21PUUp1dEM1a1A1bVdOYUpnOW1q?oc=5
+- MSU men’s hockey team crowned south zone champions; qualifies for all-India inter-university championship - The Hindu
+  MSU men’s hockey team crowned south zone champions
+  🔗 https://news.google.com/rss/articles/CBMi_AFBVV95cUxQRDBwYm91dVIwR0V1d1FHbDJTNEthbjJDT2pWYnNSNjlOOTVKdEVjaEN2ZW51bVZSelNqQklVTTEwUjFJLVVqRjRWMUxucWN6VjYwM3BoZE54bEI1UWRSLXFKZG9KT19FUDVWZ3dPYmtrVGttMXRheFZYX1JnbTlhOTc3NzRiSUJtenk1TW5GN1JPdUtpdFVnTlNxZnhOSzR1YS1KNzB1TkJsNFlUWk5HUXEtWl9ac0daV29wQ3djZnlaNE1qOVJxVU96MGY0eVRmOXhtcmF2bGJuWEFyaHR4REpmQ2loUTdKa0l3T3pwYTlGb1BhazBDZGRjOVHSAYMCQVVfeXFMTUJHaU9WS1ZxYnJGZHdPcUdla1JKODlyNnFfUzFMM25HRmw4c2s2VHNYSk5RNlZ5OVdRMkxqOHhMZmRIU3FPeG9jMnUyUDBWaWxtM1FXT2FxUnVEZjNreldWRnNSeEZhbFVRUmdSZ0V1cE1VRklVeWZoUERQT3Ztc2h3WWY4cHFCbF9HTS1lYjhucjA5UC1mVm12VVdBWjV6aUMxWUFYNWUzbDUtdml5cFBSbmZqV3NmenI5WmwxS0VvT1lBbGZBZXBRQ1FkWWl3OVFQS0ZSd3ZlRVotbHE0cG1BamgxR1BEUkZDM3BrNUxHUEMxbFlZTTlXUEg3YzR2NHU0TQ?oc=5
 
-- Kamal Haasan Defends Delimitation Bill In Rajya Sabha, Slams "Traitor" Jibes - NDTV
-  Kamal Haasan defends Delimitation
-  🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxQcXlDODNPUHM0ajZWVjFqME05RHNtdXlfUTl0UXhHZ2pUQ2dFRV9EOWxnWURwS2ZIemktZlJNd0ZjTjIzQkpMZ1ZQOUFaMHhrc3BWU2Q2UW9mQjYyX1hrU2NEWkl6SHNyRFdTZGQ1TE8td0M4bFVQdExGb1cyeVhfYkxKMlBLOTFEUUh1WUZrUWJlMk5nOE1RMmNtTlJaVFhiRENXT1RhM0lkeVlhQzdhWXhWTEjSAbwBQVVfeXFMTWp4aHhhZGNvbThheUgzZzBvc19tNExqYjhaMmlybXBjRG10S3BoMEJDTmhva0x5TThQQ2p0dk91UmNKeWN2VnJQcEJKNlRqTDdVVC0tZ2JOOUloUlJ5UHJBa1dUUXcxMThKWDdMUXZZc1dDMDkzUE9jclN3WWpHZ3JDd2JCOUZzUTJoa0RkX0dpRUdVZXp4SFRwaEpvaDBEMUs1WEJ4VzA5SFVYWWdJY2NUYURIeUhPeThseXo?oc=5
+- Defence Minister invites global defence leaders to Aero India 2027 | Akashvani News - News On AIR
+  Defence Minister invites global defence leaders to Aero India 2027.
+  🔗 https://news.google.com/rss/articles/CBMilwFBVV95cUxOMG5SUmtpZHJKWC1FUHVfU1JudkVKUmlqX0dUN3A1ZlZtVU94Q0xJaE9NdnROZ2g2amFYczVkUzR6RVlaMmU4YlZSMVZxUHZIdU1PY2FiRjlHR3AwY2duUkZ1Nmg0ZWRvcnMyZXpzaEVrZDBhUEE4YXN1RnQtekw5XzJ4WWpHd2NHdzduSGhFaUl4Vm5WSXRv?oc=5
 
-- 2 Jaish Terrorists Arrested In Delhi, Were Planning Attacks Across India: Sources - NDTV
-  2 Jaish Terrorists Arrested In Delhi,
-  🔗 https://news.google.com/rss/articles/CBMizwFBVV95cUxQMG16V3hJTllXbnZMUkxlNE00VjM1T1drWHV6Q2pVZnZITFIwYzEyXzNyRndiSlBYTlp2RzBHeExDSzBnN18xX2t1a1VVdUl6d2JjdnZwZV90Z2xvM3k1V3MtdmphUGd2ckVMLThoRWphUVZEcjB5SDU2ZXdPdFEzaGN1eXh6YUlMWHpVVWlGS3prblgzM19CSkxOMXRHd2NHUFpOX0FwMVZsdHI4YXRVTlMwRVFmT1hiT1ZXZGJlVi1saEdCNzl0bGFmTmQ1ZmfSAdcBQVVfeXFMTnRRQUswUnpUaFlsRm1rRG9OQWkxQ1ZidWVoOXpFQ2NaUHNIXzFxdXctSV8wSEl0MVNVTkF0dWlGc2daMFFJWkRKbW9pOGYxQzB0UENXSS1qX0t6WEpJRElMcGhfdXZSNFpZM0lwUEc5aE9vcGVYWENIR0R3MjVVcXdMVXNOUWlIUW9LMGhSd0xNT0F4UnhTbVptRWVlQU1OUnRPd0dtVmJ4MUZkbkJBYUJiMzBacF9pNnl4allHcU9LaEtOMVpuLTg5aUVKMzN3UUp1QXI0SzQ?oc=5
+- The air in our city is now so toxic, we limit our three-year-old's time outside - BBC
+  The air in our city is now so toxic, we limit our
+  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NSzVDV3Jabnd2QkM0RjNwRzk5ZkJrTEZidXVTLTBLZE1relFKWktjSGViSnh0bG9sZUJEM2swdHVNekhjZ19wY3F6VWhBS1FILWF3ZEFxSXN3bkU?oc=5
 
-- India’s nine-member shooting contingent is set to begin ISSF World Cup Final campaign in Rome - News On AIR
-  India’s nine-member shooting contingent is set to begin ISSF
-  🔗 https://news.google.com/rss/articles/CBMiugFBVV95cUxNYVVra19DaGQ4SkNsWjE0aVRWcW8xVU9hSXNfQXBrMEtHallkb01wbWtST2x0Qzc2eUVEdTZCc21TNUF0Z2luOEd3UmtUeTY0QUxGeGpkamRVTVBEaHhSMGpwWUJTcmFUMEdYTTVISy15UVNDekN3S2RoRVJMZjNjbzRhMWdNWWhNdEs2NVNpb0haRC14U19taU9FdndiUnZiSkJrdXA4bEJDNUFfV0FsdGR1aVJ5QXZ6RWc?oc=5
+- India news: Rajya Sabha approves delimitation bill after fiery debate - DW.com
+  Rajya Sabha approves delimitation bill
+  🔗 https://news.google.com/rss/articles/CBMipwFBVV95cUxNQlgxRk5GY0lfMlNaVVE0R1hSZ3QzV3Y5U1pEdFo0eWJLa1N4Z2xmVG9TbXhNY2RhenpkOWhJeFBua09VOWxJbVBTSm1NTnQ4UXM3UjIxM05zOVpxMWxoS09RYzhQZThrc3dYU2VrV2pST3lMSkx4RUZiWHVwY1V0eHE3aV9MZU9OLXpZMkdPRDZRVjg2TV9KS3lOYmJ3eWpyVl9sN2FnZw?oc=5
 
-- INDIA bloc postpones Bhopal rally against SIR; to decide fate of NCP (SP), RJD - The Hindu
-  The Hindu: India bloc postpones Bhopal rally against
-  🔗 https://news.google.com/rss/articles/CBMizgFBVV95cUxNdE9IYTZFQzJLV2ZmV1dGZkRYSkdIVkpRdUhTa3BvQUFXZE91VDRjYVV3WUQzMXZmeWlYZ2J5ai1GQklEUHNKYnRzQ2FEbGFKek9LUDFvSlozN1dVclN6M0hvRzZDZENJdmVkVldFRDAyZjl1LV9qcERqX0laN3N5MTVnTGJwTV90RjFvSEMzdWtPTnNpVTd5b1JrYnRkVVY2TXMyNjg1ZVZfNk5Vc1IxWjFiS1RyUl9VSUJ0WmNDM2J5SC1IVGtTWW9xblpFQdIB1AFBVV95cUxQM1NCQ3QtMUZDUk92NmFEcnNaaFEtNEFPOElkY0gwRHUyeHBhY1NuUGY3Ui1kQXhkZnU0QTluNkdmWE1ycnlHRlZfMEg3Sm9XXzJvWFlHMEYxZkRfcjY0azQydDJMdlVpdUVkZ2JsWmdVNklhaHlfSzhDX0hNdWZZc3NzVVBFMlNyY3FMRTV5ZFNHRGl6Nk1zZi1TbVhGSktNNDltTWJGLTBKdjNjSFh2WEFjeHBhems4YlVDYzRRXzFiVGh3UFRGeDJHWnJYWDJRLW1HQQ?oc=5
+- "Many Einsteins In INDIA Bloc, They Don't Need Me": Asaduddin Owaisi Targets Rahul Gandhi - NDTV
+  "Many Einsteins In INDIA Bloc,
+  🔗 https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMHUwbnJpakJnUnB1a3ItbUxXQ0diVnNGcUJvSTAxSF9BODhseS1iUjJpQWZ3QWhMSFBvVzlhaFNhUUdKbDVKR3B0aEJwM1R1eUwzN3hPSEFvdldUdkFHWk9FWENLOTBqNzlBTm1mVHpiT3R3R050N3VONlc2aW1WRWdITnFMdzB4U2l4ODhKWjZpVWtMcXd2a3k3cE1OMk5NcEdTY0o0WFotUUlRdm1WLXliRXFxTDJ1WVctbmtBMzNiWWFmb2lMbGFGcjFMOWNmTGlZTW1qX01Hc0w1cmstTjVR0gHqAUFVX3lxTE1zUDhVVE05MVdBQURoeEJPeE51YmpZWElnTXdmYkNjQ1lnUHFkTXBGdkdzVTd6SWVqVWluY3VkamtuQVE4aHhGOTdlT3dVRXl2VUdtWkM5ZEZoTF9xRzA4TjZUeTA0MEtjenBoQWd1cU9HbF9uQTJpTlNSRUFLV3ZzZE1KeGlIcmVFcXZrSUp3a1gzMGpoaVdsTzN1ZDJ0VkhtM2VuY1I4UGpIOEM5LWRsbXZWRGpsWHpPaTZVRFhGTnRYWUhlaHo0MkxUVVhWWDhsdTR3QVFhR3ZEX194TFV2TFZEOU1OS09HQQ?oc=5
 
-- President Prorogues Lok Sabha, Rajya Sabha After Delimitation Bill Passage - NDTV
-  President Prorogues Lok Sabha,
-  🔗 https://news.google.com/rss/articles/CBMiyAFBVV95cUxPN1pCNllPR3N4X0cxdkpZTGV1cW01d3g4TVJiMjdiZjlBVFczY3Z1cXpKZWg1RVZVZm4tQV9nR2hXUTZCU2tnYkdWYU1xdjNTenlJa1o5MWFlVFRtRG9lUDg5WUd3SVZLXzFvTEdmeGhQUUQzVUs5alljRlNMUjFPel9GMEptcUJHNXRwbDN5V3UxaVd5WUpnTFVNaEZlNTFud3hWVlJWZldUYnRhdTg5c3lIb21ZZFFHVTVqV1huUTd1MnNYMDYya9IB0AFBVV95cUxPU3ZIcFdqSzFIUzRydkR4ZE9ybUVWZW5kT3hxUkJIczNqRklqR2cwZUtGSzJIUXpfR3pISUs2MmI2QThnS1RFbjM2YVJ6SHRuYUpjM2V5RDYxbmdEZ1RtWm1pLUI4ZWNKTmNIU3l4MWtkNUpEMV9vazYtWVhvVURRX0MxUHRrMFZKdmJld09kVmI0Zl9JVmluVXNOcldSMm0xQzc4aTZhSHpneTY3MDFRM1R0MHFUV240dE8zY21PUUp1dEM1a1A1bVdOYUpnOW1q?oc=5
+- MSU men’s hockey team crowned south zone champions; qualifies for all-India inter-university championship - The Hindu
+  MSU men’s hockey team crowned south zone champions
+  🔗 https://news.google.com/rss/articles/CBMi_AFBVV95cUxQRDBwYm91dVIwR0V1d1FHbDJTNEthbjJDT2pWYnNSNjlOOTVKdEVjaEN2ZW51bVZSelNqQklVTTEwUjFJLVVqRjRWMUxucWN6VjYwM3BoZE54bEI1UWRSLXFKZG9KT19FUDVWZ3dPYmtrVGttMXRheFZYX1JnbTlhOTc3NzRiSUJtenk1TW5GN1JPdUtpdFVnTlNxZnhOSzR1YS1KNzB1TkJsNFlUWk5HUXEtWl9ac0daV29wQ3djZnlaNE1qOVJxVU96MGY0eVRmOXhtcmF2bGJuWEFyaHR4REpmQ2loUTdKa0l3T3pwYTlGb1BhazBDZGRjOVHSAYMCQVVfeXFMTUJHaU9WS1ZxYnJGZHdPcUdla1JKODlyNnFfUzFMM25HRmw4c2s2VHNYSk5RNlZ5OVdRMkxqOHhMZmRIU3FPeG9jMnUyUDBWaWxtM1FXT2FxUnVEZjNreldWRnNSeEZhbFVRUmdSZ0V1cE1VRklVeWZoUERQT3Ztc2h3WWY4cHFCbF9HTS1lYjhucjA5UC1mVm12VVdBWjV6aUMxWUFYNWUzbDUtdml5cFBSbmZqV3NmenI5WmwxS0VvT1lBbGZBZXBRQ1FkWWl3OVFQS0ZSd3ZlRVotbHE0cG1BamgxR1BEUkZDM3BrNUxHUEMxbFlZTTlXUEg3YzR2NHU0TQ?oc=5
 
-- Kamal Haasan Defends Delimitation Bill In Rajya Sabha, Slams "Traitor" Jibes - NDTV
-  Kamal Haasan defends Delimitation
-  🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxQcXlDODNPUHM0ajZWVjFqME05RHNtdXlfUTl0UXhHZ2pUQ2dFRV9EOWxnWURwS2ZIemktZlJNd0ZjTjIzQkpMZ1ZQOUFaMHhrc3BWU2Q2UW9mQjYyX1hrU2NEWkl6SHNyRFdTZGQ1TE8td0M4bFVQdExGb1cyeVhfYkxKMlBLOTFEUUh1WUZrUWJlMk5nOE1RMmNtTlJaVFhiRENXT1RhM0lkeVlhQzdhWXhWTEjSAbwBQVVfeXFMTWp4aHhhZGNvbThheUgzZzBvc19tNExqYjhaMmlybXBjRG10S3BoMEJDTmhva0x5TThQQ2p0dk91UmNKeWN2VnJQcEJKNlRqTDdVVC0tZ2JOOUloUlJ5UHJBa1dUUXcxMThKWDdMUXZZc1dDMDkzUE9jclN3WWpHZ3JDd2JCOUZzUTJoa0RkX0dpRUdVZXp4SFRwaEpvaDBEMUs1WEJ4VzA5SFVYWWdJY2NUYURIeUhPeThseXo?oc=5
+- Defence Minister invites global defence leaders to Aero India 2027 | Akashvani News - News On AIR
+  Defence Minister invites global defence leaders to Aero India 2027.
+  🔗 https://news.google.com/rss/articles/CBMilwFBVV95cUxOMG5SUmtpZHJKWC1FUHVfU1JudkVKUmlqX0dUN3A1ZlZtVU94Q0xJaE9NdnROZ2g2amFYczVkUzR6RVlaMmU4YlZSMVZxUHZIdU1PY2FiRjlHR3AwY2duUkZ1Nmg0ZWRvcnMyZXpzaEVrZDBhUEE4YXN1RnQtekw5XzJ4WWpHd2NHdzduSGhFaUl4Vm5WSXRv?oc=5
+
+- The air in our city is now so toxic, we limit our three-year-old's time outside - BBC
+  The air in our city is now so toxic, we limit our
+  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NSzVDV3Jabnd2QkM0RjNwRzk5ZkJrTEZidXVTLTBLZE1relFKWktjSGViSnh0bG9sZUJEM2swdHVNekhjZ19wY3F6VWhBS1FILWF3ZEFxSXN3bkU?oc=5
+
+- India news: Rajya Sabha approves delimitation bill after fiery debate - DW.com
+  Rajya Sabha approves delimitation bill
+  🔗 https://news.google.com/rss/articles/CBMipwFBVV95cUxNQlgxRk5GY0lfMlNaVVE0R1hSZ3QzV3Y5U1pEdFo0eWJLa1N4Z2xmVG9TbXhNY2RhenpkOWhJeFBua09VOWxJbVBTSm1NTnQ4UXM3UjIxM05zOVpxMWxoS09RYzhQZThrc3dYU2VrV2pST3lMSkx4RUZiWHVwY1V0eHE3aV9MZU9OLXpZMkdPRDZRVjg2TV9KS3lOYmJ3eWpyVl9sN2FnZw?oc=5
 
 - Buy HDFC Bank; target of Rs 1,850: ICICI Securities
   ICICI Securities is bullish on HDFC Bank has recommended buy rating on the stock with a target price of Rs 1,850.
@@ -229,4 +249,4 @@
   🔗 https://www.moneycontrol.com/news/technology/india-travel-trends-search-for-spiritual-destinations-surges-97-delhi-scores-highinquiries_17530161.html
 
 
-_Last updated: 2026-12-05 00:34:40 UTC_
+_Last updated: 2026-12-05 15:06:26 UTC_
