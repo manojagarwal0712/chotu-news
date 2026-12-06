@@ -1,24 +1,36 @@
 # 📰 Daily News Summaries
 
-- EESL to showcase atmospheric water generation technology at Invest Telangana Global Summit - The Hindu
-  EESL to showcase atmospheric water generation technology at Invest
-  🔗 https://news.google.com/rss/articles/CBMi8AFBVV95cUxQM0lZN2RsZjdWMjVpSFMydW5HTnhCOGhIdzBkdFQ5SHFNN1l4Snp1TEU3M3IxUlNiQmJnMV83bzRMMUtrNlhjQThuanVfb19JNVVaeXZlMHhCRjQ0QUk0enNLTU0tY0d1V3dnZWtFMlQ3czFHcUNLaVZlZ0hsUDF3S1RVWnhGZ3poOXRKdFlQZlVUMDVZSDZIdUZEUjB3VzlHLWVZbXBTUnZ2eHRDUncwQW1qYTBEb1hhWUF0VmpKb3UzekNtd2RVQlVFWHpzTkZwblVfX1V6cndCRlJpQ3FRRlZ6dHVNWi00bE5WaXh4ak_SAfcBQVVfeXFMTm1ZQURYalBNU3dqQjJLU3FvS1hIT2c2b09wTUxXanJoblY2UFQtdnM2LWhxQUd4MTk3UVZXVDU4Y1RiSG5FMWFSYlMxeVBIajF1VlVWN1NURnFHUWxXUkJlRzJjLVNCcVFZUVpVd0dnYXMwUXJ6ZjhWMzJaYXRRSHpkdzM4TzBRNHZ5dkVqWHVVbEkyc1puYzBQTG5oNjVqV0JLSTNMVmZjUmRXSmRJTFpBVE8xYXV2aXhyY0RsQ0NIWW9zcFlucDV3Q2c0WkhPYXl5NmJCZVIwV1B0VW9WUzRvYXpOUVpDanpkS3NXbkpQa0V0bTdacw?oc=5
+- ‘India has all the ingredients to become a global Sustainable Aviation Fuel player’: Julie Kitcher - The Hindu
+  ‘India has all the ingredients to become a global Sustainable Aviation Fuel
+  🔗 https://news.google.com/rss/articles/CBMi6gFBVV95cUxQYUdyd0ZDVU50Rld4Sk1PLUVaWk9xY2xfcE1ZaEp1ZXRkWnc2V0hNeUR1OHZLSElGR0IzOHNWUF8yTGxKVktNWnNuR045ejYzV1AwSk5zakhLdWhjanFyNUpaZE9saS1FWnFWejVjaGZ4MzNNVWN3RHdld0llR2huWGs3QUxFSlZ5MzJQMlNiR0pQQk1rUWppMlhGMXVIQS01dDdkNGZrYm5lSHoxRklkN2NrTzBOTXIzWXFUbVZNVGpadUJMYS1KV0lWOU9WTVZxLVJSZDRZTHhaZXhVbG0wemtiUGpMRGNHeXfSAfABQVVfeXFMTVJjSng5Qk5vYWE5czJTTTV6clY5RWEwcmZhM00tX25OdVF4WFo4SldadmwwS0FkdGdESEx1bzZoM0F4TVFYMmctRm9tVFJMTnQ3Q1dPNVE3Uklzc25RYlRmUW85akRDb1dNT1hDeVBDNWhFSm9LREpoeWRyWjhpRTVYRjY4dkd1NmEyNjlQdlhTRG1kZk5oSnJVbnNlWlBaMXlGdW96QWJPMDNXcGN2TmFTdTVZVGNWSGg0MDVOelprUWFaU2lZdHR6QzdYYjhIa2VyWWtUQ2x2VXFRYm5PcFNaSkZYeEhlUXJrVklSVklP?oc=5
 
-- As a bleak winter beckons, ingenuity and technology give Ukraine a rare win on the battlefield - CNN
-  As a bleak winter beckons, ingenuity and technology give Ukraine a rare
-  🔗 https://news.google.com/rss/articles/CBMigwFBVV95cUxQc3djWkpSbnNoMGFRcjY2ZVNSVF9RVjNPRXdQMFd0RFBCQ3dXT3Jja2h2ejd0V3Q1c3d0TnZHR3RCWEw1YmpZX2QzZ0dldFdoaG1zQmNyRkRMREU2NmNkazN2aWdOenh5RU9DS3o1N2xiTkYzczhBQzNuUGpfNnB2eEJLQQ?oc=5
+- Breaking News Live Updates, December 6: Nipah virus alert issued in Telangana districts, Centre deploys outbreak response team - The Times of India
+  Nipah virus alert issued in Telangana districts, Centre deploys outbreak response team.
+  🔗 https://news.google.com/rss/articles/CBMizAFBVV95cUxQYU51Qk1yNzg5UjNxV0xFeXkwRG51bnVkSnRmckQtQ2dnM2UydHBQRWI5dU0tZUFTREhCeGN1OEg3bkZsRERUazFnbTdVaERMUnRQNGx1M2UwdmFMWklCQXdab0czSGM2WEV2c3BnY2hCVWNIMFp3OFVLN0ZydVdZaWxQUmFzLVJsT1MwQTh0VmJvR2RkbkJBLVhxc3VCRDJ4dDNCUk9FRkFWQnFyUmZBQTZ6OEV6UjU0OVZzNEYxNEVZMm80d3BLa0FKZXXSAdIBQVVfeXFMTWdfVlNRSVpVeFZidlMxeVZVdWpqUEhkbEZCMnlSOVdFSGVQczVVMk9acTk5Y01FVUxOdnUxMHNTWmttWlkxalEwUXNsc1R5eUZQLWRLT1pBWV9zSnhzSnJ6YlliMVh0MTBoZnI4ZWtyMUFoU2dJdmNkYUduNkd3aW5tWTEwYjVpYk43aVpDb2l0U1doaDJwdmdfc19VUlBrWVUtVWs4NGRMbjZqMi1iWFpmMEFKYTBxa0JJY1V3ZXNSNnUwVlIwS0NuM3k5QWdhVDV3?oc=5
 
-- India's JSW launches own-brand car leveraging Chinese technology - Reuters
-  India's JSW launches own
-  🔗 https://news.google.com/rss/articles/CBMisAFBVV95cUxOZm44UEtkN3l4XzFacm1rUkdObm9zVWNWWnMtNkRZdldreUZ4ZUw3WFN6MUlva3EzQjEzUWc1aEVzN0VsZlhnTnhWVDVTNnowdnM0eE11aE5KcndSSUJiVTYyX09CeG1vRkp5bmQtbG9GWFRsOWwtdm54N2pzbENCY1dWSGVkNlF4cDZUSFg1TWdPLWJvNW1wWnk0bU9xTG1Pbm44Wkx0Q183N1VZZ0ctUw?oc=5
+- PM Modi Participates in 61st All India DGP-IGP Conference in Tirupati; Discusses key national security issues - News On AIR
+  PM Modi Participates in 61st All India DGP-IGP Conference in
+  🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxOOGxpRnpjdmxxV08zQWo4MGhOSGFicWlSWTgwVDB4Y011RVRPWVd6d2prUlBISl9Cck93Tm9fRlphTjRqd1JCdDBjUzF5eVRiX2k2RVFIenduMnpnY282Z3VQMlhvTEYtc0k0a2JKUFBuekk3eU1VUzFZME5CR3h3N0N1MnNpQk9OcXgzTENyUGF1M3VJZ240OUlEVW1aaklfQTVpaWN3cFQtT2JfZld6S3BrRjI4dw?oc=5
 
-- CSIR-CRRI wins ET Infra Leadership Award 2026 for steel slag road technology - ET Infra
-  CSIR-CRRI wins ET Infra Leadership Award
-  🔗 https://news.google.com/rss/articles/CBMinAJBVV95cUxPbzZvbHJuaUdPdXNOSF9fTkxFOHJzX1p6Q09keUw1NVhkbGNhN3NCUFZhZHZTR1hIVElPeWlYRnFUd1BkS1V1TzNHb0dIV1dCdGJhVnVUQUJETGVIYmZlamdvdHZkLTNzQVNQdWZlRWpkNDNPcHYyYU5YMHBpSzN4NmVaazZKZ01WTHFjZEc1d2pwZWpSZnZCS2N3WER1YnJ3ZDRhbVlFTDkyOHNUeEQyemJaNDEyWjlNcFFtTW05U001VGJ0NG1RSHJNci1ueU5iZUZ4aWVfSTJkZk1XbEVwYlg1UTdQaGdDUS1ZbkVURmNaWkdMMTFNcTV6MjVjUUhGVzlwVGg3Nng2WkMzWDVZdGs0TVBnLVgtanowRdIB6AFBVV95cUxQbnkwd1dUMVBwd2hPSy1yaDRqUGRUOVVNQmh2Y3V5d3lFOURpaGxORmktbzdKdWVpVkk4VnBVNVNucEtkblNraGd0RS1oYjBqNE43MlZkeHhhMnc0THRaR1NFVmJfelRZUUpYaTVtYWZfVWxCdDRYcDZpdGI4QnVUYjNGRFJqelNIQ2tCdmlGN2VFQ3JtZ3hOSFNHdXQ5SmttRTYxQ3dVcXY0Tk1tSXV4bGF4SE9lMXRoUkhydWFiVE1EbXRWUmJFN2FVT1FsY25YaXNjUzdjV2ItRkhmcVhneHhwcm40cG0t?oc=5
+- Despite Ideological Differences: PM Modi Thanks DMK For Delimitation Support - NDTV
+  PM Modi thanks DMK for Delim
+  🔗 https://news.google.com/rss/articles/CBMitwFBVV95cUxOQUwwMjRDSndoalcyVjZvbDFyOE13dlpLZnVNcE82Uk9ZNXdfNko2b2R6dnU1YWJXQWIxVXFGVDdGYmk3NVNJQmZ3Q3QyMDUxT0gzSkRYMHE3VVVqMzZsdWdDSDBFcHAtWkwtdUplbHF3N2M4enMzYUNOdmk2MkNKT0hkUm1HLVcxUm1tSG1SRHpBd1lXMFV6MGxUcy1yUFBlSTMyanhLUFpNUG1KWk1lRDQ1T1d2M1XSAb8BQVVfeXFMTXBKWlg3dWJ6YWFqbm1Vc1BFLVNtaGtoV2EtYWNEWXpBQTZUNkViSDZJZ2dmbmdPMDNiYlZOUHZJOXNHZjJqT21WaDV3aGxCa0VzMjR2MXZlanVtTkJHbDFsQzVqemJzaXI5WFJINENCS1dfRkdlNEd2a0JBR2hzcVZXYi1hWVRfbHR1Rm5RMXpraEZzTnpjMGs4LUh0RHBJVUFNRjdLd2lzcVFLQ1c3QlZTMmRDdTNQWkxRbXhDN1U?oc=5
 
-- OpenAI solved a huge problem in computer science and didn’t even notice - New Scientist
-  OpenAI solved a huge problem in computer science and didn
-  🔗 https://news.google.com/rss/articles/CBMitwFBVV95cUxQNVdnOE9xbWctUXgtU09sckVvVGtOa1RaMk5BN2J2aXFVWlRMY0xiYVJDN2pDNENlYUFLd1RFODJReW9laXI0bDJhMWFVbVlRV3k1LWdmQ1o1MjdBY3VsMTNJbVFLbXVRdFJaeE9tZjdzV3BsSGZVa2o2dkRhRjZvUXgydVZvY0dJLWpBU0pjbERqb3I0M1V4WmZVcVN1RTQyRk01NTVlcG16TW5FZFZEUHFwYkFmV1E?oc=5
+- India Rejects Pakistan's Claims Of R&AW Behind Deadly Balochistan Mine Attack - NDTV
+  India Rejects Pakistan's Claims Of R
+  🔗 https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMU44SkliUlRvd1M0cjYzNWE4U1R0S1RCLTdWdlZhSVdWMTc5SEtRZm5KdE9MWTQ3MXctOHB2dTdDNFQ3QUpNcUZDZkR0LUF4cnNZbnkxTXJRUm1xVUV5OS1KRmNxSndGQzFlSHNtcFItWFZRc1FUTWxENmVzMVpaeEhqTnF6Q21haW13d21xWU5BdWU3YTY4dG5WdVhESV9KMmIwQ1VEM0xVcGlSOUE3X0NyVERkSDQ10gHAAUFVX3lxTE8zY2k0ZGFTbTMySHNBY3hGWm1PWndlOTVyXzNONnFwd3JFdWR5WDVMQllMN0wySVc3WF9xYzQxMzVwTzJkbkMzekM1SDBJYkNqLUJrTTRZajlZQ3Nwanh5dzR1QzVvaWI0SWVrbXRjQ3V4eTRHQ0REanh5dExCRVJOTXpzdnVOOGkybk5aNFNjOWZPajRnc2F1bTZZWlFGRVA1WHdUZTlKYU1XU2hYZm1GS1N0djRXQlFXY3FnT2xvVQ?oc=5
+
+- Meta says Australia social media ban hit 1.5 million teen accounts in first year
+  Meta says Australia social media ban hit 1.
+  🔗 https://www.livemint.com/companies/meta-says-australia-social-media-ban-hit-1-5-million-teen-accounts-in-first-year-11796587416365.html
+
+- Thiel-Backed $2 Billion Startup Bets AI Collars Can Rule Cattle
+  The first virtual fences were built on a New Zealand dairy farm. Next comes a test of whether the
+  🔗 https://www.livemint.com/companies/thielbacked-2-billion-startup-bets-ai-collars-can-rule-cattle-11796586308289.html
+
+- Warren Buffett India links: Which company did he invest in? Who was his biggest connection? When did he visit New Delhi?
+  Buffett’s India ties included Berkshire Hathaway's investment in Paytm, which ended in a reported loss. His strongest connection was Ajit Jain, Indian-
+  🔗 https://www.livemint.com/companies/people/warren-buffet-india-links-which-company-did-he-invest-in-who-was-his-biggest-connection-when-did-he-visit-new-delhi-11796569771183.html
 
 - SpiceJet's survival plans run into auditor doubts
   India’s oldest low-cost airline lost 38 paise for every rupee of revenue it earned in the financial year 2026. The long-del
@@ -28,37 +40,29 @@
   Murthy highlighted how AI was increasingly replacing routine coding, testing and documentation tasks that have traditionally formed a significant
   🔗 https://www.livemint.com/companies/news/turn-ai-from-a-job-eliminator-into-a-job-creator-narayana-murthys-message-to-indias-it-industry-11796556954557.html
 
-- Nikhil Kamath's Goa startup city plan stalled after an 18-month land hunt. Can GIFT City help India build its own Dubai?
-  Srinivasan suggested that India could create more cities capable of attracting global talent, investment
-  🔗 https://www.livemint.com/companies/people/nikhil-kamaths-goa-startup-city-plan-stalled-after-an-18-month-land-hunt-can-gift-city-help-india-build-its-own-dubai-11796553127435.html
+- Offshore Yuan Traders Boost Hedges as Rally Faces Reversal Risk
+  Overseas traders are increasingly acting to protect themselves from a further drop in the yuan against the dollar.
+  🔗 https://www.livemint.com/market/offshore-yuan-traders-boost-hedges-as-rally-faces-reversal-risk-11796600482977.html
 
-- Tata Sons prepares for IPO by August 2027, but Tata Trusts dispute could delay India's potential stock market listing
-  Tata Sons has formed a core team to prepare for a potential IPO by August 2027. However, opposition from Tata Trusts and pending
-  🔗 https://www.livemint.com/companies/news/tata-sons-prepares-for-ipo-by-august-2027-but-tata-trusts-dispute-could-delay-indias-potential-stock-market-listing-11796551474645.html
+- US stocks step toward era of endless trade
+  US stocks step
+  🔗 https://www.livemint.com/market/us-stocks-step-toward-era-of-endless-trade-11796600122019.html
 
-- Nvidia made Jensen Huang a billionaire, but co-founder Curtis Priem missed a $450 billion fortune: Here's what happened
-  Curtis Priem sold his remaining shares in 2006, well before the company’s AI-fueled rise. Though his stake might now be worth an estimated $450 billion, Priem said he
-  🔗 https://www.livemint.com/companies/people/nvidia-made-jensen-huang-a-billionaire-but-co-founder-curtis-priem-missed-a-450-billion-fortune-heres-what-happened-11796550019557.html
+- Oil Steady After Two-Day Drop as Middle East Hostilities Persist
+  Oil steadies after a two-day decline as continued hostilities in the Middle East raise
+  🔗 https://www.livemint.com/market/oil-steady-after-two-day-drop-as-middle-east-hostilities-persist-11796599817453.html
 
-- Emerging-Market Investors Are Getting Less Afraid of the Dollar
-  A rising dollar and expectations of further interest-rate hikes by the Federal Reserve would typically send investors fleeing emerging
-  🔗 https://www.livemint.com/market/emergingmarket-investors-are-getting-less-afraid-of-the-dollar-11796568344259.html
+- Wall Street’s New Trading Day Begins Monday Morning in Asia
+  Major US stock exchanges are switching to 23-hour trading, five days a week. Opening for business on Monday morning in Asia
+  🔗 https://www.livemint.com/market/wall-street-s-new-trading-day-begins-monday-morning-in-asia-11796599270403.html
 
-- Top stocks to buy: Kkunal Parar of Choice Broking recommends three shares for next week | Target, stop loss
-  Choice Broking has recommended three stocks to buy next week.
-  🔗 https://www.livemint.com/market/stock-market-news/top-stocks-to-buy-kkunal-parar-of-choice-broking-recommends-three-shares-for-next-week-target-stop-loss-11796557969947.html
+- Gold Gains as Traders Mull Fed Rate Path After Weak Jobs Data
+  Gold advanced as Treasuries rallied and the dollar weakened after data showing
+  🔗 https://www.livemint.com/market/gold-gains-as-traders-mull-fed-rate-path-after-weak-jobs-data-11796591450205.html
 
-- Gold price prediction: How Fed rate hike will affect gold rates in India? Impact on yellow metal decoded here
-  Investors are now turning their attention to the US Federal Reserve's December 8-9 policy meeting, which could determine the next major
-  🔗 https://www.livemint.com/market/commodities/gold-price-prediction-how-fed-rate-hike-will-affect-gold-rates-in-india-impact-on-yellow-metal-decoded-here-11796555110164.html
-
-- UK Homebuilder Selloff Nets Short Sellers £192 Million in a Week
-  Short sellers profited from a rout in UK homebuilders last week. A series of company warnings and mounting concerns over
-  🔗 https://www.livemint.com/market/uk-homebuilder-selloff-nets-short-sellers-192-million-in-a-week-11796553323065.html
-
-- How Fed rate hike will affect Indian stock market? Impact on Sensex, Nifty decoded here
-  US Fed meeting December 2026: Markets are anticipating a rate hike. Fed's economic projections and guidance on the interest rate
-  🔗 https://www.livemint.com/market/stock-market-news/how-fed-rate-hike-will-affect-indian-stock-market-impact-on-sensex-nifty-decoded-here-11796547579214.html
+- China unveiled humanoid robot soldier and wolves? Visuals surface. Check its AI capabilities, features in battlefield
+  Human-like robotic soldiers seen alongside four-legged robotic machines. Clip released by Chinese state broadcaster CCTV's military channel
+  🔗 https://www.livemint.com/technology/china-unveiled-humanoid-robot-soldier-and-wolves-visuals-surface-check-its-ai-capabilities-features-in-battlefield-11796572953675.html
 
 - OPPO Reno 17 series to globally launch on December 23? Here’s what leak suggests: New camera design, colours and more
   OPPO may launch the Reno 17 5G and Reno 17 F 5G globally on December 23. Images reveal colour options and camera designs. OPPO has not confirmed the date or international plans.
@@ -75,10 +79,6 @@
 - Huawei takes its wide-screen foldable global: Pura X Max set for December 10 debut; what makes it different?
   The Pura X Max will be unveiled in Istanbul on December 10. It will have a 5.4-inch outer and 7.7-inch inner display.
   🔗 https://www.livemint.com/technology/huawei-takes-its-wide-screen-foldable-global-pura-x-max-set-for-december-10-debut-what-makes-it-different-11796475665962.html
-
-- British spy chief warns of AI peril and cyber disruption ahead
-  British spy chief warns of AI
-  🔗 https://www.livemint.com/technology/british-spy-chief-warns-of-ai-peril-and-cyber-disruption-ahead-11796469868452.html
 
 - Bharti Airtel, Eternal among 8 largecap stocks Axis Securities sees rising up to 23%
    Axis Securities remains positive on Indian equities, citing improving earnings and renewed FII buying. The brokerage has identified eight largecap stocks, including Bharti Airt
@@ -100,25 +100,29 @@
   
   🔗 https://economictimes.indiatimes.com/markets/stocks/news/wall-streets-23-hour-trading-shift-opportunity-or-a-risky-bet/videoshow/136483222.cms
 
-- Mamata Banerjee's Apology To Bengal Voters And A Warning For INDIA Bloc - NDTV
-  Mamata Banerjee's Apology To
-  🔗 https://news.google.com/rss/articles/CBMiwgFBVV95cUxPR3NKMkZsaUx0R3QweWNFUG9IdGdQWUFzOUljdFpnRzM1dWlSWk9KNUROR1VRWGs4MjRybXYtaHVQZF83WjVwQWxmcUw2MmNlcV9hZXVCck9ybUtCRWJORXJLX05Vdl9zRDJmcmh5ZXJ4TEhnaHZFNjVyYVdwNU9meEUxSkxwQnc2QmI3a0JYMGUxekhubmFGT2V2VUhyYzVSQ29VUW9JaGoyOGdwVi05aFpHRlVHR1k3Z0QtY2FMSG53Z9IBygFBVV95cUxPd29fUE9sOW1vRFB3QkVuV2R1X3FST19lcnZveDUwd2RoV3VDLTVZZFd4U2VyUVMxS2VxQXVLM0NZa3lPcXRncmJmeWtDeDVIT2ZUUGd6MEhvbXNzeDJfUEJSZzZxUlFqSUs0dzlCWl9DMkFNWDdPX0JIQkZKSUtlOVZZeUF2QlJmRnFzVjhyZEVRdXd6dlNrMEI2blppZHhNUU1tQXkydnhXX25DUDAxZGFuVDVhcEtTRWlvWmEyZGlRU2NwNTF1SjJn?oc=5
+- ‘India has all the ingredients to become a global Sustainable Aviation Fuel player’: Julie Kitcher - The Hindu
+  ‘India has all the ingredients to become a global Sustainable Aviation Fuel
+  🔗 https://news.google.com/rss/articles/CBMi6gFBVV95cUxQYUdyd0ZDVU50Rld4Sk1PLUVaWk9xY2xfcE1ZaEp1ZXRkWnc2V0hNeUR1OHZLSElGR0IzOHNWUF8yTGxKVktNWnNuR045ejYzV1AwSk5zakhLdWhjanFyNUpaZE9saS1FWnFWejVjaGZ4MzNNVWN3RHdld0llR2huWGs3QUxFSlZ5MzJQMlNiR0pQQk1rUWppMlhGMXVIQS01dDdkNGZrYm5lSHoxRklkN2NrTzBOTXIzWXFUbVZNVGpadUJMYS1KV0lWOU9WTVZxLVJSZDRZTHhaZXhVbG0wemtiUGpMRGNHeXfSAfABQVVfeXFMTVJjSng5Qk5vYWE5czJTTTV6clY5RWEwcmZhM00tX25OdVF4WFo4SldadmwwS0FkdGdESEx1bzZoM0F4TVFYMmctRm9tVFJMTnQ3Q1dPNVE3Uklzc25RYlRmUW85akRDb1dNT1hDeVBDNWhFSm9LREpoeWRyWjhpRTVYRjY4dkd1NmEyNjlQdlhTRG1kZk5oSnJVbnNlWlBaMXlGdW96QWJPMDNXcGN2TmFTdTVZVGNWSGg0MDVOelprUWFaU2lZdHR6QzdYYjhIa2VyWWtUQ2x2VXFRYm5PcFNaSkZYeEhlUXJrVklSVklP?oc=5
 
-- Make Telangana famous as Seed Bowl of India, says Tummala - The Hindu
-  Make Telangana famous as Seed Bowl of
-  🔗 https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZGxwWU1iYjYxSnJUZzZLZmhiN3F1ZFJJUm5zd2JMeGNlcEF3MEVuTWYtVzM1ZXN0TkpqQ21YV0pCZEtqeHY5YnpEOWJRdHNxaWh4SjZIR2FwMVNMQVhCMkp3Y01jUkJBRFY2TEpfenR6ZHBaT0hna2dKcmYzZW13MjBJbjBOcldMMDZQVTRXbS11MFRfSVdUa1VXblRtMkd3cVg0UDVIM1VSenZ2NXBfNC1hZ0lvV19WbHEzaHRCeUZjUzTSAcoBQVVfeXFMUEZXUktpSnFLU0podklwX0hFM1Zjc0lsUzV6b3B5b1hDMkZtZnBQczJRWWpTTzAzYloxRE9Oa20xMm12R2N5ZWhBaG4wMmNKeWEyeUlNUVVDTUE5VTBMUGl1aXJSZXg0NElTenV1SUZxMkFFTmJjbGlqWFJaM0JlQ1dDblNZLWc1TFYyVEZoR1U5U3J4aDV2Qi1VTkVqMEJzTF9kZnItWktXVE4wbGVlRGd1S1EyLWdtLU1wODM5SU5pNlZScEZrd3dzUQ?oc=5
+- Breaking News Live Updates, December 6: Nipah virus alert issued in Telangana districts, Centre deploys outbreak response team - The Times of India
+  Nipah virus alert issued in Telangana districts, Centre deploys outbreak response team.
+  🔗 https://news.google.com/rss/articles/CBMizAFBVV95cUxQYU51Qk1yNzg5UjNxV0xFeXkwRG51bnVkSnRmckQtQ2dnM2UydHBQRWI5dU0tZUFTREhCeGN1OEg3bkZsRERUazFnbTdVaERMUnRQNGx1M2UwdmFMWklCQXdab0czSGM2WEV2c3BnY2hCVWNIMFp3OFVLN0ZydVdZaWxQUmFzLVJsT1MwQTh0VmJvR2RkbkJBLVhxc3VCRDJ4dDNCUk9FRkFWQnFyUmZBQTZ6OEV6UjU0OVZzNEYxNEVZMm80d3BLa0FKZXXSAdIBQVVfeXFMTWdfVlNRSVpVeFZidlMxeVZVdWpqUEhkbEZCMnlSOVdFSGVQczVVMk9acTk5Y01FVUxOdnUxMHNTWmttWlkxalEwUXNsc1R5eUZQLWRLT1pBWV9zSnhzSnJ6YlliMVh0MTBoZnI4ZWtyMUFoU2dJdmNkYUduNkd3aW5tWTEwYjVpYk43aVpDb2l0U1doaDJwdmdfc19VUlBrWVUtVWs4NGRMbjZqMi1iWFpmMEFKYTBxa0JJY1V3ZXNSNnUwVlIwS0NuM3k5QWdhVDV3?oc=5
 
-- PM Modi calls for comprehensive 10-year roadmap to modernise police forces, strengthen India’s internal security - News On AIR
-  PM Modi calls for comprehensive 10-year roadmap to modernise police forces.
-  🔗 https://news.google.com/rss/articles/CBMi0gFBVV95cUxPLVdDcHpnZE9yRno3T0lrSnRWMUloclltRGtTQTFpdFpvQXRHZFFqVjV4RzBPRS1rdjBkMjFLZWtrNVZDWUpFVW9LNDVLU3Q3VDFzRl81aEw2WXdxbnp1ZEFXVGxBcDl0ZjNDN3pnQmNIVV9HSWpHLUtGdjhZVW40OTI5T25YZ2NzYVpXY2JQN3lHQWhWc2hOal9mMXE0UUFva3RDNjRWWW1xcTNDX2FucVNjYmlmYklvRnE4UGJrMXk0bVprUm9qWGFMU1VCZ2lyUmc?oc=5
+- PM Modi Participates in 61st All India DGP-IGP Conference in Tirupati; Discusses key national security issues - News On AIR
+  PM Modi Participates in 61st All India DGP-IGP Conference in
+  🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxOOGxpRnpjdmxxV08zQWo4MGhOSGFicWlSWTgwVDB4Y011RVRPWVd6d2prUlBISl9Cck93Tm9fRlphTjRqd1JCdDBjUzF5eVRiX2k2RVFIenduMnpnY282Z3VQMlhvTEYtc0k0a2JKUFBuekk3eU1VUzFZME5CR3h3N0N1MnNpQk9OcXgzTENyUGF1M3VJZ240OUlEVW1aaklfQTVpaWN3cFQtT2JfZld6S3BrRjI4dw?oc=5
 
-- Delimitation is against to framework of Indian Constitution says senior Congress leader - The Hindu
-  Delimitation is against to framework of Indian Constitution says
-  🔗 https://news.google.com/rss/articles/CBMi8wFBVV95cUxPZzd2akFfREJVeEJLLV9qTFdrZGxvLUJHMHN1bUZtOWJrMUVLem91S2gtRTE3MlNCZFdMTDd1NW0wdURXT3FlbHlFUjBYbDQyaGVDQmFjSU5yajhVSHVmRFZaVHF6Y1FERXlGcXlqODRxRlhyb3RZRHpIaEI1djlKVGRxc016RER5OVFiOVF4RE5lUnZ5bVZCLXg2d3hEOXpRN3hBaXRXVndPZ3hYbUV5Y3JXc0hPWG1zaGZUSkJud3JKdWNVX0RYX3BUNXhBdHJFSkZENGgwYzRIa1lSSVJmd0tnQm9FMGxKazNOUlpvZGs4UTjSAfoBQVVfeXFMTjQ1NUZwa2ZsaTlwdm1Oa1NuTW0tYUJCaVM5SjNnd1U0VU1lTUZJcUZ5d2dTdjRhalBKbUJMVTZiUGVCQ1hSSVdQUjcxalF1TVpSOERUSTVKWFVSUTNKa1MtbXRzSklqOTFVSk4ySjREMzduX1NFMmlsMS1KaDYycTQ2d0ZIdnFJWDZPcjc1dkl2WmNwUElBZ3hvNEE1X0pvQzRTQVdFcURnM1JWVHJjYVI5aXV1MDhqNjVZZHcwVkZ5TGZPRWlnakhzVWU2Zi1xM3lFUzdEOHUwTmNVTWI4blQyTm45VE5YTXhyWEc0bG1wcEQ5Q3ZmV1BCUQ?oc=5
+- Despite Ideological Differences: PM Modi Thanks DMK For Delimitation Support - NDTV
+  PM Modi thanks DMK for Delim
+  🔗 https://news.google.com/rss/articles/CBMitwFBVV95cUxOQUwwMjRDSndoalcyVjZvbDFyOE13dlpLZnVNcE82Uk9ZNXdfNko2b2R6dnU1YWJXQWIxVXFGVDdGYmk3NVNJQmZ3Q3QyMDUxT0gzSkRYMHE3VVVqMzZsdWdDSDBFcHAtWkwtdUplbHF3N2M4enMzYUNOdmk2MkNKT0hkUm1HLVcxUm1tSG1SRHpBd1lXMFV6MGxUcy1yUFBlSTMyanhLUFpNUG1KWk1lRDQ1T1d2M1XSAb8BQVVfeXFMTXBKWlg3dWJ6YWFqbm1Vc1BFLVNtaGtoV2EtYWNEWXpBQTZUNkViSDZJZ2dmbmdPMDNiYlZOUHZJOXNHZjJqT21WaDV3aGxCa0VzMjR2MXZlanVtTkJHbDFsQzVqemJzaXI5WFJINENCS1dfRkdlNEd2a0JBR2hzcVZXYi1hWVRfbHR1Rm5RMXpraEZzTnpjMGs4LUh0RHBJVUFNRjdLd2lzcVFLQ1c3QlZTMmRDdTNQWkxRbXhDN1U?oc=5
 
-- India’s plan to supersize its parliament has sparked fears for its democracy. Here’s what to know - CNN
-  India’s plan to supersize its parliament has sparked fears for
-  🔗 https://news.google.com/rss/articles/CBMihgFBVV95cUxQU3lPbkh0emc3ZVduejRaVmZfeVlXMmZNRzJpT0NocjZ5Z3BuZzYxTTd6enpDTlVrQThJZ296Nk1uYU16ZnZub016Zi1OQlJ5bFRwSG5KN3ptLThuQnU4TlRrN3hTblctRG1mRTFKckcyajg0bGljTjlnbnR2MlFUanctaGNSQQ?oc=5
+- India Rejects Pakistan's Claims Of R&AW Behind Deadly Balochistan Mine Attack - NDTV
+  India Rejects Pakistan's Claims Of R
+  🔗 https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMU44SkliUlRvd1M0cjYzNWE4U1R0S1RCLTdWdlZhSVdWMTc5SEtRZm5KdE9MWTQ3MXctOHB2dTdDNFQ3QUpNcUZDZkR0LUF4cnNZbnkxTXJRUm1xVUV5OS1KRmNxSndGQzFlSHNtcFItWFZRc1FUTWxENmVzMVpaeEhqTnF6Q21haW13d21xWU5BdWU3YTY4dG5WdVhESV9KMmIwQ1VEM0xVcGlSOUE3X0NyVERkSDQ10gHAAUFVX3lxTE8zY2k0ZGFTbTMySHNBY3hGWm1PWndlOTVyXzNONnFwd3JFdWR5WDVMQllMN0wySVc3WF9xYzQxMzVwTzJkbkMzekM1SDBJYkNqLUJrTTRZajlZQ3Nwanh5dzR1QzVvaWI0SWVrbXRjQ3V4eTRHQ0REanh5dExCRVJOTXpzdnVOOGkybk5aNFNjOWZPajRnc2F1bTZZWlFGRVA1WHdUZTlKYU1XU2hYZm1GS1N0djRXQlFXY3FnT2xvVQ?oc=5
+
+- Indian Startup IPO Tracker 2026
+  Dalal Street emerged as a founder’s paradise in 2025. 18 Indian startups listing on the bourses.
+  🔗 https://inc42.com/features/indian-startup-ipo-tracker-2026/
 
 - Fibe Joins Year-End IPO Rush, Issue To Open On December 10
   Lending tech startup Fibe, formerly known as EarlySalary, will open its IPO on Thursday.
@@ -136,29 +140,73 @@
   QSR chain Alienkind reported an operating revenue of ₹6.5 Cr in FY26, its first full year.
   🔗 https://inc42.com/buzz/alienkind-logs-%e2%82%b95-8-cr-loss-on-%e2%82%b96-5-cr-revenue-in-fy26/
 
-- After Tiger Global Ruling, Can Revised Tax Treaty Rules Ease Investor Concerns?
-  The Central Board of Direct Taxes (CBDT) has revised the rules for foreign investors seeking tax treaty benefits.
-  🔗 https://inc42.com/buzz/after-tiger-global-ruling-can-new-tax-treaty-rules-ease-investor-concerns/
+- ‘India has all the ingredients to become a global Sustainable Aviation Fuel player’: Julie Kitcher - The Hindu
+  ‘India has all the ingredients to become a global Sustainable Aviation Fuel
+  🔗 https://news.google.com/rss/articles/CBMi6gFBVV95cUxQYUdyd0ZDVU50Rld4Sk1PLUVaWk9xY2xfcE1ZaEp1ZXRkWnc2V0hNeUR1OHZLSElGR0IzOHNWUF8yTGxKVktNWnNuR045ejYzV1AwSk5zakhLdWhjanFyNUpaZE9saS1FWnFWejVjaGZ4MzNNVWN3RHdld0llR2huWGs3QUxFSlZ5MzJQMlNiR0pQQk1rUWppMlhGMXVIQS01dDdkNGZrYm5lSHoxRklkN2NrTzBOTXIzWXFUbVZNVGpadUJMYS1KV0lWOU9WTVZxLVJSZDRZTHhaZXhVbG0wemtiUGpMRGNHeXfSAfABQVVfeXFMTVJjSng5Qk5vYWE5czJTTTV6clY5RWEwcmZhM00tX25OdVF4WFo4SldadmwwS0FkdGdESEx1bzZoM0F4TVFYMmctRm9tVFJMTnQ3Q1dPNVE3Uklzc25RYlRmUW85akRDb1dNT1hDeVBDNWhFSm9LREpoeWRyWjhpRTVYRjY4dkd1NmEyNjlQdlhTRG1kZk5oSnJVbnNlWlBaMXlGdW96QWJPMDNXcGN2TmFTdTVZVGNWSGg0MDVOelprUWFaU2lZdHR6QzdYYjhIa2VyWWtUQ2x2VXFRYm5PcFNaSkZYeEhlUXJrVklSVklP?oc=5
 
-- EESL to showcase atmospheric water generation technology at Invest Telangana Global Summit - The Hindu
-  EESL to showcase atmospheric water generation technology at Invest
-  🔗 https://news.google.com/rss/articles/CBMi8AFBVV95cUxQM0lZN2RsZjdWMjVpSFMydW5HTnhCOGhIdzBkdFQ5SHFNN1l4Snp1TEU3M3IxUlNiQmJnMV83bzRMMUtrNlhjQThuanVfb19JNVVaeXZlMHhCRjQ0QUk0enNLTU0tY0d1V3dnZWtFMlQ3czFHcUNLaVZlZ0hsUDF3S1RVWnhGZ3poOXRKdFlQZlVUMDVZSDZIdUZEUjB3VzlHLWVZbXBTUnZ2eHRDUncwQW1qYTBEb1hhWUF0VmpKb3UzekNtd2RVQlVFWHpzTkZwblVfX1V6cndCRlJpQ3FRRlZ6dHVNWi00bE5WaXh4ak_SAfcBQVVfeXFMTm1ZQURYalBNU3dqQjJLU3FvS1hIT2c2b09wTUxXanJoblY2UFQtdnM2LWhxQUd4MTk3UVZXVDU4Y1RiSG5FMWFSYlMxeVBIajF1VlVWN1NURnFHUWxXUkJlRzJjLVNCcVFZUVpVd0dnYXMwUXJ6ZjhWMzJaYXRRSHpkdzM4TzBRNHZ5dkVqWHVVbEkyc1puYzBQTG5oNjVqV0JLSTNMVmZjUmRXSmRJTFpBVE8xYXV2aXhyY0RsQ0NIWW9zcFlucDV3Q2c0WkhPYXl5NmJCZVIwV1B0VW9WUzRvYXpOUVpDanpkS3NXbkpQa0V0bTdacw?oc=5
+- Breaking News Live Updates, December 6: Nipah virus alert issued in Telangana districts, Centre deploys outbreak response team - The Times of India
+  Nipah virus alert issued in Telangana districts, Centre deploys outbreak response team.
+  🔗 https://news.google.com/rss/articles/CBMizAFBVV95cUxQYU51Qk1yNzg5UjNxV0xFeXkwRG51bnVkSnRmckQtQ2dnM2UydHBQRWI5dU0tZUFTREhCeGN1OEg3bkZsRERUazFnbTdVaERMUnRQNGx1M2UwdmFMWklCQXdab0czSGM2WEV2c3BnY2hCVWNIMFp3OFVLN0ZydVdZaWxQUmFzLVJsT1MwQTh0VmJvR2RkbkJBLVhxc3VCRDJ4dDNCUk9FRkFWQnFyUmZBQTZ6OEV6UjU0OVZzNEYxNEVZMm80d3BLa0FKZXXSAdIBQVVfeXFMTWdfVlNRSVpVeFZidlMxeVZVdWpqUEhkbEZCMnlSOVdFSGVQczVVMk9acTk5Y01FVUxOdnUxMHNTWmttWlkxalEwUXNsc1R5eUZQLWRLT1pBWV9zSnhzSnJ6YlliMVh0MTBoZnI4ZWtyMUFoU2dJdmNkYUduNkd3aW5tWTEwYjVpYk43aVpDb2l0U1doaDJwdmdfc19VUlBrWVUtVWs4NGRMbjZqMi1iWFpmMEFKYTBxa0JJY1V3ZXNSNnUwVlIwS0NuM3k5QWdhVDV3?oc=5
 
-- As a bleak winter beckons, ingenuity and technology give Ukraine a rare win on the battlefield - CNN
-  As a bleak winter beckons, ingenuity and technology give Ukraine a rare
-  🔗 https://news.google.com/rss/articles/CBMigwFBVV95cUxQc3djWkpSbnNoMGFRcjY2ZVNSVF9RVjNPRXdQMFd0RFBCQ3dXT3Jja2h2ejd0V3Q1c3d0TnZHR3RCWEw1YmpZX2QzZ0dldFdoaG1zQmNyRkRMREU2NmNkazN2aWdOenh5RU9DS3o1N2xiTkYzczhBQzNuUGpfNnB2eEJLQQ?oc=5
+- PM Modi Participates in 61st All India DGP-IGP Conference in Tirupati; Discusses key national security issues - News On AIR
+  PM Modi Participates in 61st All India DGP-IGP Conference in
+  🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxOOGxpRnpjdmxxV08zQWo4MGhOSGFicWlSWTgwVDB4Y011RVRPWVd6d2prUlBISl9Cck93Tm9fRlphTjRqd1JCdDBjUzF5eVRiX2k2RVFIenduMnpnY282Z3VQMlhvTEYtc0k0a2JKUFBuekk3eU1VUzFZME5CR3h3N0N1MnNpQk9OcXgzTENyUGF1M3VJZ240OUlEVW1aaklfQTVpaWN3cFQtT2JfZld6S3BrRjI4dw?oc=5
 
-- India's JSW launches own-brand car leveraging Chinese technology - Reuters
-  India's JSW launches own
-  🔗 https://news.google.com/rss/articles/CBMisAFBVV95cUxOZm44UEtkN3l4XzFacm1rUkdObm9zVWNWWnMtNkRZdldreUZ4ZUw3WFN6MUlva3EzQjEzUWc1aEVzN0VsZlhnTnhWVDVTNnowdnM0eE11aE5KcndSSUJiVTYyX09CeG1vRkp5bmQtbG9GWFRsOWwtdm54N2pzbENCY1dWSGVkNlF4cDZUSFg1TWdPLWJvNW1wWnk0bU9xTG1Pbm44Wkx0Q183N1VZZ0ctUw?oc=5
+- Despite Ideological Differences: PM Modi Thanks DMK For Delimitation Support - NDTV
+  PM Modi thanks DMK for Delim
+  🔗 https://news.google.com/rss/articles/CBMitwFBVV95cUxOQUwwMjRDSndoalcyVjZvbDFyOE13dlpLZnVNcE82Uk9ZNXdfNko2b2R6dnU1YWJXQWIxVXFGVDdGYmk3NVNJQmZ3Q3QyMDUxT0gzSkRYMHE3VVVqMzZsdWdDSDBFcHAtWkwtdUplbHF3N2M4enMzYUNOdmk2MkNKT0hkUm1HLVcxUm1tSG1SRHpBd1lXMFV6MGxUcy1yUFBlSTMyanhLUFpNUG1KWk1lRDQ1T1d2M1XSAb8BQVVfeXFMTXBKWlg3dWJ6YWFqbm1Vc1BFLVNtaGtoV2EtYWNEWXpBQTZUNkViSDZJZ2dmbmdPMDNiYlZOUHZJOXNHZjJqT21WaDV3aGxCa0VzMjR2MXZlanVtTkJHbDFsQzVqemJzaXI5WFJINENCS1dfRkdlNEd2a0JBR2hzcVZXYi1hWVRfbHR1Rm5RMXpraEZzTnpjMGs4LUh0RHBJVUFNRjdLd2lzcVFLQ1c3QlZTMmRDdTNQWkxRbXhDN1U?oc=5
 
-- CSIR-CRRI wins ET Infra Leadership Award 2026 for steel slag road technology - ET Infra
-  CSIR-CRRI wins ET Infra Leadership Award
-  🔗 https://news.google.com/rss/articles/CBMinAJBVV95cUxPbzZvbHJuaUdPdXNOSF9fTkxFOHJzX1p6Q09keUw1NVhkbGNhN3NCUFZhZHZTR1hIVElPeWlYRnFUd1BkS1V1TzNHb0dIV1dCdGJhVnVUQUJETGVIYmZlamdvdHZkLTNzQVNQdWZlRWpkNDNPcHYyYU5YMHBpSzN4NmVaazZKZ01WTHFjZEc1d2pwZWpSZnZCS2N3WER1YnJ3ZDRhbVlFTDkyOHNUeEQyemJaNDEyWjlNcFFtTW05U001VGJ0NG1RSHJNci1ueU5iZUZ4aWVfSTJkZk1XbEVwYlg1UTdQaGdDUS1ZbkVURmNaWkdMMTFNcTV6MjVjUUhGVzlwVGg3Nng2WkMzWDVZdGs0TVBnLVgtanowRdIB6AFBVV95cUxQbnkwd1dUMVBwd2hPSy1yaDRqUGRUOVVNQmh2Y3V5d3lFOURpaGxORmktbzdKdWVpVkk4VnBVNVNucEtkblNraGd0RS1oYjBqNE43MlZkeHhhMnc0THRaR1NFVmJfelRZUUpYaTVtYWZfVWxCdDRYcDZpdGI4QnVUYjNGRFJqelNIQ2tCdmlGN2VFQ3JtZ3hOSFNHdXQ5SmttRTYxQ3dVcXY0Tk1tSXV4bGF4SE9lMXRoUkhydWFiVE1EbXRWUmJFN2FVT1FsY25YaXNjUzdjV2ItRkhmcVhneHhwcm40cG0t?oc=5
+- India Rejects Pakistan's Claims Of R&AW Behind Deadly Balochistan Mine Attack - NDTV
+  India Rejects Pakistan's Claims Of R
+  🔗 https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMU44SkliUlRvd1M0cjYzNWE4U1R0S1RCLTdWdlZhSVdWMTc5SEtRZm5KdE9MWTQ3MXctOHB2dTdDNFQ3QUpNcUZDZkR0LUF4cnNZbnkxTXJRUm1xVUV5OS1KRmNxSndGQzFlSHNtcFItWFZRc1FUTWxENmVzMVpaeEhqTnF6Q21haW13d21xWU5BdWU3YTY4dG5WdVhESV9KMmIwQ1VEM0xVcGlSOUE3X0NyVERkSDQ10gHAAUFVX3lxTE8zY2k0ZGFTbTMySHNBY3hGWm1PWndlOTVyXzNONnFwd3JFdWR5WDVMQllMN0wySVc3WF9xYzQxMzVwTzJkbkMzekM1SDBJYkNqLUJrTTRZajlZQ3Nwanh5dzR1QzVvaWI0SWVrbXRjQ3V4eTRHQ0REanh5dExCRVJOTXpzdnVOOGkybk5aNFNjOWZPajRnc2F1bTZZWlFGRVA1WHdUZTlKYU1XU2hYZm1GS1N0djRXQlFXY3FnT2xvVQ?oc=5
 
-- OpenAI solved a huge problem in computer science and didn’t even notice - New Scientist
-  OpenAI solved a huge problem in computer science and didn
-  🔗 https://news.google.com/rss/articles/CBMitwFBVV95cUxQNVdnOE9xbWctUXgtU09sckVvVGtOa1RaMk5BN2J2aXFVWlRMY0xiYVJDN2pDNENlYUFLd1RFODJReW9laXI0bDJhMWFVbVlRV3k1LWdmQ1o1MjdBY3VsMTNJbVFLbXVRdFJaeE9tZjdzV3BsSGZVa2o2dkRhRjZvUXgydVZvY0dJLWpBU0pjbERqb3I0M1V4WmZVcVN1RTQyRk01NTVlcG16TW5FZFZEUHFwYkFmV1E?oc=5
+- ‘India has all the ingredients to become a global Sustainable Aviation Fuel player’: Julie Kitcher - The Hindu
+  ‘India has all the ingredients to become a global Sustainable Aviation Fuel
+  🔗 https://news.google.com/rss/articles/CBMi6gFBVV95cUxQYUdyd0ZDVU50Rld4Sk1PLUVaWk9xY2xfcE1ZaEp1ZXRkWnc2V0hNeUR1OHZLSElGR0IzOHNWUF8yTGxKVktNWnNuR045ejYzV1AwSk5zakhLdWhjanFyNUpaZE9saS1FWnFWejVjaGZ4MzNNVWN3RHdld0llR2huWGs3QUxFSlZ5MzJQMlNiR0pQQk1rUWppMlhGMXVIQS01dDdkNGZrYm5lSHoxRklkN2NrTzBOTXIzWXFUbVZNVGpadUJMYS1KV0lWOU9WTVZxLVJSZDRZTHhaZXhVbG0wemtiUGpMRGNHeXfSAfABQVVfeXFMTVJjSng5Qk5vYWE5czJTTTV6clY5RWEwcmZhM00tX25OdVF4WFo4SldadmwwS0FkdGdESEx1bzZoM0F4TVFYMmctRm9tVFJMTnQ3Q1dPNVE3Uklzc25RYlRmUW85akRDb1dNT1hDeVBDNWhFSm9LREpoeWRyWjhpRTVYRjY4dkd1NmEyNjlQdlhTRG1kZk5oSnJVbnNlWlBaMXlGdW96QWJPMDNXcGN2TmFTdTVZVGNWSGg0MDVOelprUWFaU2lZdHR6QzdYYjhIa2VyWWtUQ2x2VXFRYm5PcFNaSkZYeEhlUXJrVklSVklP?oc=5
+
+- Breaking News Live Updates, December 6: Nipah virus alert issued in Telangana districts, Centre deploys outbreak response team - The Times of India
+  Nipah virus alert issued in Telangana districts, Centre deploys outbreak response team.
+  🔗 https://news.google.com/rss/articles/CBMizAFBVV95cUxQYU51Qk1yNzg5UjNxV0xFeXkwRG51bnVkSnRmckQtQ2dnM2UydHBQRWI5dU0tZUFTREhCeGN1OEg3bkZsRERUazFnbTdVaERMUnRQNGx1M2UwdmFMWklCQXdab0czSGM2WEV2c3BnY2hCVWNIMFp3OFVLN0ZydVdZaWxQUmFzLVJsT1MwQTh0VmJvR2RkbkJBLVhxc3VCRDJ4dDNCUk9FRkFWQnFyUmZBQTZ6OEV6UjU0OVZzNEYxNEVZMm80d3BLa0FKZXXSAdIBQVVfeXFMTWdfVlNRSVpVeFZidlMxeVZVdWpqUEhkbEZCMnlSOVdFSGVQczVVMk9acTk5Y01FVUxOdnUxMHNTWmttWlkxalEwUXNsc1R5eUZQLWRLT1pBWV9zSnhzSnJ6YlliMVh0MTBoZnI4ZWtyMUFoU2dJdmNkYUduNkd3aW5tWTEwYjVpYk43aVpDb2l0U1doaDJwdmdfc19VUlBrWVUtVWs4NGRMbjZqMi1iWFpmMEFKYTBxa0JJY1V3ZXNSNnUwVlIwS0NuM3k5QWdhVDV3?oc=5
+
+- PM Modi Participates in 61st All India DGP-IGP Conference in Tirupati; Discusses key national security issues - News On AIR
+  PM Modi Participates in 61st All India DGP-IGP Conference in
+  🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxOOGxpRnpjdmxxV08zQWo4MGhOSGFicWlSWTgwVDB4Y011RVRPWVd6d2prUlBISl9Cck93Tm9fRlphTjRqd1JCdDBjUzF5eVRiX2k2RVFIenduMnpnY282Z3VQMlhvTEYtc0k0a2JKUFBuekk3eU1VUzFZME5CR3h3N0N1MnNpQk9OcXgzTENyUGF1M3VJZ240OUlEVW1aaklfQTVpaWN3cFQtT2JfZld6S3BrRjI4dw?oc=5
+
+- Despite Ideological Differences: PM Modi Thanks DMK For Delimitation Support - NDTV
+  PM Modi thanks DMK for Delim
+  🔗 https://news.google.com/rss/articles/CBMitwFBVV95cUxOQUwwMjRDSndoalcyVjZvbDFyOE13dlpLZnVNcE82Uk9ZNXdfNko2b2R6dnU1YWJXQWIxVXFGVDdGYmk3NVNJQmZ3Q3QyMDUxT0gzSkRYMHE3VVVqMzZsdWdDSDBFcHAtWkwtdUplbHF3N2M4enMzYUNOdmk2MkNKT0hkUm1HLVcxUm1tSG1SRHpBd1lXMFV6MGxUcy1yUFBlSTMyanhLUFpNUG1KWk1lRDQ1T1d2M1XSAb8BQVVfeXFMTXBKWlg3dWJ6YWFqbm1Vc1BFLVNtaGtoV2EtYWNEWXpBQTZUNkViSDZJZ2dmbmdPMDNiYlZOUHZJOXNHZjJqT21WaDV3aGxCa0VzMjR2MXZlanVtTkJHbDFsQzVqemJzaXI5WFJINENCS1dfRkdlNEd2a0JBR2hzcVZXYi1hWVRfbHR1Rm5RMXpraEZzTnpjMGs4LUh0RHBJVUFNRjdLd2lzcVFLQ1c3QlZTMmRDdTNQWkxRbXhDN1U?oc=5
+
+- India Rejects Pakistan's Claims Of R&AW Behind Deadly Balochistan Mine Attack - NDTV
+  India Rejects Pakistan's Claims Of R
+  🔗 https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMU44SkliUlRvd1M0cjYzNWE4U1R0S1RCLTdWdlZhSVdWMTc5SEtRZm5KdE9MWTQ3MXctOHB2dTdDNFQ3QUpNcUZDZkR0LUF4cnNZbnkxTXJRUm1xVUV5OS1KRmNxSndGQzFlSHNtcFItWFZRc1FUTWxENmVzMVpaeEhqTnF6Q21haW13d21xWU5BdWU3YTY4dG5WdVhESV9KMmIwQ1VEM0xVcGlSOUE3X0NyVERkSDQ10gHAAUFVX3lxTE8zY2k0ZGFTbTMySHNBY3hGWm1PWndlOTVyXzNONnFwd3JFdWR5WDVMQllMN0wySVc3WF9xYzQxMzVwTzJkbkMzekM1SDBJYkNqLUJrTTRZajlZQ3Nwanh5dzR1QzVvaWI0SWVrbXRjQ3V4eTRHQ0REanh5dExCRVJOTXpzdnVOOGkybk5aNFNjOWZPajRnc2F1bTZZWlFGRVA1WHdUZTlKYU1XU2hYZm1GS1N0djRXQlFXY3FnT2xvVQ?oc=5
+
+- Buy HDFC Bank; target of Rs 1,850: ICICI Securities
+  ICICI Securities is bullish on HDFC Bank has recommended buy rating on the stock with a target price of Rs 1,850.
+  🔗 https://www.moneycontrol.com/news/recommendations/buy-hdfc-bank-targetrs-1850-icici-securities_17531671.html
+
+- Buy Tejas Networks; target of Rs 1100: Emkay Global Financial
+  Emkay Global Financial is bullish on Tejas Networks has recommended buy rating on the stock with a target price of Rs 1100.
+  🔗 https://www.moneycontrol.com/news/recommendations/buy-tejas-networks-targetrs-1100-emkay-global-financial_17531621.html
+
+- Buy Bajaj Finance; target of Rs 9000: Emkay Global Financial
+  Emkay Global Financial is bullish on Bajaj Finance has recommended buy rating on the stock with a target price of Rs 9000.
+  🔗 https://www.moneycontrol.com/news/recommendations/buy-bajaj-finance-targetrs-9000-emkay-global-financial_17531641.html
+
+- Buy Bajaj Finance; target of Rs 9000: Emkay Global Financial
+  Emkay Global Financial is bullish on Bajaj Finance has recommended buy rating on the stock with a target price of Rs 9000.
+  🔗 https://www.moneycontrol.com/news/recommendations/buy-bajaj-finance-targetrs-9000-emkay-global-financial_17531631.html
+
+- Reduce Persistent Systems; target of Rs 3700: Emkay Global Financial
+  Emkay Global Financial recommended reduce rating on Persistent Systems with a target price of Rs 3700.
+  🔗 https://www.moneycontrol.com/news/recommendations/reduce-persistent-systems-targetrs-3700-emkay-global-financial_17531581.html
+
+- Theatres stare at another weak quarter, PVR Inox likely to report loss in Q4 due to dull content
+  PVR Inox#39;s performance in the March quarter will remain muted due to decline in ticket prices because of discounts. Big-budget movies not doing as per expectations including Fighter; and lower ad revenue as well as occupancy levels
+  🔗 https://www.moneycontrol.com/news/technology/theatres-stare-at-another-weak-quarter-pvr-inox-likely-to-report-lossq4-due-to-dull-content_17530321.html
+
+- India travel trends: Search for spiritual destinations surges 97%, Delhi scores high in inquiries
+  People taking more than three trips per year has grown by 25 percent in 2023 as compared to 2019.
+  🔗 https://www.moneycontrol.com/news/technology/india-travel-trends-search-for-spiritual-destinations-surges-97-delhi-scores-highinquiries_17530161.html
 
 
-_Last updated: 2026-12-06 15:06:50 UTC_
+_Last updated: 2026-12-06 23:54:51 UTC_
