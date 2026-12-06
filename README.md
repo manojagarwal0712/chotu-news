@@ -1,28 +1,8 @@
 # 📰 Daily News Summaries
 
-- "Many Einsteins In INDIA Bloc, They Don't Need Me": Asaduddin Owaisi Targets Rahul Gandhi - NDTV
-  "Many Einsteins In INDIA Bloc,
-  🔗 https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMHUwbnJpakJnUnB1a3ItbUxXQ0diVnNGcUJvSTAxSF9BODhseS1iUjJpQWZ3QWhMSFBvVzlhaFNhUUdKbDVKR3B0aEJwM1R1eUwzN3hPSEFvdldUdkFHWk9FWENLOTBqNzlBTm1mVHpiT3R3R050N3VONlc2aW1WRWdITnFMdzB4U2l4ODhKWjZpVWtMcXd2a3k3cE1OMk5NcEdTY0o0WFotUUlRdm1WLXliRXFxTDJ1WVctbmtBMzNiWWFmb2lMbGFGcjFMOWNmTGlZTW1qX01Hc0w1cmstTjVR0gHqAUFVX3lxTE1zUDhVVE05MVdBQURoeEJPeE51YmpZWElnTXdmYkNjQ1lnUHFkTXBGdkdzVTd6SWVqVWluY3VkamtuQVE4aHhGOTdlT3dVRXl2VUdtWkM5ZEZoTF9xRzA4TjZUeTA0MEtjenBoQWd1cU9HbF9uQTJpTlNSRUFLV3ZzZE1KeGlIcmVFcXZrSUp3a1gzMGpoaVdsTzN1ZDJ0VkhtM2VuY1I4UGpIOEM5LWRsbXZWRGpsWHpPaTZVRFhGTnRYWUhlaHo0MkxUVVhWWDhsdTR3QVFhR3ZEX194TFV2TFZEOU1OS09HQQ?oc=5
-
-- Indian Woman Found Dead In UK Park By Dog Walker, Was On 6-Month Tourist Visa - NDTV
-  Indian Woman Found Dead In UK Park By Dog Walker, Was On
-  🔗 https://news.google.com/rss/articles/CBMi2AFBVV95cUxNX3J1cWN2WENpbHZfaW53dS1VSExrNGhTYzB5RXk5UGViNHVjLVl6emZuV05BTUlvay1pR000RjlFa2R1Nlp2bWhHOEFrSHBCQmk4dmY0cFZ6d09EcUEwU29YTGZHNmtJWmtpbjhoaHQzTG9pUEN6b1hGWEJxd200NlZsQkkzdDU1ZzBSSmJKNGw1TVc4T0JyWnprbWdmWjBZZWZ1MGdQalA5LVVXZFMzQVJEOE1vUThYQ1ZKUVBrdFlOeHRxM0g3dDNublJBRXp5ZXFHVXM2Y0TSAeABQVVfeXFMUDluTHlCOHhuS25vZENhYW5tQV83aVBWSWx1dUFFN1lJdWd3eDlhenIzcnNNMHQ5M2VrY1NLWkR1YXJ1V0x3RXJTSlg1dVVrbVdoelI1QWNLMXU3VS0wYm1fZjNIMHJKWFRIdnpUcWpxM3hsdVQ2b2drNzdzVHM1V1o5Q1Z3eTRla0pibHZ3Rk81MURSRU0xcVJjWm1QMVhQTjQtd19QZ3dpbVlMYVdGYTFtNGEwYlVkRFpUbGUwbkJsand2MkVEQzZha3FoWFZtanR2UnBKS2pLZUtJaVlqYXk?oc=5
-
-- PM Modi to participate in All India DGP-IGP Conference in Andhra Pradesh on 2nd day today - News On AIR
-  PM Modi to participate in All India DGP-IGP Conference in Andhra
-  🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxOOGxpRnpjdmxxV08zQWo4MGhOSGFicWlSWTgwVDB4Y011RVRPWVd6d2prUlBISl9Cck93Tm9fRlphTjRqd1JCdDBjUzF5eVRiX2k2RVFIenduMnpnY282Z3VQMlhvTEYtc0k0a2JKUFBuekk3eU1VUzFZME5CR3h3N0N1MnNpQk9OcXgzTENyUGF1M3VJZ240OUlEVW1aaklfQTVpaWN3cFQtT2JfZld6S3BrRjI4dw?oc=5
-
-- "Why On Babri Anniversary?" Politics Erupts Over PM Modi's Visit To Deepam Hill - NDTV
-  "Why On Babri Anniversary?" Politics Erupts
-  🔗 https://news.google.com/rss/articles/CBMi5wFBVV95cUxQU3ZnajQ4YXdKVGIzWTVuZ0hjVzBGdl84Q3ozVEFUNW9OQWM0eE9vMzZUSWNfNjVyM09hZTN0azIzV0lWOTJPNnduZG53bXFkWEgyWWdTTlBRUjhxcHBGRlg4Mml3MHRwS21ONUVEZUl2Y1ZMMzlCRV9GaTZEOGhOc3lPVVBWeXhCU3Fwd1YwMXBBbTNud0xoWFR0c3ZKQ1ZqNV95S0diUWdIVTlKeXRaaGlTbFRuaE5BbGdEdVFvUmdEWFVxSU9BMEZKTmhkb1FMV0o5UlMxeXktQTlUZlF0Nk5JUVRyTUnSAe8BQVVfeXFMTVpraHF2WVVwa2pobWhLQi1FVmFjS3Q5WkdWWWh4ckNOYWxXdHhJaE8tTmo4R3FLUXJYQms1Q21mXzZ2d0Qtd2gtNkVjODE3Mkl1cWpxZWVxX1pxVmpPNm51MVUzbkZiVjN0RHVnMWRrV3hVcUViT0RRMkxNNmEzcE1oLXpWSm5rZUZFc2dIODNWNUxKb3B6d3hqR3pUU2dycEd0d243NUVzRFNMRGl3X2ROVW9FVURRbXhHN3BFRFdfM1I5el9mZnBFUk5GQjdVYzVyUFJlQzJtTjNuQTJzQ1V0YXAyQ0tKUzJGU1VQbFk?oc=5
-
-- PM Modi participates in All India Conference of DGP and IGP in Tirupati; Focus on internal and external security - News On AIR
-  PM Modi participates in All India Conference of DGP and IGP in Tirupati; Focus
-  🔗 https://news.google.com/rss/articles/CBMi0wFBVV95cUxQU0x0clBMUDBvMXpzcUdyOGUwN3dVcC1PdUxOakZBZ3RHZ1ZwTDBNTTh3ZTlpT0k4SlYwa0c0YzVEM0lwSjBXYXFaUEpkMkg1TGhfM3kxUWdfcDRmcVhTY3JPNXBkRWEzYmdzcUFyLXRIUWo4VFBIWWxXUjkwX0cwQzhBdk1zNlpacmRmWE9zMTdza085Q0RHSHZSZjFMa3JCNEJqLUN6SzR3dTBkNWExTzZ2NDVoWU9VdXlrVDZLVDd5WkFsQlV2VXVKWjhYVUxEdzZr?oc=5
-
-- Tech companies issue urgent call for advanced security over AI threat - BBC
-  Tech companies issue urgent call for advanced security over
-  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE14LURyVGRyUHdHNlEtM3BzNlVCVjFLMDd2YWN0emxVcUFGSy00Skp3b2FqcFh1Y3N4c2EwYlpod1dfZFdPaGpPODZOTGVuVG9WQ3EtUHJIZmNTcDA?oc=5
+- EESL to showcase atmospheric water generation technology at Invest Telangana Global Summit - The Hindu
+  EESL to showcase atmospheric water generation technology at Invest
+  🔗 https://news.google.com/rss/articles/CBMi8AFBVV95cUxQM0lZN2RsZjdWMjVpSFMydW5HTnhCOGhIdzBkdFQ5SHFNN1l4Snp1TEU3M3IxUlNiQmJnMV83bzRMMUtrNlhjQThuanVfb19JNVVaeXZlMHhCRjQ0QUk0enNLTU0tY0d1V3dnZWtFMlQ3czFHcUNLaVZlZ0hsUDF3S1RVWnhGZ3poOXRKdFlQZlVUMDVZSDZIdUZEUjB3VzlHLWVZbXBTUnZ2eHRDUncwQW1qYTBEb1hhWUF0VmpKb3UzekNtd2RVQlVFWHpzTkZwblVfX1V6cndCRlJpQ3FRRlZ6dHVNWi00bE5WaXh4ak_SAfcBQVVfeXFMTm1ZQURYalBNU3dqQjJLU3FvS1hIT2c2b09wTUxXanJoblY2UFQtdnM2LWhxQUd4MTk3UVZXVDU4Y1RiSG5FMWFSYlMxeVBIajF1VlVWN1NURnFHUWxXUkJlRzJjLVNCcVFZUVpVd0dnYXMwUXJ6ZjhWMzJaYXRRSHpkdzM4TzBRNHZ5dkVqWHVVbEkyc1puYzBQTG5oNjVqV0JLSTNMVmZjUmRXSmRJTFpBVE8xYXV2aXhyY0RsQ0NIWW9zcFlucDV3Q2c0WkhPYXl5NmJCZVIwV1B0VW9WUzRvYXpOUVpDanpkS3NXbkpQa0V0bTdacw?oc=5
 
 - As a bleak winter beckons, ingenuity and technology give Ukraine a rare win on the battlefield - CNN
   As a bleak winter beckons, ingenuity and technology give Ukraine a rare
@@ -32,53 +12,57 @@
   India's JSW launches own
   🔗 https://news.google.com/rss/articles/CBMisAFBVV95cUxOZm44UEtkN3l4XzFacm1rUkdObm9zVWNWWnMtNkRZdldreUZ4ZUw3WFN6MUlva3EzQjEzUWc1aEVzN0VsZlhnTnhWVDVTNnowdnM0eE11aE5KcndSSUJiVTYyX09CeG1vRkp5bmQtbG9GWFRsOWwtdm54N2pzbENCY1dWSGVkNlF4cDZUSFg1TWdPLWJvNW1wWnk0bU9xTG1Pbm44Wkx0Q183N1VZZ0ctUw?oc=5
 
-- Keep pace with technology without losing the human touch, Bharath tells dentists - The Hindu
-  Keep pace with technology without losing the human touch, Bhar
-  🔗 https://news.google.com/rss/articles/CBMi6AFBVV95cUxNd0dJVlZOeFVjSU5GaVg2OGt4UHdmVUYyc1l2UEl1YjJmTUZLa25wVXFxSlByTmpUakV2NnU3UEhYZW41bzBNUVVrZ1hQckQ3TTFZQjFLb1JmNDRPbnllaVZDTkVOTWRmb2ZSZnZVMkFqb0luenVDVi1TWU5JS0VSWGNtU3g0M1lfVzFma1VIM3ZaRDk0b2NtOHJNQzJqOTVhRndKNGxocFhrU0pKWm83S3dQMmlyVXJ0YVhjdU1NaU1RY2oyYnF5ZjJneEVpSFp2dVgweFNYRHJPY2htOFFNWmNjRWRncEly0gHvAUFVX3lxTE15Sl9xTWx6eGUxSUt2ZU5uRDV5MFdKdHhpZGlmam5lQzhLVHg0TTNHckNrX2U4SUdpREtMQ3lGR3NVWmYwUXFqVXhZdnFBQnB4M0ZSSDJxa3VsZGRsSGs2Um9QbC1wM2lmdmx0a1UyVDdhdVBtN3N0UjZ0WUp6X3IwSWJuR2tzdmMtcXdwS1hsYUZVZ1ktS1RGMmI3Zmx6RXg5dHg2Zm44S1k3NUxEQzZ3UEVwaFQwZ3cwSnVqYlVVNmRPNDhvTHJZLUNIT2xJcEdNNUM0aGVCTFU0VVg0ckFNRlMxMUxSWW9LQmVOUHYw?oc=5
+- CSIR-CRRI wins ET Infra Leadership Award 2026 for steel slag road technology - ET Infra
+  CSIR-CRRI wins ET Infra Leadership Award
+  🔗 https://news.google.com/rss/articles/CBMinAJBVV95cUxPbzZvbHJuaUdPdXNOSF9fTkxFOHJzX1p6Q09keUw1NVhkbGNhN3NCUFZhZHZTR1hIVElPeWlYRnFUd1BkS1V1TzNHb0dIV1dCdGJhVnVUQUJETGVIYmZlamdvdHZkLTNzQVNQdWZlRWpkNDNPcHYyYU5YMHBpSzN4NmVaazZKZ01WTHFjZEc1d2pwZWpSZnZCS2N3WER1YnJ3ZDRhbVlFTDkyOHNUeEQyemJaNDEyWjlNcFFtTW05U001VGJ0NG1RSHJNci1ueU5iZUZ4aWVfSTJkZk1XbEVwYlg1UTdQaGdDUS1ZbkVURmNaWkdMMTFNcTV6MjVjUUhGVzlwVGg3Nng2WkMzWDVZdGs0TVBnLVgtanowRdIB6AFBVV95cUxQbnkwd1dUMVBwd2hPSy1yaDRqUGRUOVVNQmh2Y3V5d3lFOURpaGxORmktbzdKdWVpVkk4VnBVNVNucEtkblNraGd0RS1oYjBqNE43MlZkeHhhMnc0THRaR1NFVmJfelRZUUpYaTVtYWZfVWxCdDRYcDZpdGI4QnVUYjNGRFJqelNIQ2tCdmlGN2VFQ3JtZ3hOSFNHdXQ5SmttRTYxQ3dVcXY0Tk1tSXV4bGF4SE9lMXRoUkhydWFiVE1EbXRWUmJFN2FVT1FsY25YaXNjUzdjV2ItRkhmcVhneHhwcm40cG0t?oc=5
 
-- Anthropic, OpenAI to Finish Post-Quantum Migration by June 2027 - Bloomberg.com
-  Anthropic, OpenAI to
-  🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxPdGkxQnJhblpGQUFJTVpNSUh2ZDJFZ0lyOThvSmJmanlMcXRoR043dncxQmRMVnFUU21aQjl0amZ3am9BbkVzY1NDRkc2M2ItZmVFMVVRVVNVTmVZbF9ZSEVQTWdRNW1TeE9lWDk0aFFCcnJmNWFVNzNhWHMxcW5YQWFfRjRERG9EYkh2UmgzazBQU2NMem5aQzFIVGUwZmZmbzQ3a1RKbjljbUM4UFlDMmMyYw?oc=5
+- OpenAI solved a huge problem in computer science and didn’t even notice - New Scientist
+  OpenAI solved a huge problem in computer science and didn
+  🔗 https://news.google.com/rss/articles/CBMitwFBVV95cUxQNVdnOE9xbWctUXgtU09sckVvVGtOa1RaMk5BN2J2aXFVWlRMY0xiYVJDN2pDNENlYUFLd1RFODJReW9laXI0bDJhMWFVbVlRV3k1LWdmQ1o1MjdBY3VsMTNJbVFLbXVRdFJaeE9tZjdzV3BsSGZVa2o2dkRhRjZvUXgydVZvY0dJLWpBU0pjbERqb3I0M1V4WmZVcVN1RTQyRk01NTVlcG16TW5FZFZEUHFwYkFmV1E?oc=5
 
-- SpiceJet posts  ₹1,843 crore FY26 loss; auditor flags doubts over airline's survival
-  SpiceJet reported a  ₹1,842.8 crore loss for FY26, reversing the previous year’s profit. Its auditor disclaimed
-  🔗 https://www.livemint.com/companies/news/spicejet-posts-1-843-crore-fy26-loss-auditor-flags-doubts-over-airlines-survival-11796530628534.html
+- SpiceJet's survival plans run into auditor doubts
+  India’s oldest low-cost airline lost 38 paise for every rupee of revenue it earned in the financial year 2026. The long-del
+  🔗 https://www.livemint.com/companies/spicejet-budget-airline-fundraising-earnings-auditor-doubts-11796551747654.html
 
-- Elon Musk asks X users to use X Money, says service is ‘post-quantum’ ready amid NSA’s advisory | Details
-  Elon Musk has praised X Money's security after the payment service claimed post-quantum readiness. NSA warns of emerging threats to
-  🔗 https://www.livemint.com/companies/news/elon-musk-asks-x-users-to-use-x-money-says-service-is-post-quantum-ready-amid-nsa-s-advisory-details-11796527796066.html
+- ‘Turn AI from a job eliminator into a job creator’: Narayana Murthy's message to India's IT industry
+  Murthy highlighted how AI was increasingly replacing routine coding, testing and documentation tasks that have traditionally formed a significant
+  🔗 https://www.livemint.com/companies/news/turn-ai-from-a-job-eliminator-into-a-job-creator-narayana-murthys-message-to-indias-it-industry-11796556954557.html
 
-- What will Bumble CEO Whitney Wolfe Herd get after $1.3 billion Ithaca deal? Inside her $5.7 million exit payout
-  The company expects Wolfe Herd's exit to cost roughly $5.7 million, a report claimed.
-  🔗 https://www.livemint.com/companies/people/what-will-bumble-ceo-whitney-wolfe-herd-get-after-1-3-billion-ithaca-deal-inside-her-5-7-million-exit-payout-11796523462009.html
+- Nikhil Kamath's Goa startup city plan stalled after an 18-month land hunt. Can GIFT City help India build its own Dubai?
+  Srinivasan suggested that India could create more cities capable of attracting global talent, investment
+  🔗 https://www.livemint.com/companies/people/nikhil-kamaths-goa-startup-city-plan-stalled-after-an-18-month-land-hunt-can-gift-city-help-india-build-its-own-dubai-11796553127435.html
 
-- Skilled tradespeople vs engineers: SpaceX President says specialised workers earning more as US faces labour shortage
-  SpaceX President Gwynne Shotwell says welders and other specialised workers are earning more than entry-level engineers. Shot
-  🔗 https://www.livemint.com/companies/news/skilled-tradespeople-vs-engineers-spacex-president-says-specialised-workers-earning-more-as-us-faces-labour-shortage-11796523757681.html
+- Tata Sons prepares for IPO by August 2027, but Tata Trusts dispute could delay India's potential stock market listing
+  Tata Sons has formed a core team to prepare for a potential IPO by August 2027. However, opposition from Tata Trusts and pending
+  🔗 https://www.livemint.com/companies/news/tata-sons-prepares-for-ipo-by-august-2027-but-tata-trusts-dispute-could-delay-indias-potential-stock-market-listing-11796551474645.html
 
-- Sherritt Gets C$50 Million Lifeline to Survive Cuba Sanctions
-  Sherritt International Corp. struck a deal with creditors for C$50 million ($35 million) in emergency financing. The troubled Canadian nickel and
-  🔗 https://www.livemint.com/companies/sherritt-gets-c-50-million-lifeline-to-survive-cuba-sanctions-11796499381573.html
+- Nvidia made Jensen Huang a billionaire, but co-founder Curtis Priem missed a $450 billion fortune: Here's what happened
+  Curtis Priem sold his remaining shares in 2006, well before the company’s AI-fueled rise. Though his stake might now be worth an estimated $450 billion, Priem said he
+  🔗 https://www.livemint.com/companies/people/nvidia-made-jensen-huang-a-billionaire-but-co-founder-curtis-priem-missed-a-450-billion-fortune-heres-what-happened-11796550019557.html
 
-- Stock market outlook: US Fed meeting to FII flows - 5 factors that will dictate Sensex, Nifty next week
-  The Indian stock market witnessed volatility throughout the week but managed to close with marginal gains. This suggests a consolidation phase
-  🔗 https://www.livemint.com/market/stock-market-news/stock-market-outlook-us-fed-meeting-to-fii-flows-5-factors-that-will-dictate-sensex-nifty-next-week-11796530116057.html
+- Emerging-Market Investors Are Getting Less Afraid of the Dollar
+  A rising dollar and expectations of further interest-rate hikes by the Federal Reserve would typically send investors fleeing emerging
+  🔗 https://www.livemint.com/market/emergingmarket-investors-are-getting-less-afraid-of-the-dollar-11796568344259.html
 
-- Gold, silver rates today, 6 December: Will MCX price rally in India continue after US Fed meeting? Experts views, target
-  The MCX gold rate today in India is  ₹1,30,159 per 10 g
-  🔗 https://www.livemint.com/market/commodities/gold-silver-rates-today-6-december-will-mcx-price-rally-in-india-continue-after-us-fed-meeting-experts-views-target-11796491462827.html
+- Top stocks to buy: Kkunal Parar of Choice Broking recommends three shares for next week | Target, stop loss
+  Choice Broking has recommended three stocks to buy next week.
+  🔗 https://www.livemint.com/market/stock-market-news/top-stocks-to-buy-kkunal-parar-of-choice-broking-recommends-three-shares-for-next-week-target-stop-loss-11796557969947.html
 
-- Best 3 stocks to buy under  ₹100: Sagility, Websol Energy, Lloyds Engineering by Sumeet Bagadia | Target, stop-loss
-  The immediate support for the Nifty 50 index is at 62,500–
-  🔗 https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-under-rs-100-sagility-websol-energy-lloyds-engineering-by-sumeet-bagadia-target-stoploss-11796478846950.html
+- Gold price prediction: How Fed rate hike will affect gold rates in India? Impact on yellow metal decoded here
+  Investors are now turning their attention to the US Federal Reserve's December 8-9 policy meeting, which could determine the next major
+  🔗 https://www.livemint.com/market/commodities/gold-price-prediction-how-fed-rate-hike-will-affect-gold-rates-in-india-impact-on-yellow-metal-decoded-here-11796555110164.html
 
-- China’s Top Fund Managers Pivot Beyond AI After Painful Reversal
-  After a humbling year of AI booms and busts, China’s top-performing fund managers
-  🔗 https://www.livemint.com/market/chinas-top-fund-managers-pivot-beyond-ai-after-painful-reversal-11796518629664.html
+- UK Homebuilder Selloff Nets Short Sellers £192 Million in a Week
+  Short sellers profited from a rout in UK homebuilders last week. A series of company warnings and mounting concerns over
+  🔗 https://www.livemint.com/market/uk-homebuilder-selloff-nets-short-sellers-192-million-in-a-week-11796553323065.html
 
-- Gold, silver extend recovery from 15-month lows: Why the Fed’s next rate decision is crucial
-  Gold and silver extended their recovery from 15-month lows. Investors await the Fed's December 8-9 policy decision and US inflation data.
-  🔗 https://www.livemint.com/market/commodities/gold-silver-extend-recovery-from-15-month-lows-why-the-fed-s-next-rate-decision-is-crucial-11796477488744.html
+- How Fed rate hike will affect Indian stock market? Impact on Sensex, Nifty decoded here
+  US Fed meeting December 2026: Markets are anticipating a rate hike. Fed's economic projections and guidance on the interest rate
+  🔗 https://www.livemint.com/market/stock-market-news/how-fed-rate-hike-will-affect-indian-stock-market-impact-on-sensex-nifty-decoded-here-11796547579214.html
+
+- OPPO Reno 17 series to globally launch on December 23? Here’s what leak suggests: New camera design, colours and more
+  OPPO may launch the Reno 17 5G and Reno 17 F 5G globally on December 23. Images reveal colour options and camera designs. OPPO has not confirmed the date or international plans.
+  🔗 https://www.livemint.com/technology/oppo-reno-17-series-to-globally-launch-on-december-23-here-s-what-leak-suggests-new-camera-design-colours-and-more-11796565193380.html
 
 - AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online
    AI models from Anthropic and OpenAI found weaknesses in some
@@ -96,69 +80,53 @@
   British spy chief warns of AI
   🔗 https://www.livemint.com/technology/british-spy-chief-warns-of-ai-peril-and-cyber-disruption-ahead-11796469868452.html
 
-- Bill Gates calls AI “replacement for human cognition”, warns US, China firms crossing “dangerous” thresholds
-  Microsoft co-founder Bill Gates has cautioned against the risks of the intensifying global artificial intelligence (AI) race. Gates describes AI as a potential “replacement for human cognition
-  🔗 https://www.livemint.com/technology/bill-gates-calls-ai-replacement-for-human-cognition-warns-us-china-firms-crossing-dangerous-thresholds-11796449759546.html
+- Bharti Airtel, Eternal among 8 largecap stocks Axis Securities sees rising up to 23%
+   Axis Securities remains positive on Indian equities, citing improving earnings and renewed FII buying. The brokerage has identified eight largecap stocks, including Bharti Airt
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/bharti-airtel-eternal-among-8-largecap-stocks-axis-securities-sees-rising-up-to-23/slideshow/136496576.cms
 
-- Wall Street Is Preparing for a Stock Market That Never Sleeps - Bloomberg.com
-  Wall Street is Preparing for a Stock Market
-  🔗 https://news.google.com/rss/articles/CBMixgFBVV95cUxOSjBrMm84TmYxU2txZy1LaWFaaFNWdklZSEY1U2JIM0tnbXdydUpheFJBQnpFQ0tfcnN4blBkVENNMkxubGFkZ1NIV1JOdS1DeHVmaG9WQ2VRR2QyMlRucVhEUHA5RWJlZlJQWnpwM2dtVV9Dd2d3SC1CV2c1eUc0SlRsSFF5N2g4Q2VqRUVkME1VY1R5MENpaFA3NHlOc05QbEQwR2hOWlBLUjJKYmVlcm8zQVI3ckhXQXptdDRqSmVad0xadUE?oc=5
+- SpiceJet Q4 Results: Net loss widens to Rs 705 crore; fundraise to put airline on ‘stable footing’, says MD Ajay Singh
+  In the March quarter of FY26, SpiceJet faced a standalone net loss of Rs 705 crore. The airline attributes this downturn to soaring aviation fuel prices and geopolitical unrest. To counteract these challenges, it plans to secure Rs 5,
+  🔗 https://economictimes.indiatimes.com/markets/stocks/earnings/spicejet-posts-rs-1843-crore-net-loss-in-fy26-revenue-falls-12-yoy/articleshow/136495774.cms
 
-- Next week's Fed meeting, inflation data could be the year's last major catalysts. Here's what's ahead - CNBC
-  Next week's Fed meeting could be the year's last major catalysts
-  🔗 https://news.google.com/rss/articles/CBMijgFBVV95cUxNR29lS1RHRDAtTFRSSG1KWVdnbjRPclo1eWwzNVNzeEtLY1JBNkVNYW10ckMwY1V6dk1lSnkyQWxOT2NCQTh1bGZBTHlFYWxEdkF0ZVVMOUl5bEN4VnlKeGNlZXY0Mzh1dVR1elRpSkJxNDRoLVV1UVctcVRLVjRBLUxKTUtnYVNfcjl0UXVB?oc=5
+- 2026 in crypto: What changed, what held up, and the road ahead for India
+  India's crypto debate must move beyond taxation and risk management to focus on building domestic digital asset businesses. Clear regulations, rationalised taxes and supervised blockchain experiments could help
+  🔗 https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/2026-in-crypto-what-changed-what-held-up-and-the-road-ahead-for-india/articleshow/136495657.cms
 
-- Christmas mood sets in as shoppers scout for variety of festive decor in Kochi markets - The Hindu
-  Christmas mood sets in as shoppers scout for variety of festive decor in Koch
-  🔗 https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWGE3VmpPU2ZEWm9SM2ppdFhLSVkyS3paMjRtLUJDdFUwdGVROTRrVk9scEtTOGVwNURfeGlxa0RiNl9xa3RocXlrU3BEb09SeUdVSUJDRlQybnFJOHNGV1N4UDlzR2xwRDFkTWFvUFdhUVVQY2IxdGcwR2VkODgzRmJqU1JzZW1FWVlkbFcweXVsTU5MTlRySXVPVk5PcVJXb010MXlnT1RqSUZkeDM4aEpRb3M4d3dOYTlYMVNFOTZBWTdzVS1uWGFFT2JmNUhvWk53OFVuY241Qmh4OEZPeHNhSUs1ZjDSAe4BQVVfeXFMT1VmR3NkQjVYZ2ZIaGxQbnRJdFpFeDlWVFVsdHlSUXEwaTdOVTJyeGticm9QSEJDUnNvVkVrcGNDRXNsMnRuVll6eWZ5bU1hSlRYazVfZklpc05aT1RsMVh4elQxdjNvVVU1UExxTVJlZUZ0amZGdlRxS1pWRF90aUp3ME9HSHhOaldiaHhqcWJRREs3YVFjYVhGXzUwWFpISXdSTDh6UU1Xc0pCNkNpWDJfbHFCWTlkYzFMZmlETXZpV2lqUG5TQ01YTTgzc2F6Mktwd0xUVFdzWUdrY2RwTG52VFowSjNQNnpITEFPUQ?oc=5
-
-- Why AI Capex Will Impact Markets Beyond Tech in 2027 - Goldman Sachs
-  Goldman Sachs: Why AI Capex Will
-  🔗 https://news.google.com/rss/articles/CBMipAFBVV95cUxNd3MydkpxbmRZS0dtdkhyVzc3bFBqRnllMFRwUkotdGhGX2VVdXZSMk4tc2RvaFR6WWticV9FaFpjVjVraDd2LXhlN09FSGZFWUc3Q2J6R252Z3FSSkQ4emtaRWU1WVBnbEdTSTNSZVVoUl9kRTFTSTExRnRoMnFFWHJuRmIwakNQbXNIUVlRVi15ZnpMdEJzU21ibFBxZFk0eGJDVg?oc=5
-
-- Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat - CoinDesk
-  Bitcoin rebounds to $44,600 as
-  🔗 https://news.google.com/rss/articles/CBMivAFBVV95cUxQVTc4ZHY1RFRGcU1mWVNiQXloZVYxQS1LUV84WmdGY1o2b2hXWXNDWmJzdEZYUW1IQVR2MThtYXBuRGZaQVRMMkpOYllPZy15S184YXUxWnJJQVc2RUktN3A0WVlOYVEtMW9relBTa2JyZXdQMVF5MGpzZHMtWG84OVM1aGRPUXFIZWxTR2tuZ1Izd1R4RmZmeUhrd3hmN3Examl2RjBhODhTMXh0Uk9DU0VJUmFSaGVqb2ZhTg?oc=5
+- Bitcoin plunges below $42,000 for the first time in 3 years on AI-driven encryption fears
+  Bitcoin plunged below $42,000 amid a broader crypto selloff driven by concerns over AI and quantum computing threats to digital asset security. Weak risk appetite, heavy liquidations and declining
+  🔗 https://economictimes.indiatimes.com/markets/cryptocurrency/bitcoin-tumbles-below-42000-on-ai-driven-encryption-fears/articleshow/136493011.cms
 
 - Wall Street's 23-hour trading shift: Opportunity or a risky bet?
   
   🔗 https://economictimes.indiatimes.com/markets/stocks/news/wall-streets-23-hour-trading-shift-opportunity-or-a-risky-bet/videoshow/136483222.cms
 
-- Empower India among 4 penny stocks that crashed up to 71% in six months
-  Four penny stocks from the BSE Smallcap index have fallen between 23% and 71% over six months. The stocks
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/empower-india-among-4-penny-stocks-that-crashed-up-to-71-in-six-months/slideshow/136493244.cms
+- Mamata Banerjee's Apology To Bengal Voters And A Warning For INDIA Bloc - NDTV
+  Mamata Banerjee's Apology To
+  🔗 https://news.google.com/rss/articles/CBMiwgFBVV95cUxPR3NKMkZsaUx0R3QweWNFUG9IdGdQWUFzOUljdFpnRzM1dWlSWk9KNUROR1VRWGs4MjRybXYtaHVQZF83WjVwQWxmcUw2MmNlcV9hZXVCck9ybUtCRWJORXJLX05Vdl9zRDJmcmh5ZXJ4TEhnaHZFNjVyYVdwNU9meEUxSkxwQnc2QmI3a0JYMGUxekhubmFGT2V2VUhyYzVSQ29VUW9JaGoyOGdwVi05aFpHRlVHR1k3Z0QtY2FMSG53Z9IBygFBVV95cUxPd29fUE9sOW1vRFB3QkVuV2R1X3FST19lcnZveDUwd2RoV3VDLTVZZFd4U2VyUVMxS2VxQXVLM0NZa3lPcXRncmJmeWtDeDVIT2ZUUGd6MEhvbXNzeDJfUEJSZzZxUlFqSUs0dzlCWl9DMkFNWDdPX0JIQkZKSUtlOVZZeUF2QlJmRnFzVjhyZEVRdXd6dlNrMEI2blppZHhNUU1tQXkydnhXX25DUDAxZGFuVDVhcEtTRWlvWmEyZGlRU2NwNTF1SjJn?oc=5
 
-- Jensen Huang Grilled by US Senators: Confessions, Chip Smuggling &amp; Unanswered Questions
-  
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/jensen-huang-grilled-by-us-senators-confessions-chip-smuggling-unanswered-questions/videoshow/136479101.cms
+- Make Telangana famous as Seed Bowl of India, says Tummala - The Hindu
+  Make Telangana famous as Seed Bowl of
+  🔗 https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZGxwWU1iYjYxSnJUZzZLZmhiN3F1ZFJJUm5zd2JMeGNlcEF3MEVuTWYtVzM1ZXN0TkpqQ21YV0pCZEtqeHY5YnpEOWJRdHNxaWh4SjZIR2FwMVNMQVhCMkp3Y01jUkJBRFY2TEpfenR6ZHBaT0hna2dKcmYzZW13MjBJbjBOcldMMDZQVTRXbS11MFRfSVdUa1VXblRtMkd3cVg0UDVIM1VSenZ2NXBfNC1hZ0lvV19WbHEzaHRCeUZjUzTSAcoBQVVfeXFMUEZXUktpSnFLU0podklwX0hFM1Zjc0lsUzV6b3B5b1hDMkZtZnBQczJRWWpTTzAzYloxRE9Oa20xMm12R2N5ZWhBaG4wMmNKeWEyeUlNUVVDTUE5VTBMUGl1aXJSZXg0NElTenV1SUZxMkFFTmJjbGlqWFJaM0JlQ1dDblNZLWc1TFYyVEZoR1U5U3J4aDV2Qi1VTkVqMEJzTF9kZnItWktXVE4wbGVlRGd1S1EyLWdtLU1wODM5SU5pNlZScEZrd3dzUQ?oc=5
 
-- Wall Street's big money-makers: These 11 S&amp;P 500 stocks deliver up to 759% returns in 2026
-  11 S&amp;P 500 stocks have generated returns ranging from 110.
-  🔗 https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/wall-streets-big-money-makers-these-11-sampp-500-stocks-deliver-up-to-759-returns-in-2026/slideshow/136476634.cms
+- PM Modi calls for comprehensive 10-year roadmap to modernise police forces, strengthen India’s internal security - News On AIR
+  PM Modi calls for comprehensive 10-year roadmap to modernise police forces.
+  🔗 https://news.google.com/rss/articles/CBMi0gFBVV95cUxPLVdDcHpnZE9yRno3T0lrSnRWMUloclltRGtTQTFpdFpvQXRHZFFqVjV4RzBPRS1rdjBkMjFLZWtrNVZDWUpFVW9LNDVLU3Q3VDFzRl81aEw2WXdxbnp1ZEFXVGxBcDl0ZjNDN3pnQmNIVV9HSWpHLUtGdjhZVW40OTI5T25YZ2NzYVpXY2JQN3lHQWhWc2hOal9mMXE0UUFva3RDNjRWWW1xcTNDX2FucVNjYmlmYklvRnE4UGJrMXk0bVprUm9qWGFMU1VCZ2lyUmc?oc=5
 
-- Concurrent Gainers: 4 stocks gain for 5 days in a row
-  4 stocks from the BSE 500 index advanced in all five consecutive sessions from November 30 to December 4.
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-4-stocks-gain-for-5-days-in-a-row/slideshow/136474250.cms
+- Delimitation is against to framework of Indian Constitution says senior Congress leader - The Hindu
+  Delimitation is against to framework of Indian Constitution says
+  🔗 https://news.google.com/rss/articles/CBMi8wFBVV95cUxPZzd2akFfREJVeEJLLV9qTFdrZGxvLUJHMHN1bUZtOWJrMUVLem91S2gtRTE3MlNCZFdMTDd1NW0wdURXT3FlbHlFUjBYbDQyaGVDQmFjSU5yajhVSHVmRFZaVHF6Y1FERXlGcXlqODRxRlhyb3RZRHpIaEI1djlKVGRxc016RER5OVFiOVF4RE5lUnZ5bVZCLXg2d3hEOXpRN3hBaXRXVndPZ3hYbUV5Y3JXc0hPWG1zaGZUSkJud3JKdWNVX0RYX3BUNXhBdHJFSkZENGgwYzRIa1lSSVJmd0tnQm9FMGxKazNOUlpvZGs4UTjSAfoBQVVfeXFMTjQ1NUZwa2ZsaTlwdm1Oa1NuTW0tYUJCaVM5SjNnd1U0VU1lTUZJcUZ5d2dTdjRhalBKbUJMVTZiUGVCQ1hSSVdQUjcxalF1TVpSOERUSTVKWFVSUTNKa1MtbXRzSklqOTFVSk4ySjREMzduX1NFMmlsMS1KaDYycTQ2d0ZIdnFJWDZPcjc1dkl2WmNwUElBZ3hvNEE1X0pvQzRTQVdFcURnM1JWVHJjYVI5aXV1MDhqNjVZZHcwVkZ5TGZPRWlnakhzVWU2Zi1xM3lFUzdEOHUwTmNVTWI4blQyTm45VE5YTXhyWEc0bG1wcEQ5Q3ZmV1BCUQ?oc=5
 
-- "Many Einsteins In INDIA Bloc, They Don't Need Me": Asaduddin Owaisi Targets Rahul Gandhi - NDTV
-  "Many Einsteins In INDIA Bloc,
-  🔗 https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMHUwbnJpakJnUnB1a3ItbUxXQ0diVnNGcUJvSTAxSF9BODhseS1iUjJpQWZ3QWhMSFBvVzlhaFNhUUdKbDVKR3B0aEJwM1R1eUwzN3hPSEFvdldUdkFHWk9FWENLOTBqNzlBTm1mVHpiT3R3R050N3VONlc2aW1WRWdITnFMdzB4U2l4ODhKWjZpVWtMcXd2a3k3cE1OMk5NcEdTY0o0WFotUUlRdm1WLXliRXFxTDJ1WVctbmtBMzNiWWFmb2lMbGFGcjFMOWNmTGlZTW1qX01Hc0w1cmstTjVR0gHqAUFVX3lxTE1zUDhVVE05MVdBQURoeEJPeE51YmpZWElnTXdmYkNjQ1lnUHFkTXBGdkdzVTd6SWVqVWluY3VkamtuQVE4aHhGOTdlT3dVRXl2VUdtWkM5ZEZoTF9xRzA4TjZUeTA0MEtjenBoQWd1cU9HbF9uQTJpTlNSRUFLV3ZzZE1KeGlIcmVFcXZrSUp3a1gzMGpoaVdsTzN1ZDJ0VkhtM2VuY1I4UGpIOEM5LWRsbXZWRGpsWHpPaTZVRFhGTnRYWUhlaHo0MkxUVVhWWDhsdTR3QVFhR3ZEX194TFV2TFZEOU1OS09HQQ?oc=5
+- India’s plan to supersize its parliament has sparked fears for its democracy. Here’s what to know - CNN
+  India’s plan to supersize its parliament has sparked fears for
+  🔗 https://news.google.com/rss/articles/CBMihgFBVV95cUxQU3lPbkh0emc3ZVduejRaVmZfeVlXMmZNRzJpT0NocjZ5Z3BuZzYxTTd6enpDTlVrQThJZ296Nk1uYU16ZnZub016Zi1OQlJ5bFRwSG5KN3ptLThuQnU4TlRrN3hTblctRG1mRTFKckcyajg0bGljTjlnbnR2MlFUanctaGNSQQ?oc=5
 
-- Indian Woman Found Dead In UK Park By Dog Walker, Was On 6-Month Tourist Visa - NDTV
-  Indian Woman Found Dead In UK Park By Dog Walker, Was On
-  🔗 https://news.google.com/rss/articles/CBMi2AFBVV95cUxNX3J1cWN2WENpbHZfaW53dS1VSExrNGhTYzB5RXk5UGViNHVjLVl6emZuV05BTUlvay1pR000RjlFa2R1Nlp2bWhHOEFrSHBCQmk4dmY0cFZ6d09EcUEwU29YTGZHNmtJWmtpbjhoaHQzTG9pUEN6b1hGWEJxd200NlZsQkkzdDU1ZzBSSmJKNGw1TVc4T0JyWnprbWdmWjBZZWZ1MGdQalA5LVVXZFMzQVJEOE1vUThYQ1ZKUVBrdFlOeHRxM0g3dDNublJBRXp5ZXFHVXM2Y0TSAeABQVVfeXFMUDluTHlCOHhuS25vZENhYW5tQV83aVBWSWx1dUFFN1lJdWd3eDlhenIzcnNNMHQ5M2VrY1NLWkR1YXJ1V0x3RXJTSlg1dVVrbVdoelI1QWNLMXU3VS0wYm1fZjNIMHJKWFRIdnpUcWpxM3hsdVQ2b2drNzdzVHM1V1o5Q1Z3eTRla0pibHZ3Rk81MURSRU0xcVJjWm1QMVhQTjQtd19QZ3dpbVlMYVdGYTFtNGEwYlVkRFpUbGUwbkJsand2MkVEQzZha3FoWFZtanR2UnBKS2pLZUtJaVlqYXk?oc=5
+- Fibe Joins Year-End IPO Rush, Issue To Open On December 10
+  Lending tech startup Fibe, formerly known as EarlySalary, will open its IPO on Thursday.
+  🔗 https://inc42.com/buzz/lending-tech-startup-fibes-ipo-to-open-on-december-10/
 
-- PM Modi to participate in All India DGP-IGP Conference in Andhra Pradesh on 2nd day today - News On AIR
-  PM Modi to participate in All India DGP-IGP Conference in Andhra
-  🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxOOGxpRnpjdmxxV08zQWo4MGhOSGFicWlSWTgwVDB4Y011RVRPWVd6d2prUlBISl9Cck93Tm9fRlphTjRqd1JCdDBjUzF5eVRiX2k2RVFIenduMnpnY282Z3VQMlhvTEYtc0k0a2JKUFBuekk3eU1VUzFZME5CR3h3N0N1MnNpQk9OcXgzTENyUGF1M3VJZ240OUlEVW1aaklfQTVpaWN3cFQtT2JfZld6S3BrRjI4dw?oc=5
-
-- "Why On Babri Anniversary?" Politics Erupts Over PM Modi's Visit To Deepam Hill - NDTV
-  "Why On Babri Anniversary?" Politics Erupts
-  🔗 https://news.google.com/rss/articles/CBMi5wFBVV95cUxQU3ZnajQ4YXdKVGIzWTVuZ0hjVzBGdl84Q3ozVEFUNW9OQWM0eE9vMzZUSWNfNjVyM09hZTN0azIzV0lWOTJPNnduZG53bXFkWEgyWWdTTlBRUjhxcHBGRlg4Mml3MHRwS21ONUVEZUl2Y1ZMMzlCRV9GaTZEOGhOc3lPVVBWeXhCU3Fwd1YwMXBBbTNud0xoWFR0c3ZKQ1ZqNV95S0diUWdIVTlKeXRaaGlTbFRuaE5BbGdEdVFvUmdEWFVxSU9BMEZKTmhkb1FMV0o5UlMxeXktQTlUZlF0Nk5JUVRyTUnSAe8BQVVfeXFMTVpraHF2WVVwa2pobWhLQi1FVmFjS3Q5WkdWWWh4ckNOYWxXdHhJaE8tTmo4R3FLUXJYQms1Q21mXzZ2d0Qtd2gtNkVjODE3Mkl1cWpxZWVxX1pxVmpPNm51MVUzbkZiVjN0RHVnMWRrV3hVcUViT0RRMkxNNmEzcE1oLXpWSm5rZUZFc2dIODNWNUxKb3B6d3hqR3pUU2dycEd0d243NUVzRFNMRGl3X2ROVW9FVURRbXhHN3BFRFdfM1I5el9mZnBFUk5GQjdVYzVyUFJlQzJtTjNuQTJzQ1V0YXAyQ0tKUzJGU1VQbFk?oc=5
-
-- PM Modi participates in All India Conference of DGP and IGP in Tirupati; Focus on internal and external security - News On AIR
-  PM Modi participates in All India Conference of DGP and IGP in Tirupati; Focus
-  🔗 https://news.google.com/rss/articles/CBMi0wFBVV95cUxQU0x0clBMUDBvMXpzcUdyOGUwN3dVcC1PdUxOakZBZ3RHZ1ZwTDBNTTh3ZTlpT0k4SlYwa0c0YzVEM0lwSjBXYXFaUEpkMkg1TGhfM3kxUWdfcDRmcVhTY3JPNXBkRWEzYmdzcUFyLXRIUWo4VFBIWWxXUjkwX0cwQzhBdk1zNlpacmRmWE9zMTdza085Q0RHSHZSZjFMa3JCNEJqLUN6SzR3dTBkNWExTzZ2NDVoWU9VdXlrVDZLVDd5WkFsQlV2VXVKWjhYVUxEdzZr?oc=5
+- Rocket Crash: Reality Check For India’s AI Dream
+  Five months is a long time in the world of AI. Long enough to build a product, acquire a million.
+  🔗 https://inc42.com/features/rocket-crash-reality-check-for-indias-ai-dream/
 
 - Passing The Baton: Top Founder And CEO Exits In 2026
   High-profile departures reshaped India’s startup ecosystem this year. From Bengaluru to Gurugram, listed new-age tech companies, unicorns.
@@ -172,81 +140,25 @@
   The Central Board of Direct Taxes (CBDT) has revised the rules for foreign investors seeking tax treaty benefits.
   🔗 https://inc42.com/buzz/after-tiger-global-ruling-can-new-tax-treaty-rules-ease-investor-concerns/
 
-- Indian Soonicorn Tracker: List Of India’s Unicorns Of Tomorrow
-  The days when almost every other fast-growing startup could attract large investor cheques are over.
-  🔗 https://inc42.com/features/indian-soonicorn-tracker-list-of-indias-unicorns-of-tomorrow/
+- EESL to showcase atmospheric water generation technology at Invest Telangana Global Summit - The Hindu
+  EESL to showcase atmospheric water generation technology at Invest
+  🔗 https://news.google.com/rss/articles/CBMi8AFBVV95cUxQM0lZN2RsZjdWMjVpSFMydW5HTnhCOGhIdzBkdFQ5SHFNN1l4Snp1TEU3M3IxUlNiQmJnMV83bzRMMUtrNlhjQThuanVfb19JNVVaeXZlMHhCRjQ0QUk0enNLTU0tY0d1V3dnZWtFMlQ3czFHcUNLaVZlZ0hsUDF3S1RVWnhGZ3poOXRKdFlQZlVUMDVZSDZIdUZEUjB3VzlHLWVZbXBTUnZ2eHRDUncwQW1qYTBEb1hhWUF0VmpKb3UzekNtd2RVQlVFWHpzTkZwblVfX1V6cndCRlJpQ3FRRlZ6dHVNWi00bE5WaXh4ak_SAfcBQVVfeXFMTm1ZQURYalBNU3dqQjJLU3FvS1hIT2c2b09wTUxXanJoblY2UFQtdnM2LWhxQUd4MTk3UVZXVDU4Y1RiSG5FMWFSYlMxeVBIajF1VlVWN1NURnFHUWxXUkJlRzJjLVNCcVFZUVpVd0dnYXMwUXJ6ZjhWMzJaYXRRSHpkdzM4TzBRNHZ5dkVqWHVVbEkyc1puYzBQTG5oNjVqV0JLSTNMVmZjUmRXSmRJTFpBVE8xYXV2aXhyY0RsQ0NIWW9zcFlucDV3Q2c0WkhPYXl5NmJCZVIwV1B0VW9WUzRvYXpOUVpDanpkS3NXbkpQa0V0bTdacw?oc=5
 
-- Groww, PhysicsWallah Gain As New-Age Tech Stocks Add $4 Bn In M-Cap This Week
-  Groww, PhysicsWallah Gain As New-Age Tech Stocks Add $4 Bn In M-Cap This Week.
-  🔗 https://inc42.com/buzz/groww-physicswallah-gain-as-new-age-tech-stocks-add-4-bn-in-m-cap-this-week/
+- As a bleak winter beckons, ingenuity and technology give Ukraine a rare win on the battlefield - CNN
+  As a bleak winter beckons, ingenuity and technology give Ukraine a rare
+  🔗 https://news.google.com/rss/articles/CBMigwFBVV95cUxQc3djWkpSbnNoMGFRcjY2ZVNSVF9RVjNPRXdQMFd0RFBCQ3dXT3Jja2h2ejd0V3Q1c3d0TnZHR3RCWEw1YmpZX2QzZ0dldFdoaG1zQmNyRkRMREU2NmNkazN2aWdOenh5RU9DS3o1N2xiTkYzczhBQzNuUGpfNnB2eEJLQQ?oc=5
 
-- "Many Einsteins In INDIA Bloc, They Don't Need Me": Asaduddin Owaisi Targets Rahul Gandhi - NDTV
-  "Many Einsteins In INDIA Bloc,
-  🔗 https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMHUwbnJpakJnUnB1a3ItbUxXQ0diVnNGcUJvSTAxSF9BODhseS1iUjJpQWZ3QWhMSFBvVzlhaFNhUUdKbDVKR3B0aEJwM1R1eUwzN3hPSEFvdldUdkFHWk9FWENLOTBqNzlBTm1mVHpiT3R3R050N3VONlc2aW1WRWdITnFMdzB4U2l4ODhKWjZpVWtMcXd2a3k3cE1OMk5NcEdTY0o0WFotUUlRdm1WLXliRXFxTDJ1WVctbmtBMzNiWWFmb2lMbGFGcjFMOWNmTGlZTW1qX01Hc0w1cmstTjVR0gHqAUFVX3lxTE1zUDhVVE05MVdBQURoeEJPeE51YmpZWElnTXdmYkNjQ1lnUHFkTXBGdkdzVTd6SWVqVWluY3VkamtuQVE4aHhGOTdlT3dVRXl2VUdtWkM5ZEZoTF9xRzA4TjZUeTA0MEtjenBoQWd1cU9HbF9uQTJpTlNSRUFLV3ZzZE1KeGlIcmVFcXZrSUp3a1gzMGpoaVdsTzN1ZDJ0VkhtM2VuY1I4UGpIOEM5LWRsbXZWRGpsWHpPaTZVRFhGTnRYWUhlaHo0MkxUVVhWWDhsdTR3QVFhR3ZEX194TFV2TFZEOU1OS09HQQ?oc=5
+- India's JSW launches own-brand car leveraging Chinese technology - Reuters
+  India's JSW launches own
+  🔗 https://news.google.com/rss/articles/CBMisAFBVV95cUxOZm44UEtkN3l4XzFacm1rUkdObm9zVWNWWnMtNkRZdldreUZ4ZUw3WFN6MUlva3EzQjEzUWc1aEVzN0VsZlhnTnhWVDVTNnowdnM0eE11aE5KcndSSUJiVTYyX09CeG1vRkp5bmQtbG9GWFRsOWwtdm54N2pzbENCY1dWSGVkNlF4cDZUSFg1TWdPLWJvNW1wWnk0bU9xTG1Pbm44Wkx0Q183N1VZZ0ctUw?oc=5
 
-- Indian Woman Found Dead In UK Park By Dog Walker, Was On 6-Month Tourist Visa - NDTV
-  Indian Woman Found Dead In UK Park By Dog Walker, Was On
-  🔗 https://news.google.com/rss/articles/CBMi2AFBVV95cUxNX3J1cWN2WENpbHZfaW53dS1VSExrNGhTYzB5RXk5UGViNHVjLVl6emZuV05BTUlvay1pR000RjlFa2R1Nlp2bWhHOEFrSHBCQmk4dmY0cFZ6d09EcUEwU29YTGZHNmtJWmtpbjhoaHQzTG9pUEN6b1hGWEJxd200NlZsQkkzdDU1ZzBSSmJKNGw1TVc4T0JyWnprbWdmWjBZZWZ1MGdQalA5LVVXZFMzQVJEOE1vUThYQ1ZKUVBrdFlOeHRxM0g3dDNublJBRXp5ZXFHVXM2Y0TSAeABQVVfeXFMUDluTHlCOHhuS25vZENhYW5tQV83aVBWSWx1dUFFN1lJdWd3eDlhenIzcnNNMHQ5M2VrY1NLWkR1YXJ1V0x3RXJTSlg1dVVrbVdoelI1QWNLMXU3VS0wYm1fZjNIMHJKWFRIdnpUcWpxM3hsdVQ2b2drNzdzVHM1V1o5Q1Z3eTRla0pibHZ3Rk81MURSRU0xcVJjWm1QMVhQTjQtd19QZ3dpbVlMYVdGYTFtNGEwYlVkRFpUbGUwbkJsand2MkVEQzZha3FoWFZtanR2UnBKS2pLZUtJaVlqYXk?oc=5
+- CSIR-CRRI wins ET Infra Leadership Award 2026 for steel slag road technology - ET Infra
+  CSIR-CRRI wins ET Infra Leadership Award
+  🔗 https://news.google.com/rss/articles/CBMinAJBVV95cUxPbzZvbHJuaUdPdXNOSF9fTkxFOHJzX1p6Q09keUw1NVhkbGNhN3NCUFZhZHZTR1hIVElPeWlYRnFUd1BkS1V1TzNHb0dIV1dCdGJhVnVUQUJETGVIYmZlamdvdHZkLTNzQVNQdWZlRWpkNDNPcHYyYU5YMHBpSzN4NmVaazZKZ01WTHFjZEc1d2pwZWpSZnZCS2N3WER1YnJ3ZDRhbVlFTDkyOHNUeEQyemJaNDEyWjlNcFFtTW05U001VGJ0NG1RSHJNci1ueU5iZUZ4aWVfSTJkZk1XbEVwYlg1UTdQaGdDUS1ZbkVURmNaWkdMMTFNcTV6MjVjUUhGVzlwVGg3Nng2WkMzWDVZdGs0TVBnLVgtanowRdIB6AFBVV95cUxQbnkwd1dUMVBwd2hPSy1yaDRqUGRUOVVNQmh2Y3V5d3lFOURpaGxORmktbzdKdWVpVkk4VnBVNVNucEtkblNraGd0RS1oYjBqNE43MlZkeHhhMnc0THRaR1NFVmJfelRZUUpYaTVtYWZfVWxCdDRYcDZpdGI4QnVUYjNGRFJqelNIQ2tCdmlGN2VFQ3JtZ3hOSFNHdXQ5SmttRTYxQ3dVcXY0Tk1tSXV4bGF4SE9lMXRoUkhydWFiVE1EbXRWUmJFN2FVT1FsY25YaXNjUzdjV2ItRkhmcVhneHhwcm40cG0t?oc=5
 
-- PM Modi to participate in All India DGP-IGP Conference in Andhra Pradesh on 2nd day today - News On AIR
-  PM Modi to participate in All India DGP-IGP Conference in Andhra
-  🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxOOGxpRnpjdmxxV08zQWo4MGhOSGFicWlSWTgwVDB4Y011RVRPWVd6d2prUlBISl9Cck93Tm9fRlphTjRqd1JCdDBjUzF5eVRiX2k2RVFIenduMnpnY282Z3VQMlhvTEYtc0k0a2JKUFBuekk3eU1VUzFZME5CR3h3N0N1MnNpQk9OcXgzTENyUGF1M3VJZ240OUlEVW1aaklfQTVpaWN3cFQtT2JfZld6S3BrRjI4dw?oc=5
-
-- "Why On Babri Anniversary?" Politics Erupts Over PM Modi's Visit To Deepam Hill - NDTV
-  "Why On Babri Anniversary?" Politics Erupts
-  🔗 https://news.google.com/rss/articles/CBMi5wFBVV95cUxQU3ZnajQ4YXdKVGIzWTVuZ0hjVzBGdl84Q3ozVEFUNW9OQWM0eE9vMzZUSWNfNjVyM09hZTN0azIzV0lWOTJPNnduZG53bXFkWEgyWWdTTlBRUjhxcHBGRlg4Mml3MHRwS21ONUVEZUl2Y1ZMMzlCRV9GaTZEOGhOc3lPVVBWeXhCU3Fwd1YwMXBBbTNud0xoWFR0c3ZKQ1ZqNV95S0diUWdIVTlKeXRaaGlTbFRuaE5BbGdEdVFvUmdEWFVxSU9BMEZKTmhkb1FMV0o5UlMxeXktQTlUZlF0Nk5JUVRyTUnSAe8BQVVfeXFMTVpraHF2WVVwa2pobWhLQi1FVmFjS3Q5WkdWWWh4ckNOYWxXdHhJaE8tTmo4R3FLUXJYQms1Q21mXzZ2d0Qtd2gtNkVjODE3Mkl1cWpxZWVxX1pxVmpPNm51MVUzbkZiVjN0RHVnMWRrV3hVcUViT0RRMkxNNmEzcE1oLXpWSm5rZUZFc2dIODNWNUxKb3B6d3hqR3pUU2dycEd0d243NUVzRFNMRGl3X2ROVW9FVURRbXhHN3BFRFdfM1I5el9mZnBFUk5GQjdVYzVyUFJlQzJtTjNuQTJzQ1V0YXAyQ0tKUzJGU1VQbFk?oc=5
-
-- PM Modi participates in All India Conference of DGP and IGP in Tirupati; Focus on internal and external security - News On AIR
-  PM Modi participates in All India Conference of DGP and IGP in Tirupati; Focus
-  🔗 https://news.google.com/rss/articles/CBMi0wFBVV95cUxQU0x0clBMUDBvMXpzcUdyOGUwN3dVcC1PdUxOakZBZ3RHZ1ZwTDBNTTh3ZTlpT0k4SlYwa0c0YzVEM0lwSjBXYXFaUEpkMkg1TGhfM3kxUWdfcDRmcVhTY3JPNXBkRWEzYmdzcUFyLXRIUWo4VFBIWWxXUjkwX0cwQzhBdk1zNlpacmRmWE9zMTdza085Q0RHSHZSZjFMa3JCNEJqLUN6SzR3dTBkNWExTzZ2NDVoWU9VdXlrVDZLVDd5WkFsQlV2VXVKWjhYVUxEdzZr?oc=5
-
-- "Many Einsteins In INDIA Bloc, They Don't Need Me": Asaduddin Owaisi Targets Rahul Gandhi - NDTV
-  "Many Einsteins In INDIA Bloc,
-  🔗 https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMHUwbnJpakJnUnB1a3ItbUxXQ0diVnNGcUJvSTAxSF9BODhseS1iUjJpQWZ3QWhMSFBvVzlhaFNhUUdKbDVKR3B0aEJwM1R1eUwzN3hPSEFvdldUdkFHWk9FWENLOTBqNzlBTm1mVHpiT3R3R050N3VONlc2aW1WRWdITnFMdzB4U2l4ODhKWjZpVWtMcXd2a3k3cE1OMk5NcEdTY0o0WFotUUlRdm1WLXliRXFxTDJ1WVctbmtBMzNiWWFmb2lMbGFGcjFMOWNmTGlZTW1qX01Hc0w1cmstTjVR0gHqAUFVX3lxTE1zUDhVVE05MVdBQURoeEJPeE51YmpZWElnTXdmYkNjQ1lnUHFkTXBGdkdzVTd6SWVqVWluY3VkamtuQVE4aHhGOTdlT3dVRXl2VUdtWkM5ZEZoTF9xRzA4TjZUeTA0MEtjenBoQWd1cU9HbF9uQTJpTlNSRUFLV3ZzZE1KeGlIcmVFcXZrSUp3a1gzMGpoaVdsTzN1ZDJ0VkhtM2VuY1I4UGpIOEM5LWRsbXZWRGpsWHpPaTZVRFhGTnRYWUhlaHo0MkxUVVhWWDhsdTR3QVFhR3ZEX194TFV2TFZEOU1OS09HQQ?oc=5
-
-- Indian Woman Found Dead In UK Park By Dog Walker, Was On 6-Month Tourist Visa - NDTV
-  Indian Woman Found Dead In UK Park By Dog Walker, Was On
-  🔗 https://news.google.com/rss/articles/CBMi2AFBVV95cUxNX3J1cWN2WENpbHZfaW53dS1VSExrNGhTYzB5RXk5UGViNHVjLVl6emZuV05BTUlvay1pR000RjlFa2R1Nlp2bWhHOEFrSHBCQmk4dmY0cFZ6d09EcUEwU29YTGZHNmtJWmtpbjhoaHQzTG9pUEN6b1hGWEJxd200NlZsQkkzdDU1ZzBSSmJKNGw1TVc4T0JyWnprbWdmWjBZZWZ1MGdQalA5LVVXZFMzQVJEOE1vUThYQ1ZKUVBrdFlOeHRxM0g3dDNublJBRXp5ZXFHVXM2Y0TSAeABQVVfeXFMUDluTHlCOHhuS25vZENhYW5tQV83aVBWSWx1dUFFN1lJdWd3eDlhenIzcnNNMHQ5M2VrY1NLWkR1YXJ1V0x3RXJTSlg1dVVrbVdoelI1QWNLMXU3VS0wYm1fZjNIMHJKWFRIdnpUcWpxM3hsdVQ2b2drNzdzVHM1V1o5Q1Z3eTRla0pibHZ3Rk81MURSRU0xcVJjWm1QMVhQTjQtd19QZ3dpbVlMYVdGYTFtNGEwYlVkRFpUbGUwbkJsand2MkVEQzZha3FoWFZtanR2UnBKS2pLZUtJaVlqYXk?oc=5
-
-- PM Modi to participate in All India DGP-IGP Conference in Andhra Pradesh on 2nd day today - News On AIR
-  PM Modi to participate in All India DGP-IGP Conference in Andhra
-  🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxOOGxpRnpjdmxxV08zQWo4MGhOSGFicWlSWTgwVDB4Y011RVRPWVd6d2prUlBISl9Cck93Tm9fRlphTjRqd1JCdDBjUzF5eVRiX2k2RVFIenduMnpnY282Z3VQMlhvTEYtc0k0a2JKUFBuekk3eU1VUzFZME5CR3h3N0N1MnNpQk9OcXgzTENyUGF1M3VJZ240OUlEVW1aaklfQTVpaWN3cFQtT2JfZld6S3BrRjI4dw?oc=5
-
-- "Why On Babri Anniversary?" Politics Erupts Over PM Modi's Visit To Deepam Hill - NDTV
-  "Why On Babri Anniversary?" Politics Erupts
-  🔗 https://news.google.com/rss/articles/CBMi5wFBVV95cUxQU3ZnajQ4YXdKVGIzWTVuZ0hjVzBGdl84Q3ozVEFUNW9OQWM0eE9vMzZUSWNfNjVyM09hZTN0azIzV0lWOTJPNnduZG53bXFkWEgyWWdTTlBRUjhxcHBGRlg4Mml3MHRwS21ONUVEZUl2Y1ZMMzlCRV9GaTZEOGhOc3lPVVBWeXhCU3Fwd1YwMXBBbTNud0xoWFR0c3ZKQ1ZqNV95S0diUWdIVTlKeXRaaGlTbFRuaE5BbGdEdVFvUmdEWFVxSU9BMEZKTmhkb1FMV0o5UlMxeXktQTlUZlF0Nk5JUVRyTUnSAe8BQVVfeXFMTVpraHF2WVVwa2pobWhLQi1FVmFjS3Q5WkdWWWh4ckNOYWxXdHhJaE8tTmo4R3FLUXJYQms1Q21mXzZ2d0Qtd2gtNkVjODE3Mkl1cWpxZWVxX1pxVmpPNm51MVUzbkZiVjN0RHVnMWRrV3hVcUViT0RRMkxNNmEzcE1oLXpWSm5rZUZFc2dIODNWNUxKb3B6d3hqR3pUU2dycEd0d243NUVzRFNMRGl3X2ROVW9FVURRbXhHN3BFRFdfM1I5el9mZnBFUk5GQjdVYzVyUFJlQzJtTjNuQTJzQ1V0YXAyQ0tKUzJGU1VQbFk?oc=5
-
-- PM Modi participates in All India Conference of DGP and IGP in Tirupati; Focus on internal and external security - News On AIR
-  PM Modi participates in All India Conference of DGP and IGP in Tirupati; Focus
-  🔗 https://news.google.com/rss/articles/CBMi0wFBVV95cUxQU0x0clBMUDBvMXpzcUdyOGUwN3dVcC1PdUxOakZBZ3RHZ1ZwTDBNTTh3ZTlpT0k4SlYwa0c0YzVEM0lwSjBXYXFaUEpkMkg1TGhfM3kxUWdfcDRmcVhTY3JPNXBkRWEzYmdzcUFyLXRIUWo4VFBIWWxXUjkwX0cwQzhBdk1zNlpacmRmWE9zMTdza085Q0RHSHZSZjFMa3JCNEJqLUN6SzR3dTBkNWExTzZ2NDVoWU9VdXlrVDZLVDd5WkFsQlV2VXVKWjhYVUxEdzZr?oc=5
-
-- Buy HDFC Bank; target of Rs 1,850: ICICI Securities
-  ICICI Securities is bullish on HDFC Bank has recommended buy rating on the stock with a target price of Rs 1,850.
-  🔗 https://www.moneycontrol.com/news/recommendations/buy-hdfc-bank-targetrs-1850-icici-securities_17531671.html
-
-- Buy Tejas Networks; target of Rs 1100: Emkay Global Financial
-  Emkay Global Financial is bullish on Tejas Networks has recommended buy rating on the stock with a target price of Rs 1100.
-  🔗 https://www.moneycontrol.com/news/recommendations/buy-tejas-networks-targetrs-1100-emkay-global-financial_17531621.html
-
-- Buy Bajaj Finance; target of Rs 9000: Emkay Global Financial
-  Emkay Global Financial is bullish on Bajaj Finance has recommended buy rating on the stock with a target price of Rs 9000.
-  🔗 https://www.moneycontrol.com/news/recommendations/buy-bajaj-finance-targetrs-9000-emkay-global-financial_17531641.html
-
-- Buy Bajaj Finance; target of Rs 9000: Emkay Global Financial
-  Emkay Global Financial is bullish on Bajaj Finance has recommended buy rating on the stock with a target price of Rs 9000.
-  🔗 https://www.moneycontrol.com/news/recommendations/buy-bajaj-finance-targetrs-9000-emkay-global-financial_17531631.html
-
-- Reduce Persistent Systems; target of Rs 3700: Emkay Global Financial
-  Emkay Global Financial recommended reduce rating on Persistent Systems with a target price of Rs 3700.
-  🔗 https://www.moneycontrol.com/news/recommendations/reduce-persistent-systems-targetrs-3700-emkay-global-financial_17531581.html
-
-- Theatres stare at another weak quarter, PVR Inox likely to report loss in Q4 due to dull content
-  PVR Inox#39;s performance in the March quarter will remain muted due to decline in ticket prices because of discounts. Big-budget movies not doing as per expectations including Fighter; and lower ad revenue as well as occupancy levels
-  🔗 https://www.moneycontrol.com/news/technology/theatres-stare-at-another-weak-quarter-pvr-inox-likely-to-report-lossq4-due-to-dull-content_17530321.html
-
-- India travel trends: Search for spiritual destinations surges 97%, Delhi scores high in inquiries
-  People taking more than three trips per year has grown by 25 percent in 2023 as compared to 2019.
-  🔗 https://www.moneycontrol.com/news/technology/india-travel-trends-search-for-spiritual-destinations-surges-97-delhi-scores-highinquiries_17530161.html
+- OpenAI solved a huge problem in computer science and didn’t even notice - New Scientist
+  OpenAI solved a huge problem in computer science and didn
+  🔗 https://news.google.com/rss/articles/CBMitwFBVV95cUxQNVdnOE9xbWctUXgtU09sckVvVGtOa1RaMk5BN2J2aXFVWlRMY0xiYVJDN2pDNENlYUFLd1RFODJReW9laXI0bDJhMWFVbVlRV3k1LWdmQ1o1MjdBY3VsMTNJbVFLbXVRdFJaeE9tZjdzV3BsSGZVa2o2dkRhRjZvUXgydVZvY0dJLWpBU0pjbERqb3I0M1V4WmZVcVN1RTQyRk01NTVlcG16TW5FZFZEUHFwYkFmV1E?oc=5
 
 
-_Last updated: 2026-12-06 05:27:04 UTC_
+_Last updated: 2026-12-06 15:06:50 UTC_
