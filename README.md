@@ -4,21 +4,21 @@
   "Many Einsteins In INDIA Bloc,
   🔗 https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMHUwbnJpakJnUnB1a3ItbUxXQ0diVnNGcUJvSTAxSF9BODhseS1iUjJpQWZ3QWhMSFBvVzlhaFNhUUdKbDVKR3B0aEJwM1R1eUwzN3hPSEFvdldUdkFHWk9FWENLOTBqNzlBTm1mVHpiT3R3R050N3VONlc2aW1WRWdITnFMdzB4U2l4ODhKWjZpVWtMcXd2a3k3cE1OMk5NcEdTY0o0WFotUUlRdm1WLXliRXFxTDJ1WVctbmtBMzNiWWFmb2lMbGFGcjFMOWNmTGlZTW1qX01Hc0w1cmstTjVR0gHqAUFVX3lxTE1zUDhVVE05MVdBQURoeEJPeE51YmpZWElnTXdmYkNjQ1lnUHFkTXBGdkdzVTd6SWVqVWluY3VkamtuQVE4aHhGOTdlT3dVRXl2VUdtWkM5ZEZoTF9xRzA4TjZUeTA0MEtjenBoQWd1cU9HbF9uQTJpTlNSRUFLV3ZzZE1KeGlIcmVFcXZrSUp3a1gzMGpoaVdsTzN1ZDJ0VkhtM2VuY1I4UGpIOEM5LWRsbXZWRGpsWHpPaTZVRFhGTnRYWUhlaHo0MkxUVVhWWDhsdTR3QVFhR3ZEX194TFV2TFZEOU1OS09HQQ?oc=5
 
-- India slams Pakistan over ‘Indian proxy’ link to Balochistan attack - The Hindu
-  India slams Pakistan over ‘Indian proxy�
-  🔗 https://news.google.com/rss/articles/CBMiyAFBVV95cUxQXzd3QVREYl9PYTEtazhuelhvS2V6QW5pSVp5Q2QwZnRoczVFWmQxOUdHVEVPYnNzeUp5WkhNa0Z5UXcyWFBOT0VOMVB3SkdVTmRUS1VNUzVzcURQbDZuajdDNVloemFYZE1RZGtTajBhRXhJOThDLXpVaUp6ckZIcGJMRFRaZTlMM3N2ZzNEaGNERnlsMUZCUWNiRUdZdDhDV0lyR1VxZDZ4OV9MV0w1T3c0M1pCV2FZZUtVbjliS1JDTlRvdnZradIBzwFBVV95cUxQd2FpaFllRVNTWElRLVRLOE5yRlVkTWRtVG5RcnZpMXFmcEIwbjQzOWExam5McVBEakVLMTNqWElncGR4RTFRZ3h3UEtCanNqbV9JQzdMSW1sLW9jcC1QVmlKMTFHMHRiMFJ2RmVQWHBxM0E0U3BDQ3V3cXlYZm5oYVVkNmNKX1A3dkdkNy05d3c4eTVPLVVTejdWQmR4eV9RaXUwcHRsM0JXb29VYS1JdEl6ZE5xY0hSY3BheEZGeHdwdUkwVnVHOUpnU0s3REk?oc=5
+- Indian Woman Found Dead In UK Park By Dog Walker, Was On 6-Month Tourist Visa - NDTV
+  Indian Woman Found Dead In UK Park By Dog Walker, Was On
+  🔗 https://news.google.com/rss/articles/CBMi2AFBVV95cUxNX3J1cWN2WENpbHZfaW53dS1VSExrNGhTYzB5RXk5UGViNHVjLVl6emZuV05BTUlvay1pR000RjlFa2R1Nlp2bWhHOEFrSHBCQmk4dmY0cFZ6d09EcUEwU29YTGZHNmtJWmtpbjhoaHQzTG9pUEN6b1hGWEJxd200NlZsQkkzdDU1ZzBSSmJKNGw1TVc4T0JyWnprbWdmWjBZZWZ1MGdQalA5LVVXZFMzQVJEOE1vUThYQ1ZKUVBrdFlOeHRxM0g3dDNublJBRXp5ZXFHVXM2Y0TSAeABQVVfeXFMUDluTHlCOHhuS25vZENhYW5tQV83aVBWSWx1dUFFN1lJdWd3eDlhenIzcnNNMHQ5M2VrY1NLWkR1YXJ1V0x3RXJTSlg1dVVrbVdoelI1QWNLMXU3VS0wYm1fZjNIMHJKWFRIdnpUcWpxM3hsdVQ2b2drNzdzVHM1V1o5Q1Z3eTRla0pibHZ3Rk81MURSRU0xcVJjWm1QMVhQTjQtd19QZ3dpbVlMYVdGYTFtNGEwYlVkRFpUbGUwbkJsand2MkVEQzZha3FoWFZtanR2UnBKS2pLZUtJaVlqYXk?oc=5
 
-- Defence Minister invites global defence leaders to Aero India 2027 | Akashvani News - News On AIR
-  Defence Minister invites global defence leaders to Aero India 2027.
-  🔗 https://news.google.com/rss/articles/CBMilwFBVV95cUxOMG5SUmtpZHJKWC1FUHVfU1JudkVKUmlqX0dUN3A1ZlZtVU94Q0xJaE9NdnROZ2g2amFYczVkUzR6RVlaMmU4YlZSMVZxUHZIdU1PY2FiRjlHR3AwY2duUkZ1Nmg0ZWRvcnMyZXpzaEVrZDBhUEE4YXN1RnQtekw5XzJ4WWpHd2NHdzduSGhFaUl4Vm5WSXRv?oc=5
+- PM Modi to participate in All India DGP-IGP Conference in Andhra Pradesh on 2nd day today - News On AIR
+  PM Modi to participate in All India DGP-IGP Conference in Andhra
+  🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxOOGxpRnpjdmxxV08zQWo4MGhOSGFicWlSWTgwVDB4Y011RVRPWVd6d2prUlBISl9Cck93Tm9fRlphTjRqd1JCdDBjUzF5eVRiX2k2RVFIenduMnpnY282Z3VQMlhvTEYtc0k0a2JKUFBuekk3eU1VUzFZME5CR3h3N0N1MnNpQk9OcXgzTENyUGF1M3VJZ240OUlEVW1aaklfQTVpaWN3cFQtT2JfZld6S3BrRjI4dw?oc=5
 
-- Abu Bakr, Dar-e-Nijaat: Why Indian viewers are hooked on Pakistani dramas - BBC
-  Abu Bakr, Dar-e-N
-  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qbjVZOEoyYmVHWnVqdHlIUWlfTlBwUUlEcEpCbWlZMTRFUWttYWFtbHROWG83RFJqUUdZdkpvYnYyWjdBYXp3V3BzMVNMUzU4Z1c5YzZBa1lTcjQ?oc=5
+- "Why On Babri Anniversary?" Politics Erupts Over PM Modi's Visit To Deepam Hill - NDTV
+  "Why On Babri Anniversary?" Politics Erupts
+  🔗 https://news.google.com/rss/articles/CBMi5wFBVV95cUxQU3ZnajQ4YXdKVGIzWTVuZ0hjVzBGdl84Q3ozVEFUNW9OQWM0eE9vMzZUSWNfNjVyM09hZTN0azIzV0lWOTJPNnduZG53bXFkWEgyWWdTTlBRUjhxcHBGRlg4Mml3MHRwS21ONUVEZUl2Y1ZMMzlCRV9GaTZEOGhOc3lPVVBWeXhCU3Fwd1YwMXBBbTNud0xoWFR0c3ZKQ1ZqNV95S0diUWdIVTlKeXRaaGlTbFRuaE5BbGdEdVFvUmdEWFVxSU9BMEZKTmhkb1FMV0o5UlMxeXktQTlUZlF0Nk5JUVRyTUnSAe8BQVVfeXFMTVpraHF2WVVwa2pobWhLQi1FVmFjS3Q5WkdWWWh4ckNOYWxXdHhJaE8tTmo4R3FLUXJYQms1Q21mXzZ2d0Qtd2gtNkVjODE3Mkl1cWpxZWVxX1pxVmpPNm51MVUzbkZiVjN0RHVnMWRrV3hVcUViT0RRMkxNNmEzcE1oLXpWSm5rZUZFc2dIODNWNUxKb3B6d3hqR3pUU2dycEd0d243NUVzRFNMRGl3X2ROVW9FVURRbXhHN3BFRFdfM1I5el9mZnBFUk5GQjdVYzVyUFJlQzJtTjNuQTJzQ1V0YXAyQ0tKUzJGU1VQbFk?oc=5
 
-- India news: Rajya Sabha approves delimitation bill after fiery debate - DW.com
-  Rajya Sabha approves delimitation bill
-  🔗 https://news.google.com/rss/articles/CBMipwFBVV95cUxNQlgxRk5GY0lfMlNaVVE0R1hSZ3QzV3Y5U1pEdFo0eWJLa1N4Z2xmVG9TbXhNY2RhenpkOWhJeFBua09VOWxJbVBTSm1NTnQ4UXM3UjIxM05zOVpxMWxoS09RYzhQZThrc3dYU2VrV2pST3lMSkx4RUZiWHVwY1V0eHE3aV9MZU9OLXpZMkdPRDZRVjg2TV9KS3lOYmJ3eWpyVl9sN2FnZw?oc=5
+- PM Modi participates in All India Conference of DGP and IGP in Tirupati; Focus on internal and external security - News On AIR
+  PM Modi participates in All India Conference of DGP and IGP in Tirupati; Focus
+  🔗 https://news.google.com/rss/articles/CBMi0wFBVV95cUxQU0x0clBMUDBvMXpzcUdyOGUwN3dVcC1PdUxOakZBZ3RHZ1ZwTDBNTTh3ZTlpT0k4SlYwa0c0YzVEM0lwSjBXYXFaUEpkMkg1TGhfM3kxUWdfcDRmcVhTY3JPNXBkRWEzYmdzcUFyLXRIUWo4VFBIWWxXUjkwX0cwQzhBdk1zNlpacmRmWE9zMTdza085Q0RHSHZSZjFMa3JCNEJqLUN6SzR3dTBkNWExTzZ2NDVoWU9VdXlrVDZLVDd5WkFsQlV2VXVKWjhYVUxEdzZr?oc=5
 
 - Tech companies issue urgent call for advanced security over AI threat - BBC
   Tech companies issue urgent call for advanced security over
@@ -36,49 +36,49 @@
   Keep pace with technology without losing the human touch, Bhar
   🔗 https://news.google.com/rss/articles/CBMi6AFBVV95cUxNd0dJVlZOeFVjSU5GaVg2OGt4UHdmVUYyc1l2UEl1YjJmTUZLa25wVXFxSlByTmpUakV2NnU3UEhYZW41bzBNUVVrZ1hQckQ3TTFZQjFLb1JmNDRPbnllaVZDTkVOTWRmb2ZSZnZVMkFqb0luenVDVi1TWU5JS0VSWGNtU3g0M1lfVzFma1VIM3ZaRDk0b2NtOHJNQzJqOTVhRndKNGxocFhrU0pKWm83S3dQMmlyVXJ0YVhjdU1NaU1RY2oyYnF5ZjJneEVpSFp2dVgweFNYRHJPY2htOFFNWmNjRWRncEly0gHvAUFVX3lxTE15Sl9xTWx6eGUxSUt2ZU5uRDV5MFdKdHhpZGlmam5lQzhLVHg0TTNHckNrX2U4SUdpREtMQ3lGR3NVWmYwUXFqVXhZdnFBQnB4M0ZSSDJxa3VsZGRsSGs2Um9QbC1wM2lmdmx0a1UyVDdhdVBtN3N0UjZ0WUp6X3IwSWJuR2tzdmMtcXdwS1hsYUZVZ1ktS1RGMmI3Zmx6RXg5dHg2Zm44S1k3NUxEQzZ3UEVwaFQwZ3cwSnVqYlVVNmRPNDhvTHJZLUNIT2xJcEdNNUM0aGVCTFU0VVg0ckFNRlMxMUxSWW9LQmVOUHYw?oc=5
 
-- Technology-Driven Warfare - Drishti IAS
-  
-  🔗 https://news.google.com/rss/articles/CBMikgFBVV95cUxPWnFSWW4yVHY4QWd1OUZyUWhFOFVtSXZsaWpyNVExc3JxNE9BLThqXzd1Vk1Eb0M5OFF0RXhmN1F1MFdOUEhOZDBuZzZMcTFJOE1lWXBFNC1JWHhFekIxMzRTbWVLX1dhNW9fbEJueUNURWo3dDNNQ2xrM0xxQlRnSG9URmpYS09UQ1UwOXFVQTdFdw?oc=5
+- Anthropic, OpenAI to Finish Post-Quantum Migration by June 2027 - Bloomberg.com
+  Anthropic, OpenAI to
+  🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxPdGkxQnJhblpGQUFJTVpNSUh2ZDJFZ0lyOThvSmJmanlMcXRoR043dncxQmRMVnFUU21aQjl0amZ3am9BbkVzY1NDRkc2M2ItZmVFMVVRVVNVTmVZbF9ZSEVQTWdRNW1TeE9lWDk0aFFCcnJmNWFVNzNhWHMxcW5YQWFfRjRERG9EYkh2UmgzazBQU2NMem5aQzFIVGUwZmZmbzQ3a1RKbjljbUM4UFlDMmMyYw?oc=5
+
+- SpiceJet posts  ₹1,843 crore FY26 loss; auditor flags doubts over airline's survival
+  SpiceJet reported a  ₹1,842.8 crore loss for FY26, reversing the previous year’s profit. Its auditor disclaimed
+  🔗 https://www.livemint.com/companies/news/spicejet-posts-1-843-crore-fy26-loss-auditor-flags-doubts-over-airlines-survival-11796530628534.html
+
+- Elon Musk asks X users to use X Money, says service is ‘post-quantum’ ready amid NSA’s advisory | Details
+  Elon Musk has praised X Money's security after the payment service claimed post-quantum readiness. NSA warns of emerging threats to
+  🔗 https://www.livemint.com/companies/news/elon-musk-asks-x-users-to-use-x-money-says-service-is-post-quantum-ready-amid-nsa-s-advisory-details-11796527796066.html
+
+- What will Bumble CEO Whitney Wolfe Herd get after $1.3 billion Ithaca deal? Inside her $5.7 million exit payout
+  The company expects Wolfe Herd's exit to cost roughly $5.7 million, a report claimed.
+  🔗 https://www.livemint.com/companies/people/what-will-bumble-ceo-whitney-wolfe-herd-get-after-1-3-billion-ithaca-deal-inside-her-5-7-million-exit-payout-11796523462009.html
+
+- Skilled tradespeople vs engineers: SpaceX President says specialised workers earning more as US faces labour shortage
+  SpaceX President Gwynne Shotwell says welders and other specialised workers are earning more than entry-level engineers. Shot
+  🔗 https://www.livemint.com/companies/news/skilled-tradespeople-vs-engineers-spacex-president-says-specialised-workers-earning-more-as-us-faces-labour-shortage-11796523757681.html
 
 - Sherritt Gets C$50 Million Lifeline to Survive Cuba Sanctions
   Sherritt International Corp. struck a deal with creditors for C$50 million ($35 million) in emergency financing. The troubled Canadian nickel and
   🔗 https://www.livemint.com/companies/sherritt-gets-c-50-million-lifeline-to-survive-cuba-sanctions-11796499381573.html
 
-- Microsoft’s voluntary buyout offer deadline nears end for US employees: What are financial benefits? Who is eligible?
-  Microsoft’s voluntary exit offer lets eligible employees in India, the US, UK and Canada leave with financial support and career-transition services. The potential pool is about 60,000,
-  🔗 https://www.livemint.com/companies/news/microsofts-voluntary-buyout-offer-deadline-nears-end-for-us-employees-what-are-financial-benefits-who-is-eligible-11796488047464.html
+- Stock market outlook: US Fed meeting to FII flows - 5 factors that will dictate Sensex, Nifty next week
+  The Indian stock market witnessed volatility throughout the week but managed to close with marginal gains. This suggests a consolidation phase
+  🔗 https://www.livemint.com/market/stock-market-news/stock-market-outlook-us-fed-meeting-to-fii-flows-5-factors-that-will-dictate-sensex-nifty-next-week-11796530116057.html
 
-- ‘I do not recall’ 138 times: Nvidia CEO Jensen Huang’s repeated memory lapses raise questions in US congressional probe
-  Over 250-page transcript of Jensen Huang's testimony was revealed on Friday. The investigation is part of a congressional hearing into the national security implications of the company's business in
-  🔗 https://www.livemint.com/companies/news/i-do-not-recall-138-times-nvidia-ceo-jensen-huang-s-repeated-memory-lapses-raise-questions-in-us-congressional-probe-11796491029210.html
+- Gold, silver rates today, 6 December: Will MCX price rally in India continue after US Fed meeting? Experts views, target
+  The MCX gold rate today in India is  ₹1,30,159 per 10 g
+  🔗 https://www.livemint.com/market/commodities/gold-silver-rates-today-6-december-will-mcx-price-rally-in-india-continue-after-us-fed-meeting-experts-views-target-11796491462827.html
 
-- Tata Sons row: Nirmala Sitharaman urges Parsi elders to help resolve dispute, says prolonged feud could hurt brand
-  Finance Minister Nirmala Sitharaman urged those involved in the Tata Sons dispute to settle their differences privately and swiftly. She warned that a prolonged
-  🔗 https://www.livemint.com/companies/news/tata-sons-row-nirmala-sitharaman-urges-parsi-elders-to-help-resolve-dispute-says-prolonged-feud-could-hurt-brand-11796479674268.html
+- Best 3 stocks to buy under  ₹100: Sagility, Websol Energy, Lloyds Engineering by Sumeet Bagadia | Target, stop-loss
+  The immediate support for the Nifty 50 index is at 62,500–
+  🔗 https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-under-rs-100-sagility-websol-energy-lloyds-engineering-by-sumeet-bagadia-target-stoploss-11796478846950.html
 
-- Kusha Kapila’s innerwear brand Underneat mints  ₹1.3 crore profit,  ₹80 crore revenue in FY26
-  Kusha Kapila and Vimarsh Razdan co-founded Underneat in 2025. The startup is off to a
-  🔗 https://www.livemint.com/companies/news/kusha-kapila-s-innerwear-brand-underneat-mints-1-3-crore-profit-80-crore-revenue-in-fy26-11796476365002.html
+- China’s Top Fund Managers Pivot Beyond AI After Painful Reversal
+  After a humbling year of AI booms and busts, China’s top-performing fund managers
+  🔗 https://www.livemint.com/market/chinas-top-fund-managers-pivot-beyond-ai-after-painful-reversal-11796518629664.html
 
 - Gold, silver extend recovery from 15-month lows: Why the Fed’s next rate decision is crucial
   Gold and silver extended their recovery from 15-month lows. Investors await the Fed's December 8-9 policy decision and US inflation data.
   🔗 https://www.livemint.com/market/commodities/gold-silver-extend-recovery-from-15-month-lows-why-the-fed-s-next-rate-decision-is-crucial-11796477488744.html
-
-- Gold price fall: Banks seek sudden margin payments from gold loan borrowers as LTV limits breached
-  The central bank has asked lenders to deal with borrowers sensitively and to sell pledged gold at auction only
-  🔗 https://www.livemint.com/market/commodities/gold-price-fall-banks-seek-sudden-margin-payments-from-gold-loan-borrowers-as-ltv-limits-breached-11796479006638.html
-
-- Gold rallies $352 in eight days as Bitcoin tumbles towards $50,000: Can the precious metal hit $5,000 by 2027?
-  Central banks bought 321 tonnes in Q3, while ETFs added 211 tonnes. Gold &amp;amp; Silver Club forecasts gold could reach $4,900-$5,000 by early
-  🔗 https://www.livemint.com/market/commodities/gold-rallies-352-in-eight-days-as-bitcoin-tumbles-towards-50-000-can-the-precious-metal-hit-5-000-by-2027-11796468369922.html
-
-- Gold price prediction 2027: Can MCX gold rate in India reclaim  ₹1.50 lakh or fall towards  ₹1 lakh? Experts' views
-  MCX gold rate today in India is above  ₹1,30,000
-  🔗 https://www.livemint.com/market/commodities/gold-price-prediction-2027-can-mcx-gold-rate-in-india-reclaim-rs-1-50-lakh-or-fall-towards-rs-1-lakh-experts-views-11796472934281.html
-
-- Wall Street’s Bitcoin Embrace Comes With a $35 Billion Hangover
-  The very tech that was supposed to make the coin a refuge from the weaknesses of traditional finance has now become a source of risk in its own right.
-  🔗 https://www.livemint.com/market/wall-street-s-bitcoin-embrace-comes-with-a-35-billion-hangover-11796475174133.html
 
 - AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online
    AI models from Anthropic and OpenAI found weaknesses in some
@@ -108,17 +108,25 @@
   Next week's Fed meeting could be the year's last major catalysts
   🔗 https://news.google.com/rss/articles/CBMijgFBVV95cUxNR29lS1RHRDAtTFRSSG1KWVdnbjRPclo1eWwzNVNzeEtLY1JBNkVNYW10ckMwY1V6dk1lSnkyQWxOT2NCQTh1bGZBTHlFYWxEdkF0ZVVMOUl5bEN4VnlKeGNlZXY0Mzh1dVR1elRpSkJxNDRoLVV1UVctcVRLVjRBLUxKTUtnYVNfcjl0UXVB?oc=5
 
+- Christmas mood sets in as shoppers scout for variety of festive decor in Kochi markets - The Hindu
+  Christmas mood sets in as shoppers scout for variety of festive decor in Koch
+  🔗 https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWGE3VmpPU2ZEWm9SM2ppdFhLSVkyS3paMjRtLUJDdFUwdGVROTRrVk9scEtTOGVwNURfeGlxa0RiNl9xa3RocXlrU3BEb09SeUdVSUJDRlQybnFJOHNGV1N4UDlzR2xwRDFkTWFvUFdhUVVQY2IxdGcwR2VkODgzRmJqU1JzZW1FWVlkbFcweXVsTU5MTlRySXVPVk5PcVJXb010MXlnT1RqSUZkeDM4aEpRb3M4d3dOYTlYMVNFOTZBWTdzVS1uWGFFT2JmNUhvWk53OFVuY241Qmh4OEZPeHNhSUs1ZjDSAe4BQVVfeXFMT1VmR3NkQjVYZ2ZIaGxQbnRJdFpFeDlWVFVsdHlSUXEwaTdOVTJyeGticm9QSEJDUnNvVkVrcGNDRXNsMnRuVll6eWZ5bU1hSlRYazVfZklpc05aT1RsMVh4elQxdjNvVVU1UExxTVJlZUZ0amZGdlRxS1pWRF90aUp3ME9HSHhOaldiaHhqcWJRREs3YVFjYVhGXzUwWFpISXdSTDh6UU1Xc0pCNkNpWDJfbHFCWTlkYzFMZmlETXZpV2lqUG5TQ01YTTgzc2F6Mktwd0xUVFdzWUdrY2RwTG52VFowSjNQNnpITEFPUQ?oc=5
+
 - Why AI Capex Will Impact Markets Beyond Tech in 2027 - Goldman Sachs
   Goldman Sachs: Why AI Capex Will
   🔗 https://news.google.com/rss/articles/CBMipAFBVV95cUxNd3MydkpxbmRZS0dtdkhyVzc3bFBqRnllMFRwUkotdGhGX2VVdXZSMk4tc2RvaFR6WWticV9FaFpjVjVraDd2LXhlN09FSGZFWUc3Q2J6R252Z3FSSkQ4emtaRWU1WVBnbEdTSTNSZVVoUl9kRTFTSTExRnRoMnFFWHJuRmIwakNQbXNIUVlRVi15ZnpMdEJzU21ibFBxZFk0eGJDVg?oc=5
 
-- An exciting end to the week for markets! - Barchart.com
-  An exciting end to the week
-  🔗 https://news.google.com/rss/articles/CBMiiwFBVV95cUxPc1EtT09qRmVDdWdvYVRHX091T1BkSmZYaURDcHlPZFgzVFNZVF9vTGxPT2hTSHZ0cnFhUjNnd0FkTXR1b0pVdW9GclRHbGRuVlNURDBHNUxBY1NBU0tHNFhaaS1ydHAtQUktcU80d2tENzFpdk9mRVRDcGQzbWN1QU1NQXVyemR1S0hV?oc=5
+- Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat - CoinDesk
+  Bitcoin rebounds to $44,600 as
+  🔗 https://news.google.com/rss/articles/CBMivAFBVV95cUxQVTc4ZHY1RFRGcU1mWVNiQXloZVYxQS1LUV84WmdGY1o2b2hXWXNDWmJzdEZYUW1IQVR2MThtYXBuRGZaQVRMMkpOYllPZy15S184YXUxWnJJQVc2RUktN3A0WVlOYVEtMW9relBTa2JyZXdQMVF5MGpzZHMtWG84OVM1aGRPUXFIZWxTR2tuZ1Izd1R4RmZmeUhrd3hmN3Examl2RjBhODhTMXh0Uk9DU0VJUmFSaGVqb2ZhTg?oc=5
 
-- Stock Market: This Defence Stock Delivered 190% Returns In A Year: Should You Buy? - NDTV
-  &nbsp;&ngt;<font color="#
-  🔗 https://news.google.com/rss/articles/CBMivwFBVV95cUxQQVB3cWRLb1hZenhEQlFfZFNsS0xkRjZhX1Jyb0ZXWElKRkdyYXNnZ0F5RFdOeU51cHVmQklxSjBTYW45RFBnTHhHaFAwSGNhcHpWWXRva0taQ013T01VeUg0alZVQjRSUUNZR3ZDbTh1YmFLYWRFQU5xSFI4YmViZ3JNTFJpWmpxRGtxdUtyMVhqQ1VlMEhBMVFrNk5LdGZ3NVFtSlVUUVV1R2RCaHVUaWVDanlETlZYTmllY0dwMNIBxwFBVV95cUxPNTZWZWFTano0VFM0aE4xRE9iMXVIMEJ6aVkwdGhWcGNkX0pwVG5rSzZHM0J1V2RETHFKczJSejUtMkt1YTY1cndVcUE4NHh1TG93TC1LM0tUMEpyXzVtVzRPWGhXaDRZZFR2Z09QQ1h0RW1HN2EwaFhSR0NqZ0VmOTV3Y18yb0VDaG1veExEb0NOZlRiOGZhcGhjOVNYdVEzZnY3R3h4NTFkM0U0d29vSVBERXhxM2x1VTZjNUloVkFtbEdfY1dF?oc=5
+- Wall Street's 23-hour trading shift: Opportunity or a risky bet?
+  
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/wall-streets-23-hour-trading-shift-opportunity-or-a-risky-bet/videoshow/136483222.cms
+
+- Empower India among 4 penny stocks that crashed up to 71% in six months
+  Four penny stocks from the BSE Smallcap index have fallen between 23% and 71% over six months. The stocks
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/empower-india-among-4-penny-stocks-that-crashed-up-to-71-in-six-months/slideshow/136493244.cms
 
 - Jensen Huang Grilled by US Senators: Confessions, Chip Smuggling &amp; Unanswered Questions
   
@@ -132,33 +140,29 @@
   4 stocks from the BSE 500 index advanced in all five consecutive sessions from November 30 to December 4.
   🔗 https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-4-stocks-gain-for-5-days-in-a-row/slideshow/136474250.cms
 
-- Coal India and Infosys among 5 stocks with highest dividend yield. Check details
-  Here are the top 5 stocks with the highest dividend yield, as reported by ETWealth.
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/coal-india-and-infosys-among-5-stocks-with-highest-dividend-yield-check-details/slideshow/136474106.cms
-
-- Weekly Winners! These 7 Nifty 500 stocks delivered double-digit returns of up to 24%
-  HEG Advanced Materials led the pack with a 23.62% surge. International Gem
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/weekly-winners-these-7-nifty-500-stocks-delivered-double-digit-returns-of-up-to-24/slideshow/136472869.cms
-
 - "Many Einsteins In INDIA Bloc, They Don't Need Me": Asaduddin Owaisi Targets Rahul Gandhi - NDTV
   "Many Einsteins In INDIA Bloc,
   🔗 https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMHUwbnJpakJnUnB1a3ItbUxXQ0diVnNGcUJvSTAxSF9BODhseS1iUjJpQWZ3QWhMSFBvVzlhaFNhUUdKbDVKR3B0aEJwM1R1eUwzN3hPSEFvdldUdkFHWk9FWENLOTBqNzlBTm1mVHpiT3R3R050N3VONlc2aW1WRWdITnFMdzB4U2l4ODhKWjZpVWtMcXd2a3k3cE1OMk5NcEdTY0o0WFotUUlRdm1WLXliRXFxTDJ1WVctbmtBMzNiWWFmb2lMbGFGcjFMOWNmTGlZTW1qX01Hc0w1cmstTjVR0gHqAUFVX3lxTE1zUDhVVE05MVdBQURoeEJPeE51YmpZWElnTXdmYkNjQ1lnUHFkTXBGdkdzVTd6SWVqVWluY3VkamtuQVE4aHhGOTdlT3dVRXl2VUdtWkM5ZEZoTF9xRzA4TjZUeTA0MEtjenBoQWd1cU9HbF9uQTJpTlNSRUFLV3ZzZE1KeGlIcmVFcXZrSUp3a1gzMGpoaVdsTzN1ZDJ0VkhtM2VuY1I4UGpIOEM5LWRsbXZWRGpsWHpPaTZVRFhGTnRYWUhlaHo0MkxUVVhWWDhsdTR3QVFhR3ZEX194TFV2TFZEOU1OS09HQQ?oc=5
 
-- India slams Pakistan over ‘Indian proxy’ link to Balochistan attack - The Hindu
-  India slams Pakistan over ‘Indian proxy�
-  🔗 https://news.google.com/rss/articles/CBMiyAFBVV95cUxQXzd3QVREYl9PYTEtazhuelhvS2V6QW5pSVp5Q2QwZnRoczVFWmQxOUdHVEVPYnNzeUp5WkhNa0Z5UXcyWFBOT0VOMVB3SkdVTmRUS1VNUzVzcURQbDZuajdDNVloemFYZE1RZGtTajBhRXhJOThDLXpVaUp6ckZIcGJMRFRaZTlMM3N2ZzNEaGNERnlsMUZCUWNiRUdZdDhDV0lyR1VxZDZ4OV9MV0w1T3c0M1pCV2FZZUtVbjliS1JDTlRvdnZradIBzwFBVV95cUxQd2FpaFllRVNTWElRLVRLOE5yRlVkTWRtVG5RcnZpMXFmcEIwbjQzOWExam5McVBEakVLMTNqWElncGR4RTFRZ3h3UEtCanNqbV9JQzdMSW1sLW9jcC1QVmlKMTFHMHRiMFJ2RmVQWHBxM0E0U3BDQ3V3cXlYZm5oYVVkNmNKX1A3dkdkNy05d3c4eTVPLVVTejdWQmR4eV9RaXUwcHRsM0JXb29VYS1JdEl6ZE5xY0hSY3BheEZGeHdwdUkwVnVHOUpnU0s3REk?oc=5
+- Indian Woman Found Dead In UK Park By Dog Walker, Was On 6-Month Tourist Visa - NDTV
+  Indian Woman Found Dead In UK Park By Dog Walker, Was On
+  🔗 https://news.google.com/rss/articles/CBMi2AFBVV95cUxNX3J1cWN2WENpbHZfaW53dS1VSExrNGhTYzB5RXk5UGViNHVjLVl6emZuV05BTUlvay1pR000RjlFa2R1Nlp2bWhHOEFrSHBCQmk4dmY0cFZ6d09EcUEwU29YTGZHNmtJWmtpbjhoaHQzTG9pUEN6b1hGWEJxd200NlZsQkkzdDU1ZzBSSmJKNGw1TVc4T0JyWnprbWdmWjBZZWZ1MGdQalA5LVVXZFMzQVJEOE1vUThYQ1ZKUVBrdFlOeHRxM0g3dDNublJBRXp5ZXFHVXM2Y0TSAeABQVVfeXFMUDluTHlCOHhuS25vZENhYW5tQV83aVBWSWx1dUFFN1lJdWd3eDlhenIzcnNNMHQ5M2VrY1NLWkR1YXJ1V0x3RXJTSlg1dVVrbVdoelI1QWNLMXU3VS0wYm1fZjNIMHJKWFRIdnpUcWpxM3hsdVQ2b2drNzdzVHM1V1o5Q1Z3eTRla0pibHZ3Rk81MURSRU0xcVJjWm1QMVhQTjQtd19QZ3dpbVlMYVdGYTFtNGEwYlVkRFpUbGUwbkJsand2MkVEQzZha3FoWFZtanR2UnBKS2pLZUtJaVlqYXk?oc=5
 
-- Defence Minister invites global defence leaders to Aero India 2027 | Akashvani News - News On AIR
-  Defence Minister invites global defence leaders to Aero India 2027.
-  🔗 https://news.google.com/rss/articles/CBMilwFBVV95cUxOMG5SUmtpZHJKWC1FUHVfU1JudkVKUmlqX0dUN3A1ZlZtVU94Q0xJaE9NdnROZ2g2amFYczVkUzR6RVlaMmU4YlZSMVZxUHZIdU1PY2FiRjlHR3AwY2duUkZ1Nmg0ZWRvcnMyZXpzaEVrZDBhUEE4YXN1RnQtekw5XzJ4WWpHd2NHdzduSGhFaUl4Vm5WSXRv?oc=5
+- PM Modi to participate in All India DGP-IGP Conference in Andhra Pradesh on 2nd day today - News On AIR
+  PM Modi to participate in All India DGP-IGP Conference in Andhra
+  🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxOOGxpRnpjdmxxV08zQWo4MGhOSGFicWlSWTgwVDB4Y011RVRPWVd6d2prUlBISl9Cck93Tm9fRlphTjRqd1JCdDBjUzF5eVRiX2k2RVFIenduMnpnY282Z3VQMlhvTEYtc0k0a2JKUFBuekk3eU1VUzFZME5CR3h3N0N1MnNpQk9OcXgzTENyUGF1M3VJZ240OUlEVW1aaklfQTVpaWN3cFQtT2JfZld6S3BrRjI4dw?oc=5
 
-- Abu Bakr, Dar-e-Nijaat: Why Indian viewers are hooked on Pakistani dramas - BBC
-  Abu Bakr, Dar-e-N
-  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qbjVZOEoyYmVHWnVqdHlIUWlfTlBwUUlEcEpCbWlZMTRFUWttYWFtbHROWG83RFJqUUdZdkpvYnYyWjdBYXp3V3BzMVNMUzU4Z1c5YzZBa1lTcjQ?oc=5
+- "Why On Babri Anniversary?" Politics Erupts Over PM Modi's Visit To Deepam Hill - NDTV
+  "Why On Babri Anniversary?" Politics Erupts
+  🔗 https://news.google.com/rss/articles/CBMi5wFBVV95cUxQU3ZnajQ4YXdKVGIzWTVuZ0hjVzBGdl84Q3ozVEFUNW9OQWM0eE9vMzZUSWNfNjVyM09hZTN0azIzV0lWOTJPNnduZG53bXFkWEgyWWdTTlBRUjhxcHBGRlg4Mml3MHRwS21ONUVEZUl2Y1ZMMzlCRV9GaTZEOGhOc3lPVVBWeXhCU3Fwd1YwMXBBbTNud0xoWFR0c3ZKQ1ZqNV95S0diUWdIVTlKeXRaaGlTbFRuaE5BbGdEdVFvUmdEWFVxSU9BMEZKTmhkb1FMV0o5UlMxeXktQTlUZlF0Nk5JUVRyTUnSAe8BQVVfeXFMTVpraHF2WVVwa2pobWhLQi1FVmFjS3Q5WkdWWWh4ckNOYWxXdHhJaE8tTmo4R3FLUXJYQms1Q21mXzZ2d0Qtd2gtNkVjODE3Mkl1cWpxZWVxX1pxVmpPNm51MVUzbkZiVjN0RHVnMWRrV3hVcUViT0RRMkxNNmEzcE1oLXpWSm5rZUZFc2dIODNWNUxKb3B6d3hqR3pUU2dycEd0d243NUVzRFNMRGl3X2ROVW9FVURRbXhHN3BFRFdfM1I5el9mZnBFUk5GQjdVYzVyUFJlQzJtTjNuQTJzQ1V0YXAyQ0tKUzJGU1VQbFk?oc=5
 
-- India news: Rajya Sabha approves delimitation bill after fiery debate - DW.com
-  Rajya Sabha approves delimitation bill
-  🔗 https://news.google.com/rss/articles/CBMipwFBVV95cUxNQlgxRk5GY0lfMlNaVVE0R1hSZ3QzV3Y5U1pEdFo0eWJLa1N4Z2xmVG9TbXhNY2RhenpkOWhJeFBua09VOWxJbVBTSm1NTnQ4UXM3UjIxM05zOVpxMWxoS09RYzhQZThrc3dYU2VrV2pST3lMSkx4RUZiWHVwY1V0eHE3aV9MZU9OLXpZMkdPRDZRVjg2TV9KS3lOYmJ3eWpyVl9sN2FnZw?oc=5
+- PM Modi participates in All India Conference of DGP and IGP in Tirupati; Focus on internal and external security - News On AIR
+  PM Modi participates in All India Conference of DGP and IGP in Tirupati; Focus
+  🔗 https://news.google.com/rss/articles/CBMi0wFBVV95cUxQU0x0clBMUDBvMXpzcUdyOGUwN3dVcC1PdUxOakZBZ3RHZ1ZwTDBNTTh3ZTlpT0k4SlYwa0c0YzVEM0lwSjBXYXFaUEpkMkg1TGhfM3kxUWdfcDRmcVhTY3JPNXBkRWEzYmdzcUFyLXRIUWo4VFBIWWxXUjkwX0cwQzhBdk1zNlpacmRmWE9zMTdza085Q0RHSHZSZjFMa3JCNEJqLUN6SzR3dTBkNWExTzZ2NDVoWU9VdXlrVDZLVDd5WkFsQlV2VXVKWjhYVUxEdzZr?oc=5
+
+- Passing The Baton: Top Founder And CEO Exits In 2026
+  High-profile departures reshaped India’s startup ecosystem this year. From Bengaluru to Gurugram, listed new-age tech companies, unicorns.
+  🔗 https://inc42.com/buzz/passing-the-baton-top-founder-and-ceo-exits-in-2026/
 
 - Alienkind Logs ₹5.8 Cr Loss On ₹6.5 Cr Revenue In FY26
   QSR chain Alienkind reported an operating revenue of ₹6.5 Cr in FY26, its first full year.
@@ -176,69 +180,73 @@
   Groww, PhysicsWallah Gain As New-Age Tech Stocks Add $4 Bn In M-Cap This Week.
   🔗 https://inc42.com/buzz/groww-physicswallah-gain-as-new-age-tech-stocks-add-4-bn-in-m-cap-this-week/
 
-- Indian Listed New-Age Tech Company Tracker: Market Cap, Revenue & More
-  For years, we at Inc42 have tracked the Indian tech startup ecosystem and seen it grow from a kid to a billion-dollar company.
-  🔗 https://inc42.com/features/indian-listed-new-age-tech-company-tracker-market-cap-revenue-more/
+- "Many Einsteins In INDIA Bloc, They Don't Need Me": Asaduddin Owaisi Targets Rahul Gandhi - NDTV
+  "Many Einsteins In INDIA Bloc,
+  🔗 https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMHUwbnJpakJnUnB1a3ItbUxXQ0diVnNGcUJvSTAxSF9BODhseS1iUjJpQWZ3QWhMSFBvVzlhaFNhUUdKbDVKR3B0aEJwM1R1eUwzN3hPSEFvdldUdkFHWk9FWENLOTBqNzlBTm1mVHpiT3R3R050N3VONlc2aW1WRWdITnFMdzB4U2l4ODhKWjZpVWtMcXd2a3k3cE1OMk5NcEdTY0o0WFotUUlRdm1WLXliRXFxTDJ1WVctbmtBMzNiWWFmb2lMbGFGcjFMOWNmTGlZTW1qX01Hc0w1cmstTjVR0gHqAUFVX3lxTE1zUDhVVE05MVdBQURoeEJPeE51YmpZWElnTXdmYkNjQ1lnUHFkTXBGdkdzVTd6SWVqVWluY3VkamtuQVE4aHhGOTdlT3dVRXl2VUdtWkM5ZEZoTF9xRzA4TjZUeTA0MEtjenBoQWd1cU9HbF9uQTJpTlNSRUFLV3ZzZE1KeGlIcmVFcXZrSUp3a1gzMGpoaVdsTzN1ZDJ0VkhtM2VuY1I4UGpIOEM5LWRsbXZWRGpsWHpPaTZVRFhGTnRYWUhlaHo0MkxUVVhWWDhsdTR3QVFhR3ZEX194TFV2TFZEOU1OS09HQQ?oc=5
+
+- Indian Woman Found Dead In UK Park By Dog Walker, Was On 6-Month Tourist Visa - NDTV
+  Indian Woman Found Dead In UK Park By Dog Walker, Was On
+  🔗 https://news.google.com/rss/articles/CBMi2AFBVV95cUxNX3J1cWN2WENpbHZfaW53dS1VSExrNGhTYzB5RXk5UGViNHVjLVl6emZuV05BTUlvay1pR000RjlFa2R1Nlp2bWhHOEFrSHBCQmk4dmY0cFZ6d09EcUEwU29YTGZHNmtJWmtpbjhoaHQzTG9pUEN6b1hGWEJxd200NlZsQkkzdDU1ZzBSSmJKNGw1TVc4T0JyWnprbWdmWjBZZWZ1MGdQalA5LVVXZFMzQVJEOE1vUThYQ1ZKUVBrdFlOeHRxM0g3dDNublJBRXp5ZXFHVXM2Y0TSAeABQVVfeXFMUDluTHlCOHhuS25vZENhYW5tQV83aVBWSWx1dUFFN1lJdWd3eDlhenIzcnNNMHQ5M2VrY1NLWkR1YXJ1V0x3RXJTSlg1dVVrbVdoelI1QWNLMXU3VS0wYm1fZjNIMHJKWFRIdnpUcWpxM3hsdVQ2b2drNzdzVHM1V1o5Q1Z3eTRla0pibHZ3Rk81MURSRU0xcVJjWm1QMVhQTjQtd19QZ3dpbVlMYVdGYTFtNGEwYlVkRFpUbGUwbkJsand2MkVEQzZha3FoWFZtanR2UnBKS2pLZUtJaVlqYXk?oc=5
+
+- PM Modi to participate in All India DGP-IGP Conference in Andhra Pradesh on 2nd day today - News On AIR
+  PM Modi to participate in All India DGP-IGP Conference in Andhra
+  🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxOOGxpRnpjdmxxV08zQWo4MGhOSGFicWlSWTgwVDB4Y011RVRPWVd6d2prUlBISl9Cck93Tm9fRlphTjRqd1JCdDBjUzF5eVRiX2k2RVFIenduMnpnY282Z3VQMlhvTEYtc0k0a2JKUFBuekk3eU1VUzFZME5CR3h3N0N1MnNpQk9OcXgzTENyUGF1M3VJZ240OUlEVW1aaklfQTVpaWN3cFQtT2JfZld6S3BrRjI4dw?oc=5
+
+- "Why On Babri Anniversary?" Politics Erupts Over PM Modi's Visit To Deepam Hill - NDTV
+  "Why On Babri Anniversary?" Politics Erupts
+  🔗 https://news.google.com/rss/articles/CBMi5wFBVV95cUxQU3ZnajQ4YXdKVGIzWTVuZ0hjVzBGdl84Q3ozVEFUNW9OQWM0eE9vMzZUSWNfNjVyM09hZTN0azIzV0lWOTJPNnduZG53bXFkWEgyWWdTTlBRUjhxcHBGRlg4Mml3MHRwS21ONUVEZUl2Y1ZMMzlCRV9GaTZEOGhOc3lPVVBWeXhCU3Fwd1YwMXBBbTNud0xoWFR0c3ZKQ1ZqNV95S0diUWdIVTlKeXRaaGlTbFRuaE5BbGdEdVFvUmdEWFVxSU9BMEZKTmhkb1FMV0o5UlMxeXktQTlUZlF0Nk5JUVRyTUnSAe8BQVVfeXFMTVpraHF2WVVwa2pobWhLQi1FVmFjS3Q5WkdWWWh4ckNOYWxXdHhJaE8tTmo4R3FLUXJYQms1Q21mXzZ2d0Qtd2gtNkVjODE3Mkl1cWpxZWVxX1pxVmpPNm51MVUzbkZiVjN0RHVnMWRrV3hVcUViT0RRMkxNNmEzcE1oLXpWSm5rZUZFc2dIODNWNUxKb3B6d3hqR3pUU2dycEd0d243NUVzRFNMRGl3X2ROVW9FVURRbXhHN3BFRFdfM1I5el9mZnBFUk5GQjdVYzVyUFJlQzJtTjNuQTJzQ1V0YXAyQ0tKUzJGU1VQbFk?oc=5
+
+- PM Modi participates in All India Conference of DGP and IGP in Tirupati; Focus on internal and external security - News On AIR
+  PM Modi participates in All India Conference of DGP and IGP in Tirupati; Focus
+  🔗 https://news.google.com/rss/articles/CBMi0wFBVV95cUxQU0x0clBMUDBvMXpzcUdyOGUwN3dVcC1PdUxOakZBZ3RHZ1ZwTDBNTTh3ZTlpT0k4SlYwa0c0YzVEM0lwSjBXYXFaUEpkMkg1TGhfM3kxUWdfcDRmcVhTY3JPNXBkRWEzYmdzcUFyLXRIUWo4VFBIWWxXUjkwX0cwQzhBdk1zNlpacmRmWE9zMTdza085Q0RHSHZSZjFMa3JCNEJqLUN6SzR3dTBkNWExTzZ2NDVoWU9VdXlrVDZLVDd5WkFsQlV2VXVKWjhYVUxEdzZr?oc=5
 
 - "Many Einsteins In INDIA Bloc, They Don't Need Me": Asaduddin Owaisi Targets Rahul Gandhi - NDTV
   "Many Einsteins In INDIA Bloc,
   🔗 https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMHUwbnJpakJnUnB1a3ItbUxXQ0diVnNGcUJvSTAxSF9BODhseS1iUjJpQWZ3QWhMSFBvVzlhaFNhUUdKbDVKR3B0aEJwM1R1eUwzN3hPSEFvdldUdkFHWk9FWENLOTBqNzlBTm1mVHpiT3R3R050N3VONlc2aW1WRWdITnFMdzB4U2l4ODhKWjZpVWtMcXd2a3k3cE1OMk5NcEdTY0o0WFotUUlRdm1WLXliRXFxTDJ1WVctbmtBMzNiWWFmb2lMbGFGcjFMOWNmTGlZTW1qX01Hc0w1cmstTjVR0gHqAUFVX3lxTE1zUDhVVE05MVdBQURoeEJPeE51YmpZWElnTXdmYkNjQ1lnUHFkTXBGdkdzVTd6SWVqVWluY3VkamtuQVE4aHhGOTdlT3dVRXl2VUdtWkM5ZEZoTF9xRzA4TjZUeTA0MEtjenBoQWd1cU9HbF9uQTJpTlNSRUFLV3ZzZE1KeGlIcmVFcXZrSUp3a1gzMGpoaVdsTzN1ZDJ0VkhtM2VuY1I4UGpIOEM5LWRsbXZWRGpsWHpPaTZVRFhGTnRYWUhlaHo0MkxUVVhWWDhsdTR3QVFhR3ZEX194TFV2TFZEOU1OS09HQQ?oc=5
 
-- India slams Pakistan over ‘Indian proxy’ link to Balochistan attack - The Hindu
-  India slams Pakistan over ‘Indian proxy�
-  🔗 https://news.google.com/rss/articles/CBMiyAFBVV95cUxQXzd3QVREYl9PYTEtazhuelhvS2V6QW5pSVp5Q2QwZnRoczVFWmQxOUdHVEVPYnNzeUp5WkhNa0Z5UXcyWFBOT0VOMVB3SkdVTmRUS1VNUzVzcURQbDZuajdDNVloemFYZE1RZGtTajBhRXhJOThDLXpVaUp6ckZIcGJMRFRaZTlMM3N2ZzNEaGNERnlsMUZCUWNiRUdZdDhDV0lyR1VxZDZ4OV9MV0w1T3c0M1pCV2FZZUtVbjliS1JDTlRvdnZradIBzwFBVV95cUxQd2FpaFllRVNTWElRLVRLOE5yRlVkTWRtVG5RcnZpMXFmcEIwbjQzOWExam5McVBEakVLMTNqWElncGR4RTFRZ3h3UEtCanNqbV9JQzdMSW1sLW9jcC1QVmlKMTFHMHRiMFJ2RmVQWHBxM0E0U3BDQ3V3cXlYZm5oYVVkNmNKX1A3dkdkNy05d3c4eTVPLVVTejdWQmR4eV9RaXUwcHRsM0JXb29VYS1JdEl6ZE5xY0hSY3BheEZGeHdwdUkwVnVHOUpnU0s3REk?oc=5
+- Indian Woman Found Dead In UK Park By Dog Walker, Was On 6-Month Tourist Visa - NDTV
+  Indian Woman Found Dead In UK Park By Dog Walker, Was On
+  🔗 https://news.google.com/rss/articles/CBMi2AFBVV95cUxNX3J1cWN2WENpbHZfaW53dS1VSExrNGhTYzB5RXk5UGViNHVjLVl6emZuV05BTUlvay1pR000RjlFa2R1Nlp2bWhHOEFrSHBCQmk4dmY0cFZ6d09EcUEwU29YTGZHNmtJWmtpbjhoaHQzTG9pUEN6b1hGWEJxd200NlZsQkkzdDU1ZzBSSmJKNGw1TVc4T0JyWnprbWdmWjBZZWZ1MGdQalA5LVVXZFMzQVJEOE1vUThYQ1ZKUVBrdFlOeHRxM0g3dDNublJBRXp5ZXFHVXM2Y0TSAeABQVVfeXFMUDluTHlCOHhuS25vZENhYW5tQV83aVBWSWx1dUFFN1lJdWd3eDlhenIzcnNNMHQ5M2VrY1NLWkR1YXJ1V0x3RXJTSlg1dVVrbVdoelI1QWNLMXU3VS0wYm1fZjNIMHJKWFRIdnpUcWpxM3hsdVQ2b2drNzdzVHM1V1o5Q1Z3eTRla0pibHZ3Rk81MURSRU0xcVJjWm1QMVhQTjQtd19QZ3dpbVlMYVdGYTFtNGEwYlVkRFpUbGUwbkJsand2MkVEQzZha3FoWFZtanR2UnBKS2pLZUtJaVlqYXk?oc=5
 
-- Defence Minister invites global defence leaders to Aero India 2027 | Akashvani News - News On AIR
-  Defence Minister invites global defence leaders to Aero India 2027.
-  🔗 https://news.google.com/rss/articles/CBMilwFBVV95cUxOMG5SUmtpZHJKWC1FUHVfU1JudkVKUmlqX0dUN3A1ZlZtVU94Q0xJaE9NdnROZ2g2amFYczVkUzR6RVlaMmU4YlZSMVZxUHZIdU1PY2FiRjlHR3AwY2duUkZ1Nmg0ZWRvcnMyZXpzaEVrZDBhUEE4YXN1RnQtekw5XzJ4WWpHd2NHdzduSGhFaUl4Vm5WSXRv?oc=5
+- PM Modi to participate in All India DGP-IGP Conference in Andhra Pradesh on 2nd day today - News On AIR
+  PM Modi to participate in All India DGP-IGP Conference in Andhra
+  🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxOOGxpRnpjdmxxV08zQWo4MGhOSGFicWlSWTgwVDB4Y011RVRPWVd6d2prUlBISl9Cck93Tm9fRlphTjRqd1JCdDBjUzF5eVRiX2k2RVFIenduMnpnY282Z3VQMlhvTEYtc0k0a2JKUFBuekk3eU1VUzFZME5CR3h3N0N1MnNpQk9OcXgzTENyUGF1M3VJZ240OUlEVW1aaklfQTVpaWN3cFQtT2JfZld6S3BrRjI4dw?oc=5
 
-- Abu Bakr, Dar-e-Nijaat: Why Indian viewers are hooked on Pakistani dramas - BBC
-  Abu Bakr, Dar-e-N
-  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qbjVZOEoyYmVHWnVqdHlIUWlfTlBwUUlEcEpCbWlZMTRFUWttYWFtbHROWG83RFJqUUdZdkpvYnYyWjdBYXp3V3BzMVNMUzU4Z1c5YzZBa1lTcjQ?oc=5
+- "Why On Babri Anniversary?" Politics Erupts Over PM Modi's Visit To Deepam Hill - NDTV
+  "Why On Babri Anniversary?" Politics Erupts
+  🔗 https://news.google.com/rss/articles/CBMi5wFBVV95cUxQU3ZnajQ4YXdKVGIzWTVuZ0hjVzBGdl84Q3ozVEFUNW9OQWM0eE9vMzZUSWNfNjVyM09hZTN0azIzV0lWOTJPNnduZG53bXFkWEgyWWdTTlBRUjhxcHBGRlg4Mml3MHRwS21ONUVEZUl2Y1ZMMzlCRV9GaTZEOGhOc3lPVVBWeXhCU3Fwd1YwMXBBbTNud0xoWFR0c3ZKQ1ZqNV95S0diUWdIVTlKeXRaaGlTbFRuaE5BbGdEdVFvUmdEWFVxSU9BMEZKTmhkb1FMV0o5UlMxeXktQTlUZlF0Nk5JUVRyTUnSAe8BQVVfeXFMTVpraHF2WVVwa2pobWhLQi1FVmFjS3Q5WkdWWWh4ckNOYWxXdHhJaE8tTmo4R3FLUXJYQms1Q21mXzZ2d0Qtd2gtNkVjODE3Mkl1cWpxZWVxX1pxVmpPNm51MVUzbkZiVjN0RHVnMWRrV3hVcUViT0RRMkxNNmEzcE1oLXpWSm5rZUZFc2dIODNWNUxKb3B6d3hqR3pUU2dycEd0d243NUVzRFNMRGl3X2ROVW9FVURRbXhHN3BFRFdfM1I5el9mZnBFUk5GQjdVYzVyUFJlQzJtTjNuQTJzQ1V0YXAyQ0tKUzJGU1VQbFk?oc=5
 
-- India news: Rajya Sabha approves delimitation bill after fiery debate - DW.com
-  Rajya Sabha approves delimitation bill
-  🔗 https://news.google.com/rss/articles/CBMipwFBVV95cUxNQlgxRk5GY0lfMlNaVVE0R1hSZ3QzV3Y5U1pEdFo0eWJLa1N4Z2xmVG9TbXhNY2RhenpkOWhJeFBua09VOWxJbVBTSm1NTnQ4UXM3UjIxM05zOVpxMWxoS09RYzhQZThrc3dYU2VrV2pST3lMSkx4RUZiWHVwY1V0eHE3aV9MZU9OLXpZMkdPRDZRVjg2TV9KS3lOYmJ3eWpyVl9sN2FnZw?oc=5
+- PM Modi participates in All India Conference of DGP and IGP in Tirupati; Focus on internal and external security - News On AIR
+  PM Modi participates in All India Conference of DGP and IGP in Tirupati; Focus
+  🔗 https://news.google.com/rss/articles/CBMi0wFBVV95cUxQU0x0clBMUDBvMXpzcUdyOGUwN3dVcC1PdUxOakZBZ3RHZ1ZwTDBNTTh3ZTlpT0k4SlYwa0c0YzVEM0lwSjBXYXFaUEpkMkg1TGhfM3kxUWdfcDRmcVhTY3JPNXBkRWEzYmdzcUFyLXRIUWo4VFBIWWxXUjkwX0cwQzhBdk1zNlpacmRmWE9zMTdza085Q0RHSHZSZjFMa3JCNEJqLUN6SzR3dTBkNWExTzZ2NDVoWU9VdXlrVDZLVDd5WkFsQlV2VXVKWjhYVUxEdzZr?oc=5
 
-- "Many Einsteins In INDIA Bloc, They Don't Need Me": Asaduddin Owaisi Targets Rahul Gandhi - NDTV
-  "Many Einsteins In INDIA Bloc,
-  🔗 https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMHUwbnJpakJnUnB1a3ItbUxXQ0diVnNGcUJvSTAxSF9BODhseS1iUjJpQWZ3QWhMSFBvVzlhaFNhUUdKbDVKR3B0aEJwM1R1eUwzN3hPSEFvdldUdkFHWk9FWENLOTBqNzlBTm1mVHpiT3R3R050N3VONlc2aW1WRWdITnFMdzB4U2l4ODhKWjZpVWtMcXd2a3k3cE1OMk5NcEdTY0o0WFotUUlRdm1WLXliRXFxTDJ1WVctbmtBMzNiWWFmb2lMbGFGcjFMOWNmTGlZTW1qX01Hc0w1cmstTjVR0gHqAUFVX3lxTE1zUDhVVE05MVdBQURoeEJPeE51YmpZWElnTXdmYkNjQ1lnUHFkTXBGdkdzVTd6SWVqVWluY3VkamtuQVE4aHhGOTdlT3dVRXl2VUdtWkM5ZEZoTF9xRzA4TjZUeTA0MEtjenBoQWd1cU9HbF9uQTJpTlNSRUFLV3ZzZE1KeGlIcmVFcXZrSUp3a1gzMGpoaVdsTzN1ZDJ0VkhtM2VuY1I4UGpIOEM5LWRsbXZWRGpsWHpPaTZVRFhGTnRYWUhlaHo0MkxUVVhWWDhsdTR3QVFhR3ZEX194TFV2TFZEOU1OS09HQQ?oc=5
+- Buy HDFC Bank; target of Rs 1,850: ICICI Securities
+  ICICI Securities is bullish on HDFC Bank has recommended buy rating on the stock with a target price of Rs 1,850.
+  🔗 https://www.moneycontrol.com/news/recommendations/buy-hdfc-bank-targetrs-1850-icici-securities_17531671.html
 
-- India slams Pakistan over ‘Indian proxy’ link to Balochistan attack - The Hindu
-  India slams Pakistan over ‘Indian proxy�
-  🔗 https://news.google.com/rss/articles/CBMiyAFBVV95cUxQXzd3QVREYl9PYTEtazhuelhvS2V6QW5pSVp5Q2QwZnRoczVFWmQxOUdHVEVPYnNzeUp5WkhNa0Z5UXcyWFBOT0VOMVB3SkdVTmRUS1VNUzVzcURQbDZuajdDNVloemFYZE1RZGtTajBhRXhJOThDLXpVaUp6ckZIcGJMRFRaZTlMM3N2ZzNEaGNERnlsMUZCUWNiRUdZdDhDV0lyR1VxZDZ4OV9MV0w1T3c0M1pCV2FZZUtVbjliS1JDTlRvdnZradIBzwFBVV95cUxQd2FpaFllRVNTWElRLVRLOE5yRlVkTWRtVG5RcnZpMXFmcEIwbjQzOWExam5McVBEakVLMTNqWElncGR4RTFRZ3h3UEtCanNqbV9JQzdMSW1sLW9jcC1QVmlKMTFHMHRiMFJ2RmVQWHBxM0E0U3BDQ3V3cXlYZm5oYVVkNmNKX1A3dkdkNy05d3c4eTVPLVVTejdWQmR4eV9RaXUwcHRsM0JXb29VYS1JdEl6ZE5xY0hSY3BheEZGeHdwdUkwVnVHOUpnU0s3REk?oc=5
+- Buy Tejas Networks; target of Rs 1100: Emkay Global Financial
+  Emkay Global Financial is bullish on Tejas Networks has recommended buy rating on the stock with a target price of Rs 1100.
+  🔗 https://www.moneycontrol.com/news/recommendations/buy-tejas-networks-targetrs-1100-emkay-global-financial_17531621.html
 
-- Defence Minister invites global defence leaders to Aero India 2027 | Akashvani News - News On AIR
-  Defence Minister invites global defence leaders to Aero India 2027.
-  🔗 https://news.google.com/rss/articles/CBMilwFBVV95cUxOMG5SUmtpZHJKWC1FUHVfU1JudkVKUmlqX0dUN3A1ZlZtVU94Q0xJaE9NdnROZ2g2amFYczVkUzR6RVlaMmU4YlZSMVZxUHZIdU1PY2FiRjlHR3AwY2duUkZ1Nmg0ZWRvcnMyZXpzaEVrZDBhUEE4YXN1RnQtekw5XzJ4WWpHd2NHdzduSGhFaUl4Vm5WSXRv?oc=5
+- Buy Bajaj Finance; target of Rs 9000: Emkay Global Financial
+  Emkay Global Financial is bullish on Bajaj Finance has recommended buy rating on the stock with a target price of Rs 9000.
+  🔗 https://www.moneycontrol.com/news/recommendations/buy-bajaj-finance-targetrs-9000-emkay-global-financial_17531641.html
 
-- Abu Bakr, Dar-e-Nijaat: Why Indian viewers are hooked on Pakistani dramas - BBC
-  Abu Bakr, Dar-e-N
-  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qbjVZOEoyYmVHWnVqdHlIUWlfTlBwUUlEcEpCbWlZMTRFUWttYWFtbHROWG83RFJqUUdZdkpvYnYyWjdBYXp3V3BzMVNMUzU4Z1c5YzZBa1lTcjQ?oc=5
+- Buy Bajaj Finance; target of Rs 9000: Emkay Global Financial
+  Emkay Global Financial is bullish on Bajaj Finance has recommended buy rating on the stock with a target price of Rs 9000.
+  🔗 https://www.moneycontrol.com/news/recommendations/buy-bajaj-finance-targetrs-9000-emkay-global-financial_17531631.html
 
-- India news: Rajya Sabha approves delimitation bill after fiery debate - DW.com
-  Rajya Sabha approves delimitation bill
-  🔗 https://news.google.com/rss/articles/CBMipwFBVV95cUxNQlgxRk5GY0lfMlNaVVE0R1hSZ3QzV3Y5U1pEdFo0eWJLa1N4Z2xmVG9TbXhNY2RhenpkOWhJeFBua09VOWxJbVBTSm1NTnQ4UXM3UjIxM05zOVpxMWxoS09RYzhQZThrc3dYU2VrV2pST3lMSkx4RUZiWHVwY1V0eHE3aV9MZU9OLXpZMkdPRDZRVjg2TV9KS3lOYmJ3eWpyVl9sN2FnZw?oc=5
+- Reduce Persistent Systems; target of Rs 3700: Emkay Global Financial
+  Emkay Global Financial recommended reduce rating on Persistent Systems with a target price of Rs 3700.
+  🔗 https://www.moneycontrol.com/news/recommendations/reduce-persistent-systems-targetrs-3700-emkay-global-financial_17531581.html
 
-- "Many Einsteins In INDIA Bloc, They Don't Need Me": Asaduddin Owaisi Targets Rahul Gandhi - NDTV
-  "Many Einsteins In INDIA Bloc,
-  🔗 https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMHUwbnJpakJnUnB1a3ItbUxXQ0diVnNGcUJvSTAxSF9BODhseS1iUjJpQWZ3QWhMSFBvVzlhaFNhUUdKbDVKR3B0aEJwM1R1eUwzN3hPSEFvdldUdkFHWk9FWENLOTBqNzlBTm1mVHpiT3R3R050N3VONlc2aW1WRWdITnFMdzB4U2l4ODhKWjZpVWtMcXd2a3k3cE1OMk5NcEdTY0o0WFotUUlRdm1WLXliRXFxTDJ1WVctbmtBMzNiWWFmb2lMbGFGcjFMOWNmTGlZTW1qX01Hc0w1cmstTjVR0gHqAUFVX3lxTE1zUDhVVE05MVdBQURoeEJPeE51YmpZWElnTXdmYkNjQ1lnUHFkTXBGdkdzVTd6SWVqVWluY3VkamtuQVE4aHhGOTdlT3dVRXl2VUdtWkM5ZEZoTF9xRzA4TjZUeTA0MEtjenBoQWd1cU9HbF9uQTJpTlNSRUFLV3ZzZE1KeGlIcmVFcXZrSUp3a1gzMGpoaVdsTzN1ZDJ0VkhtM2VuY1I4UGpIOEM5LWRsbXZWRGpsWHpPaTZVRFhGTnRYWUhlaHo0MkxUVVhWWDhsdTR3QVFhR3ZEX194TFV2TFZEOU1OS09HQQ?oc=5
+- Theatres stare at another weak quarter, PVR Inox likely to report loss in Q4 due to dull content
+  PVR Inox#39;s performance in the March quarter will remain muted due to decline in ticket prices because of discounts. Big-budget movies not doing as per expectations including Fighter; and lower ad revenue as well as occupancy levels
+  🔗 https://www.moneycontrol.com/news/technology/theatres-stare-at-another-weak-quarter-pvr-inox-likely-to-report-lossq4-due-to-dull-content_17530321.html
 
-- India slams Pakistan over ‘Indian proxy’ link to Balochistan attack - The Hindu
-  India slams Pakistan over ‘Indian proxy�
-  🔗 https://news.google.com/rss/articles/CBMiyAFBVV95cUxQXzd3QVREYl9PYTEtazhuelhvS2V6QW5pSVp5Q2QwZnRoczVFWmQxOUdHVEVPYnNzeUp5WkhNa0Z5UXcyWFBOT0VOMVB3SkdVTmRUS1VNUzVzcURQbDZuajdDNVloemFYZE1RZGtTajBhRXhJOThDLXpVaUp6ckZIcGJMRFRaZTlMM3N2ZzNEaGNERnlsMUZCUWNiRUdZdDhDV0lyR1VxZDZ4OV9MV0w1T3c0M1pCV2FZZUtVbjliS1JDTlRvdnZradIBzwFBVV95cUxQd2FpaFllRVNTWElRLVRLOE5yRlVkTWRtVG5RcnZpMXFmcEIwbjQzOWExam5McVBEakVLMTNqWElncGR4RTFRZ3h3UEtCanNqbV9JQzdMSW1sLW9jcC1QVmlKMTFHMHRiMFJ2RmVQWHBxM0E0U3BDQ3V3cXlYZm5oYVVkNmNKX1A3dkdkNy05d3c4eTVPLVVTejdWQmR4eV9RaXUwcHRsM0JXb29VYS1JdEl6ZE5xY0hSY3BheEZGeHdwdUkwVnVHOUpnU0s3REk?oc=5
-
-- Defence Minister invites global defence leaders to Aero India 2027 | Akashvani News - News On AIR
-  Defence Minister invites global defence leaders to Aero India 2027.
-  🔗 https://news.google.com/rss/articles/CBMilwFBVV95cUxOMG5SUmtpZHJKWC1FUHVfU1JudkVKUmlqX0dUN3A1ZlZtVU94Q0xJaE9NdnROZ2g2amFYczVkUzR6RVlaMmU4YlZSMVZxUHZIdU1PY2FiRjlHR3AwY2duUkZ1Nmg0ZWRvcnMyZXpzaEVrZDBhUEE4YXN1RnQtekw5XzJ4WWpHd2NHdzduSGhFaUl4Vm5WSXRv?oc=5
-
-- Abu Bakr, Dar-e-Nijaat: Why Indian viewers are hooked on Pakistani dramas - BBC
-  Abu Bakr, Dar-e-N
-  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qbjVZOEoyYmVHWnVqdHlIUWlfTlBwUUlEcEpCbWlZMTRFUWttYWFtbHROWG83RFJqUUdZdkpvYnYyWjdBYXp3V3BzMVNMUzU4Z1c5YzZBa1lTcjQ?oc=5
-
-- India news: Rajya Sabha approves delimitation bill after fiery debate - DW.com
-  Rajya Sabha approves delimitation bill
-  🔗 https://news.google.com/rss/articles/CBMipwFBVV95cUxNQlgxRk5GY0lfMlNaVVE0R1hSZ3QzV3Y5U1pEdFo0eWJLa1N4Z2xmVG9TbXhNY2RhenpkOWhJeFBua09VOWxJbVBTSm1NTnQ4UXM3UjIxM05zOVpxMWxoS09RYzhQZThrc3dYU2VrV2pST3lMSkx4RUZiWHVwY1V0eHE3aV9MZU9OLXpZMkdPRDZRVjg2TV9KS3lOYmJ3eWpyVl9sN2FnZw?oc=5
+- India travel trends: Search for spiritual destinations surges 97%, Delhi scores high in inquiries
+  People taking more than three trips per year has grown by 25 percent in 2023 as compared to 2019.
+  🔗 https://www.moneycontrol.com/news/technology/india-travel-trends-search-for-spiritual-destinations-surges-97-delhi-scores-highinquiries_17530161.html
 
 
-_Last updated: 2026-12-05 23:48:11 UTC_
+_Last updated: 2026-12-06 05:27:04 UTC_
