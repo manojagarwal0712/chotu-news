@@ -1,224 +1,224 @@
 # 📰 Daily News Summaries
 
-- India tests 1,000-km-range loitering munition amid global shift towards drone warfare - The Times of India
-  India tests 1,000-km-range loitering
-  🔗 https://news.google.com/rss/articles/CBMi8AFBVV95cUxOMWJ2a1Vzd3VYUWp2WFVKMjdqelUtcmJKQnNydmdCbHBfUzhzOG55NlVSdlkzTEV4VEJWODd4bkNVRWtzZHdPM3JtRVprX29wbFNFMEtyb0lZY0RhRUZHN2o4a21rRzMwbGVPVXVnTjNMZ2NHTnJyX3I0RWoxSXZwblQybUtlYlZpS1JabGFSNXpHQWhpNlVnOGEzZTNERjlQSEx6dUxyMjdKZ1hZVmRaUkdZZGZfUzEzX0EtbEMydGZyRXBJVmxRQ0JxWXFCUWR3UW5xZjlYc3ZXX05HSU9BbnNycVFpVVR3Y25KNmlRVm3SAfYBQVVfeXFMTXF4OWpwREp4dHBNeE1zVnJpTlZxQU9sLTIyV2tpLUo5Z1NJVXBkQ1FIZW1mQmtFZnBxYldJbDR5cFNwam1ZY05kMEl4UEhGU1JMc3hkV0JITjFjRDFLZUFxRXN3clBwbnhLWk9YNnl0UUhZcmpEWWpMMF9OdjZEYzU3akhLWlBId3JOT1ptTjgtWE5wM2xfT05NckZXZmZDWVhwbGF1djNmNjY1MlF5WDduZTJKbWU0MGoycmNoODNqa0lDSWU1Wmt1a0xJVUI3RkpsaGVCV1ljempnUFgzVGRpRVY3eF95LUZLRm5iUktuV1Z3WG9R?oc=5
+- PM Modi To Visit US, Canada During 4-Nation Tour From December 10-17 - NDTV
+  PM Modi To Visit US, Canada During 4-
+  🔗 https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWlJtYWtSTEJicFNqeUhPSTZseEg2R212cUZrSU0xS3ZXeXJ4emR0SDhoY1lfUmpkVVFrVVVjRXZkRlNoN3dUaW52bEpWSFZDeGJjTUNvXy1POGxhWWEwN2d1SWJpWWFabVMzR2o5MTE1STdKRUR5aExVN1B3WWRvM2doRjdKMHhMYnBiRW9WeHJ6WHhBdUo3Y3BMRTN6ajVVWXNtOFE0ODRFWXJCaGNfQ1drSTV5clMy0gHAAUFVX3lxTE82dVVRX05XUU5RNmhSUW1raFVfNkN1ZXN3SE1mNG1lbnk4S3lma0FEeEx2aU5wb0YxVHlFdFBsX1AzRU1GYnhuZ1RSb1lubDc3R3VDbXdzN0NoV1Q3Yl82TUlUTl93U1Y4ZUlCTEtWZllZZXpibXFKc0FKclRERVNqVmFWUFduZHY1cnR3SnFuejJRNVU2NE80LWFLWFdYSW5GcFhzZ3lfOGkzOUdqTTExWmc4QTI1T3d0dHNYdzRabQ?oc=5
 
-- India win all 30 Senior Gold medals at 2026 Commonwealth Wrestling Championships in South Africa - News On AIR
-  India win all 30 Senior Gold medals at 2026 Commonwealth Wrestling Championships in South
-  🔗 https://news.google.com/rss/articles/CBMivwFBVV95cUxPSDF3djdwTE82VjJnZ0c4VHBiN2tTMHFSR20yOGpESjdYLVJ5YmVOUkt1amV5a192Z3p3NENKajVzX3RLVC1IRzNvZWlMclJyc1FjV2djVHBfWGplX3dYVldTaWI3ZnN5QllLRURfbG5Da2tPeFRzU1l5bk1RcG1LTE5KQW1HakNua3lWUGpnX1l0MHota2w1REYzbG4wM1ZtcUxRcjFQZDRBTVl4TGxFMjZ2Uk9URzYxeHoxdldJMA?oc=5
+- Despite Ideological Differences: PM Modi Thanks DMK For Delimitation Support - NDTV
+  PM Modi thanks DMK for Delim
+  🔗 https://news.google.com/rss/articles/CBMitwFBVV95cUxOQUwwMjRDSndoalcyVjZvbDFyOE13dlpLZnVNcE82Uk9ZNXdfNko2b2R6dnU1YWJXQWIxVXFGVDdGYmk3NVNJQmZ3Q3QyMDUxT0gzSkRYMHE3VVVqMzZsdWdDSDBFcHAtWkwtdUplbHF3N2M4enMzYUNOdmk2MkNKT0hkUm1HLVcxUm1tSG1SRHpBd1lXMFV6MGxUcy1yUFBlSTMyanhLUFpNUG1KWk1lRDQ1T1d2M1XSAb8BQVVfeXFMTXBKWlg3dWJ6YWFqbm1Vc1BFLVNtaGtoV2EtYWNEWXpBQTZUNkViSDZJZ2dmbmdPMDNiYlZOUHZJOXNHZjJqT21WaDV3aGxCa0VzMjR2MXZlanVtTkJHbDFsQzVqemJzaXI5WFJINENCS1dfRkdlNEd2a0JBR2hzcVZXYi1hWVRfbHR1Rm5RMXpraEZzTnpjMGs4LUh0RHBJVUFNRjdLd2lzcVFLQ1c3QlZTMmRDdTNQWkxRbXhDN1U?oc=5
 
-- India Rejects Pakistan's Claims Of R&AW Behind Deadly Balochistan Mine Attack - NDTV
-  India Rejects Pakistan's Claims Of R
-  🔗 https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMU44SkliUlRvd1M0cjYzNWE4U1R0S1RCLTdWdlZhSVdWMTc5SEtRZm5KdE9MWTQ3MXctOHB2dTdDNFQ3QUpNcUZDZkR0LUF4cnNZbnkxTXJRUm1xVUV5OS1KRmNxSndGQzFlSHNtcFItWFZRc1FUTWxENmVzMVpaeEhqTnF6Q21haW13d21xWU5BdWU3YTY4dG5WdVhESV9KMmIwQ1VEM0xVcGlSOUE3X0NyVERkSDQ10gHAAUFVX3lxTE8zY2k0ZGFTbTMySHNBY3hGWm1PWndlOTVyXzNONnFwd3JFdWR5WDVMQllMN0wySVc3WF9xYzQxMzVwTzJkbkMzekM1SDBJYkNqLUJrTTRZajlZQ3Nwanh5dzR1QzVvaWI0SWVrbXRjQ3V4eTRHQ0REanh5dExCRVJOTXpzdnVOOGkybk5aNFNjOWZPajRnc2F1bTZZWlFGRVA1WHdUZTlKYU1XU2hYZm1GS1N0djRXQlFXY3FnT2xvVQ?oc=5
+- India, EU to sign free trade pact during Modi’s visit to Brussels - The Hindu
+  India, EU to sign free trade pact during Modi�
+  🔗 https://news.google.com/rss/articles/CBMivwFBVV95cUxOSHBxRjAyVXEwTl9jUndNdEZQZUJ5OGtQRDI2SHhGNW1jNXh0NjhCNHgxUi1KOE82aVBfcEo0SjRlWFFtaGRzQWRjZ0tFRGpvY3RiRHQwWGRGNGlTQVhNZWZ2bjBBTi1CTWZ2ZmpmQ1p4cFB6WWd2cExrcklnZWVIeWc2MHhpbXpIckRHRnQ0SG1odnVHQXVKbjNrQnMxdW9ackJNd2xpUjdtbVVfMzJsZmtHU1Vha0tqMUdLSEdDZ9IBxgFBVV95cUxNRkRNVWI3R0VwMzBWWWVtUTM2OXRjTExpZUpVbjhnUWExSk5wVnZnUU5MWm94QjlCeUROYm5zUDh2WHlFNFRwNUEzdFVtc012SzZwLU1WbzU4Y29laDYyQmZHcjd1TnVnOEVLbnk0cHQ5R2VBZ2E0RWwzeEtXOXBpbXBhWUVCZl9lemU5WG9ZR3pQNjl3Rk81dFJCX0NHZ3QxNkQtUndDZTV3MGIzR1Z2OXVFbmVFejFBblhJQmxPSFJlS0xtT1E?oc=5
 
-- India rejects Pakistan’s accusation of its role in deadly mine attack - The Hindu
-  India rejects Pakistan’s accusation of its role
-  🔗 https://news.google.com/rss/articles/CBMizwFBVV95cUxOc1FsRi1LUEd2SVlzM2FwX1ZBUUFlajVSZXgwN082Y2JCbGtZUVV6dDZfSUVqZVNrSXhlaENKaF9XbVBUREJTUW9WQ0QwS2w4bHozQzFOUThEVDRjbzhxRWJWVS1nUV9fcEVSUE5Tc0RwQ3FDVmFscHNRYWFkOFFEZGZrYVl6QzNiT0pZSHR5dnNMc0hjZTBJd3pKZGlKSERHdUUwMGJqa1hsLXdSQ2g5NlpUb0JZWGRnbFY3a1NGdFRLSlpHS0VULWZpQUZreTjSAdYBQVVfeXFMT1Z5Q1JRWkh5TTdqYzk2bWFsX2c3ZUlTTkMtYU5MYVFWZVhuS2NaWlZTbFEwZ3hfdXJ6bkNVeGRsSmp2WXVjMXl4YUtpODB5OXBYVml5XzJadWNlSmgtSWZUVmhQTUY0ZUNzUHNaMWxCQjlfajB4bmNScU13UWxKZU5HSlB6VDNEanZWeG05dlZYRmhQQmg4VHllVWtzaFdwYmJZcU5iaXppZU9RbU5Rd2lDalRHN3FfT080OXY5cmZpZWE3b1BacEFIYURUMlF3Z3VSWFdHZw?oc=5
+- Realme reaffirms commitment to its Indian channel partners, rubbishes ‘shutdown rumours’ - The Times of India
+  Realme reaffirms commitment to its Indian channel partners.
+  🔗 https://news.google.com/rss/articles/CBMi_AFBVV95cUxQRVdQOHh4dzNLSFRoTkkwbnFkUWJzR3J3UHByTHB6eExBZXNHNml3N3hUc2Fldnl2Y0FMUlMzYTFzSDZGSVRvWjlfRWo0VkVHYVY4a2xRekQ1VXp6YmdaT3kwaVh6eXI3UEYtdTFnZVNDWDVGZzk4bmZPSDBELWk0RnhKR0VzdWVKSzhyZmJ3OF81cjhNeDV5U1l5dmx1bE9ua3ppNlU4OVk5VDZ6b21DRGFiaFBRYTgzWFVXVjZmYUkxdkZsS2s1QXVZS0RkR0lFckpkbGpOak0wZUhoRzN3VjhUQXFVdlU5WnVRb3VZd2NDYWlRN1pwRzh2MHjSAYICQVVfeXFMUEw5dWV1bFU3TTN1QzJzbm5wek9uQWRNYXIxUlVZRXdadWdGdlVGWXpQdXNUcV9ueU9yQzFJbF9LSzFUakNDTDJjSVE1M09HVFE1cXJFdTF0c2NlSWVvRzA2M0k0TnNJTTFmXzlweElBQjdwbDFtOXZTWEwxazlQRFA5OUN1bmF0Y3Zwc0pJWGxLd2R6c1l2QXFvUG94VU83Tlh0MDJnNWxJSTF0SVlpTG96THV4a3pfMHkxRDVuWFZWV2xHRGwxeW1Ud21BNWwyQW5PcU0tWHd0QXFDTGtUN1FBdk9tUFdycXdpUWRlZnR4ZkYzcWFsV01RTWJmQlM5UTFn?oc=5
 
-- India rejects Pakistan’s allegations over attack in Balochistan - News On AIR
-  India rejects Pakistan’s allegations over
-  🔗 https://news.google.com/rss/articles/CBMikgFBVV95cUxNX0JOek1FUElRMnNOdGRTbk5YX25jOU9ka2gtbXljb1h0SUhtbC1oMnFUUHpfZ1pTSnBmU1FrWWhPb05YTGloRGo5WVIwcjUxNWhQODd2SjZmSG9MSmFvN0Z5RnQyTVVlZUsxTk5oY2l1ZlVnZ2VlV2J0TEhEaGxKVF95Z0JXNGg2Rk5DS0JtaXdVdw?oc=5
+- 16 Seconds That Shook India's Power Grid - Rediff.com
+  16 Seconds That Shook
+  🔗 https://news.google.com/rss/articles/CBMikAFBVV95cUxPdnJNdXRXUElWOGo0cDgxSThHazdqOXFMVkFpdXpIR0RhWkZNdEJnb0pyQVh1SzNCSmc4QXRvdjMyeFl5RXV5QWI4MENqNXlQU2E1eXVyc1ZFaWRfeVFleC1fNWNzNmZIQnZyVlFIVXF2Q01ocTczcEM2T2RERWMyTUtRYUl6T0k1X01TVTloaUPSAZMBQVVfeXFMTkJKZEZ0LWlocHhVMU43b3NFa1lERHpYb3VIY3hhLWlxVVE1emEyOGk0TnpRZnRNRkxGT2ZhVVB6eF9ncVRlMkZYaGkycjR6SEU4c2RmRFV2VVRrNWxtdHB2MFVuU0llenFlcXp2dGVfNW93d0plNFBPU3V6aWk2RVlQNFczMmNiTUpWTzRSUWRMbUFZ?oc=5
 
-- Tech giants agree to 10 rules for AI development after meeting with the King - BBC
-  Tech giants agree to 10 rules for AI development after meeting with
-  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2cWVNQ3dKRmxHeUMyTWdkNjdlWnhUV2hEZ3NLNlEzZUNSUE9yNk54bU1XYXRFbGV4LS13UHlKMEZ5UGJfRTdIdGl4N1h6clBDaTRrWUpsZnQ3LTQ?oc=5
+- James Russell Has Died. He Created the Technology Behind Compact Discs. - The New York Times
+  James Russell created the technology behind Compact Discs. He died
+  🔗 https://news.google.com/rss/articles/CBMidEFVX3lxTFBrTThucmpTaGVkZWYzOUVSMlJaUGYtOTJXRzEySGluRWRya2c1cEI2OHhoa1hRVHk0WGptdjhPa1MtTWMyRVFEa0ZGUVZZRHFlanVrN2xueTdiV0tsaDdIZGloTS1ORlVySGw1cWFyM0NqYk8w?oc=5
 
-- EESL to showcase atmospheric water generation technology at Invest Telangana Global Summit - The Hindu
-  EESL to showcase atmospheric water generation technology at Invest
-  🔗 https://news.google.com/rss/articles/CBMi8AFBVV95cUxQM0lZN2RsZjdWMjVpSFMydW5HTnhCOGhIdzBkdFQ5SHFNN1l4Snp1TEU3M3IxUlNiQmJnMV83bzRMMUtrNlhjQThuanVfb19JNVVaeXZlMHhCRjQ0QUk0enNLTU0tY0d1V3dnZWtFMlQ3czFHcUNLaVZlZ0hsUDF3S1RVWnhGZ3poOXRKdFlQZlVUMDVZSDZIdUZEUjB3VzlHLWVZbXBTUnZ2eHRDUncwQW1qYTBEb1hhWUF0VmpKb3UzekNtd2RVQlVFWHpzTkZwblVfX1V6cndCRlJpQ3FRRlZ6dHVNWi00bE5WaXh4ak_SAfcBQVVfeXFMTm1ZQURYalBNU3dqQjJLU3FvS1hIT2c2b09wTUxXanJoblY2UFQtdnM2LWhxQUd4MTk3UVZXVDU4Y1RiSG5FMWFSYlMxeVBIajF1VlVWN1NURnFHUWxXUkJlRzJjLVNCcVFZUVpVd0dnYXMwUXJ6ZjhWMzJaYXRRSHpkdzM4TzBRNHZ5dkVqWHVVbEkyc1puYzBQTG5oNjVqV0JLSTNMVmZjUmRXSmRJTFpBVE8xYXV2aXhyY0RsQ0NIWW9zcFlucDV3Q2c0WkhPYXl5NmJCZVIwV1B0VW9WUzRvYXpOUVpDanpkS3NXbkpQa0V0bTdacw?oc=5
+- OpenAI’s chief scientist: “We must establish a stopping point” - MIT Technology Review
+  OpenAI’s chief scientist: �
+  🔗 https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ0VNendISjljeVBBeDJrZTYtd1hkRTFDWmdNLV9sRUNuZ1ZYalFKQzJEX3dRVm4ta3o5MTR6cWd0TVgxVnB2SXhQYlZJY180R1pCLTFyR3hYZVJZaGdZUUlkWmZNVVJDeWtxT0YwczZvUWphVHpzV2R4T2VsSXN0WHA2VWpIWnNBbGJPVFVDODh6MnBXVUJQTmZsMlg0U2xMLWdPSzU5WFQtVlZ3NWpOQtIBtgFBVV95cUxOWDFSSk4zRlFid25JZ3BkZXlvbGdKRGtIY2FjZklETHBoMkFpWDB3UmZCVU5QLTRLMWNfSTdzZmMzUkdaX1lDTEh6Z0RSQnl3S0NmTTd3cDVoRGh6Y2RabmpCOTZUZWtaVUo0WkQtbTVldTh4RElPOTFjNjhKSW1pMElZdldiTFdHNTJEeWNjYzdRNVhDYUNMQ1FIOEJoV1RYRmV3M0dDR1EtNTVQSW5GZTl3ajAzQQ?oc=5
 
-- As a bleak winter beckons, ingenuity and technology give Ukraine a rare win on the battlefield - CNN
-  As a bleak winter beckons, ingenuity and technology give Ukraine a rare
-  🔗 https://news.google.com/rss/articles/CBMigwFBVV95cUxQc3djWkpSbnNoMGFRcjY2ZVNSVF9RVjNPRXdQMFd0RFBCQ3dXT3Jja2h2ejd0V3Q1c3d0TnZHR3RCWEw1YmpZX2QzZ0dldFdoaG1zQmNyRkRMREU2NmNkazN2aWdOenh5RU9DS3o1N2xiTkYzczhBQzNuUGpfNnB2eEJLQQ?oc=5
+- India's big missile push: Rajnath launches new testing facilities, awards 67 technology transfers - The Times of India
+  The Times of India reports on India's missile program. The country has
+  🔗 https://news.google.com/rss/articles/CBMi_gFBVV95cUxOQnNSaVBETXVWd0RBbktXbm1CQ1dUay1wMXdnUC1OTzd2SGFselRWamRlX2EzbVRqUzViVmJ6RlFyOFpQb2RQRlVuSUhtaGNBZTlhUmV1Y0NJLWNRWExqY1BVVW5QY0VrTTY2VnRtblBiOUd1OG9vczd6c014VGxvSkxlSEFUUXpneE9ndTdvd3VmVzc1dmdvWjJZSFcta1ptblhzMEgwZ3prVE1IZmk0cjVsbF9qcjhYcndPSndkWmhCNkg4enk1QXB6blNQSVpFeWFBUlVIQ2lER3E4N2s0UWhxa3JYcndrVnhKQnUxT01vQUU0WkNzNFVSR2JOZ9IBgwJBVV95cUxPNnVTaXFya0k3bjVOMlJHcFdUcVM1NGNJRDM5RWJobkV1eFAyMFlfZFJQNl83NVVIaHZPSDJld0pTT0J0RDR4S3RzekthLUc5RTBUSVVTNDV1Z2xrbjk4T0YxWDIydUcwdHpLLTNpVTctVVZJWWVYdmhERUQzNWNmd3RoaVo3TEVpNmNCcVJBSklXS1FkNVYzS3lkYjJackFENXhid3dmelh5LVB6MmpnZXR6bGo5Y2xUdGFYQzROZEl0UkxqeWppMmZuaDhXTGN0Wjhpa2hmeGFnT3JBVjFkSVNlSjc2Q0dxVU1iOU0ybTJVVDJGaEQ5UFkxOURBM0dIQVVj?oc=5
 
-- China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles - CNBC
-  China has the world’s highest carbon emissions. It is also the world's
-  🔗 https://news.google.com/rss/articles/CBMihAFBVV95cUxPQkFvV0VuZEEzeUtlX3YwREpqSllWeDlYdG56dTMxT28zX05mY0J5LVRFNXo1VHZrZFlZeVhLSUpXYU1KVHZDRThNMEVCekpoWmUxWjc3UzZnTmJWR0MzT3RYWnI3WjBTUTVHY3VoYnFhSDJZVFMtUWxSTFA0Z21CQ3JMOFfSAYoBQVVfeXFMTy1jWXBRMGhoVHFsa0NlZTFpQXpETGp2X0VMdXVjSjd2aGpUb3U3MWVINTgzQlBmZWNKdi0tQUUxQ0l6WmplVnRPcFZYV0ZSTDgzbjZuVzF2OTVDSzdLLWJOVFNlb3BNR0Q2Vmpad0p1Rm5kTTNfdjl6aWdjYjJnY3lHVFJnTFk5dkdR?oc=5
+- Defence Minister Rajnath Singh inaugurates Missile Technology Start-up Village ‘SRIJAN’ - The New Indian Express
+  Defence Minister Rajnath Singh inaugurates Missile
+  🔗 https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaDgxanJKMmNBLThpeHdrTzhzSXdyam9YM2hCY2c4WEZUWFdVUGZxYy05QnpmTnpER2IzOUIxNklCNjNrS2NpSUplNno5MDRXSTNGQ1IybU5UcGo3eDVMVmFDRGtVM0FVY0hrbUNabTRWcnNzSHFJVTUxOTMycHR6cUtGRnk3UjVuNjJBZ3VuemR2RXpHSGpTbTZpVmhaTVhwY3FpT0ZYM01TNzdaaXE4TTFCZU14UnVSUVh3blltamRidFpCamJvU21BY0Z1ZGF0QlHSAd8BQVVfeXFMUElVMTE5R05JYzJZLS1vTURBTmRxQ3Q4SFAyWjdXcXZuUmdqRkMzZkR6WTJxU3FuZ1k4RkxKdy1RcjF6TUtWUDcyQkQ4dE84dXlkWTU5dVBWTUtWbXllcy0wYzl0VHdURThtV214WElLaWhiQnc1UUY0a2dsT3hJZHprbDlvS2cwSEJWT0VXYW1FakllSWZNUFkxbUk2Ykt4UUxqMW9SUm1XVGwxWDNuWEZGZ2hXNkh1Wm41Q2NjcG5Ga2hhNnh4ZHRZdUlKM3pISUhBSmNQeThHZnpNUHNjTQ?oc=5
 
-- SPONSORED How AI and precision technology are reshaping modern agriculture - Axios
-  Axios is a company that specializes in
-  🔗 https://news.google.com/rss/articles/CBMinAFBVV95cUxQd2pBVXdha3ZpX2c0VmxqRXUtbEZwYVpyNFlGbkNJMkc2MGJNdkJGUG9vSzZlMzEzNmFkallKWE85YUUtZXZBVlRaMFd5c3htdWk1LU94Zml6MDRDWTR0dzc5OUNQM0FkZHpkZXZaWTltb3c2MzRpMmg5dlZDcGJmMnpLSnVjeG01c1ZZdmxJVHIzSnJGS1ZtUEs0WWE?oc=5
+- Rajnath Singh inaugurates Missile Technology Startup Village 'SRIJAN' in Hyderabad - Deccan Herald
+  Rajnath Singh inaugurates Missile
+  🔗 https://news.google.com/rss/articles/CBMizgFBVV95cUxOUklpVC1iZEFwRGo3dW9sUWRKd3E0ZFVzMjZJdm5KaFduYzBzbTNJNnhRbTZ0YmVTMGhLTGt6M1JBWmVsakZqSVpiTzlaM1EtZnVKb1V2NUozUFNrdmVBWFg3bjFGb19MT1dmbThUSld4X2xWeEpETGpRSVM1U2VwOFZmallDVXg4SVpCbGNtUFFZbUoxcHEzeng1N1BSb0lINVNIcFRXaFlqT2JTM09wNFlKMnI1ejlCZ2g4MW5NT2VUYjJYQVNsOTFvbE90Zw?oc=5
 
-- Kalpataru looks overseas to revive railway, water businesses
-  Power transmission and building construction drove much of this growth, together accounting for nearly three-fourths of Kalpataru's revenue in FY26. The company's overall revenue grew 66%.
-  🔗 https://www.livemint.com/companies/news/kalpataru-projects-revive-railway-water-businesses-growth-strategy-11796614686299.html
+- Encube Ethicals IPO: Radhakishan Damani-backed issue to list on December 10 - check FY26 revenue, profit and key details
+  Encube Ethicals’  ₹2,830.79-crore IPO is scheduled to list on the BSE and NSE on December 10.
+  🔗 https://www.livemint.com/companies/news/encube-ethicals-ipo-radhakishan-damani-backed-issue-to-list-on-december-10-check-fy26-revenue-profit-and-key-details-11796663152935.html
 
-- Polyhose India explores minority stake sale to raise up to $150 million
-  The Chennai-based industrial manufacturer will sound out private equity investors. ChrysCapital, Multiples and Kedaara
-  🔗 https://www.livemint.com/companies/news/polyhose-india-explores-minority-stake-sale-to-raise-up-to-150-million-11796611852601.html
+- Who is Vineet Jain? Meet Shapoorji Pallonji Real Estate’s new senior vice president of development management
+  Vineet Jain has been elevated to senior vice president of development management at Shapoorji Pallonji Real Estate. He joined the company in 2022 and
+  🔗 https://www.livemint.com/companies/people/who-is-vineet-jain-meet-shapoorji-pallonji-real-estate-s-new-senior-vice-president-of-development-management-11796663408895.html
 
-- 'Landing was awful': Air India flyer alleges safety lapses on Kolkata-Delhi flight; airline rejects claim — What we know
-  Air India said the pilot had made all mandatory announcements, including the standard “Cabin Crew
-  🔗 https://www.livemint.com/companies/news/landing-was-awful-air-india-flyer-alleges-safety-lapses-on-kolkata-delhi-flight-airline-rejects-claim-what-we-know-11796614089548.html
+- SoftBank's credit risk hits 16-year high as OpenAI growth slows and concerns mount over massive AI investments
+  SoftBank's credit risk has reached a 16-year high as slowing Open
+  🔗 https://www.livemint.com/companies/news/softbanks-credit-risk-hits-16-year-high-as-openai-growth-slows-and-concerns-mount-over-massive-ai-investments-11796660880379.html
 
-- Bain-backed WHI Holdings likely to delay final IPO pricing announcement amid cyberattack | What we know
-   WHI Holdings may delay pricing its $2.38 billion Tokyo IPO as it prioritises its response to a cyberattack. The incident comes amid growing investor scrutiny of corporate
-  🔗 https://www.livemint.com/companies/news/bainbacked-whi-holdings-likely-to-delay-final-ipo-pricing-announcement-amid-cyberattack-what-we-know-11796612797919.html
+- AU Small Finance Bank launches QIP to raise up to  ₹6,000 crore
+  The lender is offering equity shares via a qualified institutional placement at an indicative floor price of  ₹950 apiece, representing a 2
+  🔗 https://www.livemint.com/companies/au-small-finance-bank-launches-qip-to-raise-up-to-6-000-crore-11796654194873.html
 
-- 5 takeaways from Nvidia CEO Jensen Huang’s closed-door interview
-  Two U.S. House committees published a redacted, 253-page transcript of a closed-door
-  🔗 https://www.livemint.com/companies/people/5-takeaways-from-nvidia-ceo-jensen-huang-s-closed-door-interview-11796605427536.html
+- Bajaj Finance raises FY27 growth outlook, targets  ₹16 trillion AUM by FY31
+  The lender expects net profit to rise over 30% this fiscal, but
+  🔗 https://www.livemint.com/companies/bajaj-finance-raises-fy27-growth-outlook-targets-16-trillion-aum-by-fy31-11796656974781.html
 
-- Vedanta Power shares: Down 11% in 6 months! Should you buy this Anil Agarwal-owned stock? Experts' views, target, SL
-  Vedanta Power share price today opened lower at  ₹35.08 per share on the NSE. But soon resumed an uptrend
-  🔗 https://www.livemint.com/market/stock-market-news/vedanta-power-shares-down-11-in-6-months-should-you-buy-this-anil-agarwal-owned-stock-experts-views-target-sl-11796617707206.html
+- Monomark Engineering IPO Allotment Status: Check allotment online on Bigshare, BSE and NSE; here's a step-by-step guide
+  Monomark Engineering’s IPO allotment was announced on December 7. Investors can check their status through Big
+  🔗 https://www.livemint.com/market/stock-market-news/monomark-engineering-ipo-allotment-status-check-allotment-online-on-bigshare-bse-and-nse-heres-a-step-by-step-guide-11796662984038.html
 
-- H.G. Infra shares jump 12% after emerging as L-1 bidder for M.P. project, stock up 9% in one week | What lies ahead?
-  H.G. Infra shares rose over 12% after the company emerged as the lowest bidder for a Madhya Pradesh power transmission project. Q2 profit rose, while first-half revenue and profit declined
-  🔗 https://www.livemint.com/market/stock-market-news/hg-infra-shares-jump-12-after-emerging-as-l-1-bidder-for-m-p-project-stock-up-9-in-one-week-what-lies-ahead-11796616972117.html
+- Tips Films delisting: Promoters offer  ₹400 per share to buy out public shareholders; 18% premium to floor price
+   Tips Films may delist from the BSE and NSE after its board approved a proposal for promoters to acquire the public’s 25.02% stake. The fixed offer price
+  🔗 https://www.livemint.com/market/stock-market-news/tips-films-delisting-promoters-offer-rs-400-per-share-to-buy-out-public-shareholders-18-premium-to-floor-price-11796660553984.html
 
-- Nifty IT index jumps 3% today | LTM, Tech Mahindra, TCS among top gainers - Which IT stock to buy? Experts' views
-  The Nifty IT index climbed nearly 3% to 34,033, supported by strong buying across IT stocks. Mid-cap IT company LTM led the gains
-  🔗 https://www.livemint.com/market/stock-market-news/nifty-it-index-jumps-3-today-ltm-tech-mahindra-tcs-among-top-gainers-which-it-stock-to-buy-experts-views-11796616425855.html
+- Nvidia stock plunges 9% as SEC filing delay, scrutiny over Huang mount: What should investors watch now?
+  N Nvidia shares fell as much as 9% after the company sought a five-day extension to file its quarterly report. Nvidia said the weaknesses caused no past misstatements and expects to
+  🔗 https://www.livemint.com/market/stock-market-news/nvidia-stock-plunges-9-as-sec-filing-delay-scrutiny-over-huang-mount-what-should-investors-watch-now-11796654663989.html
 
-- Gold, silver prices today, 7 December: How may US Fed rate hike affect gold, silver rates in India on MCX? Explained
-  Market is expecting a 25 bps US Fed rate hike
-  🔗 https://www.livemint.com/market/commodities/gold-silver-prices-today-7-december-how-may-us-fed-rate-hike-affect-gold-silver-rates-in-india-on-mcx-explained-11796613372637.html
+- Tesla, SpaceX shares tumble after merger talks collapse: What does it mean for Musk's business empire and investors?
+  Tesla shares fell 13% and SpaceX shares dropped 4% after the companies ended merger talks. Their special committees could not agree on key terms,
+  🔗 https://www.livemint.com/market/stock-market-news/tesla-shares-crash-spacex-jump-after-merger-talks-collapse-what-does-it-mean-for-musks-business-empire-and-investors-11796650746429.html
 
-- Bitcoin price rebounds 7.5% to $47,000 after sharp sell-off; still down 37% in one month | Will  rally continue? Target
-  Bitcoin rebounded 7.47% to around $47,000 on Monday after a weekend sell-off. Concerns that AI and quantum computing could threaten encryption weighed
-  🔗 https://www.livemint.com/market/cryptocurrency/bitcoin-price-rebounds-7-5-to-47-000-after-sharp-sell-off-still-down-37-in-one-month-will-rally-continue-target-11796611093339.html
+- Gold slips from 2-week high as dollar strengthens ahead of US Fed meet: Should investors book profits or stay invested?
+  MCX gold and silver fell on Monday after hitting intraday highs, though both metals extended their weekly gains. Weak US jobs data eased expectations for further Fed tightening in 2027,
+  🔗 https://www.livemint.com/market/commodities/gold-slips-from-2-week-high-as-dollar-strengthens-ahead-of-us-fed-meet-should-investors-book-profits-or-stay-invested-11796647974290.html
 
-- Microsoft Copilot users face new weekly limits despite 'extensive usage' promise: What subscribers should know
-  Microsoft has introduced weekly usage limits for Copilot Cowork and Code for Microsoft 365 Premium and Pro subscribers in
-  🔗 https://www.livemint.com/technology/tech-news/microsoft-copilot-users-face-new-weekly-limits-despite-extensive-usage-promise-what-subscribers-should-know-11796616835751.html
+- IIT Delhi invites applications for 6-month electric vehicle technology programme; check fee, course details
+  IIT Delhi has opened applications for the 11th batch of its six-month Advanced Programme in Electric Vehicle Technology. The total
+  🔗 https://www.livemint.com/technology/iit-delhi-invites-applications-for-6-month-electric-vehicle-technology-programme-check-fee-course-details-11796665295963.html
 
-- China unveiled humanoid robot soldier and wolves? Visuals surface. Check its AI capabilities, features in battlefield
-  Human-like robotic soldiers seen alongside four-legged robotic machines. Clip released by Chinese state broadcaster CCTV's military channel
-  🔗 https://www.livemint.com/technology/china-unveiled-humanoid-robot-soldier-and-wolves-visuals-surface-check-its-ai-capabilities-features-in-battlefield-11796572953675.html
+- Apple may change how iPhone users download apps as it explores a new App Store model for AI agents: Report
+  Apple is reportedly exploring a new App Store model that could bundle AI agents with existing iPhone apps. The move could allow Siri to use these agents to complete tasks for users.
+  🔗 https://www.livemint.com/technology/apple-may-change-how-iphone-users-download-apps-as-it-explores-a-new-app-store-model-for-ai-agents-report-11796664398119.html
 
-- OPPO Reno 17 series to globally launch on December 23? Here’s what leak suggests: New camera design, colours and more
-  OPPO may launch the Reno 17 5G and Reno 17 F 5G globally on December 23. Images reveal colour options and camera designs. OPPO has not confirmed the date or international plans.
-  🔗 https://www.livemint.com/technology/oppo-reno-17-series-to-globally-launch-on-december-23-here-s-what-leak-suggests-new-camera-design-colours-and-more-11796565193380.html
+- Fibe leans on merchant-sourced loans to fuel growth as IPO nears
+  Fibe is increasingly using merchant-sourced loans to acquire customers cheaply and cross-
+  🔗 https://www.livemint.com/technology/fibe-leans-on-merchant-sourced-loans-to-fuel-growth-as-ipo-nears-11796648407359.html
 
-- AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online
-   AI models from Anthropic and OpenAI found weaknesses in some
-  🔗 https://www.livemint.com/technology/ai-models-from-anthropic-and-openai-found-weaknesses-in-some-of-the-ways-data-is-protected-online-11796506012784.html
+- Safeguards for autonomous systems must advance alongside AI capabilities: RBI Dy Guv
+  Safeguards for autonomous systems
+  🔗 https://www.livemint.com/technology/safeguards-for-autonomous-systems-must-advance-alongside-ai-capabilities-rbi-dy-guv-11796660404200.html
 
-- iPhone 18 India price tipped to approach  ₹1 lakh but will its battery and A20 chip justify the cost? What we know so far
-  Apple's iPhone 18 could arrive in India in early 2027 with a price close to  ₹1 lakh. Leaks point to a new A20 chip,
-  🔗 https://www.livemint.com/technology/iphone-18-india-price-tipped-to-approach-1-lakh-but-will-its-battery-and-a20-chip-justify-the-cost-what-we-know-so-far-11796487732851.html
+- OnePlus Pad Go 2r India launch on Dec 9: 2.4K display, 11,000mAh battery, stylus in box
+  The 12.61-inch Pad Go 2r will launch in India on December 9. It will ship with a Smart Stylus in the box, support 45W fast charging and go on open sale from December 16
+  🔗 https://www.livemint.com/technology/gadgets/oneplus-pad-go-2r-india-launch-on-dec-9-2-4k-display-11-000mah-battery-stylus-in-box-11796640853992.html
 
-- Nasdaq futures fall as traders eye tech trade and wait for Fed rate decision: Live updates - CNBC
-  Nasdaq futures fall as traders eye tech trade and wait for Fed
-  🔗 https://news.google.com/rss/articles/CBMid0FVX3lxTE1hU1NKZ1A4OWdGOTJMMzhmZi1OT3lkX3hnWnczRUlDZXQzLVYzRS1heE45aDJPeVRHVm96V2RhM0NmQlBMZUdacnVzYWZ6ZzJIYURGUVZxZTdhX2RxWjkyR2ZEWmg3UlQtV1VXSlZnQnZ6bW5mTjFR0gF8QVVfeXFMT042YU9QN01fWUxiTEpXNVJMc3lIOHl3ZjBOOG00X3ZmZXNxX3gzZDdodlQyY0VGbF9YMUh1WERBQTQtbURMSHV0bGFad2FJLVBDeWR3Z2tDdzJIaWRreDZST1hFNjRCUkYxT3JkQWcyX3JWVncyYXhUdTVnTg?oc=5
+- Stock Market Today: Tesla Shares Slide After SpaceX Merger Talks End — Live Updates - WSJ
+  The WSJ reports that Tesla is in talks to merge with
+  🔗 https://news.google.com/rss/articles/CBMihwFBVV95cUxPSlZvQnkta2NVaUs4NWg2cGRfUVFmS2ZteXI5bUxfTTJVLVFfeURlcmZENWJDaDRXbUtqMGxPMmR1V3BaRUs5OHhldHdoN2plT2VRWDJ5VjBpREoxSjhjSFlwUkRIV0RCQ1U4MFl4R2VMeVkza2llbzhuQnAwdU5ETnF6dXJGT0U?oc=5
 
-- Wall Street’s opening bell sounds a different tune as 23 hours-a-day trading begins - The Guardian
-  Wall Street’s opening bell sounds a different tune as
-  🔗 https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ21DdHhLTi0wQWp3ajU0OWZPSlMyQ2tZVjQwbERzQU5XYmJaRk9vU2hjMjhqOFhYYXlBX1VxQk1BZTRubTMwempwcjF5eHR2aEhTREJOZkhRSlRFamc1bEx0cjVmVXdGZk5la3dvcTYxRG1mNHpUenNsQXZqMHZoZUJnSmgzQkY0bjg0?oc=5
+- Stock Market Today: S&P 500, Nasdaq Plunge as Nvidia Leads AI Rout; Tesla Shares Plunge After SpaceX Merger Scrapped - Investopedia
+  The S&amp;P 500, Nasdaq Plunge as Nvidia Leads
+  🔗 https://news.google.com/rss/articles/CBMimgFBVV95cUxPWHNuaU1RTS1nRmczLVU0c1pKS3hscDd0N055dkQyQ0RHMEF6azJSY0hUbFU4cDRWNXc5cEM1amZ4cjBGd3dZaVp5b1lXMVQ3aDB1TEhpZE82MlVtTGFYaGNSSGNKdTRxNGRTYVhxZlBldUdRaUJxVmNuS0dqUXlKbFJNZWJqX182RU9kOWxjTTdJbTFwZ2xiNjJR?oc=5
 
-- US Stock Market Goes 23/5: What Changes For Investors In India And Beyond - NDTV
-  The US Stock Market Goes 23/5: What Changes
-  🔗 https://news.google.com/rss/articles/CBMixwFBVV95cUxPdjFEUGU2cWV0YUxIcnc2NEdXbWVyV09kOTVUMUlSdUVNdlV6TDVCSzNVZEtRd21IV2puVUV4b2hCazZuWnEwb011RXMxMlpuWEc1VnFUOGdfM1VHWDNhNUdBLW1jUlktUVN6TU10RG9UMXh2ek91UUFGcG5tRXdXcG9WbzczTWhuMU1nNlJsLU5PUzNzNHY0Z2VlNG9QNXVCdlpEZXdPVnhfQzNHdEtHQTFBN01UOWdtMVp1N1ByaFY2Q0pQLV9r0gHPAUFVX3lxTE5NSkEyZ3Y3Wl95Y1ZsYzVGN09QcDIzODBtZDdFaHJUWTY3cXJWSDMybkdka2Q5X2k0YkUtSmlsSk1jV09mZWtYc3VBTVRjUXZaOUYwSEdjUmFERFBUTm1jU0xLb1lzZE1kSTQ5eFEyOS1RbkV2X25WaWhuU3cxRUVteWNQTnFVaU1SRkU3a3FFZ1o2YVJyTFc0d2RhNjhPd2Z6WWhXUXA2cThORm1aUU5UTFJ1MGREdWZIV1g3ZDU0QU9JWlFVb05HRV9RVU1iZw?oc=5
+- Stocks Fluctuate as Nvidia Keeps Traders Cautious: Markets Wrap - Bloomberg
+  Nvidia's stock price
+  🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxPUkltcHZPbzdfblRtWFl6XzlkMlNDbTJXc3hUc3VvMzFaRmR3Rko2MlZ2QjFmb3JVanFDVUZISDZKcW5zcUE1QU9XSTNVQnc5TnJWRVY5MXhlcVpTVHd4Qk5RYVJlRmthcUFXUnJNcEJkcjF5bkNlUW5XdzdvcUJfeEctU3dnOGNxclJpTFlnTXpmcE5mRVJzSXA1RVBHT2ZpNnpickFXdm5MN1JYUzRoZTEwQ1o?oc=5
 
-- Wall Street’s New Trading Day Begins Monday Morning in Asia - Bloomberg
-  Wall Street’s New Trading Day
-  🔗 https://news.google.com/rss/articles/CBMirwFBVV95cUxQV0Q2SER1NVB0TGhYeWdsY3Q1c2JYT1dLRVJNczNhUHlaOUphMTJabmpEMHpfN29NX3F3bUtYdE0xVlpibWtnRWxvNTRuTy1oMXVXTEtvdlFieFduVnRva0xDMndWNURHQk5pX0NIZHExemdUZXRSVndsZ3VUbDNmSUo0SFNVUTJMMGJDV1hQYzhOVmlFMFE2UmEzNjZWaF9wcDlGZTB5cVg3WGpsb1hn?oc=5
+- Market turmoil hits tech again as Nasdaq slides 1.5% and Tesla tumbles 10% - The New Indian Express
+  The New Indian Express is published by The Times of India. It is
+  🔗 https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSDE4eXpqOU1saUFuaTZnTDYzQWJSb3BuY0dBU2VhcnJNMHJPaWszSnNxMGFfdDBIaXJhSjI3NkZ1UDYwOXhMeUdERzFkeGdROVY1d0hBbnM0NDlmczBiQTk3aURaUjRSOUNicDFOQUtNNlB0ZlJ4cS1NNUJ3eS1GZGFQSFZtQkdzMWlXckFwYTNDOUx5a0cxUnR3elYtV2R3LXZEellBemtlYjNIQmtuc3RnWGtjd0oyUFFETm10ZE1OM03SAdABQVVfeXFMTzZrZzVkQ0xXVS1STXUwR3FUU2htREVfZk90VlBqaWtENC1wVTFRU0dERHJwVE1JQjI4WWhHNlpUWVF5cDRidUVNQW42Vno2TEFZdXJvMkJ2WnR2OTJYdWtYWEY3VDRRQ0c1U0tfZm41OE1JY3RsYzl2eFpoaW9qWUdoakRyYkxvbXlYeUEwb3YyZHlhak5OZnFWYzdkX3BpRFE1ZVZtMXVCbWRodDRMdTJxLUZBcEFNQ3RzaVF6WkU1YXBYTy1zTlUwTDB1Z3E2UQ?oc=5
 
-- Bitcoin jumps 2% after steepest weekly slide since Three Arrows' collapse - CoinDesk
-  Bitcoin jumps 2% after steepest weekly slide
-  🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxNUVluMnIxakk2YnBPejQwZGhpTlJxMzNPTVVnTnRwQ2Jzdzd2dVp4cGlmZFNTYkVnaVNXTmhHT1FMLXc3UVYtTkpkRUNNc1lyTXhpMTYxbG94dXltQnF3ZTJFZHItM3lIbmkzcXdybENsM1JiUFhVM3pOMTZYdFhFMHpEbXpxRjV4ZE5GbXBGRUU5SzIzSXJjcFFZLUxGNnRQbFJvRmxHT01UbkVPTFZicFhFNE53QQ?oc=5
+- Gold and silver prices could rally despite a Fed hike if markets see the end in sight – Heraeus - Kitco
+  Gold and silver prices could rally despite a Fed hike if markets see the end in sight
+  🔗 https://news.google.com/rss/articles/CBMitwFBVV95cUxPZXVjcG5xRTlRbEJ4b0w5cGswRzhaQXhGdkNpUE1nRE43bUkyWGdPLV9ROTJpVndLbGl1TUVUMFpReVVkc2NZMEg2REc2ak9VdDdDeFViMzlmeWZPdnNSdWFISnBNd3lzRTlPeFZBSldJRHNyQThCUGdMNWo4Uk9ISzJoSkRlaUhfZE5IY2l1SmR5VmZ6bW9fVU9oOFg0MEdxYjRQOXZtSmY0Z21hVUtjTjJDaVFEQVE?oc=5
 
-- Tata Motors among 5 stocks showing White Marubozu pattern
-  Five Nifty 500 stocks, including Tata Motors, Bank of India and eClerx Services, featured on StockEdge's
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/tata-motors-among-5-stocks-showing-white-marubozu-pattern/slideshow/136514400.cms
+- StockGro parent AssetGro Fintech gets Sebi nod to float IPO
+   AssetGro Fintech Ltd has secured approval from the Securities and Exchange Board of India (Sebi) for its upcoming initial public offering. This IPO will feature about Rs 800 crore in new issues alongside an offer-for-sale
+  🔗 https://economictimes.indiatimes.com/markets/ipos/fpos/stockgro-parent-assetgro-fintech-gets-sebi-nod-to-float-ipo/articleshow/136533081.cms
 
-- Ola Electric Mobility among 3 stocks that closed above VWAP
-  When a stock closes above its VWAP, it means its closing price is higher than its
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/ola-electric-mobility-among-3-stocks-that-closed-above-vwap/slideshow/136514343.cms
+- US stocks today: US stocks slide as AI trade faces fresh scrutiny, Tesla plunges 11% after SpaceX deal collapse
+  The Nasdaq and S&amp;P 500 faced setbacks as worries over artificial intelligence stunted growth in technology stocks. Tesla's share prices tanked after its merger talks with SpaceX fell apart due to valuation disagreements. Nvidia's struggles further
+  🔗 https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-today-nasdaq-falls-1-at-open-as-ai-jitters-linger-tesla-drops/articleshow/136533168.cms
 
-- Positive Breakout: These 7 stocks close above their 200 DMA
-  Seven Nifty 500 stocks, including Tata Chemicals, Tata Motors and Infosys, closed above their respective 200-day moving
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/positive-breakout-these-7-stocks-close-above-their-200-dma/slideshow/136514304.cms
+- Oyo's Rs 3,350 crore IPO set to hit D-Street this week. Check all key details
+   Prism's Rs 3,350-crore IPO opens December 11, with a price band of Rs 12-13 per
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/oyos-rs-3350-crore-ipo-set-to-hit-d-street-this-week-check-all-key-details/slideshow/136530276.cms
 
-- US stocks begin 23-hour trading in new era for Wall Street: US Stock Market Live Updates
-  
-  🔗 https://economictimes.indiatimes.com/markets/us-stocks/news/dow-jones-today-live-updates-us-stock-market-nasdaq-sp-500/liveblog/136513746.cms
+- Propstack inks pact with Knight Frank India to provide data on office, warehousing assets
+  Propstack has teamed up with Knight Frank India to provide enhanced transaction data on office and warehousing assets. This strategic partnership aims to empower Knight Frank's research and advisory capabilities.
+  🔗 https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/propstack-inks-pact-with-knight-frank-india-to-provide-data-on-office-warehousing-assets/articleshow/136529900.cms
 
-- Indian appliance maker Atomberg to launch IPO on December 11, cuts issue size
-  Atomberg Technologies plans to launch its initial public offering on December 11. The funds raised will be allocated for brand building, research and development, and debt repayment.
-  🔗 https://economictimes.indiatimes.com/markets/ipos/fpos/indian-appliance-maker-atomberg-to-launch-ipo-on-december-11-cuts-issue-size/articleshow/136513124.cms
+- India bonds track Treasuries higher, RBI cash infusion bets rise
+  The Indian bond market sees a rise in value fueled by decreasing Treasury yields and heightened investor interest. The Reserve Bank of India adjusted its key policy rate and hinted at future liquidity measures.
+  🔗 https://economictimes.indiatimes.com/markets/bonds/india-bonds-track-treasuries-higher-rbi-cash-infusion-bets-rise/articleshow/136529800.cms
 
-- India tests 1,000-km-range loitering munition amid global shift towards drone warfare - The Times of India
-  India tests 1,000-km-range loitering
-  🔗 https://news.google.com/rss/articles/CBMi8AFBVV95cUxOMWJ2a1Vzd3VYUWp2WFVKMjdqelUtcmJKQnNydmdCbHBfUzhzOG55NlVSdlkzTEV4VEJWODd4bkNVRWtzZHdPM3JtRVprX29wbFNFMEtyb0lZY0RhRUZHN2o4a21rRzMwbGVPVXVnTjNMZ2NHTnJyX3I0RWoxSXZwblQybUtlYlZpS1JabGFSNXpHQWhpNlVnOGEzZTNERjlQSEx6dUxyMjdKZ1hZVmRaUkdZZGZfUzEzX0EtbEMydGZyRXBJVmxRQ0JxWXFCUWR3UW5xZjlYc3ZXX05HSU9BbnNycVFpVVR3Y25KNmlRVm3SAfYBQVVfeXFMTXF4OWpwREp4dHBNeE1zVnJpTlZxQU9sLTIyV2tpLUo5Z1NJVXBkQ1FIZW1mQmtFZnBxYldJbDR5cFNwam1ZY05kMEl4UEhGU1JMc3hkV0JITjFjRDFLZUFxRXN3clBwbnhLWk9YNnl0UUhZcmpEWWpMMF9OdjZEYzU3akhLWlBId3JOT1ptTjgtWE5wM2xfT05NckZXZmZDWVhwbGF1djNmNjY1MlF5WDduZTJKbWU0MGoycmNoODNqa0lDSWU1Wmt1a0xJVUI3RkpsaGVCV1ljempnUFgzVGRpRVY3eF95LUZLRm5iUktuV1Z3WG9R?oc=5
+- PM Modi To Visit US, Canada During 4-Nation Tour From December 10-17 - NDTV
+  PM Modi To Visit US, Canada During 4-
+  🔗 https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWlJtYWtSTEJicFNqeUhPSTZseEg2R212cUZrSU0xS3ZXeXJ4emR0SDhoY1lfUmpkVVFrVVVjRXZkRlNoN3dUaW52bEpWSFZDeGJjTUNvXy1POGxhWWEwN2d1SWJpWWFabVMzR2o5MTE1STdKRUR5aExVN1B3WWRvM2doRjdKMHhMYnBiRW9WeHJ6WHhBdUo3Y3BMRTN6ajVVWXNtOFE0ODRFWXJCaGNfQ1drSTV5clMy0gHAAUFVX3lxTE82dVVRX05XUU5RNmhSUW1raFVfNkN1ZXN3SE1mNG1lbnk4S3lma0FEeEx2aU5wb0YxVHlFdFBsX1AzRU1GYnhuZ1RSb1lubDc3R3VDbXdzN0NoV1Q3Yl82TUlUTl93U1Y4ZUlCTEtWZllZZXpibXFKc0FKclRERVNqVmFWUFduZHY1cnR3SnFuejJRNVU2NE80LWFLWFdYSW5GcFhzZ3lfOGkzOUdqTTExWmc4QTI1T3d0dHNYdzRabQ?oc=5
 
-- India win all 30 Senior Gold medals at 2026 Commonwealth Wrestling Championships in South Africa - News On AIR
-  India win all 30 Senior Gold medals at 2026 Commonwealth Wrestling Championships in South
-  🔗 https://news.google.com/rss/articles/CBMivwFBVV95cUxPSDF3djdwTE82VjJnZ0c4VHBiN2tTMHFSR20yOGpESjdYLVJ5YmVOUkt1amV5a192Z3p3NENKajVzX3RLVC1IRzNvZWlMclJyc1FjV2djVHBfWGplX3dYVldTaWI3ZnN5QllLRURfbG5Da2tPeFRzU1l5bk1RcG1LTE5KQW1HakNua3lWUGpnX1l0MHota2w1REYzbG4wM1ZtcUxRcjFQZDRBTVl4TGxFMjZ2Uk9URzYxeHoxdldJMA?oc=5
+- Despite Ideological Differences: PM Modi Thanks DMK For Delimitation Support - NDTV
+  PM Modi thanks DMK for Delim
+  🔗 https://news.google.com/rss/articles/CBMitwFBVV95cUxOQUwwMjRDSndoalcyVjZvbDFyOE13dlpLZnVNcE82Uk9ZNXdfNko2b2R6dnU1YWJXQWIxVXFGVDdGYmk3NVNJQmZ3Q3QyMDUxT0gzSkRYMHE3VVVqMzZsdWdDSDBFcHAtWkwtdUplbHF3N2M4enMzYUNOdmk2MkNKT0hkUm1HLVcxUm1tSG1SRHpBd1lXMFV6MGxUcy1yUFBlSTMyanhLUFpNUG1KWk1lRDQ1T1d2M1XSAb8BQVVfeXFMTXBKWlg3dWJ6YWFqbm1Vc1BFLVNtaGtoV2EtYWNEWXpBQTZUNkViSDZJZ2dmbmdPMDNiYlZOUHZJOXNHZjJqT21WaDV3aGxCa0VzMjR2MXZlanVtTkJHbDFsQzVqemJzaXI5WFJINENCS1dfRkdlNEd2a0JBR2hzcVZXYi1hWVRfbHR1Rm5RMXpraEZzTnpjMGs4LUh0RHBJVUFNRjdLd2lzcVFLQ1c3QlZTMmRDdTNQWkxRbXhDN1U?oc=5
 
-- India Rejects Pakistan's Claims Of R&AW Behind Deadly Balochistan Mine Attack - NDTV
-  India Rejects Pakistan's Claims Of R
-  🔗 https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMU44SkliUlRvd1M0cjYzNWE4U1R0S1RCLTdWdlZhSVdWMTc5SEtRZm5KdE9MWTQ3MXctOHB2dTdDNFQ3QUpNcUZDZkR0LUF4cnNZbnkxTXJRUm1xVUV5OS1KRmNxSndGQzFlSHNtcFItWFZRc1FUTWxENmVzMVpaeEhqTnF6Q21haW13d21xWU5BdWU3YTY4dG5WdVhESV9KMmIwQ1VEM0xVcGlSOUE3X0NyVERkSDQ10gHAAUFVX3lxTE8zY2k0ZGFTbTMySHNBY3hGWm1PWndlOTVyXzNONnFwd3JFdWR5WDVMQllMN0wySVc3WF9xYzQxMzVwTzJkbkMzekM1SDBJYkNqLUJrTTRZajlZQ3Nwanh5dzR1QzVvaWI0SWVrbXRjQ3V4eTRHQ0REanh5dExCRVJOTXpzdnVOOGkybk5aNFNjOWZPajRnc2F1bTZZWlFGRVA1WHdUZTlKYU1XU2hYZm1GS1N0djRXQlFXY3FnT2xvVQ?oc=5
+- India, EU to sign free trade pact during Modi’s visit to Brussels - The Hindu
+  India, EU to sign free trade pact during Modi�
+  🔗 https://news.google.com/rss/articles/CBMivwFBVV95cUxOSHBxRjAyVXEwTl9jUndNdEZQZUJ5OGtQRDI2SHhGNW1jNXh0NjhCNHgxUi1KOE82aVBfcEo0SjRlWFFtaGRzQWRjZ0tFRGpvY3RiRHQwWGRGNGlTQVhNZWZ2bjBBTi1CTWZ2ZmpmQ1p4cFB6WWd2cExrcklnZWVIeWc2MHhpbXpIckRHRnQ0SG1odnVHQXVKbjNrQnMxdW9ackJNd2xpUjdtbVVfMzJsZmtHU1Vha0tqMUdLSEdDZ9IBxgFBVV95cUxNRkRNVWI3R0VwMzBWWWVtUTM2OXRjTExpZUpVbjhnUWExSk5wVnZnUU5MWm94QjlCeUROYm5zUDh2WHlFNFRwNUEzdFVtc012SzZwLU1WbzU4Y29laDYyQmZHcjd1TnVnOEVLbnk0cHQ5R2VBZ2E0RWwzeEtXOXBpbXBhWUVCZl9lemU5WG9ZR3pQNjl3Rk81dFJCX0NHZ3QxNkQtUndDZTV3MGIzR1Z2OXVFbmVFejFBblhJQmxPSFJlS0xtT1E?oc=5
 
-- India rejects Pakistan’s accusation of its role in deadly mine attack - The Hindu
-  India rejects Pakistan’s accusation of its role
-  🔗 https://news.google.com/rss/articles/CBMizwFBVV95cUxOc1FsRi1LUEd2SVlzM2FwX1ZBUUFlajVSZXgwN082Y2JCbGtZUVV6dDZfSUVqZVNrSXhlaENKaF9XbVBUREJTUW9WQ0QwS2w4bHozQzFOUThEVDRjbzhxRWJWVS1nUV9fcEVSUE5Tc0RwQ3FDVmFscHNRYWFkOFFEZGZrYVl6QzNiT0pZSHR5dnNMc0hjZTBJd3pKZGlKSERHdUUwMGJqa1hsLXdSQ2g5NlpUb0JZWGRnbFY3a1NGdFRLSlpHS0VULWZpQUZreTjSAdYBQVVfeXFMT1Z5Q1JRWkh5TTdqYzk2bWFsX2c3ZUlTTkMtYU5MYVFWZVhuS2NaWlZTbFEwZ3hfdXJ6bkNVeGRsSmp2WXVjMXl4YUtpODB5OXBYVml5XzJadWNlSmgtSWZUVmhQTUY0ZUNzUHNaMWxCQjlfajB4bmNScU13UWxKZU5HSlB6VDNEanZWeG05dlZYRmhQQmg4VHllVWtzaFdwYmJZcU5iaXppZU9RbU5Rd2lDalRHN3FfT080OXY5cmZpZWE3b1BacEFIYURUMlF3Z3VSWFdHZw?oc=5
+- Realme reaffirms commitment to its Indian channel partners, rubbishes ‘shutdown rumours’ - The Times of India
+  Realme reaffirms commitment to its Indian channel partners.
+  🔗 https://news.google.com/rss/articles/CBMi_AFBVV95cUxQRVdQOHh4dzNLSFRoTkkwbnFkUWJzR3J3UHByTHB6eExBZXNHNml3N3hUc2Fldnl2Y0FMUlMzYTFzSDZGSVRvWjlfRWo0VkVHYVY4a2xRekQ1VXp6YmdaT3kwaVh6eXI3UEYtdTFnZVNDWDVGZzk4bmZPSDBELWk0RnhKR0VzdWVKSzhyZmJ3OF81cjhNeDV5U1l5dmx1bE9ua3ppNlU4OVk5VDZ6b21DRGFiaFBRYTgzWFVXVjZmYUkxdkZsS2s1QXVZS0RkR0lFckpkbGpOak0wZUhoRzN3VjhUQXFVdlU5WnVRb3VZd2NDYWlRN1pwRzh2MHjSAYICQVVfeXFMUEw5dWV1bFU3TTN1QzJzbm5wek9uQWRNYXIxUlVZRXdadWdGdlVGWXpQdXNUcV9ueU9yQzFJbF9LSzFUakNDTDJjSVE1M09HVFE1cXJFdTF0c2NlSWVvRzA2M0k0TnNJTTFmXzlweElBQjdwbDFtOXZTWEwxazlQRFA5OUN1bmF0Y3Zwc0pJWGxLd2R6c1l2QXFvUG94VU83Tlh0MDJnNWxJSTF0SVlpTG96THV4a3pfMHkxRDVuWFZWV2xHRGwxeW1Ud21BNWwyQW5PcU0tWHd0QXFDTGtUN1FBdk9tUFdycXdpUWRlZnR4ZkYzcWFsV01RTWJmQlM5UTFn?oc=5
 
-- India rejects Pakistan’s allegations over attack in Balochistan - News On AIR
-  India rejects Pakistan’s allegations over
-  🔗 https://news.google.com/rss/articles/CBMikgFBVV95cUxNX0JOek1FUElRMnNOdGRTbk5YX25jOU9ka2gtbXljb1h0SUhtbC1oMnFUUHpfZ1pTSnBmU1FrWWhPb05YTGloRGo5WVIwcjUxNWhQODd2SjZmSG9MSmFvN0Z5RnQyTVVlZUsxTk5oY2l1ZlVnZ2VlV2J0TEhEaGxKVF95Z0JXNGg2Rk5DS0JtaXdVdw?oc=5
+- 16 Seconds That Shook India's Power Grid - Rediff.com
+  16 Seconds That Shook
+  🔗 https://news.google.com/rss/articles/CBMikAFBVV95cUxPdnJNdXRXUElWOGo0cDgxSThHazdqOXFMVkFpdXpIR0RhWkZNdEJnb0pyQVh1SzNCSmc4QXRvdjMyeFl5RXV5QWI4MENqNXlQU2E1eXVyc1ZFaWRfeVFleC1fNWNzNmZIQnZyVlFIVXF2Q01ocTczcEM2T2RERWMyTUtRYUl6T0k1X01TVTloaUPSAZMBQVVfeXFMTkJKZEZ0LWlocHhVMU43b3NFa1lERHpYb3VIY3hhLWlxVVE1emEyOGk0TnpRZnRNRkxGT2ZhVVB6eF9ncVRlMkZYaGkycjR6SEU4c2RmRFV2VVRrNWxtdHB2MFVuU0llenFlcXp2dGVfNW93d0plNFBPU3V6aWk2RVlQNFczMmNiTUpWTzRSUWRMbUFZ?oc=5
 
-- FirstCry Subsidiary Swara Baby Cuts IPO Size To ₹632 Cr After Undersubscription
-  Swara Baby Products, a subsidiary of FirstCry parent Brainbees Solutions, reduced its IPO size by 21% to ₹631
-  🔗 https://inc42.com/buzz/firstcry-subsidiary-swara-baby-cuts-ipo-size-to-%e2%82%b9632-cr-after-undersubscription/
+- IPO-Bound Atomberg Posts ₹15.9 Cr Profit In H1 FY27, Revenue Jumps 47%
+  Atomberg Technologies reported a consolidated net profit of ₹15.9 Cr in H1 FY27 against a net&#8230;
+  🔗 https://inc42.com/buzz/ipo-bound-atomberg-posts-%e2%82%b915-9-cr-profit-in-h1-fy27-revenue-jumps-47/
 
-- Fibe Sets ₹170–₹179 IPO Price Band, Eyes ₹6,800 Cr Valuation
-  Lending tech startup Fibe has fixed a price band of ⁹170 to ₹179 per share for its upcoming IPO. Fibe is targeting a valuation of around �
-  🔗 https://inc42.com/buzz/fibe-sets-%e2%82%b9170-%e2%82%b9179-ipo-price-band-eyes-%e2%82%b96800-cr-valuation/
+- Licious’ FY26 Loss Increases 28% To ₹279 Cr, Revenue Crosses ₹1,100 Cr
+  Meat delivery unicorn Licious’ net loss for the fiscal year FY26 jumped 28% to ₹279.4 Cr from the �
+  🔗 https://inc42.com/buzz/licious-fy26-loss-increases-28-to-%e2%82%b9279-cr-revenue-crosses-%e2%82%b91100-cr/
 
-- Atomberg’s IPO To Open On December 11, Fresh Issue Cut To ₹425 Cr
-  Atomberg’s IPO To Open On December 11, Fresh Issue Cut To ₹425 Cr. Atomberg will open its IPO on Friday.
-  🔗 https://inc42.com/buzz/atombergs-ipo-to-open-on-december-11-fresh-issue-cut-to-%e2%82%b9425-cr/
+- [Update] Travelstack IPO Subscribed 26% On Day 2, QIBs Lead Demand
+  Travelstack IPO Subscribed 17% So Far On Day 2, QIBs Lead Demand.
+  🔗 https://inc42.com/buzz/travelstack-ipo-subscribed-17-so-far-on-day-2-qibs-lead-demand/
 
-- OYO Parent PRISM Sets ₹12-13 IPO Price Band, Eyes ₹23,000 Cr Valuation
-  Hospitality major OYO’s parent PRISM has fixed a price band of ₹12-₹13 per share
-  🔗 https://inc42.com/buzz/oyo-parent-prism-sets-%e2%82%b912-13-ipo-price-band-eyes-%e2%82%b923000-cr-valuation/
+- AI-Led Attacks Pushing Defenders Into Panic Patching
+  For most security teams, keeping software secure is a race against threats that are evolving faster than they can.
+  🔗 https://inc42.com/features/ai-led-attacks-pushing-defenders-into-panic-patching/
 
-- Travelstack’s FabHotels Vs SaaS Conundrum
-  Is Travelstack a hotel chain or a travel SaaS platform? That’s the central question.
-  🔗 https://inc42.com/features/travelstacks-fabhotels-vs-saas-conundrum/
+- BigBasket To Shut bbDaily In 18 Cities Amid Quick Commerce Push
+  Tata Digital-owned BigBasket is discontinuing its delivery subscription service bbDaily across 18 cities beginning December 11.
+  🔗 https://inc42.com/buzz/bigbasket-to-shut-bbdaily-in-18-cities-amid-quick-commerce-push/
 
-- India tests 1,000-km-range loitering munition amid global shift towards drone warfare - The Times of India
-  India tests 1,000-km-range loitering
-  🔗 https://news.google.com/rss/articles/CBMi8AFBVV95cUxOMWJ2a1Vzd3VYUWp2WFVKMjdqelUtcmJKQnNydmdCbHBfUzhzOG55NlVSdlkzTEV4VEJWODd4bkNVRWtzZHdPM3JtRVprX29wbFNFMEtyb0lZY0RhRUZHN2o4a21rRzMwbGVPVXVnTjNMZ2NHTnJyX3I0RWoxSXZwblQybUtlYlZpS1JabGFSNXpHQWhpNlVnOGEzZTNERjlQSEx6dUxyMjdKZ1hZVmRaUkdZZGZfUzEzX0EtbEMydGZyRXBJVmxRQ0JxWXFCUWR3UW5xZjlYc3ZXX05HSU9BbnNycVFpVVR3Y25KNmlRVm3SAfYBQVVfeXFMTXF4OWpwREp4dHBNeE1zVnJpTlZxQU9sLTIyV2tpLUo5Z1NJVXBkQ1FIZW1mQmtFZnBxYldJbDR5cFNwam1ZY05kMEl4UEhGU1JMc3hkV0JITjFjRDFLZUFxRXN3clBwbnhLWk9YNnl0UUhZcmpEWWpMMF9OdjZEYzU3akhLWlBId3JOT1ptTjgtWE5wM2xfT05NckZXZmZDWVhwbGF1djNmNjY1MlF5WDduZTJKbWU0MGoycmNoODNqa0lDSWU1Wmt1a0xJVUI3RkpsaGVCV1ljempnUFgzVGRpRVY3eF95LUZLRm5iUktuV1Z3WG9R?oc=5
+- PM Modi To Visit US, Canada During 4-Nation Tour From December 10-17 - NDTV
+  PM Modi To Visit US, Canada During 4-
+  🔗 https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWlJtYWtSTEJicFNqeUhPSTZseEg2R212cUZrSU0xS3ZXeXJ4emR0SDhoY1lfUmpkVVFrVVVjRXZkRlNoN3dUaW52bEpWSFZDeGJjTUNvXy1POGxhWWEwN2d1SWJpWWFabVMzR2o5MTE1STdKRUR5aExVN1B3WWRvM2doRjdKMHhMYnBiRW9WeHJ6WHhBdUo3Y3BMRTN6ajVVWXNtOFE0ODRFWXJCaGNfQ1drSTV5clMy0gHAAUFVX3lxTE82dVVRX05XUU5RNmhSUW1raFVfNkN1ZXN3SE1mNG1lbnk4S3lma0FEeEx2aU5wb0YxVHlFdFBsX1AzRU1GYnhuZ1RSb1lubDc3R3VDbXdzN0NoV1Q3Yl82TUlUTl93U1Y4ZUlCTEtWZllZZXpibXFKc0FKclRERVNqVmFWUFduZHY1cnR3SnFuejJRNVU2NE80LWFLWFdYSW5GcFhzZ3lfOGkzOUdqTTExWmc4QTI1T3d0dHNYdzRabQ?oc=5
 
-- India win all 30 Senior Gold medals at 2026 Commonwealth Wrestling Championships in South Africa - News On AIR
-  India win all 30 Senior Gold medals at 2026 Commonwealth Wrestling Championships in South
-  🔗 https://news.google.com/rss/articles/CBMivwFBVV95cUxPSDF3djdwTE82VjJnZ0c4VHBiN2tTMHFSR20yOGpESjdYLVJ5YmVOUkt1amV5a192Z3p3NENKajVzX3RLVC1IRzNvZWlMclJyc1FjV2djVHBfWGplX3dYVldTaWI3ZnN5QllLRURfbG5Da2tPeFRzU1l5bk1RcG1LTE5KQW1HakNua3lWUGpnX1l0MHota2w1REYzbG4wM1ZtcUxRcjFQZDRBTVl4TGxFMjZ2Uk9URzYxeHoxdldJMA?oc=5
+- Despite Ideological Differences: PM Modi Thanks DMK For Delimitation Support - NDTV
+  PM Modi thanks DMK for Delim
+  🔗 https://news.google.com/rss/articles/CBMitwFBVV95cUxOQUwwMjRDSndoalcyVjZvbDFyOE13dlpLZnVNcE82Uk9ZNXdfNko2b2R6dnU1YWJXQWIxVXFGVDdGYmk3NVNJQmZ3Q3QyMDUxT0gzSkRYMHE3VVVqMzZsdWdDSDBFcHAtWkwtdUplbHF3N2M4enMzYUNOdmk2MkNKT0hkUm1HLVcxUm1tSG1SRHpBd1lXMFV6MGxUcy1yUFBlSTMyanhLUFpNUG1KWk1lRDQ1T1d2M1XSAb8BQVVfeXFMTXBKWlg3dWJ6YWFqbm1Vc1BFLVNtaGtoV2EtYWNEWXpBQTZUNkViSDZJZ2dmbmdPMDNiYlZOUHZJOXNHZjJqT21WaDV3aGxCa0VzMjR2MXZlanVtTkJHbDFsQzVqemJzaXI5WFJINENCS1dfRkdlNEd2a0JBR2hzcVZXYi1hWVRfbHR1Rm5RMXpraEZzTnpjMGs4LUh0RHBJVUFNRjdLd2lzcVFLQ1c3QlZTMmRDdTNQWkxRbXhDN1U?oc=5
 
-- India Rejects Pakistan's Claims Of R&AW Behind Deadly Balochistan Mine Attack - NDTV
-  India Rejects Pakistan's Claims Of R
-  🔗 https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMU44SkliUlRvd1M0cjYzNWE4U1R0S1RCLTdWdlZhSVdWMTc5SEtRZm5KdE9MWTQ3MXctOHB2dTdDNFQ3QUpNcUZDZkR0LUF4cnNZbnkxTXJRUm1xVUV5OS1KRmNxSndGQzFlSHNtcFItWFZRc1FUTWxENmVzMVpaeEhqTnF6Q21haW13d21xWU5BdWU3YTY4dG5WdVhESV9KMmIwQ1VEM0xVcGlSOUE3X0NyVERkSDQ10gHAAUFVX3lxTE8zY2k0ZGFTbTMySHNBY3hGWm1PWndlOTVyXzNONnFwd3JFdWR5WDVMQllMN0wySVc3WF9xYzQxMzVwTzJkbkMzekM1SDBJYkNqLUJrTTRZajlZQ3Nwanh5dzR1QzVvaWI0SWVrbXRjQ3V4eTRHQ0REanh5dExCRVJOTXpzdnVOOGkybk5aNFNjOWZPajRnc2F1bTZZWlFGRVA1WHdUZTlKYU1XU2hYZm1GS1N0djRXQlFXY3FnT2xvVQ?oc=5
+- India, EU to sign free trade pact during Modi’s visit to Brussels - The Hindu
+  India, EU to sign free trade pact during Modi�
+  🔗 https://news.google.com/rss/articles/CBMivwFBVV95cUxOSHBxRjAyVXEwTl9jUndNdEZQZUJ5OGtQRDI2SHhGNW1jNXh0NjhCNHgxUi1KOE82aVBfcEo0SjRlWFFtaGRzQWRjZ0tFRGpvY3RiRHQwWGRGNGlTQVhNZWZ2bjBBTi1CTWZ2ZmpmQ1p4cFB6WWd2cExrcklnZWVIeWc2MHhpbXpIckRHRnQ0SG1odnVHQXVKbjNrQnMxdW9ackJNd2xpUjdtbVVfMzJsZmtHU1Vha0tqMUdLSEdDZ9IBxgFBVV95cUxNRkRNVWI3R0VwMzBWWWVtUTM2OXRjTExpZUpVbjhnUWExSk5wVnZnUU5MWm94QjlCeUROYm5zUDh2WHlFNFRwNUEzdFVtc012SzZwLU1WbzU4Y29laDYyQmZHcjd1TnVnOEVLbnk0cHQ5R2VBZ2E0RWwzeEtXOXBpbXBhWUVCZl9lemU5WG9ZR3pQNjl3Rk81dFJCX0NHZ3QxNkQtUndDZTV3MGIzR1Z2OXVFbmVFejFBblhJQmxPSFJlS0xtT1E?oc=5
 
-- India rejects Pakistan’s accusation of its role in deadly mine attack - The Hindu
-  India rejects Pakistan’s accusation of its role
-  🔗 https://news.google.com/rss/articles/CBMizwFBVV95cUxOc1FsRi1LUEd2SVlzM2FwX1ZBUUFlajVSZXgwN082Y2JCbGtZUVV6dDZfSUVqZVNrSXhlaENKaF9XbVBUREJTUW9WQ0QwS2w4bHozQzFOUThEVDRjbzhxRWJWVS1nUV9fcEVSUE5Tc0RwQ3FDVmFscHNRYWFkOFFEZGZrYVl6QzNiT0pZSHR5dnNMc0hjZTBJd3pKZGlKSERHdUUwMGJqa1hsLXdSQ2g5NlpUb0JZWGRnbFY3a1NGdFRLSlpHS0VULWZpQUZreTjSAdYBQVVfeXFMT1Z5Q1JRWkh5TTdqYzk2bWFsX2c3ZUlTTkMtYU5MYVFWZVhuS2NaWlZTbFEwZ3hfdXJ6bkNVeGRsSmp2WXVjMXl4YUtpODB5OXBYVml5XzJadWNlSmgtSWZUVmhQTUY0ZUNzUHNaMWxCQjlfajB4bmNScU13UWxKZU5HSlB6VDNEanZWeG05dlZYRmhQQmg4VHllVWtzaFdwYmJZcU5iaXppZU9RbU5Rd2lDalRHN3FfT080OXY5cmZpZWE3b1BacEFIYURUMlF3Z3VSWFdHZw?oc=5
+- Realme reaffirms commitment to its Indian channel partners, rubbishes ‘shutdown rumours’ - The Times of India
+  Realme reaffirms commitment to its Indian channel partners.
+  🔗 https://news.google.com/rss/articles/CBMi_AFBVV95cUxQRVdQOHh4dzNLSFRoTkkwbnFkUWJzR3J3UHByTHB6eExBZXNHNml3N3hUc2Fldnl2Y0FMUlMzYTFzSDZGSVRvWjlfRWo0VkVHYVY4a2xRekQ1VXp6YmdaT3kwaVh6eXI3UEYtdTFnZVNDWDVGZzk4bmZPSDBELWk0RnhKR0VzdWVKSzhyZmJ3OF81cjhNeDV5U1l5dmx1bE9ua3ppNlU4OVk5VDZ6b21DRGFiaFBRYTgzWFVXVjZmYUkxdkZsS2s1QXVZS0RkR0lFckpkbGpOak0wZUhoRzN3VjhUQXFVdlU5WnVRb3VZd2NDYWlRN1pwRzh2MHjSAYICQVVfeXFMUEw5dWV1bFU3TTN1QzJzbm5wek9uQWRNYXIxUlVZRXdadWdGdlVGWXpQdXNUcV9ueU9yQzFJbF9LSzFUakNDTDJjSVE1M09HVFE1cXJFdTF0c2NlSWVvRzA2M0k0TnNJTTFmXzlweElBQjdwbDFtOXZTWEwxazlQRFA5OUN1bmF0Y3Zwc0pJWGxLd2R6c1l2QXFvUG94VU83Tlh0MDJnNWxJSTF0SVlpTG96THV4a3pfMHkxRDVuWFZWV2xHRGwxeW1Ud21BNWwyQW5PcU0tWHd0QXFDTGtUN1FBdk9tUFdycXdpUWRlZnR4ZkYzcWFsV01RTWJmQlM5UTFn?oc=5
 
-- India rejects Pakistan’s allegations over attack in Balochistan - News On AIR
-  India rejects Pakistan’s allegations over
-  🔗 https://news.google.com/rss/articles/CBMikgFBVV95cUxNX0JOek1FUElRMnNOdGRTbk5YX25jOU9ka2gtbXljb1h0SUhtbC1oMnFUUHpfZ1pTSnBmU1FrWWhPb05YTGloRGo5WVIwcjUxNWhQODd2SjZmSG9MSmFvN0Z5RnQyTVVlZUsxTk5oY2l1ZlVnZ2VlV2J0TEhEaGxKVF95Z0JXNGg2Rk5DS0JtaXdVdw?oc=5
+- 16 Seconds That Shook India's Power Grid - Rediff.com
+  16 Seconds That Shook
+  🔗 https://news.google.com/rss/articles/CBMikAFBVV95cUxPdnJNdXRXUElWOGo0cDgxSThHazdqOXFMVkFpdXpIR0RhWkZNdEJnb0pyQVh1SzNCSmc4QXRvdjMyeFl5RXV5QWI4MENqNXlQU2E1eXVyc1ZFaWRfeVFleC1fNWNzNmZIQnZyVlFIVXF2Q01ocTczcEM2T2RERWMyTUtRYUl6T0k1X01TVTloaUPSAZMBQVVfeXFMTkJKZEZ0LWlocHhVMU43b3NFa1lERHpYb3VIY3hhLWlxVVE1emEyOGk0TnpRZnRNRkxGT2ZhVVB6eF9ncVRlMkZYaGkycjR6SEU4c2RmRFV2VVRrNWxtdHB2MFVuU0llenFlcXp2dGVfNW93d0plNFBPU3V6aWk2RVlQNFczMmNiTUpWTzRSUWRMbUFZ?oc=5
 
-- India tests 1,000-km-range loitering munition amid global shift towards drone warfare - The Times of India
-  India tests 1,000-km-range loitering
-  🔗 https://news.google.com/rss/articles/CBMi8AFBVV95cUxOMWJ2a1Vzd3VYUWp2WFVKMjdqelUtcmJKQnNydmdCbHBfUzhzOG55NlVSdlkzTEV4VEJWODd4bkNVRWtzZHdPM3JtRVprX29wbFNFMEtyb0lZY0RhRUZHN2o4a21rRzMwbGVPVXVnTjNMZ2NHTnJyX3I0RWoxSXZwblQybUtlYlZpS1JabGFSNXpHQWhpNlVnOGEzZTNERjlQSEx6dUxyMjdKZ1hZVmRaUkdZZGZfUzEzX0EtbEMydGZyRXBJVmxRQ0JxWXFCUWR3UW5xZjlYc3ZXX05HSU9BbnNycVFpVVR3Y25KNmlRVm3SAfYBQVVfeXFMTXF4OWpwREp4dHBNeE1zVnJpTlZxQU9sLTIyV2tpLUo5Z1NJVXBkQ1FIZW1mQmtFZnBxYldJbDR5cFNwam1ZY05kMEl4UEhGU1JMc3hkV0JITjFjRDFLZUFxRXN3clBwbnhLWk9YNnl0UUhZcmpEWWpMMF9OdjZEYzU3akhLWlBId3JOT1ptTjgtWE5wM2xfT05NckZXZmZDWVhwbGF1djNmNjY1MlF5WDduZTJKbWU0MGoycmNoODNqa0lDSWU1Wmt1a0xJVUI3RkpsaGVCV1ljempnUFgzVGRpRVY3eF95LUZLRm5iUktuV1Z3WG9R?oc=5
+- PM Modi To Visit US, Canada During 4-Nation Tour From December 10-17 - NDTV
+  PM Modi To Visit US, Canada During 4-
+  🔗 https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWlJtYWtSTEJicFNqeUhPSTZseEg2R212cUZrSU0xS3ZXeXJ4emR0SDhoY1lfUmpkVVFrVVVjRXZkRlNoN3dUaW52bEpWSFZDeGJjTUNvXy1POGxhWWEwN2d1SWJpWWFabVMzR2o5MTE1STdKRUR5aExVN1B3WWRvM2doRjdKMHhMYnBiRW9WeHJ6WHhBdUo3Y3BMRTN6ajVVWXNtOFE0ODRFWXJCaGNfQ1drSTV5clMy0gHAAUFVX3lxTE82dVVRX05XUU5RNmhSUW1raFVfNkN1ZXN3SE1mNG1lbnk4S3lma0FEeEx2aU5wb0YxVHlFdFBsX1AzRU1GYnhuZ1RSb1lubDc3R3VDbXdzN0NoV1Q3Yl82TUlUTl93U1Y4ZUlCTEtWZllZZXpibXFKc0FKclRERVNqVmFWUFduZHY1cnR3SnFuejJRNVU2NE80LWFLWFdYSW5GcFhzZ3lfOGkzOUdqTTExWmc4QTI1T3d0dHNYdzRabQ?oc=5
 
-- India win all 30 Senior Gold medals at 2026 Commonwealth Wrestling Championships in South Africa - News On AIR
-  India win all 30 Senior Gold medals at 2026 Commonwealth Wrestling Championships in South
-  🔗 https://news.google.com/rss/articles/CBMivwFBVV95cUxPSDF3djdwTE82VjJnZ0c4VHBiN2tTMHFSR20yOGpESjdYLVJ5YmVOUkt1amV5a192Z3p3NENKajVzX3RLVC1IRzNvZWlMclJyc1FjV2djVHBfWGplX3dYVldTaWI3ZnN5QllLRURfbG5Da2tPeFRzU1l5bk1RcG1LTE5KQW1HakNua3lWUGpnX1l0MHota2w1REYzbG4wM1ZtcUxRcjFQZDRBTVl4TGxFMjZ2Uk9URzYxeHoxdldJMA?oc=5
+- Despite Ideological Differences: PM Modi Thanks DMK For Delimitation Support - NDTV
+  PM Modi thanks DMK for Delim
+  🔗 https://news.google.com/rss/articles/CBMitwFBVV95cUxOQUwwMjRDSndoalcyVjZvbDFyOE13dlpLZnVNcE82Uk9ZNXdfNko2b2R6dnU1YWJXQWIxVXFGVDdGYmk3NVNJQmZ3Q3QyMDUxT0gzSkRYMHE3VVVqMzZsdWdDSDBFcHAtWkwtdUplbHF3N2M4enMzYUNOdmk2MkNKT0hkUm1HLVcxUm1tSG1SRHpBd1lXMFV6MGxUcy1yUFBlSTMyanhLUFpNUG1KWk1lRDQ1T1d2M1XSAb8BQVVfeXFMTXBKWlg3dWJ6YWFqbm1Vc1BFLVNtaGtoV2EtYWNEWXpBQTZUNkViSDZJZ2dmbmdPMDNiYlZOUHZJOXNHZjJqT21WaDV3aGxCa0VzMjR2MXZlanVtTkJHbDFsQzVqemJzaXI5WFJINENCS1dfRkdlNEd2a0JBR2hzcVZXYi1hWVRfbHR1Rm5RMXpraEZzTnpjMGs4LUh0RHBJVUFNRjdLd2lzcVFLQ1c3QlZTMmRDdTNQWkxRbXhDN1U?oc=5
 
-- India Rejects Pakistan's Claims Of R&AW Behind Deadly Balochistan Mine Attack - NDTV
-  India Rejects Pakistan's Claims Of R
-  🔗 https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMU44SkliUlRvd1M0cjYzNWE4U1R0S1RCLTdWdlZhSVdWMTc5SEtRZm5KdE9MWTQ3MXctOHB2dTdDNFQ3QUpNcUZDZkR0LUF4cnNZbnkxTXJRUm1xVUV5OS1KRmNxSndGQzFlSHNtcFItWFZRc1FUTWxENmVzMVpaeEhqTnF6Q21haW13d21xWU5BdWU3YTY4dG5WdVhESV9KMmIwQ1VEM0xVcGlSOUE3X0NyVERkSDQ10gHAAUFVX3lxTE8zY2k0ZGFTbTMySHNBY3hGWm1PWndlOTVyXzNONnFwd3JFdWR5WDVMQllMN0wySVc3WF9xYzQxMzVwTzJkbkMzekM1SDBJYkNqLUJrTTRZajlZQ3Nwanh5dzR1QzVvaWI0SWVrbXRjQ3V4eTRHQ0REanh5dExCRVJOTXpzdnVOOGkybk5aNFNjOWZPajRnc2F1bTZZWlFGRVA1WHdUZTlKYU1XU2hYZm1GS1N0djRXQlFXY3FnT2xvVQ?oc=5
+- India, EU to sign free trade pact during Modi’s visit to Brussels - The Hindu
+  India, EU to sign free trade pact during Modi�
+  🔗 https://news.google.com/rss/articles/CBMivwFBVV95cUxOSHBxRjAyVXEwTl9jUndNdEZQZUJ5OGtQRDI2SHhGNW1jNXh0NjhCNHgxUi1KOE82aVBfcEo0SjRlWFFtaGRzQWRjZ0tFRGpvY3RiRHQwWGRGNGlTQVhNZWZ2bjBBTi1CTWZ2ZmpmQ1p4cFB6WWd2cExrcklnZWVIeWc2MHhpbXpIckRHRnQ0SG1odnVHQXVKbjNrQnMxdW9ackJNd2xpUjdtbVVfMzJsZmtHU1Vha0tqMUdLSEdDZ9IBxgFBVV95cUxNRkRNVWI3R0VwMzBWWWVtUTM2OXRjTExpZUpVbjhnUWExSk5wVnZnUU5MWm94QjlCeUROYm5zUDh2WHlFNFRwNUEzdFVtc012SzZwLU1WbzU4Y29laDYyQmZHcjd1TnVnOEVLbnk0cHQ5R2VBZ2E0RWwzeEtXOXBpbXBhWUVCZl9lemU5WG9ZR3pQNjl3Rk81dFJCX0NHZ3QxNkQtUndDZTV3MGIzR1Z2OXVFbmVFejFBblhJQmxPSFJlS0xtT1E?oc=5
 
-- India rejects Pakistan’s accusation of its role in deadly mine attack - The Hindu
-  India rejects Pakistan’s accusation of its role
-  🔗 https://news.google.com/rss/articles/CBMizwFBVV95cUxOc1FsRi1LUEd2SVlzM2FwX1ZBUUFlajVSZXgwN082Y2JCbGtZUVV6dDZfSUVqZVNrSXhlaENKaF9XbVBUREJTUW9WQ0QwS2w4bHozQzFOUThEVDRjbzhxRWJWVS1nUV9fcEVSUE5Tc0RwQ3FDVmFscHNRYWFkOFFEZGZrYVl6QzNiT0pZSHR5dnNMc0hjZTBJd3pKZGlKSERHdUUwMGJqa1hsLXdSQ2g5NlpUb0JZWGRnbFY3a1NGdFRLSlpHS0VULWZpQUZreTjSAdYBQVVfeXFMT1Z5Q1JRWkh5TTdqYzk2bWFsX2c3ZUlTTkMtYU5MYVFWZVhuS2NaWlZTbFEwZ3hfdXJ6bkNVeGRsSmp2WXVjMXl4YUtpODB5OXBYVml5XzJadWNlSmgtSWZUVmhQTUY0ZUNzUHNaMWxCQjlfajB4bmNScU13UWxKZU5HSlB6VDNEanZWeG05dlZYRmhQQmg4VHllVWtzaFdwYmJZcU5iaXppZU9RbU5Rd2lDalRHN3FfT080OXY5cmZpZWE3b1BacEFIYURUMlF3Z3VSWFdHZw?oc=5
+- Realme reaffirms commitment to its Indian channel partners, rubbishes ‘shutdown rumours’ - The Times of India
+  Realme reaffirms commitment to its Indian channel partners.
+  🔗 https://news.google.com/rss/articles/CBMi_AFBVV95cUxQRVdQOHh4dzNLSFRoTkkwbnFkUWJzR3J3UHByTHB6eExBZXNHNml3N3hUc2Fldnl2Y0FMUlMzYTFzSDZGSVRvWjlfRWo0VkVHYVY4a2xRekQ1VXp6YmdaT3kwaVh6eXI3UEYtdTFnZVNDWDVGZzk4bmZPSDBELWk0RnhKR0VzdWVKSzhyZmJ3OF81cjhNeDV5U1l5dmx1bE9ua3ppNlU4OVk5VDZ6b21DRGFiaFBRYTgzWFVXVjZmYUkxdkZsS2s1QXVZS0RkR0lFckpkbGpOak0wZUhoRzN3VjhUQXFVdlU5WnVRb3VZd2NDYWlRN1pwRzh2MHjSAYICQVVfeXFMUEw5dWV1bFU3TTN1QzJzbm5wek9uQWRNYXIxUlVZRXdadWdGdlVGWXpQdXNUcV9ueU9yQzFJbF9LSzFUakNDTDJjSVE1M09HVFE1cXJFdTF0c2NlSWVvRzA2M0k0TnNJTTFmXzlweElBQjdwbDFtOXZTWEwxazlQRFA5OUN1bmF0Y3Zwc0pJWGxLd2R6c1l2QXFvUG94VU83Tlh0MDJnNWxJSTF0SVlpTG96THV4a3pfMHkxRDVuWFZWV2xHRGwxeW1Ud21BNWwyQW5PcU0tWHd0QXFDTGtUN1FBdk9tUFdycXdpUWRlZnR4ZkYzcWFsV01RTWJmQlM5UTFn?oc=5
 
-- India rejects Pakistan’s allegations over attack in Balochistan - News On AIR
-  India rejects Pakistan’s allegations over
-  🔗 https://news.google.com/rss/articles/CBMikgFBVV95cUxNX0JOek1FUElRMnNOdGRTbk5YX25jOU9ka2gtbXljb1h0SUhtbC1oMnFUUHpfZ1pTSnBmU1FrWWhPb05YTGloRGo5WVIwcjUxNWhQODd2SjZmSG9MSmFvN0Z5RnQyTVVlZUsxTk5oY2l1ZlVnZ2VlV2J0TEhEaGxKVF95Z0JXNGg2Rk5DS0JtaXdVdw?oc=5
+- 16 Seconds That Shook India's Power Grid - Rediff.com
+  16 Seconds That Shook
+  🔗 https://news.google.com/rss/articles/CBMikAFBVV95cUxPdnJNdXRXUElWOGo0cDgxSThHazdqOXFMVkFpdXpIR0RhWkZNdEJnb0pyQVh1SzNCSmc4QXRvdjMyeFl5RXV5QWI4MENqNXlQU2E1eXVyc1ZFaWRfeVFleC1fNWNzNmZIQnZyVlFIVXF2Q01ocTczcEM2T2RERWMyTUtRYUl6T0k1X01TVTloaUPSAZMBQVVfeXFMTkJKZEZ0LWlocHhVMU43b3NFa1lERHpYb3VIY3hhLWlxVVE1emEyOGk0TnpRZnRNRkxGT2ZhVVB6eF9ncVRlMkZYaGkycjR6SEU4c2RmRFV2VVRrNWxtdHB2MFVuU0llenFlcXp2dGVfNW93d0plNFBPU3V6aWk2RVlQNFczMmNiTUpWTzRSUWRMbUFZ?oc=5
 
 - Buy HDFC Bank; target of Rs 1,850: ICICI Securities
   ICICI Securities is bullish on HDFC Bank has recommended buy rating on the stock with a target price of Rs 1,850.
@@ -249,4 +249,4 @@
   🔗 https://www.moneycontrol.com/news/technology/india-travel-trends-search-for-spiritual-destinations-surges-97-delhi-scores-highinquiries_17530161.html
 
 
-_Last updated: 2026-12-07 05:50:31 UTC_
+_Last updated: 2026-12-07 18:15:00 UTC_
