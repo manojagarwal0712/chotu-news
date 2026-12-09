@@ -4,161 +4,221 @@
   India signals Ganga Water Treaty will have to
   🔗 https://news.google.com/rss/articles/CBMivAFBVV95cUxQdndPaFF4Mk11aXY1WmpNRjZXbTZlRXJMSy1QSFNSalpsZEZmamFPcnlUUHVSREdmNUxWd010Y2EwY3U1SGRIZVlYd1o0d3RObWNzTVBjbHJ3Tnd0eTVOR3J0dmxva0c4Y1otS2loR2tMYjFjSnlyUFZXWFBaaGFDRHFNdUtwejRfY29iekh6c2J0cnZVN0xDQVRtWDhqU1JvVGxvWlZiZEdOWGx3bEZxRVZLUkRIaTQ2OTBMSdIBwwFBVV95cUxNM2NZRjdkZjhMRVhYeGo1TzJaenpGVWtZRnBXd2ltUDQ3R1RjVEdMRy1CQ21lU0NPZzF5ZFFTcVh5aGEyVjlENDNKaXRJaVhBLXdBalJUNjZLd1RaVEYtbTZMaGEtaWhFajdJT0ZiVjdXRmdub1ZyYTJKQTJMRUZtZGg5eXl6dVBLbFppdVdLYS16N2dDa0kwUV9ZV3BpVkdyWlJBMkRMeFdkVWhvT1BmQ09hcTRheVRXTDc2S0pMUkdHbGs?oc=5
 
-- Delhi not aware of Sheikh Hasina’s Bangladesh travel plans: Government to House panel - The Indian Express
-  Delhi not aware of Sheikh Hasina’s Bangladesh travel
-  🔗 https://news.google.com/rss/articles/CBMizgFBVV95cUxQMlBHeGJySDduNG04QklOUmtUZjFPUkRnbmptREh0ZTBDbmx2dlA2a3ZjUzhqMkhzcXhiQjFWQ3ptVHhScjgxdlNVLVllUzhDUENiRkp6TmtuSWc3NkZHeHhINE1pWE9zYVZGeWtyRGJydk1wOE0wQVdHSUlFQV84TVczdGE4VUdoV09oelczZ3NNOE5VNzQzZnlyWWJBQnE2SE55Yy1RSUFPck9xazMzWFFuRFpEVmd4SE1uRC0yZ1haTDV3Njd6WGRkV2p2UdIB1AFBVV95cUxOWDI0WVhyU0NzWkV0dDVqT3lfOVRtM3FXUUMxeHpIYmc5UGZ0QjYzWUxHYS1NNEZhdWFXTG5jWnlDcTRZM0sxNDIta2RwTnlWN3pKTFhlZlVkVnlNM3JWeGVyN0dhRmpXbl84V0Zad3ZFeF9hZUhHQVhZcl84cGJZWG04VFNBajFCLVRzWmp4S2xaMGZVVlV4WHQ4U1l0X245T2hyOHMwM05fT0FacmNPbmJfcG1zQzFNOHc3WUxaWWdkbGowY2x6MlVVZWROQmkyaDJrWQ?oc=5
+- Union Minister Kiren Rijiju represents India at High-Level Conference on Humanity in War in Jordan - News On AIR
+  Union Minister Kiren Rijiju represents India at High-Level Conference
+  🔗 https://news.google.com/rss/articles/CBMiwgFBVV95cUxNblI0S1hTVUd6TER3LUxXVVo3eGdBaWg4WWhVTXMxMFNscGViV3AtUkQxWXMxYkNnOGdabF9QNnEwZU55WW9kOThETElWcy1aeGZuR3E5UXFvOTlXQVFNVjZkWjZTTEVHb3ptVi1VcFc4a28yNzljdjdfQlRvTXYyc1ViX280eDBKQVlCRW4xQkRkVHp3alJEWEhTS01iQmtxa3pKMGFrb1d1R01xQkMwNWxWbV9iSUVVYzRybkFhcDFMUQ?oc=5
 
-- Hasina ‘key factor’ in tensions over Ganges water treaty with India: Bangladesh - The Hindu
-  Hasina ‘key factor’ in tensions over
-  🔗 https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSnA3Vjh1U0xsQXZ1RHN5UV9PNEV2dWNuZkFyMU92alc5QkNJX0poakxzdWltNkstTkZrQmhHY01wV0FWaGd3djkxUGVGMklocURxRFY3UFhjLWxSREdZR2wwQ2VNRk1jQk9lM2pxaWV1NnBlQi1VMnVvUVVkRmpRYjg2OWRDQUtfaXE2SFQtVXp3TkU5Q1pJck9nYU5CdjhkZV9HLTg2U2haOFZLd1EwcHJ1bGRicHFPTjVRUWtoRVVlY2FBckZ5NUM4SEVjR3RpWjdtUXVqUdIB3gFBVV95cUxPUXlFQ0Zsb1VibllUNGNNeUQ3OUZxZktNZHE4VENFeUt5WjJEeklHWGZucWlZaE9XOGZXSDZORk4wWHdJR3hWWlNEb09FUTRQUUJsSjBRQzl5MlZOalJaU3lCNlFjU1VKWmNWZmd6MWxjUjBDcmJsTGwzbE53ckw1UHEwb0JFWGZWVkRROGR0TUlJWDZxOUpJdk14elhZd2xNTWlEVkwwakswN0hJYVczLUFINkV6SXo2dTQxdDN1a05hLXFLUGpFME1tOVF2VGxKdVVweGdJb3NFU3FMVUE?oc=5
+- India and Oman hold 7th Coast Guard high-level meeting in New Delhi to strengthen maritime cooperation - News On AIR
+  India and Oman hold 7th Coast Guard high-level meeting in New Delhi to
+  🔗 https://news.google.com/rss/articles/CBMixwFBVV95cUxOU2R0UEJ3VzVPNzE5ZUFhV0FaZENFeXl0N2pqa2VyYTFkMjdkMGgyTEUyZ1o5Z3NFZTBBQ1pubGQ2WXlMQkQtU0xrSGlsdDEzNFViUW1EaTRJa3Z0aUh3MXpKb3prcmRPbkV4aGpPN05GdXFxZE1vWWxqT1NkTnlEd2xSTHhybXdQbVc0dkQwaGpwR0t4Vi1WSXA1T0pyYW9vSnVGOXM0eXJaSkkzSE5Hem9QRjdRYk15bmFDSjFfWm5VTllLSUFz?oc=5
 
-- 'Publish In Pak Newspapers': 26/11 Mastermind Hafiz Saeed Declared Fugitive - NDTV
-  'Publish In Pak Newspapers':
-  🔗 https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdjhWczZxU3htVmpZSjNOSkNRakZmZFFLbmVkVlFJV2Z0amx1WG1KTVFuT0lnaENLM21EZnV6c2RGRmV5OGlpYlF4SkVwTmhHVEoySmVfaWdJWThtYlVOc29lUnFwQURJNXpGd1dLRlp2NnVTN0EzOGRzVk9FYkVuYmJhX3MzTWRkd2JZdl9pNC13S2s3bi0xYnJBbzFPeEVtUGEzb3ZwWVFSMVpUSVhjVTNPS0dDS1dfTFZFdmcyYkV2a203ajgtdVZzVGNDcC1oVEJJ0gHbAUFVX3lxTE85SkNwczR0ckRoRHJQcWtsN3k5Y21nUlVkRWtROFRkZm9keU5kS1JqNlNhVnA3TGtNRmNMLWprUTBwV3B6RVp5M2tONFRmTjhoQllUQXhJZ1dsY25hMTRRV2RlREpYVnA0a3lvcDl4YXhabV9nN0pHTUtDcjE5MUROeEQ1a3hGZE04NXNNTHZVZmVtazk1Z3RYWXdVMVd3YU5xWUJrWlR2aEdEMTN6eHp4aUtaNmdWbjZJOC1BaWg2by1BSkpvc0Y3ZjVnVk4wLTVHQmh1cGNqS25Ndw?oc=5
+- Drones, commandos and goats: The hunt for a tiger on the loose in India - BBC
+  Drones, commandos and goats: The hunt for a
+  🔗 https://news.google.com/rss/articles/CBMiWEFVX3lxTE1CSk50WWVIODMyOHc4YjhhMHFWVGtSV1hJNmNkdHNuTTlJenJVSVF1b0hSZXhsYXJjUTVlTGxmMDVzQk1zbUFPSzlaWG9nc2M4X1ZLZ2p5dTc?oc=5
 
-- India rejects Pakistan’s baseless claims over Balochistan mine attack - News On AIR
-  India rejects Pakistan’s baseless claims over
-  🔗 https://news.google.com/rss/articles/CBMimgFBVV95cUxQNV9mbHd6bllMN0NDY0pqZHNXTTVSU3lWS3NkeGV3Q3R6LUFHbmUyVkpBX3JIdlNPRmRkRlAtSzY0OFRCTzVjSlg4NkhkSXNCNkxwLW9xRXR5clMtY0kzZ1Y4ZHpyby1tNS02X1dOa0o3RGZkMWM4dHY0djdYeXNxVUxsMXZzYW1vcnpibzRDUWFrdTBuZXJ0cENB?oc=5
+- India quarantines over 400 people after Nipah outbreak deaths - Al Jazeera
+  India quarantines over 400 people after
+  🔗 https://news.google.com/rss/articles/CBMipAFBVV95cUxQSnk5ekFVX0FqaXNkR2FEN0lUcHdHVV9EYi1pTUF2SGNnM2RKRDFZQlM1TV81N2dCdFdYb3NtampqdGVsWDNtRnh2cU1Rb1BCclVLZnkxbVNqWWZuOEI5U0d5RTZRajhHU0VEOFUyS19QbC1NcFhEdXd5YjhOWE45WVRXX1p6WE5QeXliSGJtOU9NX2VHaTFtaWJPWTNyeDJaTEo0adIBqgFBVV95cUxOQXhBV3RaemdYODN0a19fakZUbHM0TW45aHNwN2RRMWRQdDZOZ2dER2tZUF9faDd6OWlnV0pVV0VqUEV0MDJnckQtSGtZd1g5b1I0LW1VNU1scEs3azNaUGYyV2ZsMVZvM1N4MmZhLTVhYW1GcUZRdlFUblpCYVV3WUFLZFpnV3pZV1dMS2VCeTg2MG94Zm1Jb1d5MjR2V0VEV3FTN2VZR2lodw?oc=5
+
+- Durham university supercomputer to test new AI technology - BBC
+  Durham university supercomputer to
+  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWTUxkYWY0cFRGcjEzbk55WGRIUTZvSmVCNjZWVkI5My1QVmVRTzdPS2RKWk9ibEF0bjN6YjdBNEUxTGpLVVA3RDFGZFRsMmNvSThZb2ZlMlh2cnM?oc=5
 
 - AI Shakes the Technology That Protects the World’s Secrets - Bloomberg.com
   AI Shakes the Technology That Protect
   🔗 https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbTNzSUQwSzRzMjFIMHR4cno0QXltU281S05mZC1rbDhMYW1Dd2JfM1VCZUVnZURseHh0dkJYaEl5bk9YQzF2X0N0eFRNLXRDcGdEUXpVLU10UXA0M2lGR3pYZW4zdmZma0I5c1UxMG9CbkZrS2Jsc3Q1TWNkN2MtVE5GdFl6VDJfNE9QUzdKQ2xjMk0zUjBGZnlrM1RPMnliRHAyaWJsc2ZCOWlja3VGUW5EWUZwa3dpZVhn?oc=5
 
+- Senate motion to block Trump from sharing nuclear technology with Saudi Arabia fails - The Guardian
+  Senate motion to block Trump from sharing nuclear technology with Saudi Arabia
+  🔗 https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTndRMFFOZHNIN2EtZ1JwaDJhVnlOV0t0ZkZOalFmV3JBTnVUTDRyUlhoSjhocjJCMGlIN1lEcXlkYzF0MnpFQnl0bG9hT2FINzYxN3U4UURzYmRTWkI1YzFkbks4YXdzNzYyVVVjMTZVVzZQVzVJaWhUMU9JRlZQVkMwNjhhcnRL?oc=5
+
 - AI safety can't wait—We need bold action now to protect the public - The Official Microsoft Blog
   The official Microsoft blog says the company is taking action on AI
   🔗 https://news.google.com/rss/articles/CBMickFVX3lxTE51VXVIVUdEVWw1SWtrRV90aXdqNEE1bGExanBwbDE5R1BPSDlTa3ZaVHg3UmRtb25HNG1NUmNyRnZpTnA3aWJENHhPMnlSdFJBSzFpR0tHWm9Xb0pDNGkzU2pJTU9ONFBwbjcyeFdfeVBtdw?oc=5
-
-- US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China - Reuters
-  Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed | Nvidia.
-  🔗 https://news.google.com/rss/articles/CBMivwFBVV95cUxQTzhqakNycFR5ZUptM08yMXhSS001andsNzZfeDJ4ZmhFcllVQ0ljUlJFTzNqdU5kVk9HelZ1enVPdHVfLXc3UU9MdW9GY1ZqX3diTngzd2kxZmRMR2RicTU1ajltMmlBLUx2VVByWXZDV0JWUUxwS2pVdUs4WkFRYUdTVURjQWIyZHZETW12SFNSbHRNaUVrVEswak9JMTVUV0lvalNXMV9xZXpvRFlwcmlZSlpnQmFVSThjX3hFdw?oc=5
 
 - World on borrowed time with AI safety, Microsoft warns - BBC
   World on borrowed time with AI safety
   🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wbS1sUUhPbTduclBFVmw1TV81REZFYlVza1AzbVlab2haa1JTSHE1S1RjVlN4VlIzMWkzZDQ3WDBrVEU4ckYyc2J3Wk0yOEtpSnRBWGVNVVpaZ2c?oc=5
 
-- Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’ | AI (artificial intelligence) - The Guardian
-  Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control
-  🔗 https://news.google.com/rss/articles/CBMinAFBVV95cUxOTUZlb2hUeXlISHBTS094VFhkSW1KQUItYTltbXJUOEVRZG14Zzl6X0pXQVM2TWdFMjR6YlA4S0xjWjNTaVA3d2g2di1EQUIyVVZ0SlliR25FZGZlNXpSQlN2RGJORWE0WWpUcHpJMWszMFVkX2NrQ0V4RXh1cWY5WUgwQWlyN2pGcjJaX0JSYmlRZ0h4R092Q0U4Y0g?oc=5
+- PhonePe's changing business mix offers investors a new IPO story
+  The fintech turned profitable in H1 FY27 as lending and merchant services gained ground. The
+  🔗 https://www.livemint.com/companies/news/phonepe-turns-profitable-h1-fy27-ipo-plans-lending-revenue-growth-11796797977530.html
 
-- Richemont is reviewing its involvement in De Beers acquisition, source says
-  
-  🔗 https://www.livemint.com/companies/richemont-is-reviewing-its-involvement-in-de-beers-acquisition-source-says-11796763638941.html
+- Delhi HC rejects Novo Nordisk's plea to stop Torrent from manufacturing oral semaglutide
+  Novo has also filed a separate case against Dr Red
+  🔗 https://www.livemint.com/companies/news/novo-nordisk-plea-vs-torrent-oral-semaglutide-weight-loss-drug-11796800484838.html
 
-- Nvidia CEO Jensen Huang shifts $26 billion in shares to trusts to reduce estate tax liability: report
-   Huang began transferring Nvidia shares into six LLCs in March 2025. His personal wealth had surged beyond $100 billion amid
-  🔗 https://www.livemint.com/companies/news/nvidia-ceo-jensen-huang-shifts-26-billion-in-shares-to-trusts-to-reduce-estate-tax-liability-report-11796751726676.html
+- Tata Sons IPO listing: Who are Saurabh Agrawal and Ankur Verma? Meet key men leading the highly-awaited issue process
+  Tata Sons Group CFO Saurabh Agrawal and Chief Strategy Officer Ankur Verma are in focus. Both bring around two decades of experience in investment banking
+  🔗 https://www.livemint.com/companies/people/tata-sons-ipo-listing-who-are-saurabh-agrawal-and-ankur-verma-meet-key-men-leading-the-highly-awaited-issue-process-11796801921502.html
 
-- Lululemon to Phase Out Footwear in New CEO’s First Major Shift
-  Yogawear maker's first strategic shift under new Chief Executive Officer Heidi O'
-  🔗 https://www.livemint.com/companies/lululemon-to-phase-out-footwear-in-new-ceo-s-first-major-shift-11796754976133.html
+- After Zerodha co-founder Nikhil Kamath abandons plan for Startup City, Karnataka, TN, Andhra leaders welcome investor
+  Karnataka, Andhra Pradesh, Bihar and Tamil Nadu have invited Zerodha co-founder Nikhil Kamath to set up
+  🔗 https://www.livemint.com/companies/news/after-zerodha-co-founder-nikhil-kamath-abandons-plan-for-startup-city-karnataka-tn-andhra-leaders-welcome-investor-11796801045190.html
 
-- What is Relsym Solutions? IIT Bombay professor’s startup to develop technology that can predict chip ageing
-  Relsym Solutions, an IIT Bombay professor’s startup, has raised undisclosed seed funding. The startup develops physics-based
-  🔗 https://www.livemint.com/companies/news/what-is-relsym-solutions-iit-bombay-professor-s-startup-to-develop-technology-that-can-predict-chip-ageing-11796752724709.html
+- Suryakumar Yadav buys stake in The Sweet Change as startup raises  ₹7.5 crore: ‘I felt an immediate connection’
+  Suryakumar Yadav has invested in The Sweet Change, which raised  ₹7
+  🔗 https://www.livemint.com/companies/suryakumar-yadav-buys-stake-in-the-sweet-change-as-startup-raises-7-5-crore-i-felt-an-immediate-connection-11796797703444.html
 
-- ₹7.6 crore salary and visa sponsorship! Anthropic opens two AI research jobs in US; Check eligibility
-  The company said it will make every reasonable effort to secure a visa for the selected candidate.
-  🔗 https://www.livemint.com/companies/news/76-crore-salary-and-visa-sponsorship-anthropic-opens-two-ai-research-jobs-in-us-check-eligibility-11796747975410.html
+- Defence stocks to buy: Nomura picks HAL, BEL and GE Vernova T&amp;D; sees up to 43% gains | Check targets, rationale
+  Nomura expects higher government investment to support defence and infrastructure stocks. It named HAL, BEL and GE Vernova T&amp;amp;D India as Buy picks.
+  🔗 https://www.livemint.com/market/stock-market-news/defence-stocks-to-buy-nomura-picks-hal-bel-and-ge-vernova-t-d-sees-up-to-43-potengains-check-targets-rational-11796804607411.html
 
-- SEC Pauses NYSE Bid to Kick Off Tiny Firms After Legal Fight
-  The Securities and Exchange Commission hit pause on a new rule that would let NYSE American kick struggling companies off its stock exchange faster.
-  🔗 https://www.livemint.com/market/sec-pauses-nyse-bid-to-kick-off-tiny-firms-after-legal-fight-11796767267563.html
+- Top 4 stocks to buy; up to 21% upside: Jefferies picks Fortis, Tata Consumer, Star Health, UPL; check price targets
+  Jefferies has recommended buy rating on Fortis Healthcare, Tata Consumer Products, Start Health, and UPL Ltd.
+  🔗 https://www.livemint.com/market/stock-market-news/top-4-stocks-to-buy-up-to-21-upside-jefferies-picks-fortis-tata-consumer-star-health-upl-check-price-targets-11796804666113.html
 
-- Australia Private Credit Flows Sink 65% as Sector Loses Luster
-  Australia's private credit industry is on track for the smallest annual inflow since 2020. Once-hot sector is losing
-  🔗 https://www.livemint.com/market/australia-private-credit-flows-sink-65-as-sector-loses-luster-11796763145421.html
+- Shukra Medtech shares near record high after JV with South Korean company; should you buy? Target price, stop-loss
+  Shukra Medtech share price today opened with an upside gap at  ₹103 and touched an
+  🔗 https://www.livemint.com/market/stock-market-news/shukra-medtech-shares-near-record-high-after-jv-with-south-korean-company-should-you-buy-target-price-stoploss-11796801449327.html
 
-- Bitcoin Pares Losses on Anthropic Move as $35,000 Puts Draw Bids
-  Bitcoin pared losses after Anthropic moved to restrict the use of its artificial intelligence models to break cryptography. Options traders continued to
-  🔗 https://www.livemint.com/market/bitcoin-pares-losses-on-anthropic-move-as-35-000-puts-draw-bids-11796758938413.html
+- NIIT Learning Systems shares hit 20% upper circuit on first-ever buyback announcement, up 30% in 2-week| What's ahead?
+  NIIT Learning Systems shares hit the 20% upper circuit after the company said its board would consider a share buyback. Q2 FY27 revenue rose 11.1
+  🔗 https://www.livemint.com/market/stock-market-news/niit-learning-systems-shares-hit-20-upper-circuit-on-first-ever-buyback-announcement-up-30-in-2-week-whats-ahead-11796802910799.html
 
-- Gold edges down as traders brace for Feds final rate decision of the year
-  Gold edges down as traders brace for Fed's final rate
-  🔗 https://www.livemint.com/market/gold-edges-down-as-traders-brace-for-feds-final-rate-decision-of-the-year-11796757274082.html
+- AI stock Quick Heal Technologies shares soar 54% in a week, up 15% today after Microsoft warning on cybersecurity; Buy?
+  Quick Heal Technologies shares climbed over 15% intraday, extending weekly gains to about 50%. Despite strategic customer wins, the company reported weaker quarterly revenue and
+  🔗 https://www.livemint.com/market/stock-market-news/ai-stock-quick-heal-technologies-shares-soar-54-in-a-week-up-15-today-after-microsoft-warning-on-cybersecurity-buy-11796802463026.html
 
-- SEC Crackdown on Foreign Stock Manipulation Cites More Brokers
-  US regulators take aim at an array of broker-dealers, public companies and more than a dozen individuals.
-  🔗 https://www.livemint.com/market/sec-crackdown-on-foreign-stock-manipulation-cites-more-brokers-11796756774489.html
+- Indian central bank panel proposes framework to prepare financial sector for quantum threats
+  Indian central bank panel proposes framework to prepare
+  🔗 https://www.livemint.com/technology/indian-central-bank-panel-proposes-framework-to-prepare-financial-sector-for-quantum-threats-11796804653634.html
 
-- Nobel laureates urge AI lab employees to define limits of AI development
-  Nobel laureates urge AI lab
-  🔗 https://www.livemint.com/technology/nobel-laureates-urge-ai-lab-employees-to-define-limits-of-ai-development-11796760087969.html
+- AI introduces new brands in 7 of 10 shopping journeys in India, reshaping marketing: CII-BCG report
+  Artificial intelligence is introducing shoppers to brands they had not previously considered in 71 per cent of AI-assisted purchase journeys in India. Report by the Confederation of Indian Industry (CII) and Boston Consulting Group.
+  🔗 https://www.livemint.com/technology/ai-introduces-new-brands-in-7-of-10-shopping-journeys-in-india-reshaping-marketing-cii-bcg-report-11796804405620.html
 
-- Microsoft president urges mandatory safety testing for advanced AI
-  Microsoft president urges mandatory
-  🔗 https://www.livemint.com/technology/microsoft-president-urges-mandatory-safety-testing-for-advanced-ai-11796736922040.html
+- Lava launches Bold N4 5G with Vayu AI and Bold N4 Pro with 7,000mAh battery: Price, specs
+  Lava has launched the Bold N4 5G with its Vayu AI multi-agent assistant. Priced from  ₹10,499, both smartphones offer Android 16, 6.75-
+  🔗 https://www.livemint.com/technology/gadgets/lava-launches-bold-n4-5g-with-vayu-ai-and-bold-n4-pro-with-7-000mah-battery-price-specs-11796802955451.html
 
-- UPI merchant fee risks wiping out  ₹2,000 crore subsidy saving, says report
-  The proposed UPI fee could generate  ₹11,000-24,500 crore a year. It may squeeze
-  🔗 https://www.livemint.com/technology/upi-merchant-fee-risks-wiping-out-2-000-crore-subsidy-saving-report-primus-partners-cuts-international-mdr-gst-npci-11796717432306.html
+- WhatsApp SIM-binding rule: Indians in UAE may need to keep registered Indian SIM in same phone - Here's what it means
+   WhatsApp users in the UAE who use Indian mobile numbers may need to keep the registered SIM in the same phone as the app. Platforms have until December 31, 20
+  🔗 https://www.livemint.com/technology/tech-news/whatsapp-sim-binding-rule-indians-in-uae-may-need-to-keep-registered-indian-sim-in-same-phone-heres-what-it-means-11796792688892.html
 
-- boAt launches Harry Potter special edition collection in India: Check prices, features and availability
-   boAt has launched a five-product Harry Potter Special Edition collection in India. Hogwarts House-
-  🔗 https://www.livemint.com/technology/gadgets/boat-launches-harry-potter-special-edition-collection-in-india-check-prices-features-and-availability-11796726754589.html
+- Nothing Ear (note) launched with built-in audio recording, AI transcription and 45dB ANC: Price, features
+  Ear (note) wireless earbuds have built-in audio recording, AI-powered
+  🔗 https://www.livemint.com/technology/gadgets/nothing-ear-note-launched-with-built-in-audio-recording-ai-transcription-and-45db-anc-price-features-11796789164675.html
 
-- Hong Kongs banking regulator urges banks to prepare for quantum threats
-  Hong Kong's banking regulator urges
-  🔗 https://www.livemint.com/technology/hong-kongs-banking-regulator-urges-banks-to-prepare-for-quantum-threats-11796728522809.html
+- Markets News, Dec. 8, 2026: Stocks Rise After Two Days of AI-Fueled Losses as Investors Brace for Fed Interest Rate Decision - Investopedia
+  The Fed is expected to announce a new interest rate policy on December 8.
+  🔗 https://news.google.com/rss/articles/CBMimgFBVV95cUxNS1h0U0toQmM0SmJRNVZ3b244T2g1bnhJanNaVlF0VmhLYUNhc0FtSWpoUTZpc2Rhandlblo3Z0RqOHFZcjJLUkZoRXEzUG5HMS1YRFp1bXFNdDhmSXVMSHVLeW9BMkFZOTB0Qi1qQl9xVGR2cFFFMWpMa29BamhHb25wODhOdkxvYTk2Mk9YNW8ydmxtWHlOSUpR?oc=5
 
-- Venture Catalysts launches Rs 300-cr listed equities investment fund
-  Venture Catalysts has introduced Ashv Holdings, a Rs 300-crore alternative investment fund focused on listed equities. This is its first venture into public markets following a decade in private investment.
-  🔗 https://economictimes.indiatimes.com/markets/aif-pms/venture-catalysts-launches-rs-300-cr-listed-equities-investment-fund/articleshow/136567141.cms
+- Stock Market News, Dec. 8, 2026: Tesla Extends Slide After Failed SpaceX Talks - WSJ
+  &nbsp;&ngt;&
+  🔗 https://news.google.com/rss/articles/CBMihwFBVV95cUxNYW82VEp5UXFiVzI0bElmVjdvYnBNZld0U1Q1cHZrd19Idk5tR2c5UmJpQzVIVk5rSlVVdEJ4aEJ5c1Q4eWJuUl83dTdzbmJJcDQ1NGNkVkIzOWtJVXBObHdnMThxTzRINnpONnJQZDQtMVZvZ2FEZDdGak1Ib0JVWHNRZ1kyWm8?oc=5
 
-- Market Trading Guide: Voltas, Gabriel India among 5 stocks to buy on Wednesday for good returns
-  Analysts recommend five stocks for Wednesday, including Gabriel India, Voltas, LTM, Syngene and Bank of India. Technical breakouts, improving
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-voltas-gabriel-india-among-5-stocks-to-buy-on-wednesday-for-good-returns/slideshow/136566622.cms
+- Stock futures slip as traders await Fed interest rate decision: Live updates - CNBC
+  Stock futures slip as traders await Fed interest rate decision
+  🔗 https://news.google.com/rss/articles/CBMid0FVX3lxTE1BWlQ0QWdUZGJhV0ZSbENBSWlJcWp0Vi1TeEpGTEhINVlYV2t4SmNoc0NLZV9keW5XRFU2S1daSGtZbmZmZ1JmSS10VG5EbEIyQjMwRWxhWTNqQmNKNW5qZkE2OXpfYlVyZDZ1VUo3Z0VWeDdkN29j0gF8QVVfeXFMUFBadUNVcFhQVVB4MG4weE51TDZEbXRaUEY1amVjOXFNQnc4Ui1KSnhnSTMxSFpDS0RzS2xxcnhXeEplak1QbHQ3eERVQ0FpOXMzZHB2eGJkcDcwNVpWeS1ySmF1ZG9fZVVwNlRpZGxtU2F6U2hvRW50Q3Vxaw?oc=5
 
-- Tesla-SpaceX mega-merger falls through after months of talks. What went wrong?
-  Tesla and SpaceX have abandoned merger talks after failing to agree on valuation and deal terms. The collapse raises questions about Tesla's standalone
-  🔗 https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/tesla-spacex-mega-merger-falls-through-after-months-of-talks-what-went-wrong/slideshow/136562390.cms
+- EXCLUSIVE: India seeks Canada investment pledge in return for market access in trade deal, envoy says - Reuters
+  India seeks Canada investment pledge in return for market access in trade deal.
+  🔗 https://news.google.com/rss/articles/CBMixgFBVV95cUxPQXBvMGtEQ2RjR2RCYnhWcnhvZE5UbnphRHpUd3EwNGpMYkI0S3pGaTZwaUVqTUdycXFJa3ZoNUQ5TkNCUVE0TEVxWFoxTEdPZ3BPcW85Ykx3VFNKeEs3SEZSUFhSQV9ZT2t1c21wM2RfRDU4RmFIaFp4dDN1eVgtbkFIQlUwbGE2dE5sNlZYYWFmT29QS1lONHpPNlFrYXloR3pTNVB0VXVkSzVCRmpSbW5tZVVYMlhSNFNYSVFOc0wyaFpBbnc?oc=5
 
-- Piccadily Agro Industries among 8 stocks that hit 52-week lows and fell up to 20% in a month
-  Eight BSE 1000 stocks, including AAVAS Financiers, Chambal Fertilisers and DB Corp, touched fresh 52-week
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/piccadily-agro-industries-among-8-stocks-that-hit-52-week-lows-and-fell-up-to-20-in-a-month/slideshow/136562157.cms
+- Why China's Stock Market Can't Keep Up With India's - Bloomberg
+  Why China's Stock Market Can't
+  🔗 https://news.google.com/rss/articles/CBMimAFBVV95cUxNOFdlaGxDR3ZaWUdwSlN2VkZCUjh4eEJYTTdaTjlpNHlBQk9TVG9OaWhjcHB1cnpnYTVzYjc2eWhLMzF2VzZEZmlzc1lBYWYwMXlYejMzam14LXhwTzk1SkdQYi1SMWRPYS1jSEptYk45c0tnbE44N2NIVHhOclNoclJYTmFwelllZS1zSG1SQTJoN0g4Q1VuMA?oc=5
 
-- Fibe IPO: Chiratae Ventures, Piramal Finance among investors eyeing big returns
-  Fibe, formerly EarlySalary, will launch its Rs 1,418 crore IPO on December 10. Early backers, including Chiratae Ventures
-  🔗 https://economictimes.indiatimes.com/markets/ipos/fpos/fibe-ipo-chiratae-ventures-piramal-finance-among-investors-eyeing-big-returns/slideshow/136561022.cms
+- What's driving Microsoft's latest stock market rally?
+  Microsoft shares gained nearly 4% as technology stocks rebounded. Renewed software buying, an AI regulatory push, increased
+  🔗 https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/whats-driving-microsofts-latest-stock-market-rally/slideshow/136583951.cms
 
-- InCred Raises ₹445 Cr From Anchor Investors Ahead Of IPO
-  Fintech unicorn InCred Holdings has raised ₹445.2 Cr from anchor investors by allotting 3.43 Cr&#8230.
-  🔗 https://inc42.com/buzz/incred-raises-%e2%82%b9445-cr-from-anchor-investors-ahead-of-ipo/
+- Can Synopsys sustain its rally after strong FY27 guidance?
+  Synopsys shares surged nearly 7% after strong Q4 earnings. AI-driven chip demand and the An
+  🔗 https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/can-synopsys-sustain-its-rally-after-strong-fy27-guidance/slideshow/136583809.cms
 
-- Ex-Zetwerk Executive’s Startup CBCatalyst Acquired By Xometry
-  US manufacturing marketplace Xometry has acquired Bengaluru-based CBCatalyst, a startup that uses AI to match buyers with manufacturers.
-  🔗 https://inc42.com/buzz/ex-zetwerk-executives-startup-cbcatalyst-acquired-by-xometry/
+- These 17 stocks turned multibaggers in 2026 with gains of up to 516%; do you own any?
+  A select 17 Nifty 500 stocks delivered multibagger returns in 2026. Sterlite Technologies with 516% gains
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/these-17-stocks-turned-multibaggers-in-2026-with-gains-of-up-to-516-do-you-own-any/slideshow/136583561.cms
 
-- Confirmtkt Cofounders Exit ixigo As Company Unifies Bus, Train Businesses
-  Travel tech company ixigo is set to undergo a leadership reshuffle. ConfirmTkt cofounders Dinesh Kumar Kotha and Sripad Vaidya are
-  🔗 https://inc42.com/buzz/confirmtkt-cofounders-exit-ixigo-as-company-unifies-bus-train-businesses/
+- Double the riches: 13 stocks that delivered multibagger-like returns in 2025 gain up to 463% in 2026
+  13 stocks that delivered multibagger or near-multibagger returns last year remained in positive territory as of December 7. Sigma Advanced Systems led the pack with a 463% gain, followed by Cupid.
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/double-the-riches-13-stocks-that-delivered-multibagger-like-returns-in-2025-gain-up-to-463-in-2026/slideshow/136583343.cms
 
-- [Update] Travelstack IPO Falls Short Of Full Subscription, Closes At 96%
-  Traveltech company Travelstack’s IPO closed today after receiving muted interest.
-  🔗 https://inc42.com/buzz/travelstack-ipo-issue-subscribed-65-on-day-3-so-far/
-
-- Eternal CFO Calls Food Delivery Growth A Subsidy-Fuelled ‘Sugar Rush’
-  Zomato parent Eternal CFO Akshant Goyal has questioned the sustainability of the recent acceleration in India’s food delivery market.
-  🔗 https://inc42.com/buzz/eternal-cfo-calls-food-delivery-growth-a-subsidy-fuelled-sugar-rush/
+- SAT orders Sebi to share additional documents with Jane Street
+  The Securities Appellate Tribunal has mandated the Securities and Exchange Board of India to provide additional documents to Jane Street. This arises from allegations of market manipulation that led to the firm's temporary ban in July last year. Jane Street subsequently requested
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/sat-orders-sebi-to-share-additional-documents-with-jane-street/articleshow/136582332.cms
 
 - India signals Ganga Water Treaty will have to be renegotiated - The Hindu
   India signals Ganga Water Treaty will have to
   🔗 https://news.google.com/rss/articles/CBMivAFBVV95cUxQdndPaFF4Mk11aXY1WmpNRjZXbTZlRXJMSy1QSFNSalpsZEZmamFPcnlUUHVSREdmNUxWd010Y2EwY3U1SGRIZVlYd1o0d3RObWNzTVBjbHJ3Tnd0eTVOR3J0dmxva0c4Y1otS2loR2tMYjFjSnlyUFZXWFBaaGFDRHFNdUtwejRfY29iekh6c2J0cnZVN0xDQVRtWDhqU1JvVGxvWlZiZEdOWGx3bEZxRVZLUkRIaTQ2OTBMSdIBwwFBVV95cUxNM2NZRjdkZjhMRVhYeGo1TzJaenpGVWtZRnBXd2ltUDQ3R1RjVEdMRy1CQ21lU0NPZzF5ZFFTcVh5aGEyVjlENDNKaXRJaVhBLXdBalJUNjZLd1RaVEYtbTZMaGEtaWhFajdJT0ZiVjdXRmdub1ZyYTJKQTJMRUZtZGg5eXl6dVBLbFppdVdLYS16N2dDa0kwUV9ZV3BpVkdyWlJBMkRMeFdkVWhvT1BmQ09hcTRheVRXTDc2S0pMUkdHbGs?oc=5
 
-- Delhi not aware of Sheikh Hasina’s Bangladesh travel plans: Government to House panel - The Indian Express
-  Delhi not aware of Sheikh Hasina’s Bangladesh travel
-  🔗 https://news.google.com/rss/articles/CBMizgFBVV95cUxQMlBHeGJySDduNG04QklOUmtUZjFPUkRnbmptREh0ZTBDbmx2dlA2a3ZjUzhqMkhzcXhiQjFWQ3ptVHhScjgxdlNVLVllUzhDUENiRkp6TmtuSWc3NkZHeHhINE1pWE9zYVZGeWtyRGJydk1wOE0wQVdHSUlFQV84TVczdGE4VUdoV09oelczZ3NNOE5VNzQzZnlyWWJBQnE2SE55Yy1RSUFPck9xazMzWFFuRFpEVmd4SE1uRC0yZ1haTDV3Njd6WGRkV2p2UdIB1AFBVV95cUxOWDI0WVhyU0NzWkV0dDVqT3lfOVRtM3FXUUMxeHpIYmc5UGZ0QjYzWUxHYS1NNEZhdWFXTG5jWnlDcTRZM0sxNDIta2RwTnlWN3pKTFhlZlVkVnlNM3JWeGVyN0dhRmpXbl84V0Zad3ZFeF9hZUhHQVhZcl84cGJZWG04VFNBajFCLVRzWmp4S2xaMGZVVlV4WHQ4U1l0X245T2hyOHMwM05fT0FacmNPbmJfcG1zQzFNOHc3WUxaWWdkbGowY2x6MlVVZWROQmkyaDJrWQ?oc=5
+- Union Minister Kiren Rijiju represents India at High-Level Conference on Humanity in War in Jordan - News On AIR
+  Union Minister Kiren Rijiju represents India at High-Level Conference
+  🔗 https://news.google.com/rss/articles/CBMiwgFBVV95cUxNblI0S1hTVUd6TER3LUxXVVo3eGdBaWg4WWhVTXMxMFNscGViV3AtUkQxWXMxYkNnOGdabF9QNnEwZU55WW9kOThETElWcy1aeGZuR3E5UXFvOTlXQVFNVjZkWjZTTEVHb3ptVi1VcFc4a28yNzljdjdfQlRvTXYyc1ViX280eDBKQVlCRW4xQkRkVHp3alJEWEhTS01iQmtxa3pKMGFrb1d1R01xQkMwNWxWbV9iSUVVYzRybkFhcDFMUQ?oc=5
 
-- Hasina ‘key factor’ in tensions over Ganges water treaty with India: Bangladesh - The Hindu
-  Hasina ‘key factor’ in tensions over
-  🔗 https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSnA3Vjh1U0xsQXZ1RHN5UV9PNEV2dWNuZkFyMU92alc5QkNJX0poakxzdWltNkstTkZrQmhHY01wV0FWaGd3djkxUGVGMklocURxRFY3UFhjLWxSREdZR2wwQ2VNRk1jQk9lM2pxaWV1NnBlQi1VMnVvUVVkRmpRYjg2OWRDQUtfaXE2SFQtVXp3TkU5Q1pJck9nYU5CdjhkZV9HLTg2U2haOFZLd1EwcHJ1bGRicHFPTjVRUWtoRVVlY2FBckZ5NUM4SEVjR3RpWjdtUXVqUdIB3gFBVV95cUxPUXlFQ0Zsb1VibllUNGNNeUQ3OUZxZktNZHE4VENFeUt5WjJEeklHWGZucWlZaE9XOGZXSDZORk4wWHdJR3hWWlNEb09FUTRQUUJsSjBRQzl5MlZOalJaU3lCNlFjU1VKWmNWZmd6MWxjUjBDcmJsTGwzbE53ckw1UHEwb0JFWGZWVkRROGR0TUlJWDZxOUpJdk14elhZd2xNTWlEVkwwakswN0hJYVczLUFINkV6SXo2dTQxdDN1a05hLXFLUGpFME1tOVF2VGxKdVVweGdJb3NFU3FMVUE?oc=5
+- India and Oman hold 7th Coast Guard high-level meeting in New Delhi to strengthen maritime cooperation - News On AIR
+  India and Oman hold 7th Coast Guard high-level meeting in New Delhi to
+  🔗 https://news.google.com/rss/articles/CBMixwFBVV95cUxOU2R0UEJ3VzVPNzE5ZUFhV0FaZENFeXl0N2pqa2VyYTFkMjdkMGgyTEUyZ1o5Z3NFZTBBQ1pubGQ2WXlMQkQtU0xrSGlsdDEzNFViUW1EaTRJa3Z0aUh3MXpKb3prcmRPbkV4aGpPN05GdXFxZE1vWWxqT1NkTnlEd2xSTHhybXdQbVc0dkQwaGpwR0t4Vi1WSXA1T0pyYW9vSnVGOXM0eXJaSkkzSE5Hem9QRjdRYk15bmFDSjFfWm5VTllLSUFz?oc=5
 
-- 'Publish In Pak Newspapers': 26/11 Mastermind Hafiz Saeed Declared Fugitive - NDTV
-  'Publish In Pak Newspapers':
-  🔗 https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdjhWczZxU3htVmpZSjNOSkNRakZmZFFLbmVkVlFJV2Z0amx1WG1KTVFuT0lnaENLM21EZnV6c2RGRmV5OGlpYlF4SkVwTmhHVEoySmVfaWdJWThtYlVOc29lUnFwQURJNXpGd1dLRlp2NnVTN0EzOGRzVk9FYkVuYmJhX3MzTWRkd2JZdl9pNC13S2s3bi0xYnJBbzFPeEVtUGEzb3ZwWVFSMVpUSVhjVTNPS0dDS1dfTFZFdmcyYkV2a203ajgtdVZzVGNDcC1oVEJJ0gHbAUFVX3lxTE85SkNwczR0ckRoRHJQcWtsN3k5Y21nUlVkRWtROFRkZm9keU5kS1JqNlNhVnA3TGtNRmNMLWprUTBwV3B6RVp5M2tONFRmTjhoQllUQXhJZ1dsY25hMTRRV2RlREpYVnA0a3lvcDl4YXhabV9nN0pHTUtDcjE5MUROeEQ1a3hGZE04NXNNTHZVZmVtazk1Z3RYWXdVMVd3YU5xWUJrWlR2aEdEMTN6eHp4aUtaNmdWbjZJOC1BaWg2by1BSkpvc0Y3ZjVnVk4wLTVHQmh1cGNqS25Ndw?oc=5
+- Drones, commandos and goats: The hunt for a tiger on the loose in India - BBC
+  Drones, commandos and goats: The hunt for a
+  🔗 https://news.google.com/rss/articles/CBMiWEFVX3lxTE1CSk50WWVIODMyOHc4YjhhMHFWVGtSV1hJNmNkdHNuTTlJenJVSVF1b0hSZXhsYXJjUTVlTGxmMDVzQk1zbUFPSzlaWG9nc2M4X1ZLZ2p5dTc?oc=5
 
-- India rejects Pakistan’s baseless claims over Balochistan mine attack - News On AIR
-  India rejects Pakistan’s baseless claims over
-  🔗 https://news.google.com/rss/articles/CBMimgFBVV95cUxQNV9mbHd6bllMN0NDY0pqZHNXTTVSU3lWS3NkeGV3Q3R6LUFHbmUyVkpBX3JIdlNPRmRkRlAtSzY0OFRCTzVjSlg4NkhkSXNCNkxwLW9xRXR5clMtY0kzZ1Y4ZHpyby1tNS02X1dOa0o3RGZkMWM4dHY0djdYeXNxVUxsMXZzYW1vcnpibzRDUWFrdTBuZXJ0cENB?oc=5
+- India quarantines over 400 people after Nipah outbreak deaths - Al Jazeera
+  India quarantines over 400 people after
+  🔗 https://news.google.com/rss/articles/CBMipAFBVV95cUxQSnk5ekFVX0FqaXNkR2FEN0lUcHdHVV9EYi1pTUF2SGNnM2RKRDFZQlM1TV81N2dCdFdYb3NtampqdGVsWDNtRnh2cU1Rb1BCclVLZnkxbVNqWWZuOEI5U0d5RTZRajhHU0VEOFUyS19QbC1NcFhEdXd5YjhOWE45WVRXX1p6WE5QeXliSGJtOU9NX2VHaTFtaWJPWTNyeDJaTEo0adIBqgFBVV95cUxOQXhBV3RaemdYODN0a19fakZUbHM0TW45aHNwN2RRMWRQdDZOZ2dER2tZUF9faDd6OWlnV0pVV0VqUEV0MDJnckQtSGtZd1g5b1I0LW1VNU1scEs3azNaUGYyV2ZsMVZvM1N4MmZhLTVhYW1GcUZRdlFUblpCYVV3WUFLZFpnV3pZV1dMS2VCeTg2MG94Zm1Jb1d5MjR2V0VEV3FTN2VZR2lodw?oc=5
+
+- Eyeing Comprehensive AMC Offering By March 2027: Angel One Strategy Chief
+  The combined total active user base for India&#8217;s stock brokers fell marginally (just under 1%) to 4.59 Cr in October.
+  🔗 https://inc42.com/buzz/comprehensive-amc-offering-angel-one-strategy-chief/
+
+- Eternal Shares Hits All-Time High, Market Cap Crosses $42 Bn
+  Shares of Eternal, the parent of Zomato and Blinkit, climbed nearly 7% to an all-time high of ₹
+  🔗 https://inc42.com/buzz/eternal-shares-hits-all-time-high-market-cap-crosses-42-bn/
+
+- 2026 In Review: How Paytm Cracked The Profitability Code
+  Even as early as January 2026, Paytm already knew it was going to be a milestone year for the company.
+  🔗 https://inc42.com/features/2026-in-review-how-paytm-cracked-the-profitability-code/
+
+- PhonePe To Acquire Flipkart’s Lending Arm For ₹56.7 Cr
+  Fintech major PhonePe is set to acquire Flipkart’s lending arm, FlipkART Finance Pvt Ltd (FFPL), for ₹56.
+  🔗 https://inc42.com/buzz/phonepe-to-acquire-flipkarts-lending-arm-for-%e2%82%b956-7-cr/
+
+- Apple Outage Hits App Store, Music, TV In India And Other Countries
+  Apple’s App Store, Apple Music, Apple TV, iTunes Store, and Podcasts faced disruptions today, affecting users across multiple countries.
+  🔗 https://inc42.com/buzz/apple-outage-hits-app-store-music-tv-in-india-and-other-countries/
+
+- India signals Ganga Water Treaty will have to be renegotiated - The Hindu
+  India signals Ganga Water Treaty will have to
+  🔗 https://news.google.com/rss/articles/CBMivAFBVV95cUxQdndPaFF4Mk11aXY1WmpNRjZXbTZlRXJMSy1QSFNSalpsZEZmamFPcnlUUHVSREdmNUxWd010Y2EwY3U1SGRIZVlYd1o0d3RObWNzTVBjbHJ3Tnd0eTVOR3J0dmxva0c4Y1otS2loR2tMYjFjSnlyUFZXWFBaaGFDRHFNdUtwejRfY29iekh6c2J0cnZVN0xDQVRtWDhqU1JvVGxvWlZiZEdOWGx3bEZxRVZLUkRIaTQ2OTBMSdIBwwFBVV95cUxNM2NZRjdkZjhMRVhYeGo1TzJaenpGVWtZRnBXd2ltUDQ3R1RjVEdMRy1CQ21lU0NPZzF5ZFFTcVh5aGEyVjlENDNKaXRJaVhBLXdBalJUNjZLd1RaVEYtbTZMaGEtaWhFajdJT0ZiVjdXRmdub1ZyYTJKQTJMRUZtZGg5eXl6dVBLbFppdVdLYS16N2dDa0kwUV9ZV3BpVkdyWlJBMkRMeFdkVWhvT1BmQ09hcTRheVRXTDc2S0pMUkdHbGs?oc=5
+
+- Union Minister Kiren Rijiju represents India at High-Level Conference on Humanity in War in Jordan - News On AIR
+  Union Minister Kiren Rijiju represents India at High-Level Conference
+  🔗 https://news.google.com/rss/articles/CBMiwgFBVV95cUxNblI0S1hTVUd6TER3LUxXVVo3eGdBaWg4WWhVTXMxMFNscGViV3AtUkQxWXMxYkNnOGdabF9QNnEwZU55WW9kOThETElWcy1aeGZuR3E5UXFvOTlXQVFNVjZkWjZTTEVHb3ptVi1VcFc4a28yNzljdjdfQlRvTXYyc1ViX280eDBKQVlCRW4xQkRkVHp3alJEWEhTS01iQmtxa3pKMGFrb1d1R01xQkMwNWxWbV9iSUVVYzRybkFhcDFMUQ?oc=5
+
+- India and Oman hold 7th Coast Guard high-level meeting in New Delhi to strengthen maritime cooperation - News On AIR
+  India and Oman hold 7th Coast Guard high-level meeting in New Delhi to
+  🔗 https://news.google.com/rss/articles/CBMixwFBVV95cUxOU2R0UEJ3VzVPNzE5ZUFhV0FaZENFeXl0N2pqa2VyYTFkMjdkMGgyTEUyZ1o5Z3NFZTBBQ1pubGQ2WXlMQkQtU0xrSGlsdDEzNFViUW1EaTRJa3Z0aUh3MXpKb3prcmRPbkV4aGpPN05GdXFxZE1vWWxqT1NkTnlEd2xSTHhybXdQbVc0dkQwaGpwR0t4Vi1WSXA1T0pyYW9vSnVGOXM0eXJaSkkzSE5Hem9QRjdRYk15bmFDSjFfWm5VTllLSUFz?oc=5
+
+- Drones, commandos and goats: The hunt for a tiger on the loose in India - BBC
+  Drones, commandos and goats: The hunt for a
+  🔗 https://news.google.com/rss/articles/CBMiWEFVX3lxTE1CSk50WWVIODMyOHc4YjhhMHFWVGtSV1hJNmNkdHNuTTlJenJVSVF1b0hSZXhsYXJjUTVlTGxmMDVzQk1zbUFPSzlaWG9nc2M4X1ZLZ2p5dTc?oc=5
+
+- India quarantines over 400 people after Nipah outbreak deaths - Al Jazeera
+  India quarantines over 400 people after
+  🔗 https://news.google.com/rss/articles/CBMipAFBVV95cUxQSnk5ekFVX0FqaXNkR2FEN0lUcHdHVV9EYi1pTUF2SGNnM2RKRDFZQlM1TV81N2dCdFdYb3NtampqdGVsWDNtRnh2cU1Rb1BCclVLZnkxbVNqWWZuOEI5U0d5RTZRajhHU0VEOFUyS19QbC1NcFhEdXd5YjhOWE45WVRXX1p6WE5QeXliSGJtOU9NX2VHaTFtaWJPWTNyeDJaTEo0adIBqgFBVV95cUxOQXhBV3RaemdYODN0a19fakZUbHM0TW45aHNwN2RRMWRQdDZOZ2dER2tZUF9faDd6OWlnV0pVV0VqUEV0MDJnckQtSGtZd1g5b1I0LW1VNU1scEs3azNaUGYyV2ZsMVZvM1N4MmZhLTVhYW1GcUZRdlFUblpCYVV3WUFLZFpnV3pZV1dMS2VCeTg2MG94Zm1Jb1d5MjR2V0VEV3FTN2VZR2lodw?oc=5
+
+- India signals Ganga Water Treaty will have to be renegotiated - The Hindu
+  India signals Ganga Water Treaty will have to
+  🔗 https://news.google.com/rss/articles/CBMivAFBVV95cUxQdndPaFF4Mk11aXY1WmpNRjZXbTZlRXJMSy1QSFNSalpsZEZmamFPcnlUUHVSREdmNUxWd010Y2EwY3U1SGRIZVlYd1o0d3RObWNzTVBjbHJ3Tnd0eTVOR3J0dmxva0c4Y1otS2loR2tMYjFjSnlyUFZXWFBaaGFDRHFNdUtwejRfY29iekh6c2J0cnZVN0xDQVRtWDhqU1JvVGxvWlZiZEdOWGx3bEZxRVZLUkRIaTQ2OTBMSdIBwwFBVV95cUxNM2NZRjdkZjhMRVhYeGo1TzJaenpGVWtZRnBXd2ltUDQ3R1RjVEdMRy1CQ21lU0NPZzF5ZFFTcVh5aGEyVjlENDNKaXRJaVhBLXdBalJUNjZLd1RaVEYtbTZMaGEtaWhFajdJT0ZiVjdXRmdub1ZyYTJKQTJMRUZtZGg5eXl6dVBLbFppdVdLYS16N2dDa0kwUV9ZV3BpVkdyWlJBMkRMeFdkVWhvT1BmQ09hcTRheVRXTDc2S0pMUkdHbGs?oc=5
+
+- Union Minister Kiren Rijiju represents India at High-Level Conference on Humanity in War in Jordan - News On AIR
+  Union Minister Kiren Rijiju represents India at High-Level Conference
+  🔗 https://news.google.com/rss/articles/CBMiwgFBVV95cUxNblI0S1hTVUd6TER3LUxXVVo3eGdBaWg4WWhVTXMxMFNscGViV3AtUkQxWXMxYkNnOGdabF9QNnEwZU55WW9kOThETElWcy1aeGZuR3E5UXFvOTlXQVFNVjZkWjZTTEVHb3ptVi1VcFc4a28yNzljdjdfQlRvTXYyc1ViX280eDBKQVlCRW4xQkRkVHp3alJEWEhTS01iQmtxa3pKMGFrb1d1R01xQkMwNWxWbV9iSUVVYzRybkFhcDFMUQ?oc=5
+
+- India and Oman hold 7th Coast Guard high-level meeting in New Delhi to strengthen maritime cooperation - News On AIR
+  India and Oman hold 7th Coast Guard high-level meeting in New Delhi to
+  🔗 https://news.google.com/rss/articles/CBMixwFBVV95cUxOU2R0UEJ3VzVPNzE5ZUFhV0FaZENFeXl0N2pqa2VyYTFkMjdkMGgyTEUyZ1o5Z3NFZTBBQ1pubGQ2WXlMQkQtU0xrSGlsdDEzNFViUW1EaTRJa3Z0aUh3MXpKb3prcmRPbkV4aGpPN05GdXFxZE1vWWxqT1NkTnlEd2xSTHhybXdQbVc0dkQwaGpwR0t4Vi1WSXA1T0pyYW9vSnVGOXM0eXJaSkkzSE5Hem9QRjdRYk15bmFDSjFfWm5VTllLSUFz?oc=5
+
+- Drones, commandos and goats: The hunt for a tiger on the loose in India - BBC
+  Drones, commandos and goats: The hunt for a
+  🔗 https://news.google.com/rss/articles/CBMiWEFVX3lxTE1CSk50WWVIODMyOHc4YjhhMHFWVGtSV1hJNmNkdHNuTTlJenJVSVF1b0hSZXhsYXJjUTVlTGxmMDVzQk1zbUFPSzlaWG9nc2M4X1ZLZ2p5dTc?oc=5
+
+- India quarantines over 400 people after Nipah outbreak deaths - Al Jazeera
+  India quarantines over 400 people after
+  🔗 https://news.google.com/rss/articles/CBMipAFBVV95cUxQSnk5ekFVX0FqaXNkR2FEN0lUcHdHVV9EYi1pTUF2SGNnM2RKRDFZQlM1TV81N2dCdFdYb3NtampqdGVsWDNtRnh2cU1Rb1BCclVLZnkxbVNqWWZuOEI5U0d5RTZRajhHU0VEOFUyS19QbC1NcFhEdXd5YjhOWE45WVRXX1p6WE5QeXliSGJtOU9NX2VHaTFtaWJPWTNyeDJaTEo0adIBqgFBVV95cUxOQXhBV3RaemdYODN0a19fakZUbHM0TW45aHNwN2RRMWRQdDZOZ2dER2tZUF9faDd6OWlnV0pVV0VqUEV0MDJnckQtSGtZd1g5b1I0LW1VNU1scEs3azNaUGYyV2ZsMVZvM1N4MmZhLTVhYW1GcUZRdlFUblpCYVV3WUFLZFpnV3pZV1dMS2VCeTg2MG94Zm1Jb1d5MjR2V0VEV3FTN2VZR2lodw?oc=5
 
 - Buy HDFC Bank; target of Rs 1,850: ICICI Securities
   ICICI Securities is bullish on HDFC Bank has recommended buy rating on the stock with a target price of Rs 1,850.
@@ -189,4 +249,4 @@
   🔗 https://www.moneycontrol.com/news/technology/india-travel-trends-search-for-spiritual-destinations-surges-97-delhi-scores-highinquiries_17530161.html
 
 
-_Last updated: 2026-12-08 23:00:48 UTC_
+_Last updated: 2026-12-09 09:08:50 UTC_
