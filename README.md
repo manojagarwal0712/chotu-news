@@ -4,249 +4,261 @@
   India signals Ganga Water Treaty will have to
   🔗 https://news.google.com/rss/articles/CBMivAFBVV95cUxQdndPaFF4Mk11aXY1WmpNRjZXbTZlRXJMSy1QSFNSalpsZEZmamFPcnlUUHVSREdmNUxWd010Y2EwY3U1SGRIZVlYd1o0d3RObWNzTVBjbHJ3Tnd0eTVOR3J0dmxva0c4Y1otS2loR2tMYjFjSnlyUFZXWFBaaGFDRHFNdUtwejRfY29iekh6c2J0cnZVN0xDQVRtWDhqU1JvVGxvWlZiZEdOWGx3bEZxRVZLUkRIaTQ2OTBMSdIBwwFBVV95cUxNM2NZRjdkZjhMRVhYeGo1TzJaenpGVWtZRnBXd2ltUDQ3R1RjVEdMRy1CQ21lU0NPZzF5ZFFTcVh5aGEyVjlENDNKaXRJaVhBLXdBalJUNjZLd1RaVEYtbTZMaGEtaWhFajdJT0ZiVjdXRmdub1ZyYTJKQTJMRUZtZGg5eXl6dVBLbFppdVdLYS16N2dDa0kwUV9ZV3BpVkdyWlJBMkRMeFdkVWhvT1BmQ09hcTRheVRXTDc2S0pMUkdHbGs?oc=5
 
-- Union Minister Kiren Rijiju represents India at High-Level Conference on Humanity in War in Jordan - News On AIR
-  Union Minister Kiren Rijiju represents India at High-Level Conference
-  🔗 https://news.google.com/rss/articles/CBMiwgFBVV95cUxNblI0S1hTVUd6TER3LUxXVVo3eGdBaWg4WWhVTXMxMFNscGViV3AtUkQxWXMxYkNnOGdabF9QNnEwZU55WW9kOThETElWcy1aeGZuR3E5UXFvOTlXQVFNVjZkWjZTTEVHb3ptVi1VcFc4a28yNzljdjdfQlRvTXYyc1ViX280eDBKQVlCRW4xQkRkVHp3alJEWEhTS01iQmtxa3pKMGFrb1d1R01xQkMwNWxWbV9iSUVVYzRybkFhcDFMUQ?oc=5
+- What is the Ganga Water Treaty and where do India and Bangladesh stand? | Explained - The Hindu
+  What is the Ganga Water Treaty and where do India and Bangladesh stand
+  🔗 https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSmNxR25MSm9iYTZrTGNNNF9vQnVzYkRIX1Bjb0hHSWEyM1MxVEVidk5qWHczeGxja20wVVRnQndxY0xaNklYandaeVFIbjdoNG5FajZ3ZDFOdktMYkJ1X0hoeGpkc2IwR2t3WGQtQ05TcUxCdXhUQXFLby1DdU13N2hTTl9sby1rVUlFblF4anQ0RFMyV0VJTnpsZjd0c29nOUdXQWVud1F5WkpBVjBFZHZVdExVT2VWdjl5bDEzQUJsTVpMdXhlQ9IBzwFBVV95cUxQMEZOR1NvM0tsS2Q4OVJ3cU5Ncy03NHZicmI5OTE0REp4ZnAwUHppaWJ4YUc2V0ZzZ0ViVUI1YWhoVFNUTGZQODNJWUFVeUhhc1BsVkNyTlVCelItTTExZDZTQ0dnZ3Q3WnU1V05oQmJnNHBZU05nMG1MYkNJYWoweUlKWHpKNHNQS3Z6YjNMMEgxUTFMT0E2MmptWUVTTHZ3NE1SVGZJOEZ1RDdvbEZSXzhST3R1aVlGNWlXMTRCQkVTV19VbW9yVXRBSUt2OWc?oc=5
 
-- India and Oman hold 7th Coast Guard high-level meeting in New Delhi to strengthen maritime cooperation - News On AIR
-  India and Oman hold 7th Coast Guard high-level meeting in New Delhi to
-  🔗 https://news.google.com/rss/articles/CBMixwFBVV95cUxOU2R0UEJ3VzVPNzE5ZUFhV0FaZENFeXl0N2pqa2VyYTFkMjdkMGgyTEUyZ1o5Z3NFZTBBQ1pubGQ2WXlMQkQtU0xrSGlsdDEzNFViUW1EaTRJa3Z0aUh3MXpKb3prcmRPbkV4aGpPN05GdXFxZE1vWWxqT1NkTnlEd2xSTHhybXdQbVc0dkQwaGpwR0t4Vi1WSXA1T0pyYW9vSnVGOXM0eXJaSkkzSE5Hem9QRjdRYk15bmFDSjFfWm5VTllLSUFz?oc=5
+- India's "Migratory Birds" Reply To Bangladesh's Drone Incursions Charge - NDTV
+  India's "Migratory Birds
+  🔗 https://news.google.com/rss/articles/CBMirAFBVV95cUxNNmhuTFFnQlhoc3Job0VHMXNkNDlQOFFZM1pnR2RNbG4xRzFlVF9pNWNQZURfb1FRd21FdHpCalFCNVg3WnlyVjNEX0JhSVk3alVSZy1OSEdmUUN3bW5pZkhCbU1NaWdxbThnaXQ2Yml5bkJ3RFR0T1BfZFBhMDF6N2VXaWtDQ3hHVUpUYkszanVuZHdjSG5hTGNtazR0T3lfanFjVFJmeTBNMF9K0gG0AUFVX3lxTE0td1JQdkNRQVoxeDNmOThLc09wVTRGcTliSFBWY1Jmb3VXOFk5N2lFQkhTLU5zRXFzdWlUR3l2SVpYdmRrdzZlQVJpUVQzUlpoVHBxTTdXb1VkV0dwQjl2MDFhNm1LeldmTjYwWUZsbWxXS3czNHBpSkhBSmZXVHFMdjNLelhRQ1MwOG5oLWNuZUdDcGhXVUR5WlUxd1BhQ1RqTldfaE9QcWtHYUVUcVdPcEIwcg?oc=5
 
-- Drones, commandos and goats: The hunt for a tiger on the loose in India - BBC
-  Drones, commandos and goats: The hunt for a
-  🔗 https://news.google.com/rss/articles/CBMiWEFVX3lxTE1CSk50WWVIODMyOHc4YjhhMHFWVGtSV1hJNmNkdHNuTTlJenJVSVF1b0hSZXhsYXJjUTVlTGxmMDVzQk1zbUFPSzlaWG9nc2M4X1ZLZ2p5dTc?oc=5
+- Why US Fed Hiked Interest Rates And What It Means For India, World Economy - NDTV
+  The US Fed has raised interest rates for the first time in
+  🔗 https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNGZsRk1SOS1nNzFPM25sQUJlUDZwTXZNeU9BSVd2cFJLSTB1aXZIMGppVDk1ZEV2WGdvWUJ0MlA4cmR1ME11MkJNYm1IU1dEenJLa01CblgwbkVUUG00bjVPbVVnenpvMi1TejdXa3Rxb2F4RHNIblc5VHY5UXRnNGhtMWpULUhZc3ZaTk0xbmxwbG1xMlR2WURuMnppYU5nTC1vX2xZN2lZbVA1Z3pMdklVaTdTeXJf0gHAAUFVX3lxTE4wQ1pfQkt4Q2psRjdVVHpNdjhHNnlueUpnSzBuYXE3TmxSYm5ad3NEYUpOQVIydFllYmtObHNCUUxEMDh4TEdGeFRBOFg0aVNIM0RKZUJqNHhjUU1TdEIwc1Z2aERaU3Qxa01rR2tJd3I2cFF2MW5xVFZWZU94S1RxbXhoa0JCTGI2MnZPYVBVLXRiYm0tNzJOTUpZdThJTTJ4aEhOZ1dBRkUtN3NnX09GQkZQUklJUXU0S3dpbDg4bQ?oc=5
 
-- India quarantines over 400 people after Nipah outbreak deaths - Al Jazeera
-  India quarantines over 400 people after
-  🔗 https://news.google.com/rss/articles/CBMipAFBVV95cUxQSnk5ekFVX0FqaXNkR2FEN0lUcHdHVV9EYi1pTUF2SGNnM2RKRDFZQlM1TV81N2dCdFdYb3NtampqdGVsWDNtRnh2cU1Rb1BCclVLZnkxbVNqWWZuOEI5U0d5RTZRajhHU0VEOFUyS19QbC1NcFhEdXd5YjhOWE45WVRXX1p6WE5QeXliSGJtOU9NX2VHaTFtaWJPWTNyeDJaTEo0adIBqgFBVV95cUxOQXhBV3RaemdYODN0a19fakZUbHM0TW45aHNwN2RRMWRQdDZOZ2dER2tZUF9faDd6OWlnV0pVV0VqUEV0MDJnckQtSGtZd1g5b1I0LW1VNU1scEs3azNaUGYyV2ZsMVZvM1N4MmZhLTVhYW1GcUZRdlFUblpCYVV3WUFLZFpnV3pZV1dMS2VCeTg2MG94Zm1Jb1d5MjR2V0VEV3FTN2VZR2lodw?oc=5
+- Sports Minister Mansukh Mandaviya and Telangana CM to inaugurate Khelo India Youth Games in Hyderabad tomorrow - News On AIR
+  Sports Minister Mansukh Mandaviya and Telangana CM to inaugurate
+  🔗 https://news.google.com/rss/articles/CBMiwAFBVV95cUxPN0NYVEl4el9DaGhoclBnWGpmQWVqMjhkanZlQXVhUFpBczNrSE53LXpyT21OWnYwSzFFRUNCUWttcVdySXB0R2JHS3dLTm9EVncwQ0dQMUVVVTZITEg1akdjLUhZajVtaDM0aGpvV1pMOUozWnhXbGZFT05BWU1UWXVlSXhBa0p6azF1b1pYdmxSZl9lZTRUZEJ5d2d6Tl9XZHkzUE1UNjlqdWU5MDFqTzM2NFozOVhNZEZjT3JFU0c?oc=5
+
+- AI Shakes the Technology That Protects the World’s Secrets - Bloomberg
+  AI Shakes the Technology That Protect
+  🔗 https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbTNzSUQwSzRzMjFIMHR4cno0QXltU281S05mZC1rbDhMYW1Dd2JfM1VCZUVnZURseHh0dkJYaEl5bk9YQzF2X0N0eFRNLXRDcGdEUXpVLU10UXA0M2lGR3pYZW4zdmZma0I5c1UxMG9CbkZrS2Jsc3Q1TWNkN2MtVE5GdFl6VDJfNE9QUzdKQ2xjMk0zUjBGZnlrM1RPMnliRHAyaWJsc2ZCOWlja3VGUW5EWUZwa3dpZVhn?oc=5
 
 - Durham university supercomputer to test new AI technology - BBC
   Durham university supercomputer to
   🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWTUxkYWY0cFRGcjEzbk55WGRIUTZvSmVCNjZWVkI5My1QVmVRTzdPS2RKWk9ibEF0bjN6YjdBNEUxTGpLVVA3RDFGZFRsMmNvSThZb2ZlMlh2cnM?oc=5
 
-- AI Shakes the Technology That Protects the World’s Secrets - Bloomberg.com
-  AI Shakes the Technology That Protect
-  🔗 https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbTNzSUQwSzRzMjFIMHR4cno0QXltU281S05mZC1rbDhMYW1Dd2JfM1VCZUVnZURseHh0dkJYaEl5bk9YQzF2X0N0eFRNLXRDcGdEUXpVLU10UXA0M2lGR3pYZW4zdmZma0I5c1UxMG9CbkZrS2Jsc3Q1TWNkN2MtVE5GdFl6VDJfNE9QUzdKQ2xjMk0zUjBGZnlrM1RPMnliRHAyaWJsc2ZCOWlja3VGUW5EWUZwa3dpZVhn?oc=5
+- What is neuralese, the AI ‘language’ Microsoft is warning about? - Al Jazeera
+  Microsoft is warning about the dangers of
+  🔗 https://news.google.com/rss/articles/CBMiowFBVV95cUxNSG5EZms1S0NZOGxOQlFNdkpVV2o1bUtVTUd2dHlsM3ZDMng3TTBJSDNFVExNeG1qdEhKMVYxV0x0MWhCYmlvb21kWDdhaDh4eVpjS2ZObkFoUFkyelgzZF9yLUdNdXRSa1RBVzBDbjljN0c3VF93NjBfUTJpUzRtZW96OGlXWDJ4MnVGNU9ZeHJiSnpNTUVKRW1lbGR6ZVNOZWFz0gGoAUFVX3lxTE4tMzI1R0w4Z0hVdW5yblM0b0VaMm5NQlUwM0k1SG9rRjRiYnIzRDJ1Q0l1a240VzAzaWhwc0tTQzdNZzJCNU16QllnSXBVX3lWM0RTZ20zQm4zNWl3aEQ0VlBnYlhXRlBUMTg2MU1WRjBFSHQ2X0FZbTZvOGtrNnc0LW1GbEtESlYxWGFMb2xRbHhtMjNDbzA3N0pPdkZTWHNCZDlyZ3ZvVg?oc=5
+
+- HFCL Board approves demerger to sharpen business focus, drive efficiency - ET Telecom
+  ET Telecom is one of the largest
+  🔗 https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcVJVSWZPelNBYTdaeWFwTFVoSW9kTUhubVNnN2JCQ2J4ZzQ4ZTVUbWV3VF9mbUVtOXlsdXRMM3gwNm1VSDRRczRHX0tYc2RkSlY3MDZjX3Y2OHotYjc2ZmFHNWRSQ19BSW9DMlNsR0hEcnBVenFkeHBvTEpKNGYycVdYY01oVTJMYTY5cVJ4MjFpaVNkaEk0YklYaHFXY05sTHduVk5vMVN6OC1hTWtBRzI4a3ZGVmNMbUZaZnZHTy1UbGhhdnFQSkE0RXM2RFdUZW9ibGdkTdIB3AFBVV95cUxPdEVZYlZBOGhlalpseWp4RDAyRzBNLTFJOXh2bUhQbllmNm50MW1oalBWMFRZR1d3QnpKMFM2cnZlT3ZjS0tueWh1Q3FCaFl5Q3J6eGhPa2tUWFhsa05MTi1NOF9WUGlNWTJGSlAtOXVTMXJBMzlSeTJBaDhWUy1JbUNiZERzV3NRMlJ3WEQwSDQtLTM1T2RfWTJsX3ItVUw0ZVZRN040OWpXNkJaM3pFMm1yZEZrdnFDd1ViRzVhdHluQXA3TDRxZ2Ewa3lSOXgwSmhGUXlrRUlVekl0?oc=5
 
 - Senate motion to block Trump from sharing nuclear technology with Saudi Arabia fails - The Guardian
   Senate motion to block Trump from sharing nuclear technology with Saudi Arabia
   🔗 https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTndRMFFOZHNIN2EtZ1JwaDJhVnlOV0t0ZkZOalFmV3JBTnVUTDRyUlhoSjhocjJCMGlIN1lEcXlkYzF0MnpFQnl0bG9hT2FINzYxN3U4UURzYmRTWkI1YzFkbks4YXdzNzYyVVVjMTZVVzZQVzVJaWhUMU9JRlZQVkMwNjhhcnRL?oc=5
 
-- AI safety can't wait—We need bold action now to protect the public - The Official Microsoft Blog
-  The official Microsoft blog says the company is taking action on AI
-  🔗 https://news.google.com/rss/articles/CBMickFVX3lxTE51VXVIVUdEVWw1SWtrRV90aXdqNEE1bGExanBwbDE5R1BPSDlTa3ZaVHg3UmRtb25HNG1NUmNyRnZpTnA3aWJENHhPMnlSdFJBSzFpR0tHWm9Xb0pDNGkzU2pJTU9ONFBwbjcyeFdfeVBtdw?oc=5
+- Wipro turns to outside talent as growth remains elusive
+  Eight of Wipro’s 10 global leadership appointments over the past eight months have been external hires, four of them from Accenture. The hiring marks a departure from CEO Pallia's earlier reliance on homegrown talent.
+  🔗 https://www.livemint.com/companies/news/wipro-leadership-team-changes-ceo-srini-pallia-11796808686385.html
 
-- World on borrowed time with AI safety, Microsoft warns - BBC
-  World on borrowed time with AI safety
-  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wbS1sUUhPbTduclBFVmw1TV81REZFYlVza1AzbVlab2haa1JTSHE1S1RjVlN4VlIzMWkzZDQ3WDBrVEU4ckYyc2J3Wk0yOEtpSnRBWGVNVVpaZ2c?oc=5
+- Oolka raises $45 million led by Bessemer Venture and Prosus to expand AI-led financial services
+  The funding will help the startup scale its AI agent Dhruva, which aims to guide users across credit and personal finance.
+  🔗 https://www.livemint.com/companies/oolka-raises-45-mn-led-by-bessemer-prosus-to-expand-ai-led-financial-services-11796806389237.html
 
-- PhonePe's changing business mix offers investors a new IPO story
-  The fintech turned profitable in H1 FY27 as lending and merchant services gained ground. The
-  🔗 https://www.livemint.com/companies/news/phonepe-turns-profitable-h1-fy27-ipo-plans-lending-revenue-growth-11796797977530.html
+- Beyond likes and views, e-commerce firms want creators to deliver sales
+  E-commerce platforms seek clearer returns on marketing spends. Creator affiliate programmes have gained ground. Content creators earn a commission on each sale.
+  🔗 https://www.livemint.com/companies/creator-affiliate-programmes-ecommerce-myntra-meesho-amazon-snapdeal-11796798730180.html
 
-- Delhi HC rejects Novo Nordisk's plea to stop Torrent from manufacturing oral semaglutide
-  Novo has also filed a separate case against Dr Red
-  🔗 https://www.livemint.com/companies/news/novo-nordisk-plea-vs-torrent-oral-semaglutide-weight-loss-drug-11796800484838.html
+- Apollo CEO warns of some risks to AI ecosystem if Nvidia steps back
+  
+  🔗 https://www.livemint.com/companies/apollo-ceo-warns-of-some-risks-to-ai-ecosystem-if-nvidia-steps-back-11796841387644.html
 
-- Tata Sons IPO listing: Who are Saurabh Agrawal and Ankur Verma? Meet key men leading the highly-awaited issue process
-  Tata Sons Group CFO Saurabh Agrawal and Chief Strategy Officer Ankur Verma are in focus. Both bring around two decades of experience in investment banking
-  🔗 https://www.livemint.com/companies/people/tata-sons-ipo-listing-who-are-saurabh-agrawal-and-ankur-verma-meet-key-men-leading-the-highly-awaited-issue-process-11796801921502.html
+- US to Loan Hawaiian Electric $3 Billion for Grid Upgrades
+  The Trump administration is offering $3 billion in financing to Hawaiian Electric Industries. The money will be used to upgrade a power plant and take other steps.
+  🔗 https://www.livemint.com/companies/us-to-loan-hawaiian-electric-3-billion-for-grid-upgrades-11796841361086.html
 
-- After Zerodha co-founder Nikhil Kamath abandons plan for Startup City, Karnataka, TN, Andhra leaders welcome investor
-  Karnataka, Andhra Pradesh, Bihar and Tamil Nadu have invited Zerodha co-founder Nikhil Kamath to set up
-  🔗 https://www.livemint.com/companies/news/after-zerodha-co-founder-nikhil-kamath-abandons-plan-for-startup-city-karnataka-tn-andhra-leaders-welcome-investor-11796801045190.html
+- Asia markets stage relief rally after US Fed rate hike; Sensex, Nifty in focus
+  The US Federal Reserve lifted its policy rate by 25 bps to a 4.00% to 4.25%
+  🔗 https://www.livemint.com/market/stock-market-news/asia-markets-stage-relief-rally-after-us-fed-rate-hike-sensex-nifty-in-focus-11796865946452.html
 
-- Suryakumar Yadav buys stake in The Sweet Change as startup raises  ₹7.5 crore: ‘I felt an immediate connection’
-  Suryakumar Yadav has invested in The Sweet Change, which raised  ₹7
-  🔗 https://www.livemint.com/companies/suryakumar-yadav-buys-stake-in-the-sweet-change-as-startup-raises-7-5-crore-i-felt-an-immediate-connection-11796797703444.html
+- Stock market outlook today, 10 Dec:Sensex, Nifty prediction-DJIA, S&amp;P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues
+  Indian benchmarks are expected to open flat to lower on Thursday amid mixed global cues and crude near $90 a barrel. Sensex and Nifty ended slightly higher Wednesday but remain range-bound
+  🔗 https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-10-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cue-11796863440292.html
 
-- Defence stocks to buy: Nomura picks HAL, BEL and GE Vernova T&amp;D; sees up to 43% gains | Check targets, rationale
-  Nomura expects higher government investment to support defence and infrastructure stocks. It named HAL, BEL and GE Vernova T&amp;amp;D India as Buy picks.
-  🔗 https://www.livemint.com/market/stock-market-news/defence-stocks-to-buy-nomura-picks-hal-bel-and-ge-vernova-t-d-sees-up-to-43-potengains-check-targets-rational-11796804607411.html
+- ‘Kumbh-like frenzy’ in markets, but earnings growth could keep returns afloat: Raamdeo Agrawal
+  While equities have taken a beating since March, earnings have picked up sharply through October, says Raamdeo Agrawal, chairman and co-founder
+  🔗 https://www.livemint.com/market/stock-market-news/kumbhlike-frenzy-in-markets-but-earnings-growth-could-keep-returns-afloat-raamdeo-agrawal-11796812437179.html
 
-- Top 4 stocks to buy; up to 21% upside: Jefferies picks Fortis, Tata Consumer, Star Health, UPL; check price targets
-  Jefferies has recommended buy rating on Fortis Healthcare, Tata Consumer Products, Start Health, and UPL Ltd.
-  🔗 https://www.livemint.com/market/stock-market-news/top-4-stocks-to-buy-up-to-21-upside-jefferies-picks-fortis-tata-consumer-star-health-upl-check-price-targets-11796804666113.html
+- Stock recommendations for 10 December from MarketSmith India
+  MarketSmith India reveals its top stock recommendations for today, 10 December. Get expert insights into
+  🔗 https://www.livemint.com/market/stock-market-news/stock-recommendations-for-10-december-from-marketsmith-india-11796822950235.html
 
-- Shukra Medtech shares near record high after JV with South Korean company; should you buy? Target price, stop-loss
-  Shukra Medtech share price today opened with an upside gap at  ₹103 and touched an
-  🔗 https://www.livemint.com/market/stock-market-news/shukra-medtech-shares-near-record-high-after-jv-with-south-korean-company-should-you-buy-target-price-stoploss-11796801449327.html
+- Three smallcap stocks with order books greater than their market cap
+  These three infrastructure companies have order books several times their market value
+  🔗 https://www.livemint.com/market/stock-market-news/small-cap-stocks-knr-constructions-power-mech-projects-welspun-enterprises-share-price-11796821527902.html
 
-- NIIT Learning Systems shares hit 20% upper circuit on first-ever buyback announcement, up 30% in 2-week| What's ahead?
-  NIIT Learning Systems shares hit the 20% upper circuit after the company said its board would consider a share buyback. Q2 FY27 revenue rose 11.1
-  🔗 https://www.livemint.com/market/stock-market-news/niit-learning-systems-shares-hit-20-upper-circuit-on-first-ever-buyback-announcement-up-30-in-2-week-whats-ahead-11796802910799.html
+- Australian cyber breaches mount in 2026
+  Australian cyber
+  🔗 https://www.livemint.com/technology/australian-cyber-breaches-mount-in-2026-11796863888198.html
 
-- AI stock Quick Heal Technologies shares soar 54% in a week, up 15% today after Microsoft warning on cybersecurity; Buy?
-  Quick Heal Technologies shares climbed over 15% intraday, extending weekly gains to about 50%. Despite strategic customer wins, the company reported weaker quarterly revenue and
-  🔗 https://www.livemint.com/market/stock-market-news/ai-stock-quick-heal-technologies-shares-soar-54-in-a-week-up-15-today-after-microsoft-warning-on-cybersecurity-buy-11796802463026.html
+- ECB reviews banks readiness for AI, quantum-era encryption risks
+  ECB reviews banks
+  🔗 https://www.livemint.com/technology/ecb-reviews-banks-readiness-for-ai-quantum-era-encryption-risks-11796842870906.html
 
-- Indian central bank panel proposes framework to prepare financial sector for quantum threats
-  Indian central bank panel proposes framework to prepare
-  🔗 https://www.livemint.com/technology/indian-central-bank-panel-proposes-framework-to-prepare-financial-sector-for-quantum-threats-11796804653634.html
+- GTA 6 PC release: Did Rockstar confirm 2027 launch? What Take-Two revealed, expected price, preorder, Steam availability
+  GTA 6 was released on PlayStation 5 and Xbox Series X|S last month. GTA
+  🔗 https://www.livemint.com/technology/gta-6-pc-release-did-rockstar-confirm-2027-launch-what-take-two-revealed-expected-price-preorder-steam-availability-11796815298900.html
 
-- AI introduces new brands in 7 of 10 shopping journeys in India, reshaping marketing: CII-BCG report
-  Artificial intelligence is introducing shoppers to brands they had not previously considered in 71 per cent of AI-assisted purchase journeys in India. Report by the Confederation of Indian Industry (CII) and Boston Consulting Group.
-  🔗 https://www.livemint.com/technology/ai-introduces-new-brands-in-7-of-10-shopping-journeys-in-india-reshaping-marketing-cii-bcg-report-11796804405620.html
+- Exclusive: Pebble to begin smart glasses manufacturing in India next month, reveals co-founder Komal Agarwal
+  Pebble is targeting nearly 200% revenue growth in FY27, aiming to reach  ₹150
+  🔗 https://www.livemint.com/technology/tech-news/exclusive-pebble-to-begin-smart-glasses-manufacturing-in-india-next-month-reveals-co-founder-komal-agarwal-11796815806814.html
 
-- Lava launches Bold N4 5G with Vayu AI and Bold N4 Pro with 7,000mAh battery: Price, specs
-  Lava has launched the Bold N4 5G with its Vayu AI multi-agent assistant. Priced from  ₹10,499, both smartphones offer Android 16, 6.75-
-  🔗 https://www.livemint.com/technology/gadgets/lava-launches-bold-n4-5g-with-vayu-ai-and-bold-n4-pro-with-7-000mah-battery-price-specs-11796802955451.html
+- For NATOs new data sharing system the biggest hurdle is politics, not tech
+  NATO's new data sharing system will
+  🔗 https://www.livemint.com/technology/for-natos-new-data-sharing-system-the-biggest-hurdle-is-politics-not-tech-11796808471229.html
 
-- WhatsApp SIM-binding rule: Indians in UAE may need to keep registered Indian SIM in same phone - Here's what it means
-   WhatsApp users in the UAE who use Indian mobile numbers may need to keep the registered SIM in the same phone as the app. Platforms have until December 31, 20
-  🔗 https://www.livemint.com/technology/tech-news/whatsapp-sim-binding-rule-indians-in-uae-may-need-to-keep-registered-indian-sim-in-same-phone-heres-what-it-means-11796792688892.html
+- Stock market today: Dow slips, S&P 500 and Nasdaq eke out gains as Fed signals more rate hikes in 2027 - Yahoo Finance
+  Nasdaq futures tumble 1.7% after Fed's hawkish rate outlook. Dow slips, S&amp;P 500 and Nasdaq eke out gains as Fed signals more rate hikes in 2027.
+  🔗 https://news.google.com/rss/articles/CBMisAFBVV95cUxQTUx1blVUWmplNm1hQm03c1pkcXdDTDRPUUNNZzA3a0RKN0stMVZfamwzMjVNamd1VUhNSmRaa1FWRzhMSVhTbGJxRUxOSUFvTkx0RFBVVVRfdDV4c1BWOHJZZHhDUEFHd2RxUjdTZ2hyc1htaWpVampIS1RWYzJ3NUVrcGdRU1pKS050LUtMcGJveVFfRjU4QWY3SExGZ2JIWTMzZjYtanRXam9ONWpibg?oc=5
 
-- Nothing Ear (note) launched with built-in audio recording, AI transcription and 45dB ANC: Price, features
-  Ear (note) wireless earbuds have built-in audio recording, AI-powered
-  🔗 https://www.livemint.com/technology/gadgets/nothing-ear-note-launched-with-built-in-audio-recording-ai-transcription-and-45db-anc-price-features-11796789164675.html
+- Asian Stocks Fall as Markets Await Fed Rate Decision - WSJ
+  Asian Stocks Fall as Markets Aw
+  🔗 https://news.google.com/rss/articles/CBMinAFBVV95cUxOV2hLaVEwQU84LUVad1J6VW12cWtaX2lzQWd0MmdQZER1S3FLNnZTV01TT2FWT2dDejcwWWI0OU5KVGhzWEx2M0RGLXQ3UlFmNDY3Vk9UYnpoTjhaR3VKWDM2c2JweUFaXzFITERDaTBhT3pQQzNiN3liLVA5VGR5UVpzMDRJc1c4VmxzZGpkV0VYcHp2WEhiYVNoTE8?oc=5
 
-- Markets News, Dec. 8, 2026: Stocks Rise After Two Days of AI-Fueled Losses as Investors Brace for Fed Interest Rate Decision - Investopedia
-  The Fed is expected to announce a new interest rate policy on December 8.
-  🔗 https://news.google.com/rss/articles/CBMimgFBVV95cUxNS1h0U0toQmM0SmJRNVZ3b244T2g1bnhJanNaVlF0VmhLYUNhc0FtSWpoUTZpc2Rhandlblo3Z0RqOHFZcjJLUkZoRXEzUG5HMS1YRFp1bXFNdDhmSXVMSHVLeW9BMkFZOTB0Qi1qQl9xVGR2cFFFMWpMa29BamhHb25wODhOdkxvYTk2Mk9YNW8ydmxtWHlOSUpR?oc=5
+- Stock Market News Dec. 9, 2026: Warsh Defends Fed Inflation Record After Rate Hike - WSJ
+  The WSJ published a story on Dec. 9, 20
+  🔗 https://news.google.com/rss/articles/CBMiekFVX3lxTE0xOGJGRHBlR3l6cHd2MnlQLXFUbDV5d0t4VmNtSUpjS0h3dTNBNVU1Y1R2djZtaVY0YmdvT2tmRkk3bUpsaGk3VXY5OFZmM2pBWHJFNWw1azJNOWZFZ1FlWFZ1S3p2aHRjUG0zUlFCd0dPNXVnTGVieHdR?oc=5
 
-- Stock Market News, Dec. 8, 2026: Tesla Extends Slide After Failed SpaceX Talks - WSJ
-  &nbsp;&ngt;&
-  🔗 https://news.google.com/rss/articles/CBMihwFBVV95cUxNYW82VEp5UXFiVzI0bElmVjdvYnBNZld0U1Q1cHZrd19Idk5tR2c5UmJpQzVIVk5rSlVVdEJ4aEJ5c1Q4eWJuUl83dTdzbmJJcDQ1NGNkVkIzOWtJVXBObHdnMThxTzRINnpONnJQZDQtMVZvZ2FEZDdGak1Ib0JVWHNRZ1kyWm8?oc=5
+- Fed raises rates, signals two more hikes coming in 2027 despite Trump’s protests - CNBC
+  The Fed raised rates, signals two more hikes coming in
+  🔗 https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMWRvZ0VqdTlycVBIbDU5aWRINjBybmpMQjdnX2kyT29Ncy1uTnU4OEc1Qzh6TUFXUEE3OHdlUGFtV1dLdGhCS0lYdmFXeEdCQzJRVzFIZUFpZE9hRDFHaThQOGo4QWxFSTNwQlhXaTFSaml5T3hOS3pxc2lnYmhiUURzYmJBOEhE0gGOAUFVX3lxTE9tVHE0U1FCMkcya3k4MFVJcnpuekdscklqM2o3ajJVZ1p1YTd3OWxzNy1lXzZoTlFOcWc1Tk5vd2ZZVWpUbC1UVVJ5SlNTNG53Y3RackV4Y2tMYzJOYkF6cXpKbC0xekFpenJXT2pxakJySVZpWktNdDd4ektjaGNWZDZUTlBsb2JZMXFQenc?oc=5
 
-- Stock futures slip as traders await Fed interest rate decision: Live updates - CNBC
-  Stock futures slip as traders await Fed interest rate decision
-  🔗 https://news.google.com/rss/articles/CBMid0FVX3lxTE1BWlQ0QWdUZGJhV0ZSbENBSWlJcWp0Vi1TeEpGTEhINVlYV2t4SmNoc0NLZV9keW5XRFU2S1daSGtZbmZmZ1JmSS10VG5EbEIyQjMwRWxhWTNqQmNKNW5qZkE2OXpfYlVyZDZ1VUo3Z0VWeDdkN29j0gF8QVVfeXFMUFBadUNVcFhQVVB4MG4weE51TDZEbXRaUEY1amVjOXFNQnc4Ui1KSnhnSTMxSFpDS0RzS2xxcnhXeEplak1QbHQ3eERVQ0FpOXMzZHB2eGJkcDcwNVpWeS1ySmF1ZG9fZVVwNlRpZGxtU2F6U2hvRW50Q3Vxaw?oc=5
+- Indian court orders market regulator to share documents with Jane Street in manipulation case - Reuters
+  Indian court orders market regulator to share documents with Jane Street in
+  🔗 https://news.google.com/rss/articles/CBMiwAFBVV95cUxQLTg1eW9mNTlCQXJ1Qy1HdHVObXoxb0R3RXFvbEJUUThEbjFXVEhmT2lDTFFRZ3ROcVdjbnYtUElQVkNad0xhSnZ1c090M3JDem43RjJraFR2OXdvUWNvcHNRRVR5aENzamE3dU02amNHVVFsWlc0ZHdCZV90N3NwVFJFcnB2eDhQLXRBeld2SXFfanpYS2dnQ3dvdVV2RXpFXy1tSUczREZaekhfamlKNHRXRlBtam0xQkVVVTJyYUE?oc=5
 
-- EXCLUSIVE: India seeks Canada investment pledge in return for market access in trade deal, envoy says - Reuters
-  India seeks Canada investment pledge in return for market access in trade deal.
-  🔗 https://news.google.com/rss/articles/CBMixgFBVV95cUxPQXBvMGtEQ2RjR2RCYnhWcnhvZE5UbnphRHpUd3EwNGpMYkI0S3pGaTZwaUVqTUdycXFJa3ZoNUQ5TkNCUVE0TEVxWFoxTEdPZ3BPcW85Ykx3VFNKeEs3SEZSUFhSQV9ZT2t1c21wM2RfRDU4RmFIaFp4dDN1eVgtbkFIQlUwbGE2dE5sNlZYYWFmT29QS1lONHpPNlFrYXloR3pTNVB0VXVkSzVCRmpSbW5tZVVYMlhSNFNYSVFOc0wyaFpBbnc?oc=5
+- KKR’s Wood sees pig-in-a-python problem in private equity
+  There are approximately 32,000 unrealized private equity-backed companies valued at around $4 trillion currently. November marked a successful month for mergers and acquisitions, reaching the highest total since 1999.
+  🔗 https://economictimes.indiatimes.com/markets/us-stocks/news/kkrs-wood-sees-pig-in-a-python-problem-in-private-equity/articleshow/136608378.cms
 
-- Why China's Stock Market Can't Keep Up With India's - Bloomberg
-  Why China's Stock Market Can't
-  🔗 https://news.google.com/rss/articles/CBMimAFBVV95cUxNOFdlaGxDR3ZaWUdwSlN2VkZCUjh4eEJYTTdaTjlpNHlBQk9TVG9OaWhjcHB1cnpnYTVzYjc2eWhLMzF2VzZEZmlzc1lBYWYwMXlYejMzam14LXhwTzk1SkdQYi1SMWRPYS1jSEptYk45c0tnbE44N2NIVHhOclNoclJYTmFwelllZS1zSG1SQTJoN0g4Q1VuMA?oc=5
+- Global Market Today: Asian stocks rise as Fed seen less hawkish, Nvidia gains
+  Investors welcomed the positive tone of Federal Reserve Chair Kevin Warsh after the recent interest-rate hike. This led to a surge in tech stocks, notably Nvidia Corp.
+  🔗 https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-rise-as-fed-seen-less-hawkish-nvidia-gains/articleshow/136608046.cms
 
-- What's driving Microsoft's latest stock market rally?
-  Microsoft shares gained nearly 4% as technology stocks rebounded. Renewed software buying, an AI regulatory push, increased
-  🔗 https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/whats-driving-microsofts-latest-stock-market-rally/slideshow/136583951.cms
+- Nvidia shares rise after it files its delayed quarterly report, slashes CEO Huang's pay
+  The company initially postponed filing its report due to financial control lapses. Despite facing share drops, Nvidia is actively addressing these challenges. Nvidia's stock prices rose after the release of its quarterly earnings report.
+  🔗 https://economictimes.indiatimes.com/markets/us-stocks/news/nvidia-shares-rise-after-it-files-its-delayed-quarterly-report-slashes-ceo-huangs-pay/articleshow/136608004.cms
 
-- Can Synopsys sustain its rally after strong FY27 guidance?
-  Synopsys shares surged nearly 7% after strong Q4 earnings. AI-driven chip demand and the An
-  🔗 https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/can-synopsys-sustain-its-rally-after-strong-fy27-guidance/slideshow/136583809.cms
+- Market Trading Guide: Eternal, Aether Industries among 4 stocks to buy on Thursday for healthy returns
+  Indian markets remained volatile ahead of the expected Fed rate hike, with domestic institutional buying cushioning foreign outflows. Technical analysts recommend four stocks for Thursday: Aether Industries,
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-eternal-aether-among-4-stocks-to-buy-on-thursday-for-healthy-returns/slideshow/136598585.cms
 
-- These 17 stocks turned multibaggers in 2026 with gains of up to 516%; do you own any?
-  A select 17 Nifty 500 stocks delivered multibagger returns in 2026. Sterlite Technologies with 516% gains
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/these-17-stocks-turned-multibaggers-in-2026-with-gains-of-up-to-516-do-you-own-any/slideshow/136583561.cms
-
-- Double the riches: 13 stocks that delivered multibagger-like returns in 2025 gain up to 463% in 2026
-  13 stocks that delivered multibagger or near-multibagger returns last year remained in positive territory as of December 7. Sigma Advanced Systems led the pack with a 463% gain, followed by Cupid.
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/double-the-riches-13-stocks-that-delivered-multibagger-like-returns-in-2025-gain-up-to-463-in-2026/slideshow/136583343.cms
-
-- SAT orders Sebi to share additional documents with Jane Street
-  The Securities Appellate Tribunal has mandated the Securities and Exchange Board of India to provide additional documents to Jane Street. This arises from allegations of market manipulation that led to the firm's temporary ban in July last year. Jane Street subsequently requested
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/sat-orders-sebi-to-share-additional-documents-with-jane-street/articleshow/136582332.cms
+- SAIF, Elevation cash out Rs 2,000 cr from Paytm in another round of stake trimming
+  Elevation Capital, through its arm Elevation Capital FII Holdings Ltd, sold a little over 8.01 lakh shares, representing a
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/saif-elevation-cash-out-rs-2000-cr-from-paytm-in-another-round-of-stake-trimming/articleshow/136598153.cms
 
 - India signals Ganga Water Treaty will have to be renegotiated - The Hindu
   India signals Ganga Water Treaty will have to
   🔗 https://news.google.com/rss/articles/CBMivAFBVV95cUxQdndPaFF4Mk11aXY1WmpNRjZXbTZlRXJMSy1QSFNSalpsZEZmamFPcnlUUHVSREdmNUxWd010Y2EwY3U1SGRIZVlYd1o0d3RObWNzTVBjbHJ3Tnd0eTVOR3J0dmxva0c4Y1otS2loR2tMYjFjSnlyUFZXWFBaaGFDRHFNdUtwejRfY29iekh6c2J0cnZVN0xDQVRtWDhqU1JvVGxvWlZiZEdOWGx3bEZxRVZLUkRIaTQ2OTBMSdIBwwFBVV95cUxNM2NZRjdkZjhMRVhYeGo1TzJaenpGVWtZRnBXd2ltUDQ3R1RjVEdMRy1CQ21lU0NPZzF5ZFFTcVh5aGEyVjlENDNKaXRJaVhBLXdBalJUNjZLd1RaVEYtbTZMaGEtaWhFajdJT0ZiVjdXRmdub1ZyYTJKQTJMRUZtZGg5eXl6dVBLbFppdVdLYS16N2dDa0kwUV9ZV3BpVkdyWlJBMkRMeFdkVWhvT1BmQ09hcTRheVRXTDc2S0pMUkdHbGs?oc=5
 
-- Union Minister Kiren Rijiju represents India at High-Level Conference on Humanity in War in Jordan - News On AIR
-  Union Minister Kiren Rijiju represents India at High-Level Conference
-  🔗 https://news.google.com/rss/articles/CBMiwgFBVV95cUxNblI0S1hTVUd6TER3LUxXVVo3eGdBaWg4WWhVTXMxMFNscGViV3AtUkQxWXMxYkNnOGdabF9QNnEwZU55WW9kOThETElWcy1aeGZuR3E5UXFvOTlXQVFNVjZkWjZTTEVHb3ptVi1VcFc4a28yNzljdjdfQlRvTXYyc1ViX280eDBKQVlCRW4xQkRkVHp3alJEWEhTS01iQmtxa3pKMGFrb1d1R01xQkMwNWxWbV9iSUVVYzRybkFhcDFMUQ?oc=5
+- What is the Ganga Water Treaty and where do India and Bangladesh stand? | Explained - The Hindu
+  What is the Ganga Water Treaty and where do India and Bangladesh stand
+  🔗 https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSmNxR25MSm9iYTZrTGNNNF9vQnVzYkRIX1Bjb0hHSWEyM1MxVEVidk5qWHczeGxja20wVVRnQndxY0xaNklYandaeVFIbjdoNG5FajZ3ZDFOdktMYkJ1X0hoeGpkc2IwR2t3WGQtQ05TcUxCdXhUQXFLby1DdU13N2hTTl9sby1rVUlFblF4anQ0RFMyV0VJTnpsZjd0c29nOUdXQWVud1F5WkpBVjBFZHZVdExVT2VWdjl5bDEzQUJsTVpMdXhlQ9IBzwFBVV95cUxQMEZOR1NvM0tsS2Q4OVJ3cU5Ncy03NHZicmI5OTE0REp4ZnAwUHppaWJ4YUc2V0ZzZ0ViVUI1YWhoVFNUTGZQODNJWUFVeUhhc1BsVkNyTlVCelItTTExZDZTQ0dnZ3Q3WnU1V05oQmJnNHBZU05nMG1MYkNJYWoweUlKWHpKNHNQS3Z6YjNMMEgxUTFMT0E2MmptWUVTTHZ3NE1SVGZJOEZ1RDdvbEZSXzhST3R1aVlGNWlXMTRCQkVTV19VbW9yVXRBSUt2OWc?oc=5
 
-- India and Oman hold 7th Coast Guard high-level meeting in New Delhi to strengthen maritime cooperation - News On AIR
-  India and Oman hold 7th Coast Guard high-level meeting in New Delhi to
-  🔗 https://news.google.com/rss/articles/CBMixwFBVV95cUxOU2R0UEJ3VzVPNzE5ZUFhV0FaZENFeXl0N2pqa2VyYTFkMjdkMGgyTEUyZ1o5Z3NFZTBBQ1pubGQ2WXlMQkQtU0xrSGlsdDEzNFViUW1EaTRJa3Z0aUh3MXpKb3prcmRPbkV4aGpPN05GdXFxZE1vWWxqT1NkTnlEd2xSTHhybXdQbVc0dkQwaGpwR0t4Vi1WSXA1T0pyYW9vSnVGOXM0eXJaSkkzSE5Hem9QRjdRYk15bmFDSjFfWm5VTllLSUFz?oc=5
+- India's "Migratory Birds" Reply To Bangladesh's Drone Incursions Charge - NDTV
+  India's "Migratory Birds
+  🔗 https://news.google.com/rss/articles/CBMirAFBVV95cUxNNmhuTFFnQlhoc3Job0VHMXNkNDlQOFFZM1pnR2RNbG4xRzFlVF9pNWNQZURfb1FRd21FdHpCalFCNVg3WnlyVjNEX0JhSVk3alVSZy1OSEdmUUN3bW5pZkhCbU1NaWdxbThnaXQ2Yml5bkJ3RFR0T1BfZFBhMDF6N2VXaWtDQ3hHVUpUYkszanVuZHdjSG5hTGNtazR0T3lfanFjVFJmeTBNMF9K0gG0AUFVX3lxTE0td1JQdkNRQVoxeDNmOThLc09wVTRGcTliSFBWY1Jmb3VXOFk5N2lFQkhTLU5zRXFzdWlUR3l2SVpYdmRrdzZlQVJpUVQzUlpoVHBxTTdXb1VkV0dwQjl2MDFhNm1LeldmTjYwWUZsbWxXS3czNHBpSkhBSmZXVHFMdjNLelhRQ1MwOG5oLWNuZUdDcGhXVUR5WlUxd1BhQ1RqTldfaE9QcWtHYUVUcVdPcEIwcg?oc=5
 
-- Drones, commandos and goats: The hunt for a tiger on the loose in India - BBC
-  Drones, commandos and goats: The hunt for a
-  🔗 https://news.google.com/rss/articles/CBMiWEFVX3lxTE1CSk50WWVIODMyOHc4YjhhMHFWVGtSV1hJNmNkdHNuTTlJenJVSVF1b0hSZXhsYXJjUTVlTGxmMDVzQk1zbUFPSzlaWG9nc2M4X1ZLZ2p5dTc?oc=5
+- Why US Fed Hiked Interest Rates And What It Means For India, World Economy - NDTV
+  The US Fed has raised interest rates for the first time in
+  🔗 https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNGZsRk1SOS1nNzFPM25sQUJlUDZwTXZNeU9BSVd2cFJLSTB1aXZIMGppVDk1ZEV2WGdvWUJ0MlA4cmR1ME11MkJNYm1IU1dEenJLa01CblgwbkVUUG00bjVPbVVnenpvMi1TejdXa3Rxb2F4RHNIblc5VHY5UXRnNGhtMWpULUhZc3ZaTk0xbmxwbG1xMlR2WURuMnppYU5nTC1vX2xZN2lZbVA1Z3pMdklVaTdTeXJf0gHAAUFVX3lxTE4wQ1pfQkt4Q2psRjdVVHpNdjhHNnlueUpnSzBuYXE3TmxSYm5ad3NEYUpOQVIydFllYmtObHNCUUxEMDh4TEdGeFRBOFg0aVNIM0RKZUJqNHhjUU1TdEIwc1Z2aERaU3Qxa01rR2tJd3I2cFF2MW5xVFZWZU94S1RxbXhoa0JCTGI2MnZPYVBVLXRiYm0tNzJOTUpZdThJTTJ4aEhOZ1dBRkUtN3NnX09GQkZQUklJUXU0S3dpbDg4bQ?oc=5
 
-- India quarantines over 400 people after Nipah outbreak deaths - Al Jazeera
-  India quarantines over 400 people after
-  🔗 https://news.google.com/rss/articles/CBMipAFBVV95cUxQSnk5ekFVX0FqaXNkR2FEN0lUcHdHVV9EYi1pTUF2SGNnM2RKRDFZQlM1TV81N2dCdFdYb3NtampqdGVsWDNtRnh2cU1Rb1BCclVLZnkxbVNqWWZuOEI5U0d5RTZRajhHU0VEOFUyS19QbC1NcFhEdXd5YjhOWE45WVRXX1p6WE5QeXliSGJtOU9NX2VHaTFtaWJPWTNyeDJaTEo0adIBqgFBVV95cUxOQXhBV3RaemdYODN0a19fakZUbHM0TW45aHNwN2RRMWRQdDZOZ2dER2tZUF9faDd6OWlnV0pVV0VqUEV0MDJnckQtSGtZd1g5b1I0LW1VNU1scEs3azNaUGYyV2ZsMVZvM1N4MmZhLTVhYW1GcUZRdlFUblpCYVV3WUFLZFpnV3pZV1dMS2VCeTg2MG94Zm1Jb1d5MjR2V0VEV3FTN2VZR2lodw?oc=5
+- Sports Minister Mansukh Mandaviya and Telangana CM to inaugurate Khelo India Youth Games in Hyderabad tomorrow - News On AIR
+  Sports Minister Mansukh Mandaviya and Telangana CM to inaugurate
+  🔗 https://news.google.com/rss/articles/CBMiwAFBVV95cUxPN0NYVEl4el9DaGhoclBnWGpmQWVqMjhkanZlQXVhUFpBczNrSE53LXpyT21OWnYwSzFFRUNCUWttcVdySXB0R2JHS3dLTm9EVncwQ0dQMUVVVTZITEg1akdjLUhZajVtaDM0aGpvV1pMOUozWnhXbGZFT05BWU1UWXVlSXhBa0p6azF1b1pYdmxSZl9lZTRUZEJ5d2d6Tl9XZHkzUE1UNjlqdWU5MDFqTzM2NFozOVhNZEZjT3JFU0c?oc=5
 
-- Eyeing Comprehensive AMC Offering By March 2027: Angel One Strategy Chief
-  The combined total active user base for India&#8217;s stock brokers fell marginally (just under 1%) to 4.59 Cr in October.
-  🔗 https://inc42.com/buzz/comprehensive-amc-offering-angel-one-strategy-chief/
+- Accel Offloads ₹136 Cr Stake In BlackBuck Via Block Deal
+  Accel India has sold 27 Lakh shares of logistics giant BlackBuck in a&#8230.
+  🔗 https://inc42.com/buzz/accel-offloads-%e2%82%b9136-cr-stake-in-blackbuck-via-block-deal/
 
-- Eternal Shares Hits All-Time High, Market Cap Crosses $42 Bn
-  Shares of Eternal, the parent of Zomato and Blinkit, climbed nearly 7% to an all-time high of ₹
-  🔗 https://inc42.com/buzz/eternal-shares-hits-all-time-high-market-cap-crosses-42-bn/
+- Elevation Capital Again Sells Paytm Shares Worth Nearly ₹2,000 Cr
+  Venture capital firm Elevation Capital yesterday sold Paytm shares worth ₹1,999.7 Cr via multiple open-market transactions.
+  🔗 https://inc42.com/buzz/elevation-capital-again-sells-paytm-shares-worth-nearly-%e2%82%b92000-cr/
 
-- 2026 In Review: How Paytm Cracked The Profitability Code
-  Even as early as January 2026, Paytm already knew it was going to be a milestone year for the company.
-  🔗 https://inc42.com/features/2026-in-review-how-paytm-cracked-the-profitability-code/
+- RBI Panel Submits Report To Make India’s Financial Sector Quantum-Safe
+  The Reserve Bank of India (RBI) has sought public feedback on a report, submitted by its Q-SAFE expert committee.
+  🔗 https://inc42.com/buzz/rbi-panel-submits-report-to-make-indias-financial-sector-quantum-safe/
 
-- PhonePe To Acquire Flipkart’s Lending Arm For ₹56.7 Cr
-  Fintech major PhonePe is set to acquire Flipkart’s lending arm, FlipkART Finance Pvt Ltd (FFPL), for ₹56.
-  🔗 https://inc42.com/buzz/phonepe-to-acquire-flipkarts-lending-arm-for-%e2%82%b956-7-cr/
+- Retailers Seek ₹1,000 Minimum Order Rule For Quick Commerce Apps
+  Industry body Federation of Retailers Association of India (FRAI) has reportedly urged the Centre to mandate a minimum order value.
+  🔗 https://inc42.com/buzz/retailers-seek-%e2%82%b91000-minimum-order-rule-for-quick-commerce-apps/
 
-- Apple Outage Hits App Store, Music, TV In India And Other Countries
-  Apple’s App Store, Apple Music, Apple TV, iTunes Store, and Podcasts faced disruptions today, affecting users across multiple countries.
-  🔗 https://inc42.com/buzz/apple-outage-hits-app-store-music-tv-in-india-and-other-countries/
-
-- India signals Ganga Water Treaty will have to be renegotiated - The Hindu
-  India signals Ganga Water Treaty will have to
-  🔗 https://news.google.com/rss/articles/CBMivAFBVV95cUxQdndPaFF4Mk11aXY1WmpNRjZXbTZlRXJMSy1QSFNSalpsZEZmamFPcnlUUHVSREdmNUxWd010Y2EwY3U1SGRIZVlYd1o0d3RObWNzTVBjbHJ3Tnd0eTVOR3J0dmxva0c4Y1otS2loR2tMYjFjSnlyUFZXWFBaaGFDRHFNdUtwejRfY29iekh6c2J0cnZVN0xDQVRtWDhqU1JvVGxvWlZiZEdOWGx3bEZxRVZLUkRIaTQ2OTBMSdIBwwFBVV95cUxNM2NZRjdkZjhMRVhYeGo1TzJaenpGVWtZRnBXd2ltUDQ3R1RjVEdMRy1CQ21lU0NPZzF5ZFFTcVh5aGEyVjlENDNKaXRJaVhBLXdBalJUNjZLd1RaVEYtbTZMaGEtaWhFajdJT0ZiVjdXRmdub1ZyYTJKQTJMRUZtZGg5eXl6dVBLbFppdVdLYS16N2dDa0kwUV9ZV3BpVkdyWlJBMkRMeFdkVWhvT1BmQ09hcTRheVRXTDc2S0pMUkdHbGs?oc=5
-
-- Union Minister Kiren Rijiju represents India at High-Level Conference on Humanity in War in Jordan - News On AIR
-  Union Minister Kiren Rijiju represents India at High-Level Conference
-  🔗 https://news.google.com/rss/articles/CBMiwgFBVV95cUxNblI0S1hTVUd6TER3LUxXVVo3eGdBaWg4WWhVTXMxMFNscGViV3AtUkQxWXMxYkNnOGdabF9QNnEwZU55WW9kOThETElWcy1aeGZuR3E5UXFvOTlXQVFNVjZkWjZTTEVHb3ptVi1VcFc4a28yNzljdjdfQlRvTXYyc1ViX280eDBKQVlCRW4xQkRkVHp3alJEWEhTS01iQmtxa3pKMGFrb1d1R01xQkMwNWxWbV9iSUVVYzRybkFhcDFMUQ?oc=5
-
-- India and Oman hold 7th Coast Guard high-level meeting in New Delhi to strengthen maritime cooperation - News On AIR
-  India and Oman hold 7th Coast Guard high-level meeting in New Delhi to
-  🔗 https://news.google.com/rss/articles/CBMixwFBVV95cUxOU2R0UEJ3VzVPNzE5ZUFhV0FaZENFeXl0N2pqa2VyYTFkMjdkMGgyTEUyZ1o5Z3NFZTBBQ1pubGQ2WXlMQkQtU0xrSGlsdDEzNFViUW1EaTRJa3Z0aUh3MXpKb3prcmRPbkV4aGpPN05GdXFxZE1vWWxqT1NkTnlEd2xSTHhybXdQbVc0dkQwaGpwR0t4Vi1WSXA1T0pyYW9vSnVGOXM0eXJaSkkzSE5Hem9QRjdRYk15bmFDSjFfWm5VTllLSUFz?oc=5
-
-- Drones, commandos and goats: The hunt for a tiger on the loose in India - BBC
-  Drones, commandos and goats: The hunt for a
-  🔗 https://news.google.com/rss/articles/CBMiWEFVX3lxTE1CSk50WWVIODMyOHc4YjhhMHFWVGtSV1hJNmNkdHNuTTlJenJVSVF1b0hSZXhsYXJjUTVlTGxmMDVzQk1zbUFPSzlaWG9nc2M4X1ZLZ2p5dTc?oc=5
-
-- India quarantines over 400 people after Nipah outbreak deaths - Al Jazeera
-  India quarantines over 400 people after
-  🔗 https://news.google.com/rss/articles/CBMipAFBVV95cUxQSnk5ekFVX0FqaXNkR2FEN0lUcHdHVV9EYi1pTUF2SGNnM2RKRDFZQlM1TV81N2dCdFdYb3NtampqdGVsWDNtRnh2cU1Rb1BCclVLZnkxbVNqWWZuOEI5U0d5RTZRajhHU0VEOFUyS19QbC1NcFhEdXd5YjhOWE45WVRXX1p6WE5QeXliSGJtOU9NX2VHaTFtaWJPWTNyeDJaTEo0adIBqgFBVV95cUxOQXhBV3RaemdYODN0a19fakZUbHM0TW45aHNwN2RRMWRQdDZOZ2dER2tZUF9faDd6OWlnV0pVV0VqUEV0MDJnckQtSGtZd1g5b1I0LW1VNU1scEs3azNaUGYyV2ZsMVZvM1N4MmZhLTVhYW1GcUZRdlFUblpCYVV3WUFLZFpnV3pZV1dMS2VCeTg2MG94Zm1Jb1d5MjR2V0VEV3FTN2VZR2lodw?oc=5
+- IPO-Bound Fibe Nets ₹424 Cr From Anchor Investors
+  Ahead of the commencement of the bidding for its public issue on December 10, lending tech startup Fibe’s parent, Social&#8230;;; has
+  🔗 https://inc42.com/buzz/ipo-bound-fibe-nets-%e2%82%b9424-cr-from-anchor-investors/
 
 - India signals Ganga Water Treaty will have to be renegotiated - The Hindu
   India signals Ganga Water Treaty will have to
   🔗 https://news.google.com/rss/articles/CBMivAFBVV95cUxQdndPaFF4Mk11aXY1WmpNRjZXbTZlRXJMSy1QSFNSalpsZEZmamFPcnlUUHVSREdmNUxWd010Y2EwY3U1SGRIZVlYd1o0d3RObWNzTVBjbHJ3Tnd0eTVOR3J0dmxva0c4Y1otS2loR2tMYjFjSnlyUFZXWFBaaGFDRHFNdUtwejRfY29iekh6c2J0cnZVN0xDQVRtWDhqU1JvVGxvWlZiZEdOWGx3bEZxRVZLUkRIaTQ2OTBMSdIBwwFBVV95cUxNM2NZRjdkZjhMRVhYeGo1TzJaenpGVWtZRnBXd2ltUDQ3R1RjVEdMRy1CQ21lU0NPZzF5ZFFTcVh5aGEyVjlENDNKaXRJaVhBLXdBalJUNjZLd1RaVEYtbTZMaGEtaWhFajdJT0ZiVjdXRmdub1ZyYTJKQTJMRUZtZGg5eXl6dVBLbFppdVdLYS16N2dDa0kwUV9ZV3BpVkdyWlJBMkRMeFdkVWhvT1BmQ09hcTRheVRXTDc2S0pMUkdHbGs?oc=5
 
-- Union Minister Kiren Rijiju represents India at High-Level Conference on Humanity in War in Jordan - News On AIR
-  Union Minister Kiren Rijiju represents India at High-Level Conference
-  🔗 https://news.google.com/rss/articles/CBMiwgFBVV95cUxNblI0S1hTVUd6TER3LUxXVVo3eGdBaWg4WWhVTXMxMFNscGViV3AtUkQxWXMxYkNnOGdabF9QNnEwZU55WW9kOThETElWcy1aeGZuR3E5UXFvOTlXQVFNVjZkWjZTTEVHb3ptVi1VcFc4a28yNzljdjdfQlRvTXYyc1ViX280eDBKQVlCRW4xQkRkVHp3alJEWEhTS01iQmtxa3pKMGFrb1d1R01xQkMwNWxWbV9iSUVVYzRybkFhcDFMUQ?oc=5
+- What is the Ganga Water Treaty and where do India and Bangladesh stand? | Explained - The Hindu
+  What is the Ganga Water Treaty and where do India and Bangladesh stand
+  🔗 https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSmNxR25MSm9iYTZrTGNNNF9vQnVzYkRIX1Bjb0hHSWEyM1MxVEVidk5qWHczeGxja20wVVRnQndxY0xaNklYandaeVFIbjdoNG5FajZ3ZDFOdktMYkJ1X0hoeGpkc2IwR2t3WGQtQ05TcUxCdXhUQXFLby1DdU13N2hTTl9sby1rVUlFblF4anQ0RFMyV0VJTnpsZjd0c29nOUdXQWVud1F5WkpBVjBFZHZVdExVT2VWdjl5bDEzQUJsTVpMdXhlQ9IBzwFBVV95cUxQMEZOR1NvM0tsS2Q4OVJ3cU5Ncy03NHZicmI5OTE0REp4ZnAwUHppaWJ4YUc2V0ZzZ0ViVUI1YWhoVFNUTGZQODNJWUFVeUhhc1BsVkNyTlVCelItTTExZDZTQ0dnZ3Q3WnU1V05oQmJnNHBZU05nMG1MYkNJYWoweUlKWHpKNHNQS3Z6YjNMMEgxUTFMT0E2MmptWUVTTHZ3NE1SVGZJOEZ1RDdvbEZSXzhST3R1aVlGNWlXMTRCQkVTV19VbW9yVXRBSUt2OWc?oc=5
 
-- India and Oman hold 7th Coast Guard high-level meeting in New Delhi to strengthen maritime cooperation - News On AIR
-  India and Oman hold 7th Coast Guard high-level meeting in New Delhi to
-  🔗 https://news.google.com/rss/articles/CBMixwFBVV95cUxOU2R0UEJ3VzVPNzE5ZUFhV0FaZENFeXl0N2pqa2VyYTFkMjdkMGgyTEUyZ1o5Z3NFZTBBQ1pubGQ2WXlMQkQtU0xrSGlsdDEzNFViUW1EaTRJa3Z0aUh3MXpKb3prcmRPbkV4aGpPN05GdXFxZE1vWWxqT1NkTnlEd2xSTHhybXdQbVc0dkQwaGpwR0t4Vi1WSXA1T0pyYW9vSnVGOXM0eXJaSkkzSE5Hem9QRjdRYk15bmFDSjFfWm5VTllLSUFz?oc=5
+- India's "Migratory Birds" Reply To Bangladesh's Drone Incursions Charge - NDTV
+  India's "Migratory Birds
+  🔗 https://news.google.com/rss/articles/CBMirAFBVV95cUxNNmhuTFFnQlhoc3Job0VHMXNkNDlQOFFZM1pnR2RNbG4xRzFlVF9pNWNQZURfb1FRd21FdHpCalFCNVg3WnlyVjNEX0JhSVk3alVSZy1OSEdmUUN3bW5pZkhCbU1NaWdxbThnaXQ2Yml5bkJ3RFR0T1BfZFBhMDF6N2VXaWtDQ3hHVUpUYkszanVuZHdjSG5hTGNtazR0T3lfanFjVFJmeTBNMF9K0gG0AUFVX3lxTE0td1JQdkNRQVoxeDNmOThLc09wVTRGcTliSFBWY1Jmb3VXOFk5N2lFQkhTLU5zRXFzdWlUR3l2SVpYdmRrdzZlQVJpUVQzUlpoVHBxTTdXb1VkV0dwQjl2MDFhNm1LeldmTjYwWUZsbWxXS3czNHBpSkhBSmZXVHFMdjNLelhRQ1MwOG5oLWNuZUdDcGhXVUR5WlUxd1BhQ1RqTldfaE9QcWtHYUVUcVdPcEIwcg?oc=5
 
-- Drones, commandos and goats: The hunt for a tiger on the loose in India - BBC
-  Drones, commandos and goats: The hunt for a
-  🔗 https://news.google.com/rss/articles/CBMiWEFVX3lxTE1CSk50WWVIODMyOHc4YjhhMHFWVGtSV1hJNmNkdHNuTTlJenJVSVF1b0hSZXhsYXJjUTVlTGxmMDVzQk1zbUFPSzlaWG9nc2M4X1ZLZ2p5dTc?oc=5
+- Why US Fed Hiked Interest Rates And What It Means For India, World Economy - NDTV
+  The US Fed has raised interest rates for the first time in
+  🔗 https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNGZsRk1SOS1nNzFPM25sQUJlUDZwTXZNeU9BSVd2cFJLSTB1aXZIMGppVDk1ZEV2WGdvWUJ0MlA4cmR1ME11MkJNYm1IU1dEenJLa01CblgwbkVUUG00bjVPbVVnenpvMi1TejdXa3Rxb2F4RHNIblc5VHY5UXRnNGhtMWpULUhZc3ZaTk0xbmxwbG1xMlR2WURuMnppYU5nTC1vX2xZN2lZbVA1Z3pMdklVaTdTeXJf0gHAAUFVX3lxTE4wQ1pfQkt4Q2psRjdVVHpNdjhHNnlueUpnSzBuYXE3TmxSYm5ad3NEYUpOQVIydFllYmtObHNCUUxEMDh4TEdGeFRBOFg0aVNIM0RKZUJqNHhjUU1TdEIwc1Z2aERaU3Qxa01rR2tJd3I2cFF2MW5xVFZWZU94S1RxbXhoa0JCTGI2MnZPYVBVLXRiYm0tNzJOTUpZdThJTTJ4aEhOZ1dBRkUtN3NnX09GQkZQUklJUXU0S3dpbDg4bQ?oc=5
 
-- India quarantines over 400 people after Nipah outbreak deaths - Al Jazeera
-  India quarantines over 400 people after
-  🔗 https://news.google.com/rss/articles/CBMipAFBVV95cUxQSnk5ekFVX0FqaXNkR2FEN0lUcHdHVV9EYi1pTUF2SGNnM2RKRDFZQlM1TV81N2dCdFdYb3NtampqdGVsWDNtRnh2cU1Rb1BCclVLZnkxbVNqWWZuOEI5U0d5RTZRajhHU0VEOFUyS19QbC1NcFhEdXd5YjhOWE45WVRXX1p6WE5QeXliSGJtOU9NX2VHaTFtaWJPWTNyeDJaTEo0adIBqgFBVV95cUxOQXhBV3RaemdYODN0a19fakZUbHM0TW45aHNwN2RRMWRQdDZOZ2dER2tZUF9faDd6OWlnV0pVV0VqUEV0MDJnckQtSGtZd1g5b1I0LW1VNU1scEs3azNaUGYyV2ZsMVZvM1N4MmZhLTVhYW1GcUZRdlFUblpCYVV3WUFLZFpnV3pZV1dMS2VCeTg2MG94Zm1Jb1d5MjR2V0VEV3FTN2VZR2lodw?oc=5
+- Sports Minister Mansukh Mandaviya and Telangana CM to inaugurate Khelo India Youth Games in Hyderabad tomorrow - News On AIR
+  Sports Minister Mansukh Mandaviya and Telangana CM to inaugurate
+  🔗 https://news.google.com/rss/articles/CBMiwAFBVV95cUxPN0NYVEl4el9DaGhoclBnWGpmQWVqMjhkanZlQXVhUFpBczNrSE53LXpyT21OWnYwSzFFRUNCUWttcVdySXB0R2JHS3dLTm9EVncwQ0dQMUVVVTZITEg1akdjLUhZajVtaDM0aGpvV1pMOUozWnhXbGZFT05BWU1UWXVlSXhBa0p6azF1b1pYdmxSZl9lZTRUZEJ5d2d6Tl9XZHkzUE1UNjlqdWU5MDFqTzM2NFozOVhNZEZjT3JFU0c?oc=5
 
-- Buy HDFC Bank; target of Rs 1,850: ICICI Securities
-  ICICI Securities is bullish on HDFC Bank has recommended buy rating on the stock with a target price of Rs 1,850.
-  🔗 https://www.moneycontrol.com/news/recommendations/buy-hdfc-bank-targetrs-1850-icici-securities_17531671.html
+- India signals Ganga Water Treaty will have to be renegotiated - The Hindu
+  India signals Ganga Water Treaty will have to
+  🔗 https://news.google.com/rss/articles/CBMivAFBVV95cUxQdndPaFF4Mk11aXY1WmpNRjZXbTZlRXJMSy1QSFNSalpsZEZmamFPcnlUUHVSREdmNUxWd010Y2EwY3U1SGRIZVlYd1o0d3RObWNzTVBjbHJ3Tnd0eTVOR3J0dmxva0c4Y1otS2loR2tMYjFjSnlyUFZXWFBaaGFDRHFNdUtwejRfY29iekh6c2J0cnZVN0xDQVRtWDhqU1JvVGxvWlZiZEdOWGx3bEZxRVZLUkRIaTQ2OTBMSdIBwwFBVV95cUxNM2NZRjdkZjhMRVhYeGo1TzJaenpGVWtZRnBXd2ltUDQ3R1RjVEdMRy1CQ21lU0NPZzF5ZFFTcVh5aGEyVjlENDNKaXRJaVhBLXdBalJUNjZLd1RaVEYtbTZMaGEtaWhFajdJT0ZiVjdXRmdub1ZyYTJKQTJMRUZtZGg5eXl6dVBLbFppdVdLYS16N2dDa0kwUV9ZV3BpVkdyWlJBMkRMeFdkVWhvT1BmQ09hcTRheVRXTDc2S0pMUkdHbGs?oc=5
 
-- Buy Tejas Networks; target of Rs 1100: Emkay Global Financial
-  Emkay Global Financial is bullish on Tejas Networks has recommended buy rating on the stock with a target price of Rs 1100.
-  🔗 https://www.moneycontrol.com/news/recommendations/buy-tejas-networks-targetrs-1100-emkay-global-financial_17531621.html
+- What is the Ganga Water Treaty and where do India and Bangladesh stand? | Explained - The Hindu
+  What is the Ganga Water Treaty and where do India and Bangladesh stand
+  🔗 https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSmNxR25MSm9iYTZrTGNNNF9vQnVzYkRIX1Bjb0hHSWEyM1MxVEVidk5qWHczeGxja20wVVRnQndxY0xaNklYandaeVFIbjdoNG5FajZ3ZDFOdktMYkJ1X0hoeGpkc2IwR2t3WGQtQ05TcUxCdXhUQXFLby1DdU13N2hTTl9sby1rVUlFblF4anQ0RFMyV0VJTnpsZjd0c29nOUdXQWVud1F5WkpBVjBFZHZVdExVT2VWdjl5bDEzQUJsTVpMdXhlQ9IBzwFBVV95cUxQMEZOR1NvM0tsS2Q4OVJ3cU5Ncy03NHZicmI5OTE0REp4ZnAwUHppaWJ4YUc2V0ZzZ0ViVUI1YWhoVFNUTGZQODNJWUFVeUhhc1BsVkNyTlVCelItTTExZDZTQ0dnZ3Q3WnU1V05oQmJnNHBZU05nMG1MYkNJYWoweUlKWHpKNHNQS3Z6YjNMMEgxUTFMT0E2MmptWUVTTHZ3NE1SVGZJOEZ1RDdvbEZSXzhST3R1aVlGNWlXMTRCQkVTV19VbW9yVXRBSUt2OWc?oc=5
 
-- Buy Bajaj Finance; target of Rs 9000: Emkay Global Financial
-  Emkay Global Financial is bullish on Bajaj Finance has recommended buy rating on the stock with a target price of Rs 9000.
-  🔗 https://www.moneycontrol.com/news/recommendations/buy-bajaj-finance-targetrs-9000-emkay-global-financial_17531641.html
+- India's "Migratory Birds" Reply To Bangladesh's Drone Incursions Charge - NDTV
+  India's "Migratory Birds
+  🔗 https://news.google.com/rss/articles/CBMirAFBVV95cUxNNmhuTFFnQlhoc3Job0VHMXNkNDlQOFFZM1pnR2RNbG4xRzFlVF9pNWNQZURfb1FRd21FdHpCalFCNVg3WnlyVjNEX0JhSVk3alVSZy1OSEdmUUN3bW5pZkhCbU1NaWdxbThnaXQ2Yml5bkJ3RFR0T1BfZFBhMDF6N2VXaWtDQ3hHVUpUYkszanVuZHdjSG5hTGNtazR0T3lfanFjVFJmeTBNMF9K0gG0AUFVX3lxTE0td1JQdkNRQVoxeDNmOThLc09wVTRGcTliSFBWY1Jmb3VXOFk5N2lFQkhTLU5zRXFzdWlUR3l2SVpYdmRrdzZlQVJpUVQzUlpoVHBxTTdXb1VkV0dwQjl2MDFhNm1LeldmTjYwWUZsbWxXS3czNHBpSkhBSmZXVHFMdjNLelhRQ1MwOG5oLWNuZUdDcGhXVUR5WlUxd1BhQ1RqTldfaE9QcWtHYUVUcVdPcEIwcg?oc=5
 
-- Buy Bajaj Finance; target of Rs 9000: Emkay Global Financial
-  Emkay Global Financial is bullish on Bajaj Finance has recommended buy rating on the stock with a target price of Rs 9000.
-  🔗 https://www.moneycontrol.com/news/recommendations/buy-bajaj-finance-targetrs-9000-emkay-global-financial_17531631.html
+- Why US Fed Hiked Interest Rates And What It Means For India, World Economy - NDTV
+  The US Fed has raised interest rates for the first time in
+  🔗 https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNGZsRk1SOS1nNzFPM25sQUJlUDZwTXZNeU9BSVd2cFJLSTB1aXZIMGppVDk1ZEV2WGdvWUJ0MlA4cmR1ME11MkJNYm1IU1dEenJLa01CblgwbkVUUG00bjVPbVVnenpvMi1TejdXa3Rxb2F4RHNIblc5VHY5UXRnNGhtMWpULUhZc3ZaTk0xbmxwbG1xMlR2WURuMnppYU5nTC1vX2xZN2lZbVA1Z3pMdklVaTdTeXJf0gHAAUFVX3lxTE4wQ1pfQkt4Q2psRjdVVHpNdjhHNnlueUpnSzBuYXE3TmxSYm5ad3NEYUpOQVIydFllYmtObHNCUUxEMDh4TEdGeFRBOFg0aVNIM0RKZUJqNHhjUU1TdEIwc1Z2aERaU3Qxa01rR2tJd3I2cFF2MW5xVFZWZU94S1RxbXhoa0JCTGI2MnZPYVBVLXRiYm0tNzJOTUpZdThJTTJ4aEhOZ1dBRkUtN3NnX09GQkZQUklJUXU0S3dpbDg4bQ?oc=5
 
-- Reduce Persistent Systems; target of Rs 3700: Emkay Global Financial
-  Emkay Global Financial recommended reduce rating on Persistent Systems with a target price of Rs 3700.
-  🔗 https://www.moneycontrol.com/news/recommendations/reduce-persistent-systems-targetrs-3700-emkay-global-financial_17531581.html
+- Sports Minister Mansukh Mandaviya and Telangana CM to inaugurate Khelo India Youth Games in Hyderabad tomorrow - News On AIR
+  Sports Minister Mansukh Mandaviya and Telangana CM to inaugurate
+  🔗 https://news.google.com/rss/articles/CBMiwAFBVV95cUxPN0NYVEl4el9DaGhoclBnWGpmQWVqMjhkanZlQXVhUFpBczNrSE53LXpyT21OWnYwSzFFRUNCUWttcVdySXB0R2JHS3dLTm9EVncwQ0dQMUVVVTZITEg1akdjLUhZajVtaDM0aGpvV1pMOUozWnhXbGZFT05BWU1UWXVlSXhBa0p6azF1b1pYdmxSZl9lZTRUZEJ5d2d6Tl9XZHkzUE1UNjlqdWU5MDFqTzM2NFozOVhNZEZjT3JFU0c?oc=5
 
-- Theatres stare at another weak quarter, PVR Inox likely to report loss in Q4 due to dull content
-  PVR Inox#39;s performance in the March quarter will remain muted due to decline in ticket prices because of discounts. Big-budget movies not doing as per expectations including Fighter; and lower ad revenue as well as occupancy levels
-  🔗 https://www.moneycontrol.com/news/technology/theatres-stare-at-another-weak-quarter-pvr-inox-likely-to-report-lossq4-due-to-dull-content_17530321.html
+- India signals Ganga Water Treaty will have to be renegotiated - The Hindu
+  India signals Ganga Water Treaty will have to
+  🔗 https://news.google.com/rss/articles/CBMivAFBVV95cUxQdndPaFF4Mk11aXY1WmpNRjZXbTZlRXJMSy1QSFNSalpsZEZmamFPcnlUUHVSREdmNUxWd010Y2EwY3U1SGRIZVlYd1o0d3RObWNzTVBjbHJ3Tnd0eTVOR3J0dmxva0c4Y1otS2loR2tMYjFjSnlyUFZXWFBaaGFDRHFNdUtwejRfY29iekh6c2J0cnZVN0xDQVRtWDhqU1JvVGxvWlZiZEdOWGx3bEZxRVZLUkRIaTQ2OTBMSdIBwwFBVV95cUxNM2NZRjdkZjhMRVhYeGo1TzJaenpGVWtZRnBXd2ltUDQ3R1RjVEdMRy1CQ21lU0NPZzF5ZFFTcVh5aGEyVjlENDNKaXRJaVhBLXdBalJUNjZLd1RaVEYtbTZMaGEtaWhFajdJT0ZiVjdXRmdub1ZyYTJKQTJMRUZtZGg5eXl6dVBLbFppdVdLYS16N2dDa0kwUV9ZV3BpVkdyWlJBMkRMeFdkVWhvT1BmQ09hcTRheVRXTDc2S0pMUkdHbGs?oc=5
 
-- India travel trends: Search for spiritual destinations surges 97%, Delhi scores high in inquiries
-  People taking more than three trips per year has grown by 25 percent in 2023 as compared to 2019.
-  🔗 https://www.moneycontrol.com/news/technology/india-travel-trends-search-for-spiritual-destinations-surges-97-delhi-scores-highinquiries_17530161.html
+- What is the Ganga Water Treaty and where do India and Bangladesh stand? | Explained - The Hindu
+  What is the Ganga Water Treaty and where do India and Bangladesh stand
+  🔗 https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSmNxR25MSm9iYTZrTGNNNF9vQnVzYkRIX1Bjb0hHSWEyM1MxVEVidk5qWHczeGxja20wVVRnQndxY0xaNklYandaeVFIbjdoNG5FajZ3ZDFOdktMYkJ1X0hoeGpkc2IwR2t3WGQtQ05TcUxCdXhUQXFLby1DdU13N2hTTl9sby1rVUlFblF4anQ0RFMyV0VJTnpsZjd0c29nOUdXQWVud1F5WkpBVjBFZHZVdExVT2VWdjl5bDEzQUJsTVpMdXhlQ9IBzwFBVV95cUxQMEZOR1NvM0tsS2Q4OVJ3cU5Ncy03NHZicmI5OTE0REp4ZnAwUHppaWJ4YUc2V0ZzZ0ViVUI1YWhoVFNUTGZQODNJWUFVeUhhc1BsVkNyTlVCelItTTExZDZTQ0dnZ3Q3WnU1V05oQmJnNHBZU05nMG1MYkNJYWoweUlKWHpKNHNQS3Z6YjNMMEgxUTFMT0E2MmptWUVTTHZ3NE1SVGZJOEZ1RDdvbEZSXzhST3R1aVlGNWlXMTRCQkVTV19VbW9yVXRBSUt2OWc?oc=5
+
+- India's "Migratory Birds" Reply To Bangladesh's Drone Incursions Charge - NDTV
+  India's "Migratory Birds
+  🔗 https://news.google.com/rss/articles/CBMirAFBVV95cUxNNmhuTFFnQlhoc3Job0VHMXNkNDlQOFFZM1pnR2RNbG4xRzFlVF9pNWNQZURfb1FRd21FdHpCalFCNVg3WnlyVjNEX0JhSVk3alVSZy1OSEdmUUN3bW5pZkhCbU1NaWdxbThnaXQ2Yml5bkJ3RFR0T1BfZFBhMDF6N2VXaWtDQ3hHVUpUYkszanVuZHdjSG5hTGNtazR0T3lfanFjVFJmeTBNMF9K0gG0AUFVX3lxTE0td1JQdkNRQVoxeDNmOThLc09wVTRGcTliSFBWY1Jmb3VXOFk5N2lFQkhTLU5zRXFzdWlUR3l2SVpYdmRrdzZlQVJpUVQzUlpoVHBxTTdXb1VkV0dwQjl2MDFhNm1LeldmTjYwWUZsbWxXS3czNHBpSkhBSmZXVHFMdjNLelhRQ1MwOG5oLWNuZUdDcGhXVUR5WlUxd1BhQ1RqTldfaE9QcWtHYUVUcVdPcEIwcg?oc=5
+
+- Why US Fed Hiked Interest Rates And What It Means For India, World Economy - NDTV
+  The US Fed has raised interest rates for the first time in
+  🔗 https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNGZsRk1SOS1nNzFPM25sQUJlUDZwTXZNeU9BSVd2cFJLSTB1aXZIMGppVDk1ZEV2WGdvWUJ0MlA4cmR1ME11MkJNYm1IU1dEenJLa01CblgwbkVUUG00bjVPbVVnenpvMi1TejdXa3Rxb2F4RHNIblc5VHY5UXRnNGhtMWpULUhZc3ZaTk0xbmxwbG1xMlR2WURuMnppYU5nTC1vX2xZN2lZbVA1Z3pMdklVaTdTeXJf0gHAAUFVX3lxTE4wQ1pfQkt4Q2psRjdVVHpNdjhHNnlueUpnSzBuYXE3TmxSYm5ad3NEYUpOQVIydFllYmtObHNCUUxEMDh4TEdGeFRBOFg0aVNIM0RKZUJqNHhjUU1TdEIwc1Z2aERaU3Qxa01rR2tJd3I2cFF2MW5xVFZWZU94S1RxbXhoa0JCTGI2MnZPYVBVLXRiYm0tNzJOTUpZdThJTTJ4aEhOZ1dBRkUtN3NnX09GQkZQUklJUXU0S3dpbDg4bQ?oc=5
+
+- Sports Minister Mansukh Mandaviya and Telangana CM to inaugurate Khelo India Youth Games in Hyderabad tomorrow - News On AIR
+  Sports Minister Mansukh Mandaviya and Telangana CM to inaugurate
+  🔗 https://news.google.com/rss/articles/CBMiwAFBVV95cUxPN0NYVEl4el9DaGhoclBnWGpmQWVqMjhkanZlQXVhUFpBczNrSE53LXpyT21OWnYwSzFFRUNCUWttcVdySXB0R2JHS3dLTm9EVncwQ0dQMUVVVTZITEg1akdjLUhZajVtaDM0aGpvV1pMOUozWnhXbGZFT05BWU1UWXVlSXhBa0p6azF1b1pYdmxSZl9lZTRUZEJ5d2d6Tl9XZHkzUE1UNjlqdWU5MDFqTzM2NFozOVhNZEZjT3JFU0c?oc=5
+
+- AI Shakes the Technology That Protects the World’s Secrets - Bloomberg
+  AI Shakes the Technology That Protect
+  🔗 https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbTNzSUQwSzRzMjFIMHR4cno0QXltU281S05mZC1rbDhMYW1Dd2JfM1VCZUVnZURseHh0dkJYaEl5bk9YQzF2X0N0eFRNLXRDcGdEUXpVLU10UXA0M2lGR3pYZW4zdmZma0I5c1UxMG9CbkZrS2Jsc3Q1TWNkN2MtVE5GdFl6VDJfNE9QUzdKQ2xjMk0zUjBGZnlrM1RPMnliRHAyaWJsc2ZCOWlja3VGUW5EWUZwa3dpZVhn?oc=5
+
+- Durham university supercomputer to test new AI technology - BBC
+  Durham university supercomputer to
+  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWTUxkYWY0cFRGcjEzbk55WGRIUTZvSmVCNjZWVkI5My1QVmVRTzdPS2RKWk9ibEF0bjN6YjdBNEUxTGpLVVA3RDFGZFRsMmNvSThZb2ZlMlh2cnM?oc=5
+
+- What is neuralese, the AI ‘language’ Microsoft is warning about? - Al Jazeera
+  Microsoft is warning about the dangers of
+  🔗 https://news.google.com/rss/articles/CBMiowFBVV95cUxNSG5EZms1S0NZOGxOQlFNdkpVV2o1bUtVTUd2dHlsM3ZDMng3TTBJSDNFVExNeG1qdEhKMVYxV0x0MWhCYmlvb21kWDdhaDh4eVpjS2ZObkFoUFkyelgzZF9yLUdNdXRSa1RBVzBDbjljN0c3VF93NjBfUTJpUzRtZW96OGlXWDJ4MnVGNU9ZeHJiSnpNTUVKRW1lbGR6ZVNOZWFz0gGoAUFVX3lxTE4tMzI1R0w4Z0hVdW5yblM0b0VaMm5NQlUwM0k1SG9rRjRiYnIzRDJ1Q0l1a240VzAzaWhwc0tTQzdNZzJCNU16QllnSXBVX3lWM0RTZ20zQm4zNWl3aEQ0VlBnYlhXRlBUMTg2MU1WRjBFSHQ2X0FZbTZvOGtrNnc0LW1GbEtESlYxWGFMb2xRbHhtMjNDbzA3N0pPdkZTWHNCZDlyZ3ZvVg?oc=5
+
+- HFCL Board approves demerger to sharpen business focus, drive efficiency - ET Telecom
+  ET Telecom is one of the largest
+  🔗 https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcVJVSWZPelNBYTdaeWFwTFVoSW9kTUhubVNnN2JCQ2J4ZzQ4ZTVUbWV3VF9mbUVtOXlsdXRMM3gwNm1VSDRRczRHX0tYc2RkSlY3MDZjX3Y2OHotYjc2ZmFHNWRSQ19BSW9DMlNsR0hEcnBVenFkeHBvTEpKNGYycVdYY01oVTJMYTY5cVJ4MjFpaVNkaEk0YklYaHFXY05sTHduVk5vMVN6OC1hTWtBRzI4a3ZGVmNMbUZaZnZHTy1UbGhhdnFQSkE0RXM2RFdUZW9ibGdkTdIB3AFBVV95cUxPdEVZYlZBOGhlalpseWp4RDAyRzBNLTFJOXh2bUhQbllmNm50MW1oalBWMFRZR1d3QnpKMFM2cnZlT3ZjS0tueWh1Q3FCaFl5Q3J6eGhPa2tUWFhsa05MTi1NOF9WUGlNWTJGSlAtOXVTMXJBMzlSeTJBaDhWUy1JbUNiZERzV3NRMlJ3WEQwSDQtLTM1T2RfWTJsX3ItVUw0ZVZRN040OWpXNkJaM3pFMm1yZEZrdnFDd1ViRzVhdHluQXA3TDRxZ2Ewa3lSOXgwSmhGUXlrRUlVekl0?oc=5
+
+- Senate motion to block Trump from sharing nuclear technology with Saudi Arabia fails - The Guardian
+  Senate motion to block Trump from sharing nuclear technology with Saudi Arabia
+  🔗 https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTndRMFFOZHNIN2EtZ1JwaDJhVnlOV0t0ZkZOalFmV3JBTnVUTDRyUlhoSjhocjJCMGlIN1lEcXlkYzF0MnpFQnl0bG9hT2FINzYxN3U4UURzYmRTWkI1YzFkbks4YXdzNzYyVVVjMTZVVzZQVzVJaWhUMU9JRlZQVkMwNjhhcnRL?oc=5
 
 
-_Last updated: 2026-12-09 09:08:50 UTC_
+_Last updated: 2026-12-10 02:14:26 UTC_
