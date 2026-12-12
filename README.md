@@ -1,224 +1,204 @@
 # 📰 Daily News Summaries
 
-- 'Jinnah Ko Naman' By Congress Leader At Rahul Gandhi's Mathura Rally Ignites Row - NDTV
-  'Jinnah Ko Naman' By Congress Leader
-  🔗 https://news.google.com/rss/articles/CBMiugFBVV95cUxNSUhFQzl2ZFhRdktGS0tCQmtyV3hoaWZUWTJHM0VxZkczSWJQOHpsWVJfTzJzZ0NTdGI2elgxd2FLVTd3amNLUmJIUDQ1MFh3TkN5SW0xaVd5aTA5bEtMTk1LaEY1SjBSQnEzYWZwbDVjX3hUTUVhT0F5QlZsWmVmUnlHRWVVU1NrVHNxVjFMd0tHM0NUaUJlUjFzbVk3YU9vN1lwNlBLWXpscVlEempwTmRXNkE0bHZjRUHSAcIBQVVfeXFMT0lKdVREZENpdi1CR3hvd2RKWFlGNTFDY2pTYi1Qd0ZUOTVlQ0xZdkpDQmxDTlY2T3UwUzlrckNkaWNtSng5M0FqazVKVTNJVS1UMjllRy1WUlduelBhM25aY25PR2FUT1h0SXJyRHExQkp6cWRVX3ozUVZESW5WLTJab2pETS0tRU9MdXNHa0doRlp4NGd6eGlHc1l1ZUFxelBEU1NZZEY4NjA0UjVsZk1uWm02X3FpUEd3amhPbDA0V0E?oc=5
+- ‘Sher’ roars from Amethi: India makes first 100% indigenous AK-203 rifle - The Times of India
+  ‘Sher’ roars from Amethi:
+  🔗 https://news.google.com/rss/articles/CBMi2wFBVV95cUxPeWpfVkRMMW1QLVdpMEVGN3VHQXk1RE1NVnBjVWt2Ri1GUjVhb091c0htQ3U4bUJoNzI4YnFpaTRnZFdPVWY3cHMyODZTWnhhTTZvZ0ZtMm9ZUi1ndlJLRjJEc3JtYTlZSTFnOGJ6eXliYWpoS3IzT0VHblMxSkNra1d5b0J2XzFrUHRFMUNseEZHSmlXQjJIdEFOVkZ2LTVuME1wckloUFRJX0pUR0NvWU9uejdjWUN6MTg4VHU0TkN2bzhYeFhzNXBrZFZMeXFKamJ2bVJJUXNZSE0?oc=5
 
-- Why is India's 5th Gen AMCA in the news? | TH Explained - The Hindu
-  Why is India's 5th Gen AMCA in the
-  🔗 https://news.google.com/rss/articles/CBMivAFBVV95cUxQbjZVR3VXS1pNeEtyVFhQSElXZHd6YlZFLUhkS0VMdTRVMTBVNWNSNGNPenQ5eXY2bGt0TDBxOWFTdHl6aENfZVV4STFLcGlUdDBVMkhScGdHXzZIQlNacV9qaHJXS0xNTnFiOU13dzBBZDNqTkJpZVhkU05oQTVvMmF0ZXNjcmg5bjJXYUUzQ1FYTlBGX0J4bUhhUUM2bmlBVG9XRnRrYmstUHE3eDN0dTdmZmJralFsaDdxStIBwwFBVV95cUxOakFhcEtWSnhuN0RLaHhMWjVUdm1kMmx0akhWSU1QOURheUtaZzhWRWpEQU9JRG1CbjhxYmV3SURMc0dqNW5tWG1BSldZMDNIaHdtYkRmMGN6S0ZDdTVxQjgwY2l0NXlDZDk2dUdnUUlmZTVPNFZlWWdyelc0Q1g3aDVDQ184dkRYTDhqd2NXaEpQMS1fYUM4Z2FUZmNqLWlNenZHT1M4aEtQWnEwZmdvYVVSN1VQRENEbTJfUUFaY1hCdms?oc=5
+- PM Modi's Canada visit highlights: PM invites diaspora to India, stresses ‘strong people-to-people ties’ with Canada | Hindustan Times - Hindustan Times
+  <ol><li><a href="https://news.google.com/rss/articles/CBMijgJBVV95cUxPeUJZOFc4SllWV0lMTjRtb1BxTDVYRzh5QzNEQWhCS0FpVHRWd2Nubms4Vk1mdG5jVlRuUjhiRUpIYnJGSVlvbzJZVVNNaTVYdVhyV1N6ZXNVRWFKRWRKbHZoanJNMEFqWU
+  🔗 https://news.google.com/rss/articles/CBMijgJBVV95cUxPeUJZOFc4SllWV0lMTjRtb1BxTDVYRzh5QzNEQWhCS0FpVHRWd2Nubms4Vk1mdG5jVlRuUjhiRUpIYnJGSVlvbzJZVVNNaTVYdVhyV1N6ZXNVRWFKRWRKbHZoanJNMEFqWUV0NXBtQmV1blFqb29pb1htWDNaNlF1blAxS0lFMzhlVWRCUFloT0hxM3pfRGRLd1JhNnFaZFBOWlBaSC1kRWktNmExQUozbm9WanVBTE9Ha2dnR3VqaEtqdjMyWjA5MTJVdUNuT1hKalVCemYyN05ZZ2NIQS1NTkw4TGN1eHJPYXRFOXZJcE1ibVN4TkZBdkFRcXJiRmNFSklPR0JQMVY0YTlrTGfSAZMCQVVfeXFMTzBqMmFXaURtNXp3UUwyU0tSUEJ4a0pHSU9jcmk1VnRRZkVCcm5qcWpjcHc2UzdsVDJhSDJtZUxadGFpcTd3ekl2SUNSVEQyWE10STZGWGhFVGlIM3ZBc09pRm1KSE1yWUJFWm85WTdHSC01X2hFZWN3ZDBRNWxlZ0xEQ3ViZkpMVzdGdGRjcWxJNHczSk5SVnZPZDhHeE9xdlo0cWY1RFhGX281SVVFRW9OczBYRkUzNDRjdnA5enlPc3Q3Vm9DT3I3TC1WRHdCbWI4NzFDbXNvUlZUSklFOFlMYTRINmZuSW83NnVlcWc5ZkpJekhtRHZjZmVRaGhieDc4TEJkUmtTbmpGY3VieGtVQ0k?oc=5
 
-- Champawat To Vandalur: India's Tiger Hunts And Why Big Cats Are So Hard To Track - NDTV
-  The hunt for tigers in Vandalur, India, began in
-  🔗 https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbFY5b05rcG8zQ05QOENscGh2aXRrbURLeFlDVS0xS2NkUklYQlFKaWYzMHN6akY3VWtBMmlKS0MwOHRKT05BVmViSjB4NE85T2JjZG5iVnVkS25LSi1QMEpzM0ZkXzVial85YmRmVFlWbUxRWDhBVjFtRVY2aFZVdTFWZEMwNzB1X3ZkV0I5bS1oaXJxMkFGTDJoei1SNlE3R0t2ZHdUb3NkVzE1SHloNktxQnlHUm02NVI4?oc=5
+- IGCC Celebrates Bharatiya Bhasha Diwas in Dhaka, Highlights India-Bangladesh Cultural Ties - News On AIR
+  IGCC Celebrates Bharatiya Bhasha Diwas
+  🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxNeU5TZjN0Vnp2LW1GMDBjbTBSVkJJS1RJalU3QVp0UEpicW1kOTRTRko5d3llam1jb1dYbU8zOFNxckxaMUZraG9DRVdPbG9nTkwyZXpLN01QYnhOY3hBV3Jmc2V2TU5tcnNiaVhEWGlnNlNsM0FqNkRNT0h4NXNxeDhCN2dLaTRRNmNBcUpGTWRnU25nblVyR2lXbU1hSmkxaGRTRVlpY04wMmNrR2QyckVfQ0N1dw?oc=5
 
-- Bait cages, elephants, 300+ personnel: A 7-day timeline of Vandalur tiger hunt | India News - Hindustan Times
-  A 7-day timeline of Vandalur tiger hunt has emerged.
-  🔗 https://news.google.com/rss/articles/CBMijwJBVV95cUxNTm5BeVUyUmZucGxocGM2RUxha0VlYlBCczNjWkdSSTZjSEhjT28zcTZYNUVhOTRiWW1SaHdEM2p6UUppaHgtSERMMHFmRW9tZUFGSTU3Z29KdTB0NHdZSWZ3OVZsV3kyc3U1U3c1OVVyUktIT2lUVW1zZDUzSTR2Q0U5WUN1cXBaaUk1MWdBejdrTS04dW1GQ182czBkN2RIU21NM0JvSXZldkFWdjBJUjVOWF8yQWJYb05rajlQODdITTg3M1phUHRDU19rOVRLUWo3TVZZTzlNbDlac1R0NHVEcUtaa21GRzRTVzBPUmJnaWJyWEFiMlplcGxEaG8yWHlCbDFmd0tlQ1hyMlNn0gGUAkFVX3lxTE5JMUUydVZ2MnFyLXFyVDBsUXkyYWIzNEIybUdOMERIblI0RG5xdzE0cHdISlJoSjVldm96akhZcVVYdE1nNVJUbUpsa1doUkk0ZG1POGlpRXNtdzU5VGNNQ3NuMkRlMEhMQXdzc1hGbzF2ODZnTWxzTkJpa2hNVHk0Vm1kMkZscE9rb1BDRVgzamxtcU1wMEp1UUhyc0JSWnRFX1BFYThTQzJIUG9BT1ZNSURiZDZPTG9Fd09sbGh0bTVRUUpPSk9MMC1mQjdFQ0hhbjlMUGNuZDNOS2NfWGxXamM4ZHc5SlAtQjU4Wmw1RzI0NndEVlN3NDNQNXJJdUxDTnoySGZoSi1pVnlpUVJMdzdPYQ?oc=5
+- Man Accused Of Harassing Woman Opens Fire Outside Her Thane Home, 2 Killed - NDTV
+  Man Accused Of Harassing Woman Opens Fire Outside
+  🔗 https://news.google.com/rss/articles/CBMi0wFBVV95cUxObE5ZMlRIVmJtSmU3VWF4bUxVTjNaWXVLVlZrV2VqVmNIbUNoMDAzcjI5M0VrQW9mV09Rb3IxcWphelkwQ0ZmZTc2eDk2TmpCaUZyNUQ3Q1lZbHpPbnZWdEFxclNXNmdEdEhQTkNVb0JjS0NKdkttVGE1eTRUQ2s3TnlId0pmX1pwSThwS0pjUllITlQ5ZUVOUWVXUlVTTlJXbFd0Vlp4b2p6b0ZLblhEZGdvNWNnN2lZanRXYm1VbTJzZ2RjM2xTTHNHOGcxd25EdWNR0gHbAUFVX3lxTFB3MkNmbHBfLW4tdXZ2bTZwVTdUWnJYLUYyeEdmZ2JDaWo5cm9oa0daTE5zWDg1RHRuc1BNVURGSndDZkFlNVJMaE1aWjhfWXNQaWxMNnprVkJHandlMU9ibDRvWUY1QXc3dEcyQVhJQUU3TTM4MlZ5cThlZFRIRDRGZC1LbDZzRjJKVmlJbm04YWE3a0hseDJRNWduRm1ibU1ZNDl6SC00dXh5UmxseFdjT21fVjlZdDZKb2VQMlhxNDdUVVIyVktFczFoWUMxYWxBMVQzbWg4UFZTaw?oc=5
 
-- Runaway Tiger Plays Hide And Seek, Spotted Again, Stays Elusive For Sixth Day - NDTV
-  Runaway Tiger plays Hide And Seek, Spotted Again
-  🔗 https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNUdDSWhCM0JhRTFoWGw0X0FGWk5BNzkyTWNqdi10NjlWSXg4cVA0cTV3Uk01WVdIaTdUOU96dHMwZ0Y3UjFkNzRmMm5UUFRTLUwxY0ZmanZQZ1VfejNLZHRVZDNxRHBFazBNRkd3Nm1yd2YwejMwcjlpVGZacWx1TVk2QmxoMmdkeDl6TW1DMjU0WG9vQVBpRWlvRENwOUVOSXhrdXR3dWZaMXhFR1N4U0RwM3lSUVpKWnhobjUwa2lRS3VGa1FVM25NclZaX2xEVTF3ZDVkeFljZUxyTTRV0gHnAUFVX3lxTFBFOHFzZUxJYVY4SnpRZTNiSlVPOHFTNTdualZvVHJyc1lBeDJNMzZpWTZxa3dVWWUwVFY1X09naW12MXRFSHprNlhWQVMtZnJtTGVIb2tJaEZsOUgxckxlX2RSY3ZmWUhPaDIxZVh6NU5DY2I3WjJ4MDJScmVMenJWNV9QUjlmdFhJMFRSMklHVng5TGNfc3hsbGNKVGo1SjZnOVhnY0cySHUtNERFOGk1MEZhYVA2cEZmM1VBRC1QSGh3Wk9idFc3eFkzcGg4Z3p0ZFlaVEw2N25ydndfclZwdWNFZzNCYw?oc=5
+- Escaped tiger in India evades capture despite being hit by tranquilliser dart - The Guardian
+  Escaped tiger in India evades capture despite being hit
+  🔗 https://news.google.com/rss/articles/CBMinwFBVV95cUxNOTltOHRWdC10azZpc0hUWTVqR2txQkFpUXY1SlBBMGFFb3pBeHVrdDdMUnM3TWYwWGNIVVI5dXJFRkZxRG43NzdlbU9FSC1udXZhcHZ3VFlZaWNsNXlMaXIxd3Y5UzVsTnJybVFjaDNwcnNaVXZuQkNmdl9DNDZFVVUzOXotRV96TkNfX01oOTNpSWFYbW5LcGZNdUJNb0U?oc=5
 
-- Durham university supercomputer to test new AI technology - BBC
-  Durham university supercomputer to
-  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWTUxkYWY0cFRGcjEzbk55WGRIUTZvSmVCNjZWVkI5My1QVmVRTzdPS2RKWk9ibEF0bjN6YjdBNEUxTGpLVVA3RDFGZFRsMmNvSThZb2ZlMlh2cnM?oc=5
+- The technology that could transform space travel - BBC
+  The technology that could transform
+  🔗 https://news.google.com/rss/articles/CBMiWEFVX3lxTE1PMFJKX19uSHNWUHRYakhGVW5sdFZwUkZGaTBuaFFYQ0xTdTZqd0FOd0F3TWl4QzJzMEFjYVJxVFl1QnB4LUR4RWI1QVlhd0lKUU9aYVo2emY?oc=5
 
-- Indian participation at GITEX 2026, Dubai showcases growing technology capabilities - News On AIR
-  Indian participation at GITEX 2026 showcases growing
-  🔗 https://news.google.com/rss/articles/CBMirAFBVV95cUxOWFZFUU11Y05OdzQwQUpCWnoySFBiTXcwQ29FUkFBRWtSU09vSXVVdEdmWTVfWlpESVo4NGZMaC1CN1dCVGhqajR6VHdQLVNZbmEzNU05aWZMQVMtVHl5Q0k4OGI2NEMwQWZuSGQ1d0NNVUtiVENjdEk1c0FlT1F1RWV1MEthTDhTeHVrMVAzSG5jWXZxYmtkRkhseU1ZOTJTX0xCSFlIUFNhak8z?oc=5
+- Europe is betting on homegrown energy startups to power its AI ambitions - CNBC
+  Europe is betting on homegrown energy startups to power its
+  🔗 https://news.google.com/rss/articles/CBMiggFBVV95cUxOZTNCTlprU2JLMXBRVklIQ2xRUzlyOG41aVF5SVpzQ3RzNnRxd3B0OVZ0QXhzYUdUNzhjRE9jUXkzYWRvblNPdFk4YjFYWU9xMmdrT3ZqMHp0eHhBUkNIdHUwQ3V6OHluM2w5QVBsY2wtX215a1BlTTFlZWxabHRJcHNR0gGHAUFVX3lxTFAwZXpRVlRXSVZTYmNoSTB1ZGl5NmtUNmM3cEoyaTNvMHVhdkszY1BHZlVOdGhiN094OFo4UGRsYXVqaHU2TmF0MHFuNGhLeWhwY1ZwVGRpVUpLUVVtWDh5VmdBTDJJRUVucFN0Qi1qdkVYUnl0cjdKa2RDRnE1RGZWSURSSkpNQQ?oc=5
 
-- AI is about to bestow income inequality we’ve never seen before - The Guardian
-  AI is about to bestow income inequality we�
-  🔗 https://news.google.com/rss/articles/CBMihgFBVV95cUxOQkxkVmFSU0VfamFtYnRBZjB6Vm9ncUJIamUyeHdMbDVTd1dLS21XOGtISjBrVUtoRUxxYU5qT3dUX1lrN2tqdXk3QVVrVnUzS2dlOUhjQ3BIUTFiTGVSY1JuV2RRTHVOcVFqRmRmeWdmTFo3bzBIbUdmTUs5SU5TS0V3Z0FNZw?oc=5
+- Cybersecurity gaps expose weak links across India's automotive supply chain - ET Auto
+  Cybersecurity gaps expose weak links across India
+  🔗 https://news.google.com/rss/articles/CBMi4AFBVV95cUxOMVExMkNHSlNaZmdFeFBzMWRmRHhQZ3hVRzd0M2NBVWZQWThtZUt4U0pYUS1kOS1LRGdCZS1fNl9DTmg2R096eEQtLWlCVXBVVmUzUzJpdk8zVkVfSldlU003QnR3T2dldzVDRTA1RjljUHRDb1ljb3QwVkVua2hWNmJaYWNUTGJTajhTVm9ZRGhHcWdOU2tmR1R4bnlncHVzaURGNG9qbGNkamJrXzJTTjN0bUNNUmJiRzhPeG5MZmdCb0V1cTYyWDVXb0hZVGYxcXJDd3YyZURQQk9kQUFUMtIB5gFBVV95cUxQR1dWMV9rOXR4RWcwOWRJR18zUENEd0dibjFxQjFzR280bllvSzZ5TGRXVDVfaGtzTlVFMV9tdlZZVUpEVVl3QzhNTGVYaklHNnVqX09RVS1ld0lnZEtmbTVZVF9vQk1WYjgzamRfMDlDU3A0dV9VbFNudnRtSnh1dDFIR28wQy1pc3hMWm04YUNkblFMaHA0S0p3elpLNXlsSktTekc0Z3NwM2FiU3V2dXRDRXFKZnlCX3FQejNzVFFKcXU3dzBRR1MtVklTaFJfSDN2bWFHaTlSeVc1akRhbHNvVTVDUQ?oc=5
 
-- NIC’s 50-year journey and the road ahead: From digital transformation to AI and technology sovereignty - ET Government
-  NIC’s 50-year journey and the road ahead:
-  🔗 https://news.google.com/rss/articles/CBMiiAJBVV95cUxNYXM1N19NRXhnTnM4NUlSdExtUWJuRXhpWWd6LWpSMTI3eVRnRnJvNzNsSUU5Vm5zUlFHb01SVlZvMHNpT2xuOU9NZmVTenZObVFYTV9KeWxEYzhBZ1diYVlLZE1aSDJKUC1QMUE5UUhWV1E1My1DZmRDQ1RtR2F3TXF2NFdDblEyVGVSWFdqTTcxTk9WRzFlM3A1bHViMHB2YWNyVnVWNzNQc1N5ZTc5bEVlYS1fMXN3VmU4VE5vazRpMXRGS2Q4LUJKWkdFMXZOR1N5emxsUDE3RE1fdUZJUGJQNmpPcFJPMzBiV0c3eTZWZ1lmUDk0Q1dtN3I0Wjk3cHB5VFIzaGE?oc=5
+- ‘How will juniors become seniors?’: Zerodha CTO Kailash Nadh on AI, jobs and the future of software - Moneycontrol.com
+  ‘How will juniors become seniors?’: Zerodha
+  🔗 https://news.google.com/rss/articles/CBMi7AFBVV95cUxQcTJwZE0tTnhCZ0pidHBkTDA2bDlwLUtfbjE0alM4MVBqRVJzcXFjRWZKYnFTNDZlTlAtM0lDLXpFUVh4WnpaX2ZhbWJkWVVOdkk3VVFJZkFHZVMyWjA3by1wMkh2dTRqeXpjMEJVNXhLNWV5M1VsYlFFY055YVlQdG90OHFGSmNOREFsWkdHMExoUlpjOWZPUjhfWGhFUDZDc0d0YnRPUzFxUDE3My00MFNpeU40UUhLZ0lLM2N1eFVuazZ0b096YjVVXzBDWWN2YXoyd3pNOGdEN1NIcWdEOThqRXU1V09KNVI4Z9IB8gFBVV95cUxNZkZubzB4YlBrSUVMNW1abloydXBBN3doNEVqTnEwVXhJQkpvakFaYUE2Yy1SUHIyMHhnaXdTT1JOR3hkbVM4dlNPUXktbFVxRWhtQXlneUFMb0YtU1AweHdfUDlvVmlOek1NNFlJdVl5NS1IUlBnTGwyM2d3bjJsYjdFVkhpal9weGhyMURGLTZGRWVmUnNBV3FOd05WRHRobkVZaE15a0lXTENWLWFTZkJ3amZZakV0eFdsWUhjR21VSm9uWnhQT2ZQcDJSa3FCMml2TUhkSjc4TWg2NHljRGh3N1ZwaFJ4ekU5RGNEcldfZw?oc=5
 
-- Jensen Huang Pledges to Remake Nvidia’s Chip Business to Prevent Smuggling - The New York Times
-  Jensen Huang Pledges to Remake Nvidia’
-  🔗 https://news.google.com/rss/articles/CBMiigFBVV95cUxQN0lMSFRXWHBQNk8tZ0dfM0JCeDM3dXh6bTJGTUFvYldkenc3N19VZ2gxM1VGWXRpMmJLbFdIenY0cFB5N3hSRU9DZzFEUmNVeEdJYmhBb1J0RkpPTVM2dV9IcTZWcENCMHphTlJsN2tZRXZKNDJ0NDVVYVRSUnBCT0h4bXFLR1NVMWc?oc=5
+- Future Of Investing: How Technology Helped Small-Town Investors In India? - NDTV
+  &nbsp;&n
+  🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxPNzNsMlMyNkpfM0lSemE5Y1VRamU3Si1KbVhUUHRSOTBqelJrQVgzdTdiU3B1SGdWYmZ4dV90MjlZY29DcmRJRVFhZFg0NFpKM1pCMklXbEk3RmNrb3VxWGF1eHRMOE9UT21iYTM2RXVRbTBvQXh0YkoyQTJDNlRBaFBPeV92dm90M0drY1VOSXBiWmNwcnJKaDRHOWZ1X09VMkV5VGtaS1RGSHY0aGJ5OWMwNXVoQdIBvgFBVV95cUxOekdESjJCRW40NVhPeVZkbVZtWFZ1R0xuaERLODA5MjNhOExjdDRranNjU3JQV3d4ZG5BTjVCblZ1UjZSVXRraG1XT1lwUmVCdDJuVXhvVm1vSDFfeUdqMHhBdllEcEdmTm9ldjRPbVhIU205UzZwWFNsNmZIak9hS0IzX0ZLajM0Y2FjMTQ5NUg0ektPWDJpOGxiWm5jMEVBaVppamxJVklmT3NoZGt4UHc5cm9QWWJTNmQ0V053?oc=5
 
-- SpiceJet calls BSE trading suspension a ‘death knell’, moves SAT
-  The airline told the tribunal on Friday that the BSE suspension could derail a potential  ₹2,000-crore fundraise
-  🔗 https://www.livemint.com/companies/news/spicejet-calls-bse-trading-suspension-a-death-knell-moves-sat-11796984331890.html
+- Lulu Group India opens 8th Bengaluru outlet in Electronic City: Check list of stores in city, nationwide tally
+  Lulu Group India has opened its eighth Bengaluru store, Lulu Neeladri, in Electronic City. The 85,000 sq. ft. outlet is expected to create 1,500 jobs.
+  🔗 https://www.livemint.com/companies/news/lulu-group-india-opens-8th-bengaluru-outlet-in-electronic-city-check-list-of-stores-in-city-nationwide-tally-11797063858091.html
 
-- Kapston Services: Why Telugu stars Nagarjuna, Ram Charan and Kalyan Ram are betting big on this  ₹2,200-crore company
-  Telugu actors Nagarjuna, Ram Charan and Kalyan Ram have bought shares in Hyderabad-based Kapston Services. The company works
-  🔗 https://www.livemint.com/companies/news/kapston-services-why-telugu-stars-nagarjuna-ram-charan-and-kalyan-ram-are-betting-big-on-this-rs-2-200-crore-company-11796987275493.html
+- PNB customers' banking alerts routed through Truecaller? Whistleblower flags data privacy risks in  ₹176-crore SMS deal
+  A whistleblower alleges Tanla subsidiaries routed Punjab National Bank’s transactional alerts through Truecall
+  🔗 https://www.livemint.com/companies/news/pnb-customers-banking-alerts-routed-through-truecaller-whistleblower-flags-data-privacy-risks-in-176-crore-sms-deal-11797057074459.html
 
-- Sahara Refund Update: Govt seeks SC approval to withdraw additional  ₹5,000 crore, says report — What we know so far
-  The Centre approached the Supreme Court seeking permission to withdraw an additional  ₹
-  🔗 https://www.livemint.com/companies/sahara-refund-update-govt-seeks-sc-approval-to-withdraw-additional-rs-5-000-crore-says-report-what-we-know-so-far-11796972881303.html
+- Nvidia scandal: How Alice Huang and Megaspeed stayed off the US blacklist despite red flags
+  US investigators suspected Singapore-based Megaspeed of helping divert advanced Nvidia chips to China. Former Commerce officials say
+  🔗 https://www.livemint.com/companies/news/nvidia-scandal-how-alice-huang-and-megaspeed-stayed-off-the-us-blacklist-despite-red-flags-11797047803532.html
 
-- Who is Puneet Kala? PhysicsWallah appoints former Atlassian, Swiggy executive as CTO
-  Puneet Kala has more than 20 years of experience at companies including Atlassian, Apna
-  🔗 https://www.livemint.com/companies/people/who-is-puneet-kala-physicswallah-appoints-former-atlassian-swiggy-executive-as-cto-11796968492838.html
+- ‘Death knell’ for SpiceJet? SEBI deepens probe as airline fights for survival over ‘disclosure violation,’ says Report
+  SEBI is examining the airline's accounts and financial results from the past couple of years. The probe is at a preliminary stage and no findings have been made, sources said.
+  🔗 https://www.livemint.com/companies/death-knell-for-spicejet-sebi-deepens-probe-as-airline-fights-for-survival-over-disclosure-violation-says-report-11797052529318.html
 
-- KG Basin Case: Reliance Industries, Govt reach settlement through mediation - What was the matter all about? Explained
-  Reliance Industries Limited (RIL) and the Central government on Friday reached a settlement in the
-  🔗 https://www.livemint.com/companies/kg-basin-case-reliance-industries-govt-reach-settlement-through-mediation-what-was-the-matter-all-about-explained-11796968951142.html
+- Nvidia’s China chip-smuggling probe: How Jensen Huang’s Trump ties allegedly slowed US investigations
+   Commerce Department officials were cautious in investigating suspected Nvidia chip smuggling, a report alleges. CEO Jensen Huang
+  🔗 https://www.livemint.com/companies/people/nvidias-china-chip-smuggling-probe-how-jensen-huang-s-trump-ties-allegedly-slowed-us-investigations-11797049662831.html
 
-- Swiggy shares deliver blockbuster rally! Up 21% in week- What's fuelling the surge? More upside left? Check target price
-  Swiggy shares surged 11.4% on December 11, extending a one
-  🔗 https://www.livemint.com/market/stock-market-news/swiggy-shares-deliver-blockbuster-rally-surges-up-21-in-week-whats-fuelling-surge-more-upside-left-target-price-11796988620156.html
+- Stocks to buy: Sudarshan Chemical, ITC Hotels, SBI, more - ICICI Direct picks 9 shares with up to 27% potential gains
+  ICICI Direct expects the Nifty 50 to approach 30,000 in 2027, implying about 16% upside. Its nine stock picks offer potential gains of up to 27%, led by Sudarsh
+  🔗 https://www.livemint.com/market/stock-market-news/stocks-to-buy-sudarshan-chemical-itc-hotels-sbi-more-icici-direct-picks-9-shares-with-up-to-27-potential-gains-11797063159094.html
 
-- Did you buy Vedanta shares for dividend income? Chairman Anil Agarwal says always want my company to be dividend-paying
-  Vedanta Chairman Anil Agarwal says he intends
-  🔗 https://www.livemint.com/market/stock-market-news/did-you-buy-vedanta-shares-for-dividend-income-chairman-anil-agarwal-says-always-want-my-company-to-be-dividendpaying-11796984141872.html
+- Dividend growth streak: Six stocks that raised DPS for 3 years in row - ITC, Wipro, NMDC, PFC to CyberTech
+   CyberTech Systems and Software was the standout, with its dividend yield climbing to 19.7% in FY26. Jagran Prakashan reached 15.4%, while Wipro
+  🔗 https://www.livemint.com/market/stock-market-news/dividend-growth-streak-six-stocks-that-raised-dps-for-3-years-in-row-itc-wipro-nmdc-pfc-to-cybertech-11797060527611.html
 
-- Norges, IFC and others queue up for Svatantra Microfin’s  ₹650-crore anchor book
-  Top domestic mutual funds, including ICICI Prudential, HDFC Mutual Fund, SBI Mutual
-  🔗 https://www.livemint.com/market/ipo/norges-ifc-and-others-queue-up-for-svatantra-microfin-s-650-crore-anchor-book-11796975555973.html
+- Bitcoin down for second straight day, at $47,511 — Key things to watch for amid AI and security concerns
+  The cryptocurrency token fell for a second straight day, briefly dipping back under $46,000 and missing out on a broader stock market rebound.
+  🔗 https://www.livemint.com/market/cryptocurrency/bitcoin-down-for-second-straight-day-at-47-511-key-things-to-watch-for-amid-ai-and-security-concerns-11797052486575.html
 
-- Silver price crashes 64% from record high! Will 2026 be worst year for white metal since 1981? Experts' views, target
-  Silver price outlook has turned weak as soft US inflation data for Novemver failed to
-  🔗 https://www.livemint.com/market/commodities/silver-price-crashes-64-from-record-high-will-2026-be-worst-year-for-white-metal-since-1981-experts-views-target-11796977845895.html
+- Big Vedanta Group restructuring! Vedanta Iron and Steel approves merger of 3 subsidiaries: 10 key things to know
+  Vedanta Iron And Steel has approved a proposal to merge subsidiaries. The consolidation aims to integrate mining, logistics and steel manufacturing.
+  🔗 https://www.livemint.com/market/stock-market-news/big-vedanta-group-restructuring-vedanta-iron-and-steel-approves-merger-of-3-subsidiaries-10-key-things-to-know-11797056541265.html
 
-- 93% rally in 2026 so far! Navin Fluorine International announces stock split | Check ratio, record date, other details
-  The stock has gained nearly 93% in 2026 so far. Navin Fluorine’s board approved a 1:2 stock split, reducing the face value of each
-  🔗 https://www.livemint.com/market/stock-market-news/93-rally-in-2026-so-far-navin-fluorine-international-announces-stock-split-check-ratio-record-date-other-details-11796980568146.html
+- GAIL Dividend 2026: Up 16% in 3 months, Maharatna PSU stock to consider payout on 16 December | Check record date, yield
+  GAIL’s board will consider an interim dividend for FY27 at its December 16 meeting. Shareholders on the register on the December 22 record date may qualify if the dividend
+  🔗 https://www.livemint.com/market/stock-market-news/gail-dividend-2026-up-16-in-3-months-maharatna-psu-stock-to-consider-payout-on-16-december-check-record-date-yield-11797052375828.html
 
-- Anthropic CEO Amodei says tech leaders misunderstand AI risks
-  Anthropic CEO Am
-  🔗 https://www.livemint.com/technology/anthropic-ceo-amodei-says-tech-leaders-misunderstand-ai-risks-11796961545799.html
+- Deloitte hacked: Payroll records and personal data of US employees exposed in cyberattack
+  Deloitte has confirmed a cyberattack that exposed internal payroll records and personal information of some
+  🔗 https://www.livemint.com/technology/deloitte-hacked-payroll-records-and-personal-data-of-us-employees-exposed-in-cyberattack-11797064575785.html
 
-- Britain publishes draft AI safety standards before G20 talks
-  Britain publishes draft AI
-  🔗 https://www.livemint.com/technology/britain-publishes-draft-ai-safety-standards-before-g20-talks-11796961545833.html
+- Apple's 20th anniversary iPhone could change everything: Four iPhone 20 Pro models reportedly in development
+  Apple is reportedly developing four iPhone 20 Pro models for 2027. The move could mark a major shake-up in Apple's iPhone lineup.
+  🔗 https://www.livemint.com/technology/tech-news/apples-20th-anniversary-iphone-could-change-everything-four-iphone-20-pro-models-reportedly-in-development-11797054159112.html
 
-- Phone makers pass on chip cost spike in garb of ‘new’ variants
-  Memory chip cost is forcing most of India’s biggest smartphone makers to only slightly refurbish old models at steeply higher prices.
-  🔗 https://www.livemint.com/technology/gadgets/smartphone-sales-price-hikes-in-india-samsung-xiaomi-vivo-oppo-new-models-11796812101607.html
+- GTA 6 wins Game of the Year 2026, becomes the most decorated title in The Game Awards history with 10 wins
+  GTA 6 wins Game of the Year at The Game Awards 2026. It is the most decorated game in the event's history. Rockstar's title won eight awards.
+  🔗 https://www.livemint.com/technology/gta-6-wins-game-of-the-year-2026-becomes-the-most-decorated-title-in-the-game-awards-history-with-10-wins-11797011464456.html
 
-- Google to install its first commercial on-premises quantum computer at MIT; Sundar Pichai hails pact as ‘critical step’
-  Google will build, deploy, operate, and maintain the machine inside the university�
-  🔗 https://www.livemint.com/technology/tech-news/google-to-install-its-first-commercial-on-premises-quantum-computer-at-mit-sundar-pichai-hails-pact-as-critical-step-11796904758458.html
+- Indian Army-made Chinese-to-English AI tech showcased at defence exhibition
+  Indian Army-made
+  🔗 https://www.livemint.com/technology/indian-army-made-chinese-to-english-ai-tech-showcased-at-defence-exhibition-11797005228111.html
 
-- BGMI Air arrives in India after 17 million pre-registrations: Check download size, features and availability
-  BGMI Air is 65% smaller than standard BGMI and supports existing accounts, cross-play and faster loading times. Initial download size of 1GB.
-  🔗 https://www.livemint.com/technology/tech-news/bgmi-air-arrives-in-india-after-17-million-pre-registrations-check-download-size-features-and-availability-11796894615807.html
+- Prince Harry, Meghan, Tony Blair, Sam Altman, and others passports allegedly exposed in online hack
+  Passport details and visa application records belonging to several prominent personalities, including Prince Harry and his wife Meghan, have been exposed.
+  🔗 https://www.livemint.com/technology/prince-harry-meghan-tony-blair-sam-altman-and-others-passports-allegedly-exposed-in-online-hack-11797002829534.html
 
-- Stocks Plunge, Bonds Rally as AI Concerns Mount: Markets Wrap - Bloomberg
-  Stocks Plunge, Bonds Rally as AI Concerns Mount: Markets Wrap. Nasdaq sinks with Jensen Huang's congressional hearing in focus.
-  🔗 https://news.google.com/rss/articles/CBMilAFBVV95cUxNOUVpSVVxVnh5RThuNzMzYV9URXJWU2RKQXNoamhuU1ZOZW9MNkRyeU04M3RxNnRvMVU3VWN0ZGdaNEg1UFJwNEk5N1gxMFJJV1VQUk9oQUpnWVRoLWpINEN6Z3pOU3J5bGdvSTFWQXU1ZzY3RDVSZFlGaEVXUzhnREZqT0lsbEV5VlVkRlNSS1gyZGdI?oc=5
+- Gold, Bitcoin, Nvidia &amp; more: What Jefferies’ Chris Wood said in his latest GREED &amp; fear report
+  Jefferies' Chris Wood has weighed in on Bitcoin's correction, gold's outlook, India's earnings growth, Nvidia
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/gold-bitcoin-nvidia-amp-more-what-jefferies-chris-wood-said-in-his-latest-greed-amp-fear-report/slideshow/136676067.cms
 
-- FTSE 100 Live Updates: Investors Rotate Into Bonds as Stock Selloff Extends - Bloomberg
-  The FTSE 100 is down 2.
-  🔗 https://news.google.com/rss/articles/CBMi_AFBVV95cUxQdFppSEY4ZmxBdGNzLWVzQ1QzazBGS29EaWRnaXNDaTBNMWtOdm13Wkd4Z0UzaTNZZHYwbTVpcGNiQkxUejhTdkw3OGxPeUI0MHdVYm56SXp0THBTSHpoekYwU3FFX3VoRWNCb2hxaHprekJrR1QxeWM2b1U4ck4yRmRtUnc0Z18zTnFxWTdMMmNSMnNNUmNES3IwTVhMenJNMlVaMXNjVEl6eDYwaGZWcGlCNDJ0c0lwZUg4ZzdVVXdZSGxFWWxvVkhJaEpNXzdRSlBkWWttSkhFc2dEc3E5UTVWMVR4T2U1WDFPZ19EVVlhTkh5WThFQUkxTlc?oc=5
+- Omnitech Engineering, Shadowfax Technologies among top 5 stocks to rally up to 187% after weak IPO listings in 2026
+  Several IPOs that listed at discounts in 2026 have staged strong recoveries. Shadowfax Technologies and Omnitech Engineering
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/omnitech-engineering-shadowfax-technologies-among-top-5-stocks-to-rally-up-to-187-after-weak-ipo-listings-in-2026/slideshow/136675905.cms
 
-- Stock Market Today Highlights, December 11: Sensex up 765 pts, Nifty up 202 pts on easing oil - BusinessLine
-  Stock Market Today Highlights: Sensex up 765 pts, Nifty up
-  🔗 https://news.google.com/rss/articles/CBMixwFBVV95cUxOYmdUc3BJLUlscVFoRnk1bkZ3dDFfRjM5b1N6ZTFxYVc4R2xlb29ERjdZb0RxVy02ZXh3OVJNOEotMGpGMDRtcGI2bGRRRFJPTmlOUmFqdnBWYS1XaUFHQlR1SmtaWkRQaTJJWXF2cmtYLVBfeU1JRURXZXA3YWhKbkFxUWp4VHljX0ZiQmpDT29aOUZzVTUtSkxET19ZWGhCcmI4NW0zV3NrS2hTaFgweExiWHNxY0JzbHdvNXZhNmFldTZ1RnNn0gHOAUFVX3lxTE9tNjFSMVhrV2ozUTl2RHc0VFV0ZHd0TW1NNW9xcmFvZG1qWWRaMVQxRzNzOVc5aGJFVUpqQjV6OTZmWWNwNnUyY19VM3M4SkZMUzlPYmhTc2dleFZ3QlVhSjE3RWFfbFZTUGV2WGxNNjhTOTYydk9FalBsYm90d0xsTWRsTEt5Zm5ILWk1bVR6LTRwQjdKM254VEV0YmtnNEYwSmprVjdkbjZRUk84TEdvOVE4TDR2NWVBWVY5RE9QZlUyYVBycDk4TzZ1czBn?oc=5
+- 6 themes, 20 multibagger stocks with gains of up to 410% in 2026; do you own any?
+  Six investment themes powered Dalal Street in 2026. 20 stocks delivered multibagger returns of up to 410%. Sigma Advanced Systems
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/6-themes-20-multibagger-stocks-with-gains-of-up-to-410-in-2026-do-you-own-any/slideshow/136674706.cms
 
-- Sensex jumps 573 points, Nifty rises to 25,870 as markets reverse early fall - TradingView
-  Sensex jumps 573 points, Nifty rises to
-  🔗 https://news.google.com/rss/articles/CBMizAFBVV95cUxPcnc2dU9tTDJERnZDN0FQVkl0OXRkc2xRTHViUnhFMVBnWm9DaE1PbnBybEcySk1aV1E3WHlEWEVqWTltUXUxVTh0RWZWVmhKN1QySnJGLWtOTWNmQWdXaG54dWlsbmtIOWlLSElXMmZzcHJzdHVfcE16Y0lJQXpUNlVSbV9lNUcwQnMzUXZEbmVqLU00NnpzYzJsZzlFczltRHFfMVpUS3lIb3M0ZXJSalNOOWdyUXk4aUF6bE5IQzNfangydU5Wcmt2Y0k?oc=5
+- Retail investors give SAIL OFS a miss; issue subscribed 16.5%
+  Retail investors submitted bids for 47.83 lakh SAIL shares on Friday. That fell short of the 2.89 crore shares reserved for them. Non-retail investors bid for 2.22 crore shares, bringing their portion to
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/retail-investors-give-sail-ofs-a-miss-issue-subscribed-16-5/articleshow/136672203.cms
 
-- Sensex jumps 765 points, Nifty reclaims 25,900 on lower crude oil prices; auto, bank stocks rally - The Hindu
-  Sensex jumps 765 points, Nifty reclaims 25,900 on
-  🔗 https://news.google.com/rss/articles/CBMi6wFBVV95cUxPRi11b2M1bG5xbURIQ3VIZzhaLTAxdWJ3X2o2SGs1TGl2WVRaaHBnRHd1R05Cdmw4R09LbzVwQkhHQmc5Mi1ReWIyV0Y2UE03a0ZLRUdOYU5Jd0lzX2ZmaTg0VkZBX0NTeDZhVF96RlJTX0E3OWQ2Ym1kbmVuZWVZUVpXc1drNWxad2RfQTlQaUE4RFNsMTZwLUFiQ0FsU2NwR1dFOWdJdFpiVzEzaUVNdklGYTZDSXJkd095TFdiLUlBekxYdDZDWVBuYi02bzFqLW40cW1CcUtVZXpDcjVMMzlCa3VWZFE0aHE4?oc=5
+- Wall Street Week Ahead: Investors seek balm in tech earnings after bruising week
+  After a week of losses, markets head into the next with Oracle and Micron earnings in focus. Investors will weigh cloud growth, data-centre funding, margins and order trends against worries over AI spending. Senators are set to question
+  🔗 https://economictimes.indiatimes.com/markets/us-stocks/news/wall-street-week-ahead-investors-seek-balm-in-tech-earnings-after-bruising-week/articleshow/136671883.cms
 
-- Nvidia chip smuggling probe puts Megaspeed in spotlight. 5 things to know about the Singapore firm
-  Singapore-based cloud computing firm Megaspeed is under investigation over the alleged diversion of restricted Nvidia AI chips to China. The US has indicted Chinese businessman
-  🔗 https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/nvidia-chip-smuggling-probe-puts-megaspeed-in-spotlight-5-things-to-know-about-the-singapore-firm/slideshow/136655665.cms
+- ‘Sher’ roars from Amethi: India makes first 100% indigenous AK-203 rifle - The Times of India
+  ‘Sher’ roars from Amethi:
+  🔗 https://news.google.com/rss/articles/CBMi2wFBVV95cUxPeWpfVkRMMW1QLVdpMEVGN3VHQXk1RE1NVnBjVWt2Ri1GUjVhb091c0htQ3U4bUJoNzI4YnFpaTRnZFdPVWY3cHMyODZTWnhhTTZvZ0ZtMm9ZUi1ndlJLRjJEc3JtYTlZSTFnOGJ6eXliYWpoS3IzT0VHblMxSkNra1d5b0J2XzFrUHRFMUNseEZHSmlXQjJIdEFOVkZ2LTVuME1wckloUFRJX0pUR0NvWU9uejdjWUN6MTg4VHU0TkN2bzhYeFhzNXBrZFZMeXFKamJ2bVJJUXNZSE0?oc=5
 
-- Eicher Motors among 5 stocks hitting 52-week highs and rallying up to 9% in a month
-  Five BSE 100 stocks, Apollo Hospitals, Axis Bank, Eicher Motors, InterGlobe Aviation and Marico, touched fresh 52
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/eicher-motors-among-5-stocks-hitting-52-week-highs-and-rallying-up-to-9-in-a-month/slideshow/136655365.cms
+- PM Modi's Canada visit highlights: PM invites diaspora to India, stresses ‘strong people-to-people ties’ with Canada | Hindustan Times - Hindustan Times
+  <ol><li><a href="https://news.google.com/rss/articles/CBMijgJBVV95cUxPeUJZOFc4SllWV0lMTjRtb1BxTDVYRzh5QzNEQWhCS0FpVHRWd2Nubms4Vk1mdG5jVlRuUjhiRUpIYnJGSVlvbzJZVVNNaTVYdVhyV1N6ZXNVRWFKRWRKbHZoanJNMEFqWU
+  🔗 https://news.google.com/rss/articles/CBMijgJBVV95cUxPeUJZOFc4SllWV0lMTjRtb1BxTDVYRzh5QzNEQWhCS0FpVHRWd2Nubms4Vk1mdG5jVlRuUjhiRUpIYnJGSVlvbzJZVVNNaTVYdVhyV1N6ZXNVRWFKRWRKbHZoanJNMEFqWUV0NXBtQmV1blFqb29pb1htWDNaNlF1blAxS0lFMzhlVWRCUFloT0hxM3pfRGRLd1JhNnFaZFBOWlBaSC1kRWktNmExQUozbm9WanVBTE9Ha2dnR3VqaEtqdjMyWjA5MTJVdUNuT1hKalVCemYyN05ZZ2NIQS1NTkw4TGN1eHJPYXRFOXZJcE1ibVN4TkZBdkFRcXJiRmNFSklPR0JQMVY0YTlrTGfSAZMCQVVfeXFMTzBqMmFXaURtNXp3UUwyU0tSUEJ4a0pHSU9jcmk1VnRRZkVCcm5qcWpjcHc2UzdsVDJhSDJtZUxadGFpcTd3ekl2SUNSVEQyWE10STZGWGhFVGlIM3ZBc09pRm1KSE1yWUJFWm85WTdHSC01X2hFZWN3ZDBRNWxlZ0xEQ3ViZkpMVzdGdGRjcWxJNHczSk5SVnZPZDhHeE9xdlo0cWY1RFhGX281SVVFRW9OczBYRkUzNDRjdnA5enlPc3Q3Vm9DT3I3TC1WRHdCbWI4NzFDbXNvUlZUSklFOFlMYTRINmZuSW83NnVlcWc5ZkpJekhtRHZjZmVRaGhieDc4TEJkUmtTbmpGY3VieGtVQ0k?oc=5
 
-- India bonds notch first weekly gain in three as oil, US yields slide
-  Indian government bonds recorded their first weekly gain in three weeks. Falling crude oil prices and
-  🔗 https://economictimes.indiatimes.com/markets/bonds/india-bonds-notch-first-weekly-gain-in-three-as-oil-us-yields-slide/articleshow/136654962.cms
+- IGCC Celebrates Bharatiya Bhasha Diwas in Dhaka, Highlights India-Bangladesh Cultural Ties - News On AIR
+  IGCC Celebrates Bharatiya Bhasha Diwas
+  🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxNeU5TZjN0Vnp2LW1GMDBjbTBSVkJJS1RJalU3QVp0UEpicW1kOTRTRko5d3llam1jb1dYbU8zOFNxckxaMUZraG9DRVdPbG9nTkwyZXpLN01QYnhOY3hBV3Jmc2V2TU5tcnNiaVhEWGlnNlNsM0FqNkRNT0h4NXNxeDhCN2dLaTRRNmNBcUpGTWRnU25nblVyR2lXbU1hSmkxaGRTRVlpY04wMmNrR2QyckVfQ0N1dw?oc=5
 
-- SpiceJet trading suspension puts 4 lakh shareholders in a fix. What happens next?
-  BSE has suspended trading in SpiceJet shares, leaving over 4.3 lakh shareholders unable to sell through regular exchange channels.
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/spicejet-trading-suspension-puts-4-lakh-shareholders-in-a-fix-what-happens-next/slideshow/136654508.cms
+- Man Accused Of Harassing Woman Opens Fire Outside Her Thane Home, 2 Killed - NDTV
+  Man Accused Of Harassing Woman Opens Fire Outside
+  🔗 https://news.google.com/rss/articles/CBMi0wFBVV95cUxObE5ZMlRIVmJtSmU3VWF4bUxVTjNaWXVLVlZrV2VqVmNIbUNoMDAzcjI5M0VrQW9mV09Rb3IxcWphelkwQ0ZmZTc2eDk2TmpCaUZyNUQ3Q1lZbHpPbnZWdEFxclNXNmdEdEhQTkNVb0JjS0NKdkttVGE1eTRUQ2s3TnlId0pmX1pwSThwS0pjUllITlQ5ZUVOUWVXUlVTTlJXbFd0Vlp4b2p6b0ZLblhEZGdvNWNnN2lZanRXYm1VbTJzZ2RjM2xTTHNHOGcxd25EdWNR0gHbAUFVX3lxTFB3MkNmbHBfLW4tdXZ2bTZwVTdUWnJYLUYyeEdmZ2JDaWo5cm9oa0daTE5zWDg1RHRuc1BNVURGSndDZkFlNVJMaE1aWjhfWXNQaWxMNnprVkJHandlMU9ibDRvWUY1QXc3dEcyQVhJQUU3TTM4MlZ5cThlZFRIRDRGZC1LbDZzRjJKVmlJbm04YWE3a0hseDJRNWduRm1ibU1ZNDl6SC00dXh5UmxseFdjT21fVjlZdDZKb2VQMlhxNDdUVVIyVktFczFoWUMxYWxBMVQzbWg4UFZTaw?oc=5
 
-- DeepSeek IPO: AI pioneer eyes $250 billion valuation, likely to file papers by Feb 2027
-  DeepSeek is reportedly targeting a $250 billion valuation for its proposed Shanghai IPO. The Chinese AI startup is
-  🔗 https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/deepseek-ipo-ai-pioneer-eyes-250-billion-valuation-likely-to-file-papers-by-feb-2027/slideshow/136652338.cms
+- Escaped tiger in India evades capture despite being hit by tranquilliser dart - The Guardian
+  Escaped tiger in India evades capture despite being hit
+  🔗 https://news.google.com/rss/articles/CBMinwFBVV95cUxNOTltOHRWdC10azZpc0hUWTVqR2txQkFpUXY1SlBBMGFFb3pBeHVrdDdMUnM3TWYwWGNIVVI5dXJFRkZxRG43NzdlbU9FSC1udXZhcHZ3VFlZaWNsNXlMaXIxd3Y5UzVsTnJybVFjaDNwcnNaVXZuQkNmdl9DNDZFVVUzOXotRV96TkNfX01oOTNpSWFYbW5LcGZNdUJNb0U?oc=5
 
-- 'Jinnah Ko Naman' By Congress Leader At Rahul Gandhi's Mathura Rally Ignites Row - NDTV
-  'Jinnah Ko Naman' By Congress Leader
-  🔗 https://news.google.com/rss/articles/CBMiugFBVV95cUxNSUhFQzl2ZFhRdktGS0tCQmtyV3hoaWZUWTJHM0VxZkczSWJQOHpsWVJfTzJzZ0NTdGI2elgxd2FLVTd3amNLUmJIUDQ1MFh3TkN5SW0xaVd5aTA5bEtMTk1LaEY1SjBSQnEzYWZwbDVjX3hUTUVhT0F5QlZsWmVmUnlHRWVVU1NrVHNxVjFMd0tHM0NUaUJlUjFzbVk3YU9vN1lwNlBLWXpscVlEempwTmRXNkE0bHZjRUHSAcIBQVVfeXFMT0lKdVREZENpdi1CR3hvd2RKWFlGNTFDY2pTYi1Qd0ZUOTVlQ0xZdkpDQmxDTlY2T3UwUzlrckNkaWNtSng5M0FqazVKVTNJVS1UMjllRy1WUlduelBhM25aY25PR2FUT1h0SXJyRHExQkp6cWRVX3ozUVZESW5WLTJab2pETS0tRU9MdXNHa0doRlp4NGd6eGlHc1l1ZUFxelBEU1NZZEY4NjA0UjVsZk1uWm02X3FpUEd3amhPbDA0V0E?oc=5
+- From Navi To Raphe mPhibr — Indian Startups Raised About $410 Mn This Week
+  Indian startup funding rebounded back sharply this week. Homegrown new-age tech ventures cumulatively raised $410.2 Mn.
+  🔗 https://inc42.com/buzz/from-navi-to-raphe-mphibr-indian-startups-raised-about-410-mn-this-week/
 
-- Why is India's 5th Gen AMCA in the news? | TH Explained - The Hindu
-  Why is India's 5th Gen AMCA in the
-  🔗 https://news.google.com/rss/articles/CBMivAFBVV95cUxQbjZVR3VXS1pNeEtyVFhQSElXZHd6YlZFLUhkS0VMdTRVMTBVNWNSNGNPenQ5eXY2bGt0TDBxOWFTdHl6aENfZVV4STFLcGlUdDBVMkhScGdHXzZIQlNacV9qaHJXS0xNTnFiOU13dzBBZDNqTkJpZVhkU05oQTVvMmF0ZXNjcmg5bjJXYUUzQ1FYTlBGX0J4bUhhUUM2bmlBVG9XRnRrYmstUHE3eDN0dTdmZmJralFsaDdxStIBwwFBVV95cUxOakFhcEtWSnhuN0RLaHhMWjVUdm1kMmx0akhWSU1QOURheUtaZzhWRWpEQU9JRG1CbjhxYmV3SURMc0dqNW5tWG1BSldZMDNIaHdtYkRmMGN6S0ZDdTVxQjgwY2l0NXlDZDk2dUdnUUlmZTVPNFZlWWdyelc0Q1g3aDVDQ184dkRYTDhqd2NXaEpQMS1fYUM4Z2FUZmNqLWlNenZHT1M4aEtQWnEwZmdvYVVSN1VQRENEbTJfUUFaY1hCdms?oc=5
+- Facing WhatsApp Restrictions, Instinct Takes Its AI Assistant To Android And iOS
+  Instinct has rolled out its maiden app for Android and iOS. The app is designed to compete with social media giant Meta. Instinct is a personal assistant platform.
+  🔗 https://inc42.com/buzz/amid-skirmishes-with-meta-instinct-brings-personal-ai-agents-to-android-ios-apps/
 
-- Champawat To Vandalur: India's Tiger Hunts And Why Big Cats Are So Hard To Track - NDTV
-  The hunt for tigers in Vandalur, India, began in
-  🔗 https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbFY5b05rcG8zQ05QOENscGh2aXRrbURLeFlDVS0xS2NkUklYQlFKaWYzMHN6akY3VWtBMmlKS0MwOHRKT05BVmViSjB4NE85T2JjZG5iVnVkS25LSi1QMEpzM0ZkXzVial85YmRmVFlWbUxRWDhBVjFtRVY2aFZVdTFWZEMwNzB1X3ZkV0I5bS1oaXJxMkFGTDJoei1SNlE3R0t2ZHdUb3NkVzE1SHloNktxQnlHUm02NVI4?oc=5
+- [Update] InCred IPO Closes With 4.41X Oversubscription
+  Subscription for InCred Holdings’ IPO ended the third day of bidding with an&#8230;
+  🔗 https://inc42.com/buzz/incred-ipo-subscribed-1-12x-on-final-day-so-far-qibs-lead-demand/
 
-- Bait cages, elephants, 300+ personnel: A 7-day timeline of Vandalur tiger hunt | India News - Hindustan Times
-  A 7-day timeline of Vandalur tiger hunt has emerged.
-  🔗 https://news.google.com/rss/articles/CBMijwJBVV95cUxNTm5BeVUyUmZucGxocGM2RUxha0VlYlBCczNjWkdSSTZjSEhjT28zcTZYNUVhOTRiWW1SaHdEM2p6UUppaHgtSERMMHFmRW9tZUFGSTU3Z29KdTB0NHdZSWZ3OVZsV3kyc3U1U3c1OVVyUktIT2lUVW1zZDUzSTR2Q0U5WUN1cXBaaUk1MWdBejdrTS04dW1GQ182czBkN2RIU21NM0JvSXZldkFWdjBJUjVOWF8yQWJYb05rajlQODdITTg3M1phUHRDU19rOVRLUWo3TVZZTzlNbDlac1R0NHVEcUtaa21GRzRTVzBPUmJnaWJyWEFiMlplcGxEaG8yWHlCbDFmd0tlQ1hyMlNn0gGUAkFVX3lxTE5JMUUydVZ2MnFyLXFyVDBsUXkyYWIzNEIybUdOMERIblI0RG5xdzE0cHdISlJoSjVldm96akhZcVVYdE1nNVJUbUpsa1doUkk0ZG1POGlpRXNtdzU5VGNNQ3NuMkRlMEhMQXdzc1hGbzF2ODZnTWxzTkJpa2hNVHk0Vm1kMkZscE9rb1BDRVgzamxtcU1wMEp1UUhyc0JSWnRFX1BFYThTQzJIUG9BT1ZNSURiZDZPTG9Fd09sbGh0bTVRUUpPSk9MMC1mQjdFQ0hhbjlMUGNuZDNOS2NfWGxXamM4ZHc5SlAtQjU4Wmw1RzI0NndEVlN3NDNQNXJJdUxDTnoySGZoSi1pVnlpUVJMdzdPYQ?oc=5
+- December’s New-Age Tech IPO Rush Tests Investor Appetite
+  “There is a tide in the affairs of men, which, taken at the flood, leads on to fortune,” says Brutus.
+  🔗 https://inc42.com/features/decembers-new-age-tech-ipo-rush-tests-investor-appetite/
 
-- Runaway Tiger Plays Hide And Seek, Spotted Again, Stays Elusive For Sixth Day - NDTV
-  Runaway Tiger plays Hide And Seek, Spotted Again
-  🔗 https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNUdDSWhCM0JhRTFoWGw0X0FGWk5BNzkyTWNqdi10NjlWSXg4cVA0cTV3Uk01WVdIaTdUOU96dHMwZ0Y3UjFkNzRmMm5UUFRTLUwxY0ZmanZQZ1VfejNLZHRVZDNxRHBFazBNRkd3Nm1yd2YwejMwcjlpVGZacWx1TVk2QmxoMmdkeDl6TW1DMjU0WG9vQVBpRWlvRENwOUVOSXhrdXR3dWZaMXhFR1N4U0RwM3lSUVpKWnhobjUwa2lRS3VGa1FVM25NclZaX2xEVTF3ZDVkeFljZUxyTTRV0gHnAUFVX3lxTFBFOHFzZUxJYVY4SnpRZTNiSlVPOHFTNTdualZvVHJyc1lBeDJNMzZpWTZxa3dVWWUwVFY1X09naW12MXRFSHprNlhWQVMtZnJtTGVIb2tJaEZsOUgxckxlX2RSY3ZmWUhPaDIxZVh6NU5DY2I3WjJ4MDJScmVMenJWNV9QUjlmdFhJMFRSMklHVng5TGNfc3hsbGNKVGo1SjZnOVhnY0cySHUtNERFOGk1MEZhYVA2cEZmM1VBRC1QSGh3Wk9idFc3eFkzcGg4Z3p0ZFlaVEw2N25ydndfclZwdWNFZzNCYw?oc=5
-
-- Sachin Bansal Challenges Fresh ED Notice Over Flipkart’s Myntra Acquisition
-  Flipkart cofounder and Navi founder Sachin Bansal has challenged a fresh show-cause notice from the ED over alleged foreign exchange
-  🔗 https://inc42.com/buzz/sachin-bansal-challenges-fresh-ed-notice-over-flipkarts-myntra-acquisition/
-
-- [Update] Atomberg’s IPO Oversubscribed 2X On Day 1
-  Atomberg’s IPO closed the first day of bidding oversubscribed by 2X. The issue received &#8230; over $1.2 billion.
-  🔗 https://inc42.com/buzz/atombergs-ipo-oversubscribed-1-51x-within-hours-on-day-1/
-
-- Raphe mPhibr Becomes India’s First Defence Tech Unicorn At $2.25 Bn Valuation
-  Raphe mPhibr has raised ₹200 Cr ($21.6 Mn) in its Series C funding round at a valuation.
-  🔗 https://inc42.com/buzz/raphe-mphibr-becomes-indias-first-defence-tech-unicorn-at-2-25-bn-valuation/
-
-- Fibe IPO Subscribed 33% On Day 2 So Far, QIB Quota Fully Booked
-  Lendingtech company Fibe&#8217;s initial public offering (IPO) has been subscribed 33% as of 13:18 IST on the second day of the offering.
+- [Update] Fibe IPO Subscribed 38% On Day 2, Receives Muted Retail Demand
+  Fibe IPO Subscribed 33% On Day 2 So Far, QIB Quota Fully Booked.
   🔗 https://inc42.com/buzz/fibe-ipo-subscribed-33-on-day-2-so-far-qib-quota-fully-booked/
 
-- PRISM IPO: Issue Subscribed 20% On Day 1 So Far
-  The initial public offering (IPO) of Oravel Stays Ltd, parent company of PRISM, has been subscribed 20% on the first
-  🔗 https://inc42.com/buzz/prism-ipo-issue-subscribed-20-on-day-1-so-far/
+- ‘Sher’ roars from Amethi: India makes first 100% indigenous AK-203 rifle - The Times of India
+  ‘Sher’ roars from Amethi:
+  🔗 https://news.google.com/rss/articles/CBMi2wFBVV95cUxPeWpfVkRMMW1QLVdpMEVGN3VHQXk1RE1NVnBjVWt2Ri1GUjVhb091c0htQ3U4bUJoNzI4YnFpaTRnZFdPVWY3cHMyODZTWnhhTTZvZ0ZtMm9ZUi1ndlJLRjJEc3JtYTlZSTFnOGJ6eXliYWpoS3IzT0VHblMxSkNra1d5b0J2XzFrUHRFMUNseEZHSmlXQjJIdEFOVkZ2LTVuME1wckloUFRJX0pUR0NvWU9uejdjWUN6MTg4VHU0TkN2bzhYeFhzNXBrZFZMeXFKamJ2bVJJUXNZSE0?oc=5
 
-- 'Jinnah Ko Naman' By Congress Leader At Rahul Gandhi's Mathura Rally Ignites Row - NDTV
-  'Jinnah Ko Naman' By Congress Leader
-  🔗 https://news.google.com/rss/articles/CBMiugFBVV95cUxNSUhFQzl2ZFhRdktGS0tCQmtyV3hoaWZUWTJHM0VxZkczSWJQOHpsWVJfTzJzZ0NTdGI2elgxd2FLVTd3amNLUmJIUDQ1MFh3TkN5SW0xaVd5aTA5bEtMTk1LaEY1SjBSQnEzYWZwbDVjX3hUTUVhT0F5QlZsWmVmUnlHRWVVU1NrVHNxVjFMd0tHM0NUaUJlUjFzbVk3YU9vN1lwNlBLWXpscVlEempwTmRXNkE0bHZjRUHSAcIBQVVfeXFMT0lKdVREZENpdi1CR3hvd2RKWFlGNTFDY2pTYi1Qd0ZUOTVlQ0xZdkpDQmxDTlY2T3UwUzlrckNkaWNtSng5M0FqazVKVTNJVS1UMjllRy1WUlduelBhM25aY25PR2FUT1h0SXJyRHExQkp6cWRVX3ozUVZESW5WLTJab2pETS0tRU9MdXNHa0doRlp4NGd6eGlHc1l1ZUFxelBEU1NZZEY4NjA0UjVsZk1uWm02X3FpUEd3amhPbDA0V0E?oc=5
+- PM Modi's Canada visit highlights: PM invites diaspora to India, stresses ‘strong people-to-people ties’ with Canada | Hindustan Times - Hindustan Times
+  <ol><li><a href="https://news.google.com/rss/articles/CBMijgJBVV95cUxPeUJZOFc4SllWV0lMTjRtb1BxTDVYRzh5QzNEQWhCS0FpVHRWd2Nubms4Vk1mdG5jVlRuUjhiRUpIYnJGSVlvbzJZVVNNaTVYdVhyV1N6ZXNVRWFKRWRKbHZoanJNMEFqWU
+  🔗 https://news.google.com/rss/articles/CBMijgJBVV95cUxPeUJZOFc4SllWV0lMTjRtb1BxTDVYRzh5QzNEQWhCS0FpVHRWd2Nubms4Vk1mdG5jVlRuUjhiRUpIYnJGSVlvbzJZVVNNaTVYdVhyV1N6ZXNVRWFKRWRKbHZoanJNMEFqWUV0NXBtQmV1blFqb29pb1htWDNaNlF1blAxS0lFMzhlVWRCUFloT0hxM3pfRGRLd1JhNnFaZFBOWlBaSC1kRWktNmExQUozbm9WanVBTE9Ha2dnR3VqaEtqdjMyWjA5MTJVdUNuT1hKalVCemYyN05ZZ2NIQS1NTkw4TGN1eHJPYXRFOXZJcE1ibVN4TkZBdkFRcXJiRmNFSklPR0JQMVY0YTlrTGfSAZMCQVVfeXFMTzBqMmFXaURtNXp3UUwyU0tSUEJ4a0pHSU9jcmk1VnRRZkVCcm5qcWpjcHc2UzdsVDJhSDJtZUxadGFpcTd3ekl2SUNSVEQyWE10STZGWGhFVGlIM3ZBc09pRm1KSE1yWUJFWm85WTdHSC01X2hFZWN3ZDBRNWxlZ0xEQ3ViZkpMVzdGdGRjcWxJNHczSk5SVnZPZDhHeE9xdlo0cWY1RFhGX281SVVFRW9OczBYRkUzNDRjdnA5enlPc3Q3Vm9DT3I3TC1WRHdCbWI4NzFDbXNvUlZUSklFOFlMYTRINmZuSW83NnVlcWc5ZkpJekhtRHZjZmVRaGhieDc4TEJkUmtTbmpGY3VieGtVQ0k?oc=5
 
-- Why is India's 5th Gen AMCA in the news? | TH Explained - The Hindu
-  Why is India's 5th Gen AMCA in the
-  🔗 https://news.google.com/rss/articles/CBMivAFBVV95cUxQbjZVR3VXS1pNeEtyVFhQSElXZHd6YlZFLUhkS0VMdTRVMTBVNWNSNGNPenQ5eXY2bGt0TDBxOWFTdHl6aENfZVV4STFLcGlUdDBVMkhScGdHXzZIQlNacV9qaHJXS0xNTnFiOU13dzBBZDNqTkJpZVhkU05oQTVvMmF0ZXNjcmg5bjJXYUUzQ1FYTlBGX0J4bUhhUUM2bmlBVG9XRnRrYmstUHE3eDN0dTdmZmJralFsaDdxStIBwwFBVV95cUxOakFhcEtWSnhuN0RLaHhMWjVUdm1kMmx0akhWSU1QOURheUtaZzhWRWpEQU9JRG1CbjhxYmV3SURMc0dqNW5tWG1BSldZMDNIaHdtYkRmMGN6S0ZDdTVxQjgwY2l0NXlDZDk2dUdnUUlmZTVPNFZlWWdyelc0Q1g3aDVDQ184dkRYTDhqd2NXaEpQMS1fYUM4Z2FUZmNqLWlNenZHT1M4aEtQWnEwZmdvYVVSN1VQRENEbTJfUUFaY1hCdms?oc=5
+- IGCC Celebrates Bharatiya Bhasha Diwas in Dhaka, Highlights India-Bangladesh Cultural Ties - News On AIR
+  IGCC Celebrates Bharatiya Bhasha Diwas
+  🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxNeU5TZjN0Vnp2LW1GMDBjbTBSVkJJS1RJalU3QVp0UEpicW1kOTRTRko5d3llam1jb1dYbU8zOFNxckxaMUZraG9DRVdPbG9nTkwyZXpLN01QYnhOY3hBV3Jmc2V2TU5tcnNiaVhEWGlnNlNsM0FqNkRNT0h4NXNxeDhCN2dLaTRRNmNBcUpGTWRnU25nblVyR2lXbU1hSmkxaGRTRVlpY04wMmNrR2QyckVfQ0N1dw?oc=5
 
-- Champawat To Vandalur: India's Tiger Hunts And Why Big Cats Are So Hard To Track - NDTV
-  The hunt for tigers in Vandalur, India, began in
-  🔗 https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbFY5b05rcG8zQ05QOENscGh2aXRrbURLeFlDVS0xS2NkUklYQlFKaWYzMHN6akY3VWtBMmlKS0MwOHRKT05BVmViSjB4NE85T2JjZG5iVnVkS25LSi1QMEpzM0ZkXzVial85YmRmVFlWbUxRWDhBVjFtRVY2aFZVdTFWZEMwNzB1X3ZkV0I5bS1oaXJxMkFGTDJoei1SNlE3R0t2ZHdUb3NkVzE1SHloNktxQnlHUm02NVI4?oc=5
+- Man Accused Of Harassing Woman Opens Fire Outside Her Thane Home, 2 Killed - NDTV
+  Man Accused Of Harassing Woman Opens Fire Outside
+  🔗 https://news.google.com/rss/articles/CBMi0wFBVV95cUxObE5ZMlRIVmJtSmU3VWF4bUxVTjNaWXVLVlZrV2VqVmNIbUNoMDAzcjI5M0VrQW9mV09Rb3IxcWphelkwQ0ZmZTc2eDk2TmpCaUZyNUQ3Q1lZbHpPbnZWdEFxclNXNmdEdEhQTkNVb0JjS0NKdkttVGE1eTRUQ2s3TnlId0pmX1pwSThwS0pjUllITlQ5ZUVOUWVXUlVTTlJXbFd0Vlp4b2p6b0ZLblhEZGdvNWNnN2lZanRXYm1VbTJzZ2RjM2xTTHNHOGcxd25EdWNR0gHbAUFVX3lxTFB3MkNmbHBfLW4tdXZ2bTZwVTdUWnJYLUYyeEdmZ2JDaWo5cm9oa0daTE5zWDg1RHRuc1BNVURGSndDZkFlNVJMaE1aWjhfWXNQaWxMNnprVkJHandlMU9ibDRvWUY1QXc3dEcyQVhJQUU3TTM4MlZ5cThlZFRIRDRGZC1LbDZzRjJKVmlJbm04YWE3a0hseDJRNWduRm1ibU1ZNDl6SC00dXh5UmxseFdjT21fVjlZdDZKb2VQMlhxNDdUVVIyVktFczFoWUMxYWxBMVQzbWg4UFZTaw?oc=5
 
-- Bait cages, elephants, 300+ personnel: A 7-day timeline of Vandalur tiger hunt | India News - Hindustan Times
-  A 7-day timeline of Vandalur tiger hunt has emerged.
-  🔗 https://news.google.com/rss/articles/CBMijwJBVV95cUxNTm5BeVUyUmZucGxocGM2RUxha0VlYlBCczNjWkdSSTZjSEhjT28zcTZYNUVhOTRiWW1SaHdEM2p6UUppaHgtSERMMHFmRW9tZUFGSTU3Z29KdTB0NHdZSWZ3OVZsV3kyc3U1U3c1OVVyUktIT2lUVW1zZDUzSTR2Q0U5WUN1cXBaaUk1MWdBejdrTS04dW1GQ182czBkN2RIU21NM0JvSXZldkFWdjBJUjVOWF8yQWJYb05rajlQODdITTg3M1phUHRDU19rOVRLUWo3TVZZTzlNbDlac1R0NHVEcUtaa21GRzRTVzBPUmJnaWJyWEFiMlplcGxEaG8yWHlCbDFmd0tlQ1hyMlNn0gGUAkFVX3lxTE5JMUUydVZ2MnFyLXFyVDBsUXkyYWIzNEIybUdOMERIblI0RG5xdzE0cHdISlJoSjVldm96akhZcVVYdE1nNVJUbUpsa1doUkk0ZG1POGlpRXNtdzU5VGNNQ3NuMkRlMEhMQXdzc1hGbzF2ODZnTWxzTkJpa2hNVHk0Vm1kMkZscE9rb1BDRVgzamxtcU1wMEp1UUhyc0JSWnRFX1BFYThTQzJIUG9BT1ZNSURiZDZPTG9Fd09sbGh0bTVRUUpPSk9MMC1mQjdFQ0hhbjlMUGNuZDNOS2NfWGxXamM4ZHc5SlAtQjU4Wmw1RzI0NndEVlN3NDNQNXJJdUxDTnoySGZoSi1pVnlpUVJMdzdPYQ?oc=5
+- Escaped tiger in India evades capture despite being hit by tranquilliser dart - The Guardian
+  Escaped tiger in India evades capture despite being hit
+  🔗 https://news.google.com/rss/articles/CBMinwFBVV95cUxNOTltOHRWdC10azZpc0hUWTVqR2txQkFpUXY1SlBBMGFFb3pBeHVrdDdMUnM3TWYwWGNIVVI5dXJFRkZxRG43NzdlbU9FSC1udXZhcHZ3VFlZaWNsNXlMaXIxd3Y5UzVsTnJybVFjaDNwcnNaVXZuQkNmdl9DNDZFVVUzOXotRV96TkNfX01oOTNpSWFYbW5LcGZNdUJNb0U?oc=5
 
-- Runaway Tiger Plays Hide And Seek, Spotted Again, Stays Elusive For Sixth Day - NDTV
-  Runaway Tiger plays Hide And Seek, Spotted Again
-  🔗 https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNUdDSWhCM0JhRTFoWGw0X0FGWk5BNzkyTWNqdi10NjlWSXg4cVA0cTV3Uk01WVdIaTdUOU96dHMwZ0Y3UjFkNzRmMm5UUFRTLUwxY0ZmanZQZ1VfejNLZHRVZDNxRHBFazBNRkd3Nm1yd2YwejMwcjlpVGZacWx1TVk2QmxoMmdkeDl6TW1DMjU0WG9vQVBpRWlvRENwOUVOSXhrdXR3dWZaMXhFR1N4U0RwM3lSUVpKWnhobjUwa2lRS3VGa1FVM25NclZaX2xEVTF3ZDVkeFljZUxyTTRV0gHnAUFVX3lxTFBFOHFzZUxJYVY4SnpRZTNiSlVPOHFTNTdualZvVHJyc1lBeDJNMzZpWTZxa3dVWWUwVFY1X09naW12MXRFSHprNlhWQVMtZnJtTGVIb2tJaEZsOUgxckxlX2RSY3ZmWUhPaDIxZVh6NU5DY2I3WjJ4MDJScmVMenJWNV9QUjlmdFhJMFRSMklHVng5TGNfc3hsbGNKVGo1SjZnOVhnY0cySHUtNERFOGk1MEZhYVA2cEZmM1VBRC1QSGh3Wk9idFc3eFkzcGg4Z3p0ZFlaVEw2N25ydndfclZwdWNFZzNCYw?oc=5
+- ‘Sher’ roars from Amethi: India makes first 100% indigenous AK-203 rifle - The Times of India
+  ‘Sher’ roars from Amethi:
+  🔗 https://news.google.com/rss/articles/CBMi2wFBVV95cUxPeWpfVkRMMW1QLVdpMEVGN3VHQXk1RE1NVnBjVWt2Ri1GUjVhb091c0htQ3U4bUJoNzI4YnFpaTRnZFdPVWY3cHMyODZTWnhhTTZvZ0ZtMm9ZUi1ndlJLRjJEc3JtYTlZSTFnOGJ6eXliYWpoS3IzT0VHblMxSkNra1d5b0J2XzFrUHRFMUNseEZHSmlXQjJIdEFOVkZ2LTVuME1wckloUFRJX0pUR0NvWU9uejdjWUN6MTg4VHU0TkN2bzhYeFhzNXBrZFZMeXFKamJ2bVJJUXNZSE0?oc=5
 
-- 'Jinnah Ko Naman' By Congress Leader At Rahul Gandhi's Mathura Rally Ignites Row - NDTV
-  'Jinnah Ko Naman' By Congress Leader
-  🔗 https://news.google.com/rss/articles/CBMiugFBVV95cUxNSUhFQzl2ZFhRdktGS0tCQmtyV3hoaWZUWTJHM0VxZkczSWJQOHpsWVJfTzJzZ0NTdGI2elgxd2FLVTd3amNLUmJIUDQ1MFh3TkN5SW0xaVd5aTA5bEtMTk1LaEY1SjBSQnEzYWZwbDVjX3hUTUVhT0F5QlZsWmVmUnlHRWVVU1NrVHNxVjFMd0tHM0NUaUJlUjFzbVk3YU9vN1lwNlBLWXpscVlEempwTmRXNkE0bHZjRUHSAcIBQVVfeXFMT0lKdVREZENpdi1CR3hvd2RKWFlGNTFDY2pTYi1Qd0ZUOTVlQ0xZdkpDQmxDTlY2T3UwUzlrckNkaWNtSng5M0FqazVKVTNJVS1UMjllRy1WUlduelBhM25aY25PR2FUT1h0SXJyRHExQkp6cWRVX3ozUVZESW5WLTJab2pETS0tRU9MdXNHa0doRlp4NGd6eGlHc1l1ZUFxelBEU1NZZEY4NjA0UjVsZk1uWm02X3FpUEd3amhPbDA0V0E?oc=5
+- PM Modi's Canada visit highlights: PM invites diaspora to India, stresses ‘strong people-to-people ties’ with Canada | Hindustan Times - Hindustan Times
+  <ol><li><a href="https://news.google.com/rss/articles/CBMijgJBVV95cUxPeUJZOFc4SllWV0lMTjRtb1BxTDVYRzh5QzNEQWhCS0FpVHRWd2Nubms4Vk1mdG5jVlRuUjhiRUpIYnJGSVlvbzJZVVNNaTVYdVhyV1N6ZXNVRWFKRWRKbHZoanJNMEFqWU
+  🔗 https://news.google.com/rss/articles/CBMijgJBVV95cUxPeUJZOFc4SllWV0lMTjRtb1BxTDVYRzh5QzNEQWhCS0FpVHRWd2Nubms4Vk1mdG5jVlRuUjhiRUpIYnJGSVlvbzJZVVNNaTVYdVhyV1N6ZXNVRWFKRWRKbHZoanJNMEFqWUV0NXBtQmV1blFqb29pb1htWDNaNlF1blAxS0lFMzhlVWRCUFloT0hxM3pfRGRLd1JhNnFaZFBOWlBaSC1kRWktNmExQUozbm9WanVBTE9Ha2dnR3VqaEtqdjMyWjA5MTJVdUNuT1hKalVCemYyN05ZZ2NIQS1NTkw4TGN1eHJPYXRFOXZJcE1ibVN4TkZBdkFRcXJiRmNFSklPR0JQMVY0YTlrTGfSAZMCQVVfeXFMTzBqMmFXaURtNXp3UUwyU0tSUEJ4a0pHSU9jcmk1VnRRZkVCcm5qcWpjcHc2UzdsVDJhSDJtZUxadGFpcTd3ekl2SUNSVEQyWE10STZGWGhFVGlIM3ZBc09pRm1KSE1yWUJFWm85WTdHSC01X2hFZWN3ZDBRNWxlZ0xEQ3ViZkpMVzdGdGRjcWxJNHczSk5SVnZPZDhHeE9xdlo0cWY1RFhGX281SVVFRW9OczBYRkUzNDRjdnA5enlPc3Q3Vm9DT3I3TC1WRHdCbWI4NzFDbXNvUlZUSklFOFlMYTRINmZuSW83NnVlcWc5ZkpJekhtRHZjZmVRaGhieDc4TEJkUmtTbmpGY3VieGtVQ0k?oc=5
 
-- Why is India's 5th Gen AMCA in the news? | TH Explained - The Hindu
-  Why is India's 5th Gen AMCA in the
-  🔗 https://news.google.com/rss/articles/CBMivAFBVV95cUxQbjZVR3VXS1pNeEtyVFhQSElXZHd6YlZFLUhkS0VMdTRVMTBVNWNSNGNPenQ5eXY2bGt0TDBxOWFTdHl6aENfZVV4STFLcGlUdDBVMkhScGdHXzZIQlNacV9qaHJXS0xNTnFiOU13dzBBZDNqTkJpZVhkU05oQTVvMmF0ZXNjcmg5bjJXYUUzQ1FYTlBGX0J4bUhhUUM2bmlBVG9XRnRrYmstUHE3eDN0dTdmZmJralFsaDdxStIBwwFBVV95cUxOakFhcEtWSnhuN0RLaHhMWjVUdm1kMmx0akhWSU1QOURheUtaZzhWRWpEQU9JRG1CbjhxYmV3SURMc0dqNW5tWG1BSldZMDNIaHdtYkRmMGN6S0ZDdTVxQjgwY2l0NXlDZDk2dUdnUUlmZTVPNFZlWWdyelc0Q1g3aDVDQ184dkRYTDhqd2NXaEpQMS1fYUM4Z2FUZmNqLWlNenZHT1M4aEtQWnEwZmdvYVVSN1VQRENEbTJfUUFaY1hCdms?oc=5
+- IGCC Celebrates Bharatiya Bhasha Diwas in Dhaka, Highlights India-Bangladesh Cultural Ties - News On AIR
+  IGCC Celebrates Bharatiya Bhasha Diwas
+  🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxNeU5TZjN0Vnp2LW1GMDBjbTBSVkJJS1RJalU3QVp0UEpicW1kOTRTRko5d3llam1jb1dYbU8zOFNxckxaMUZraG9DRVdPbG9nTkwyZXpLN01QYnhOY3hBV3Jmc2V2TU5tcnNiaVhEWGlnNlNsM0FqNkRNT0h4NXNxeDhCN2dLaTRRNmNBcUpGTWRnU25nblVyR2lXbU1hSmkxaGRTRVlpY04wMmNrR2QyckVfQ0N1dw?oc=5
 
-- Champawat To Vandalur: India's Tiger Hunts And Why Big Cats Are So Hard To Track - NDTV
-  The hunt for tigers in Vandalur, India, began in
-  🔗 https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbFY5b05rcG8zQ05QOENscGh2aXRrbURLeFlDVS0xS2NkUklYQlFKaWYzMHN6akY3VWtBMmlKS0MwOHRKT05BVmViSjB4NE85T2JjZG5iVnVkS25LSi1QMEpzM0ZkXzVial85YmRmVFlWbUxRWDhBVjFtRVY2aFZVdTFWZEMwNzB1X3ZkV0I5bS1oaXJxMkFGTDJoei1SNlE3R0t2ZHdUb3NkVzE1SHloNktxQnlHUm02NVI4?oc=5
+- Man Accused Of Harassing Woman Opens Fire Outside Her Thane Home, 2 Killed - NDTV
+  Man Accused Of Harassing Woman Opens Fire Outside
+  🔗 https://news.google.com/rss/articles/CBMi0wFBVV95cUxObE5ZMlRIVmJtSmU3VWF4bUxVTjNaWXVLVlZrV2VqVmNIbUNoMDAzcjI5M0VrQW9mV09Rb3IxcWphelkwQ0ZmZTc2eDk2TmpCaUZyNUQ3Q1lZbHpPbnZWdEFxclNXNmdEdEhQTkNVb0JjS0NKdkttVGE1eTRUQ2s3TnlId0pmX1pwSThwS0pjUllITlQ5ZUVOUWVXUlVTTlJXbFd0Vlp4b2p6b0ZLblhEZGdvNWNnN2lZanRXYm1VbTJzZ2RjM2xTTHNHOGcxd25EdWNR0gHbAUFVX3lxTFB3MkNmbHBfLW4tdXZ2bTZwVTdUWnJYLUYyeEdmZ2JDaWo5cm9oa0daTE5zWDg1RHRuc1BNVURGSndDZkFlNVJMaE1aWjhfWXNQaWxMNnprVkJHandlMU9ibDRvWUY1QXc3dEcyQVhJQUU3TTM4MlZ5cThlZFRIRDRGZC1LbDZzRjJKVmlJbm04YWE3a0hseDJRNWduRm1ibU1ZNDl6SC00dXh5UmxseFdjT21fVjlZdDZKb2VQMlhxNDdUVVIyVktFczFoWUMxYWxBMVQzbWg4UFZTaw?oc=5
 
-- Bait cages, elephants, 300+ personnel: A 7-day timeline of Vandalur tiger hunt | India News - Hindustan Times
-  A 7-day timeline of Vandalur tiger hunt has emerged.
-  🔗 https://news.google.com/rss/articles/CBMijwJBVV95cUxNTm5BeVUyUmZucGxocGM2RUxha0VlYlBCczNjWkdSSTZjSEhjT28zcTZYNUVhOTRiWW1SaHdEM2p6UUppaHgtSERMMHFmRW9tZUFGSTU3Z29KdTB0NHdZSWZ3OVZsV3kyc3U1U3c1OVVyUktIT2lUVW1zZDUzSTR2Q0U5WUN1cXBaaUk1MWdBejdrTS04dW1GQ182czBkN2RIU21NM0JvSXZldkFWdjBJUjVOWF8yQWJYb05rajlQODdITTg3M1phUHRDU19rOVRLUWo3TVZZTzlNbDlac1R0NHVEcUtaa21GRzRTVzBPUmJnaWJyWEFiMlplcGxEaG8yWHlCbDFmd0tlQ1hyMlNn0gGUAkFVX3lxTE5JMUUydVZ2MnFyLXFyVDBsUXkyYWIzNEIybUdOMERIblI0RG5xdzE0cHdISlJoSjVldm96akhZcVVYdE1nNVJUbUpsa1doUkk0ZG1POGlpRXNtdzU5VGNNQ3NuMkRlMEhMQXdzc1hGbzF2ODZnTWxzTkJpa2hNVHk0Vm1kMkZscE9rb1BDRVgzamxtcU1wMEp1UUhyc0JSWnRFX1BFYThTQzJIUG9BT1ZNSURiZDZPTG9Fd09sbGh0bTVRUUpPSk9MMC1mQjdFQ0hhbjlMUGNuZDNOS2NfWGxXamM4ZHc5SlAtQjU4Wmw1RzI0NndEVlN3NDNQNXJJdUxDTnoySGZoSi1pVnlpUVJMdzdPYQ?oc=5
-
-- Runaway Tiger Plays Hide And Seek, Spotted Again, Stays Elusive For Sixth Day - NDTV
-  Runaway Tiger plays Hide And Seek, Spotted Again
-  🔗 https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNUdDSWhCM0JhRTFoWGw0X0FGWk5BNzkyTWNqdi10NjlWSXg4cVA0cTV3Uk01WVdIaTdUOU96dHMwZ0Y3UjFkNzRmMm5UUFRTLUwxY0ZmanZQZ1VfejNLZHRVZDNxRHBFazBNRkd3Nm1yd2YwejMwcjlpVGZacWx1TVk2QmxoMmdkeDl6TW1DMjU0WG9vQVBpRWlvRENwOUVOSXhrdXR3dWZaMXhFR1N4U0RwM3lSUVpKWnhobjUwa2lRS3VGa1FVM25NclZaX2xEVTF3ZDVkeFljZUxyTTRV0gHnAUFVX3lxTFBFOHFzZUxJYVY4SnpRZTNiSlVPOHFTNTdualZvVHJyc1lBeDJNMzZpWTZxa3dVWWUwVFY1X09naW12MXRFSHprNlhWQVMtZnJtTGVIb2tJaEZsOUgxckxlX2RSY3ZmWUhPaDIxZVh6NU5DY2I3WjJ4MDJScmVMenJWNV9QUjlmdFhJMFRSMklHVng5TGNfc3hsbGNKVGo1SjZnOVhnY0cySHUtNERFOGk1MEZhYVA2cEZmM1VBRC1QSGh3Wk9idFc3eFkzcGg4Z3p0ZFlaVEw2N25ydndfclZwdWNFZzNCYw?oc=5
+- Escaped tiger in India evades capture despite being hit by tranquilliser dart - The Guardian
+  Escaped tiger in India evades capture despite being hit
+  🔗 https://news.google.com/rss/articles/CBMinwFBVV95cUxNOTltOHRWdC10azZpc0hUWTVqR2txQkFpUXY1SlBBMGFFb3pBeHVrdDdMUnM3TWYwWGNIVVI5dXJFRkZxRG43NzdlbU9FSC1udXZhcHZ3VFlZaWNsNXlMaXIxd3Y5UzVsTnJybVFjaDNwcnNaVXZuQkNmdl9DNDZFVVUzOXotRV96TkNfX01oOTNpSWFYbW5LcGZNdUJNb0U?oc=5
 
 - Buy HDFC Bank; target of Rs 1,850: ICICI Securities
   ICICI Securities is bullish on HDFC Bank has recommended buy rating on the stock with a target price of Rs 1,850.
@@ -249,4 +229,4 @@
   🔗 https://www.moneycontrol.com/news/technology/india-travel-trends-search-for-spiritual-destinations-surges-97-delhi-scores-highinquiries_17530161.html
 
 
-_Last updated: 2026-12-11 13:18:17 UTC_
+_Last updated: 2026-12-12 09:06:54 UTC_
