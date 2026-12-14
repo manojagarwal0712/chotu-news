@@ -1,224 +1,224 @@
 # 📰 Daily News Summaries
 
-- Canada Trade Pact In Bag, PM Modi Heads To Trump's G20 Meet Amid India-US Deal Buzz - NDTV
-  The two countries signed a trade pact on Monday.
-  🔗 https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQ0dBN18tNXBKRFN2ejc2bUxOQ3BkV1JVZlNJRjEyQjhrcDEwYTV1bUlVYjdFUzkzSnRZalF1RGhPeXdGandDM3RjSVVBX292bFptczVuUmVPT3lSb2laTVFWWEUyeGgydmxIa21RZV9RWnpIZkxwcEw2LUlaTWh1RW5BcEg0dHc0YzdQSDgzNTJ3SW56X2tIQlVoRGxMZmktOTl3dTE5WC1TUzhhSS1hZzFqVXVOZDVNTl8zQjVHTFBPMlNuZ0tESDdBRzlXOXpWWHFjSE54bHc0QmQ3M3pXbG56ODZRYzVUVUxF0gHzAUFVX3lxTE9tQmpIM1Mya2k0Y241bWp6S0g3QjE4RVJkdXZPWkx1WWFBeWZwU1Ixd3lhSm03amhlRWNlZDB3cm5VVzl6ZXNVbGNlaWpQdTVucDZQN2lQaFVBTGV6V1FpLWRLamJCQWxuemZpQ2h5QVJ0dlRZT0gtNDdPUThTbHlBY2tiQW1OZjJvN0ZoUXcxbkZNV3dJaTNfal9WZEljRnppZlJtMWptX2lZUkdSVUNKc3JhM1J2TjJEMkRtVkFrYUVqVF9fZngyb1NVQ0psb1N6dFhFcVFEc0RCM2NOeDctY1ZRSGp1WFU0Q3g1SkVOaUlvVQ?oc=5
+- PM Modi to attend 21st G20 Summit in Miami; highlight India’s priorities on growth, energy and innovation - News On AIR
+  PM Modi to attend 21st G20 Summit in Miami; highlight India’s
+  🔗 https://news.google.com/rss/articles/CBMixwFBVV95cUxNTEtGWDF1b09SVXg1MWZIUEpOU2hnR3R1YkRUd2ZXZU1hNmt6M0JKWloyUVFQM0x2ZWlwZmhrbFp3RkI0OWFZekstUVlyNHpIYWVtRFZ2aGE0dXIyZmZZMnJLNi1lYmMxR3RtSFhDd0V2eWhTd1JXLUg0WERNY2x2R0JTdlFTU0JMcDRZR3plNU42N2M4TmFZUlpYTE00S3JaS1lWUk5lcFVmc3VzSVZNeVdIdld0WFdjY0I1eUVXd19SWG1VZ2Nj?oc=5
 
-- "'Jinnah Sahab' Worked For Our Independence": JDU MP Backs Congress Leader - NDTV
-  "Jinnah Sahab" Worked
-  🔗 https://news.google.com/rss/articles/CBMirwFBVV95cUxPTjB0Zjgzc1d1Q2ZMZWxpQlJ0OEh6ajlyN2JUTkp4RUFSTklsNWhmN2ZPbTR6RHAyX0NaUElGdHNoaS1oSHdFNHZVWUY0UjYyRnpuR09MYmx2QWxDY2xwck1hclR2SUdxcjVyRGo5Q0RtNmUyR2JMTjRuYWtPazZOaEF0U3ZwY2tCYUJpdGhHcW1oQlNhZDNmak1GX2k1N2NsNUdfTF8tM0pCVzJWN0xZ0gG3AUFVX3lxTFBqc1dhOHNLYUNabEJJM0Z3cWVScmdZLV95NnlFcFVPazJWZVZWSXBmcE8zanNlNmNoZmpCb0FXMTFza3FlOWJ2Q0N1MnBmd29BYWREZ2RqOEhMUVRySVNVYUpIOXFyZDlQbGluY3ZQSnJNLXdYS2xYci1mUjdGcG1YYUJ5WnJvd3hWRWY0QTEzTVhFaHVMeGo3Vi1JTkJjRG5ocmFSMmtRbTVqeXR6djcyNVNsTDdzWQ?oc=5
+- Exclusive: Penguin Reveals For 1st Time Why Sonia Gandhi Memoir Deal Collapsed - NDTV
+  Penguin reveals for 1st time why Sonia
+  🔗 https://news.google.com/rss/articles/CBMiugFBVV95cUxPMFhhVHRLMGRJUWdha1NhVWJaMVFQNTlNN3Z6a3k3bHk1YWNGYTZDcFQ0b0xGT1FkeFlUT1dzaFcwVFVBNzUyUjhWSmxmRDRnUkJWWjNnOXcwaFdRLXJjQ1QzeW92clA4V1ZTaXNOeVppV0NZWm04UEU0LUVQMktlcURNRzd2cUdObGJBblZoN2hoR0FieGhhSVc3UDdGaHJUZDJkX2pWXy1tU1hTeGlTSWhhdmZjWENkNmfSAcIBQVVfeXFMT2JjeUtXMnZubzVUUGxxMXJWN3Z0M1ZiaG1WTGJvRUpIdnpwZjQ3aGttV0RteXl5RnBhVDM0ZzJhZG9zMWw5b0wyVUNPX1ZCZjNtc0Z1dTlVX1R3VTc2RmY3azF3Mm44NDk0eHg3dGxhcUlfTHh5STdxaWJ2UFR6dXhFZkp1eEtpWlRFblNHSVJEYUZmMFc2WFlpTzdWaWh6amNodG91MUs2NFBoX2NQcFV4dnFJOXdWSE5pVV9CUzJKUEE?oc=5
 
-- J&K Congress chief asking nations to cut ties with India over Shah’s remarks his personal views, says party - The Hindu
-  Congress chief asking nations to cut ties with India over Shah’s remarks his personal
-  🔗 https://news.google.com/rss/articles/CBMijgJBVV95cUxOUnBJOWVRRmJQNFBoWE5oYU5kaG5nSzNMS3BVMl85V05keEhSM3ZpTUFvUWJjOXV2NnNxc2pJVWxaSzJ2ZF9OUXVnbTNhZ2RJazk3cWpVdmpBdExUckl6aklIeXd3bGpVWU1Fb3kzeTk2THNJTTZ0a29GSFFpM0R3T2NWcFlSUlJZLTBYWlREcG1QdGg1Y0RTSW1NbDloXzNrZm0weEx6SDlZbUhlRGRMMVlDTlRLTUFieEdXY09JbS1qQm1aeUhIb1RWZ3dqZXZqVnYwV1FReHJFTDVWQlFzQzR5ZXlfUUNaUlI4SlpxdTZqTHpyU0dzeTJTTHdmRUJlS0syOVhaZlA1SXoteUHSAZQCQVVfeXFMUDk0QmZkc0tmNk5pOTNleGFfZjFXYkl2TGh6NWtjSENRdGdCcVI0N2Fia3dGcDNkcVhCV3NBb05kcFNQWjlSNXJTT2VrVktJUU1RbTg4V1JQcEJmYWg0QzI5b2hWUkJWMExrSmhUSFdNTXFiZ244QWtXQnhrV21paS1ZX19TeC1LZnY1Zk5NcHZYUWlWd2JRR2ROSGxmNFdHY1drVmdQMmowLW9TWXRybjkwUGtQY3NWcGJWQmJub2d5V2U0OXA0MnNzeDBXc0ZkcjVDalBHaDI2TmJEbDBBZ0NqMVVBUDlLSDVSaVUtcVJGTXc4c0k4b3dKc3hWZHg1YXppOHcxXzIyRWI5VTdfTGF0ZEsy?oc=5
+- How India achieved 100% indigenisation of the AK-203 rifle - The Hindu
+  How India achieved 100% indigenisation
+  🔗 https://news.google.com/rss/articles/CBMixAFBVV95cUxPQ1k2MmlObkxxR3dQVl9iNnJPbWtiMEltRE1qSUVoWGc1ZWs5VEpLcW5JUTRuM29rWHJYbnQ0YTdLYTllcGFTNUpWUFM1QVpRYzBtMDJzemYxeUNSVDBCeGhkak9oQTNuTVg1WXpiT04zczU4T3d2VjJKZVRZeUZqWkFIMmFMVHZmWS1XUnFGZWtrSkJ4Vm5UVkVZbVJEbURoR3pKeDdnVXRzZ0lhOTQ1SHltdGk1TUFJZGlBRTBsRWVyYkJX0gHLAUFVX3lxTFA0RkdfNTFpMjl5ekFTM0YwNU9CZmlfR0I1WThXRVdWZE9Kai1ESEI2RDhaeW5qVXI5dGpuMU1DR0JrV2RtTThrbENSbEVQLTZCcXZtNjhpeHBsd25EeTU0MUlQYl94X3Q5bW5ORi12UXlNTzlrSzk4QXJNYVJQTi1uTFI1OEVkTkNIWXZYaE1MLWYxZi16SDNtTlFhU3BfOWZVN2FkbHFXUEo5MkxFNm5LUDBiZnUwVkFielJNaERGZ0o0dF9iODUydEMw?oc=5
 
-- India News Highlights 12 Dec, 2026: BJP youth wing stages protest against Rajendra Pal Gautam over Jinnah remark - The Indian Express
-  The Indian Express reported that Rajendra Pal Gautam had made the remark. Rajendra
-  🔗 https://news.google.com/rss/articles/CBMi6AFBVV95cUxOR2hnOHZWSjhoVEUzbDRfNTd3cWRUQ3JCSXRkWUJIa3I3aDR6V2ZKbUYzZTc2Yng2bGxHRXBCYmZBQV9QQ1RoU2ctUzVSUnJGcWJRb29OU0V1ZEd5SE1WT0VoanZBc1RabFdTSFFFODVFN0lON3VOemN3WDNSWUIwdlB1Z2kxY1JxWnAzR0tWN0h0Z3c0Z3hWUlpXU0ZUVFRORlB4R0NEUkU2RlczVnNMMWszVzBvUkVPY2dSbGdXdkYyZTFjdEdmZlF5bjMyNWRNeVZHV3pReDhETENESHFZTXR3V3FjWkYw0gHvAUFVX3lxTE5WaW92SUhyV05iVHdCa2V3ekkxMU9aeHNQRUhjUDhuUFF3TlRYSHR5d1pzVUpPTkRMbVVIVGhuV1QwUUUzS0lOY0RHYWdMaFdob1BuekljSFFFaGNzOThOZm85VnViMFRyRm9xdk1IVFB5b3MtWk95VkZJOWhPTkR5bTJyWGJjMHNFS2d3eTBlcXdqRUZFX3Z0b3Bla2JXQjlENUJ6RURES1hoanBwWnd4cVRWTklBNnV3Z3pKSVByVVZPSUo4a2lEV3hFcjhxZXZkdXhtQ2tBLUYzWmM4R01WOTRZXzRlYTNiVE1RaV9n?oc=5
+- What Trump Said On India Trade Deal Ahead Of Meet With PM Modi At G20 - NDTV
+  &nbsp;&ngt;<font color="#6
+  🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxPeU1naW1uRGxXbUY2VDZMMXk1Ny1Vdml0dUw4OGxCcHJELWtrN2U0RFFhMi1LdmdGRXpQckpTZ3VPRVBRY1dDOFJabjRBWElkcjhfaTZfQWlGdlFuaE0yUXRxQW9tU2IwOXZfVzU4SzR6UTFsTEJTMlNKMm1OX19XSXF3bTlkcndUYW9USTFEZWpUSEhVbUlfWXdsbWEwc3F1N0lNTWxiLXJfRDhhN2NuTlBGNkJyUdIBvgFBVV95cUxQQkE1R2VOa3UwMTIzUk81U0tHa2RDbllCR2x6TTFMQ3FNdzFLWUxNZGgxNEFKUjd0b2c4M3NPV20xSjlPNFg2X3hqZ3ZzTTctc19mdjRsMHN0RzhmNzM1OGRrUDloTkpieFh6QlA0NzFaZzNTZ19MOUQwa0lCSHlpeUZHbVg4bXNpN0UzeHJ4MHZDVGo2RW4wanJWQnRJS1J4aUJhZ0xNOGRMbW5meW1EblBwTFg4X2F2UG9ZMWtB?oc=5
 
-- Man-Eating Tiger That Escaped From Vandalur Zoo "Safely Recaptured Alive" - NDTV
-  Man-Eating Tiger That Escaped
-  🔗 https://news.google.com/rss/articles/CBMisgFBVV95cUxPcG8wSGFQRTc0OXNOYnFnNDdMd0ZDVFk4cDRHdVQ0cWl4NHlibGxyU041cXpLc3NfNExrNEYyZjJiYm9zMVhfS1l6RjJGMHRsRzNlQ3hxUjVzN2RSOVE3UmJKYlBfY0pmeFh4UXc4QldzVDVfaDJ3NnMyUE9aWGFCdllyQ1BFTm1xZUdwYVRJUUdObzhyTWlyV3lMYUlmZElrc3hiNlVDZ1VHczNQeFY5RzFR0gG6AUFVX3lxTFBnTDJRLU10endEOXBIQjV2TGY4dEdaVzJRSzJUTzdxZlFzc0dQbk91RGN3dG44dEkxM09ZMmUyMXN3d3Q5Q243djZvbUNsWGFCQ0RzXzd3WEdUZ0ZPNTdHUkRpTUNJODBTOXRCS1FvRjBHRExGMWdzR0Nwc1VGMDFNWGdXa3BxOXQxZ1ppaUx3SmJtNWJlRmVnYUE2WjhmWGpNNGZaV1RMTFdyTklEX1c0Rmo2Y3lWVUc3Zw?oc=5
+- Getting very close with India: Donald Trump on trade deal - The Hindu
+  The Hindu reports that the U.S.
+  🔗 https://news.google.com/rss/articles/CBMivAFBVV95cUxNNV9ySERpcXIteWNMaFpjcGFHM0N6aGRxUXptZTFKdTVTV25pcEMwVDFqRU5oY0FwNUJ1VjJhOThwNXlxZ1hiVzBtYV9heUI3UGN3Yl9pMTN4WDMwbzBSQi1hVUkzR1BQWE5rdXV3MGFTeDFPMUhoOEswSy1aNENCLXZuUmNHOFhlMlhkZXkxZnBLTUJiY09sN3BmaHRQQ21EZ1pUTC1zdHJLUWROS0hkcHh4dkZwZE1mSjdNU9IBwwFBVV95cUxQcmZGYjZpMFNfaGpHRmlvaVNteE5aZlpZZ1A2c050TVBRbThPRlNPSDdGcXdVMTZvNk5wWGFsM1lRenN6M29MbmJEWWhhNlVZR3JESzNRbHE5eXFLSFhFVTFmTFVtb0JIYm84SGNuM1gzZFNOOThxaHhLX1ZNTFVNeFVHajBXUHAyOTNnM2RZQTZQQzlhbVhQRHBNcUd4X0VTRld0VWE5TjZ3S0I4QkUzYUhtY2Rpb0xGcS1JRDJybC1pdDA?oc=5
 
-- The technology that could transform space travel - BBC
-  The technology that could transform
-  🔗 https://news.google.com/rss/articles/CBMiWEFVX3lxTE1PMFJKX19uSHNWUHRYakhGVW5sdFZwUkZGaTBuaFFYQ0xTdTZqd0FOd0F3TWl4QzJzMEFjYVJxVFl1QnB4LUR4RWI1QVlhd0lKUU9aYVo2emY?oc=5
-
-- 21 agreements signed in trade, investment, energy, critical minerals, defence and technology - News On AIR
-  21 agreements signed in trade, investment, energy, critical minerals
-  🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxNU0tac05YelBzcVdxNXV1alNwLXhQU2Z1UVloUmRtZHFzOWRrYW5OeUE3SERLYW1xdmhrRGJJeTJkbDZuU1cxTWkwTWZsejh1My1uMFg4WjkwaWtIOFZsVnZmb3NuWFBmMTBYMlJabmNZV0xNM3c2WGFzS1ZuQm9rSGF5N2M5ZXhKcWx6S0VJVjQwbC13WTFtcGVuX0ZYMDIxTTlReFY1MDVtaTRCSHZZXzlvWXY?oc=5
+- Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned - CNBC
+  Anthropic CEO Amodei says AI technology is 'unp
+  🔗 https://news.google.com/rss/articles/CBMieEFVX3lxTE1YNk1iM0VJb2dQTXN2MFhQRlp5QTdWNDEwUFVJRS1nRWJvcU5pV1BGVkZKVWxPc1BzMTQ2WXNkUDdpS1BRWE9JZzc2YTJGVGRRMDIyZzZvY1dzSnF4YjUtYU4wemZuZVRKaWtIdVVhTXpkRVhTUV9UVNIBfkFVX3lxTE9Ic01TRUJKcWNuVXFBNzZqVmRiTkxMMlgwQndNc0tQZGVRV1NCalJraWxlT0VuMGFSN24wQnQwbWNJSE41aTVKZEdGS0JvRk0zMmxrX0tHTzdwQ3ZET2FJOTFXUE5SWnZOUjZtdFgxVTFMbXAtVTJGek9HeWxFUQ?oc=5
 
 - Made in India, powered by foreign defence technology - The Hindu
   The Indian government is planning to
   🔗 https://news.google.com/rss/articles/CBMirgFBVV95cUxOcWs2T0p4aHREeGZHYkx3dlk1VUtBRkpWOFRmaEhmNF8wM1cwMTNxa3FQVnhYYUVvaTVLU1BVUTZGTHZLMG4wR3dnamphaVhwQWtDNGZZdjJtRUVQcUlfbkkwT0h2UkpnekVTMURBdk9ZNW43Zlh6cFZ2eVgyb3NsbmxkVnpnSkpMMDBwcGZqT0twemRyUjFWX244ZDFrZFhuUUIyTTF0b0VfWHkwUVHSAbQBQVVfeXFMTzhZUHhQTU9wb1dZOVFXenI5d0NKTHFaUFFTY0FoRjdwblNPUlBYTkdhVjBNVzY0UTg0eFcwcWZzR1FkRk5OclFXdEdKWlQtMFFpc2dPblRJZlZOSFBtcTBieXBUTG1ScnU2RjZCeWw5cEdYRTZjbGwzenl6WEVON3dpU3RDMGJHejJXZnBsb0JsQlU4blVRYXMwQURjczh4MGJqbU5idlR0R09pZzE0Q0dWcDJ4?oc=5
 
-- When will AI start improving itself recursively? - The Economist
-  The Economist asks: When will
-  🔗 https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQTN3SFV5ZUpjcERQdjUxbUNvc1gtWDZZTDIzN1U3WlFsNmRYZEhmMG9hdDlDZXZKWmJLd1dJTDBPaXdqNmI2OU1NRmFMLVNKYlplOXFHeHVOU3cwYVlvRXpCaEI3ZkI0bDFJSWRybTZ4Z25jTWRXeEpOdXV2WUZRbUhhTl90eUVPVVVEQWFqZzZYRFY1cG9BTUFVU2lYYTJaaXRSTF9hSmZNaUE?oc=5
+- 21 agreements signed in trade, investment, energy, critical minerals, defence and technology - News On AIR
+  21 agreements signed in trade, investment, energy, critical minerals
+  🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxNU0tac05YelBzcVdxNXV1alNwLXhQU2Z1UVloUmRtZHFzOWRrYW5OeUE3SERLYW1xdmhrRGJJeTJkbDZuU1cxTWkwTWZsejh1My1uMFg4WjkwaWtIOFZsVnZmb3NuWFBmMTBYMlJabmNZV0xNM3c2WGFzS1ZuQm9rSGF5N2M5ZXhKcWx6S0VJVjQwbC13WTFtcGVuX0ZYMDIxTTlReFY1MDVtaTRCSHZZXzlvWXY?oc=5
 
-- NIC’s 50-year journey and the road ahead: From digital transformation to AI and technology sovereignty - ET Government
-  NIC’s 50-year journey and the road ahead:
-  🔗 https://news.google.com/rss/articles/CBMiiAJBVV95cUxNYXM1N19NRXhnTnM4NUlSdExtUWJuRXhpWWd6LWpSMTI3eVRnRnJvNzNsSUU5Vm5zUlFHb01SVlZvMHNpT2xuOU9NZmVTenZObVFYTV9KeWxEYzhBZ1diYVlLZE1aSDJKUC1QMUE5UUhWV1E1My1DZmRDQ1RtR2F3TXF2NFdDblEyVGVSWFdqTTcxTk9WRzFlM3A1bHViMHB2YWNyVnVWNzNQc1N5ZTc5bEVlYS1fMXN3VmU4VE5vazRpMXRGS2Q4LUJKWkdFMXZOR1N5emxsUDE3RE1fdUZJUGJQNmpPcFJPMzBiV0c3eTZWZ1lmUDk0Q1dtN3I0Wjk3cHB5VFIzaGHSAY4CQVVfeXFMTUtxQ2I2SUVDR3lvVHBVVHpTc3Y3MTBFdEVkMTNLWVdZWUNjZWRqdzIyMjduNzZwSlFjQUo4R0lIc1B4RTBRY1JhYUlkV29wMXJZa1Fvc2FNa3JKNjUwVTBCRm9ibzNyWW9uQTRYTzJtbkZZZVlNUnBiaWJDYy0tU21Nb3FVNUtZU0JpVm9EVDE5UDd1cUVoZjlQYmltblozNndyUEsxSzJSb0REVDRJMmkwNHM4d1JpQ1JJMEJhR3Qwd0dmQ2V1RzJfdEJfM2ZVd0FuelhpbDMzMTY0RGpmNGxkV3VzN0NrUUl2WVdOelRKY2hncUVaajNwUDlBVFpQX0F3SVlxYUdFU0tPQUF3?oc=5
+- The technology that could transform space travel - BBC
+  The technology that could transform
+  🔗 https://news.google.com/rss/articles/CBMiWEFVX3lxTE1PMFJKX19uSHNWUHRYakhGVW5sdFZwUkZGaTBuaFFYQ0xTdTZqd0FOd0F3TWl4QzJzMEFjYVJxVFl1QnB4LUR4RWI1QVlhd0lKUU9aYVo2emY?oc=5
 
-- Cupid converts 84 lakh Baazar Style warrants, investment value rises to  ₹520 crore
-  Cupid paid  ₹96.02 crore for the latest tranche of warrants. The total planned investment under the arrangement stands
-  🔗 https://www.livemint.com/companies/news/cupid-converts-84-lakh-baazar-style-warrants-investment-value-rises-to-rs-520-crore-11797185923778.html
+- AI keeps stranding hikers in the wilderness: ‘Talk to a human’ - The Guardian
+  AI keeps stranding hikers in the wilderness: �
+  🔗 https://news.google.com/rss/articles/CBMigwFBVV95cUxOWG5laXFmekdjSzduVFRkNXhpTmpXOFE1VlV4c2NLOHRaUXJsSEd3MWNIT2xXVTEtaGg2SWU1TkVJRmNwLUZqM1ZhU3ZRS3ZVMUpORm5hTzFmZVhXNlJtNUNscldxdFFxRFM4c2JYcmRxSmluSUxjdXdfVDQ3WlJ5OHB3OA?oc=5
 
-- Noida startup clocks  ₹2.5L in sales on  ₹1.5L spend at 2-day Delhi Comic Con; co-founder shares ‘pro-tip’ for brands
-  Noida-based startup Quoted Dhaaga spent about  ₹1.5 lakh on a stall at Delhi Comic Con. Co-founder Anany Shukla said meeting customers
-  🔗 https://www.livemint.com/companies/news/noida-startup-clocks-2-5l-in-sales-on-1-5l-spend-at-2-day-delhi-comic-con-co-founder-shares-pro-tip-for-brands-11797183075667.html
+- SpiceJet’s auditor exits draw Sebi scrutiny amid financial oversight concerns
+  Kalyaniwalla &amp;amp; Mistry LLP resigned as SpiceJet's
+  🔗 https://www.livemint.com/companies/news/spicejet-auditor-exits-draw-sebi-scrutiny-amid-financial-oversight-concerns-11797244957808.html
 
-- Lanxess, Adnoc Distribution partner to expand Voyager lubricants into aviation, EVs, data centres
-  The collaboration between Lanxess and Adnoc Distribution will focus on specialised industrial and mobility fluids that require strict technical qualification
-  🔗 https://www.livemint.com/companies/news/lanxess-adnoc-distribution-partner-to-expand-voyager-lubricants-into-aviation-evs-data-centres-11797176261681.html
+- Govt extends support to SpiceJet, sets Dec 17 deadline to resolve dues: 'Don't want any airline to shut shop'
+  Kinjarapu Ram Mohan Naidu acknowledged SpiceJet’s financial challenges. N
+  🔗 https://www.livemint.com/companies/news/govt-extends-support-to-spicejet-sets-dec-17-deadline-to-resolve-dues-dont-want-any-airline-to-shut-shop-11797243586444.html
 
-- CCAvenue parent AvenuesAI lands  ₹90-crore Middle East deal to power AI-led fraud and credit scoring
-  AvenuesAI will lead technology development and delivery, handling
-  🔗 https://www.livemint.com/companies/news/ccavenue-parent-avenuesai-lands-90-crore-middle-east-deal-to-power-ai-led-fraud-and-credit-scoring-11797173345853.html
+- Constl raises $60 million from 360 One Asset to expand AI-ready network
+  Constl provides high-capacity, high-speed and ultra-low latency network infrastructure.
+  🔗 https://www.livemint.com/companies/constl-raises-60-million-360-one-asset-expand-ai-ready-network-data-transmission-digital-infrastructure-hubs-11797236581452.html
 
-- Warren Buffett never invested in Tesla, despite Elon Musk's repeated attempts to win him over- Here's why
-  Elon Musk repeatedly hinted that Warren Buffett should invest in Tesla. Berkshire Hathaway legend never took the bait
-  🔗 https://www.livemint.com/companies/people/warren-buffett-never-invested-in-tesla-despite-elon-musks-repeated-attempts-to-win-him-over-heres-why-11797172186546.html
+- Vedanta faces refinery shutdown risk as Odisha miner opposes bauxite supply
+  Vedanta has offered to pay prevailing rates as it contests Odisha Mining Corp.'s  ₹5,
+  🔗 https://www.livemint.com/companies/news/vedanta-faces-refinery-shutdown-risk-as-odisha-miner-opposes-bauxite-supply-11797239782252.html
 
-- US stock market this week: Oracle, Micron earnings, retail sales, producer inflation, manufacturing data in focus
-  Oracle and Micron Technology are key players in the AI ecosystem. Their financial results are important indicators of corporate spending on AI infrastructure.
-  🔗 https://www.livemint.com/market/stock-market-news/us-stock-market-this-week-oracle-micron-earnings-retail-sales-producer-inflation-manufacturing-data-in-focus-11797178728150.html
+- SpiceJet, promoter-linked firms see five auditor exits in 16 months
+  A Mint review found that auditor exits were spread across three companies owned by Ajay Singh and five SpiceJet subsidiaries, apart from the airline itself. It raised questions
+  🔗 https://www.livemint.com/companies/news/spicejet-financial-crisis-cash-crunch-liabilities-flight-operations-11797234696680.html
 
-- IPO rush next week: Carlsberg India, Svatantra Microfin among 8 companies launching public issues
-  Nine companies launched their IPOs last week, compared with seven in the preceding week. With the eight upcoming offerings, the total number of IPOs launched this month will rise further.
-  🔗 https://www.livemint.com/market/ipo-rush-next-week-carlsberg-india-svatantra-microfin-among-8-companies-launching-public-issues-11797175144297.html
+- BSE, Navin Fluorine International shares: Top 2 stocks to buy on 15 Dec; check expected returns, stop loss, target price
+  Sensex closed nearly flat and Nifty edged higher. Investors booked profits in IT, PSU banking and FMCG shares. Analyst Chandan Taparia recommended BSE and Navin Fluorine.
+  🔗 https://www.livemint.com/market/stock-market-news/bse-navin-fluorine-international-shares-top-2-stocks-to-buy-on-15-dec-check-expected-returns-stop-loss-target-price-11797246434216.html
 
-- Emerging-Market Rally Has Room to Run, Wall Street Banks Say
-   emerging-market bonds are on track to outperform their developed-market peers for a sixth straight year. Some of Wall Street�
-  🔗 https://www.livemint.com/market/emergingmarket-rally-has-room-to-run-wall-street-banks-say-11797169323634.html
+- Gold, silver price forecast: Will US inflation data trigger a recovery or deepen market losses this week?
+  Gold and silver prices face pressure ahead of US PPI data. Fed rate hike expectations persist
+  🔗 https://www.livemint.com/market/commodities/gold-silver-price-forecast-will-us-inflation-data-trigger-a-recovery-or-deepen-market-losses-this-week-11797243275228.html
 
-- Nifty 50 hovers at 26,000: Can the benchmark reclaim its record high next week? Key resistance and support levels
-  The Nifty 50 extended its recovery for a second consecutive week, gaining nearly 1% to close at 25,921.80. Analysts see improving buying interest and healthy technical indicators
-  🔗 https://www.livemint.com/market/stock-market-news/nifty-50-hovers-at-26-000-can-the-benchmark-reclaim-its-record-high-next-week-key-resistance-and-support-levels-11797168538312.html
+- Penny stock under  ₹5 jumps over 7% despite weak trends on Dalal Street; has 1:10 stock split, 2:1 bonus shares history
+  Nandan Denim drew investor attention after an intraday rally of more than 7% against a subdued market. The stock has recently gained weekly but remains lower over one, 3 and 6 months and YTD. Key technical
+  🔗 https://www.livemint.com/market/stock-market-news/penny-stock-under-rs-5-jumps-over-7-despite-weak-trends-on-dalal-street-has-1-10-stock-split-2-1-bonus-shares-history-11797242543692.html
 
-- Indian stocks eye 12th consecutive annual gain in 2027 as $814 billion rally revives market optimism
-  India's equity market winning streak will face several tests in 2027. Global capital flows, earnings growth, valuations and domestic political developments
-  🔗 https://www.livemint.com/market/stock-market-news/indian-stocks-eye-12th-consecutive-annual-gain-in-2027-as-814-billion-rally-revives-market-optimism-11797164144594.html
+- InterGlobe Aviation shares edge lower as Microsoft Azure outage triggers mass IndiGo flight cancellations
+  The disruption reportedly affected more than 51,000 passengers. IndiGo’s parent, InterGlobe Aviation, closed down 1.4%.
+  🔗 https://www.livemint.com/market/stock-market-news/interglobe-aviation-shares-edge-lower-as-microsoft-azure-outage-triggers-mass-indigo-flight-cancellations-11797242136488.html
 
-- Apple’s iPhone 21 Pro may get a Samsung Galaxy S26 Ultra-like privacy feature in 2028: Here’s how it could work
-  Apple's iPhone 21 Pro could get a new privacy feature in 2028, similar to Samsung's Privacy Display. A leak suggests Apple may hide sensitive information on the
-  🔗 https://www.livemint.com/technology/apples-iphone-21-pro-may-get-a-samsung-galaxy-s26-ultra-like-privacy-feature-in-2028-here-s-how-it-could-work-11797177950321.html
+- Best stocks to buy for 2027: SBI, ITC Hotels, HCL Tech, Garden Reach, 5 more for up to 27% returns; check targets | List
+  ICICI Securities has recommended 9 stocks to buy for the next 1 year. SBI, ITC Hotels, HCL Tech, Siemens Energy, Garden
+  🔗 https://www.livemint.com/market/stock-market-news/best-stocks-to-buy-for-2027-sbi-itc-hotels-hcl-tech-garden-reach-5-more-for-up-to-27-returns-check-targets-list-11797244197319.html
 
-- WhatsApp's new Scam Alert feature flags investment scams: How to protect yourself from losing money
-  SeBI and Meta have introduced a new feature called 'Scam Alert' on WhatsApp. The feature will enable users to identify financial scams.
-  🔗 https://www.livemint.com/technology/whatsapps-new-scam-alert-feature-flags-investment-scams-how-to-protect-yourself-from-losing-money-11797171497358.html
+- Apple’s 2027 bonanza: iPhone 20, AI smart glasses and camera-equipped AirPods: What else is coming?
+  Apple could have a busy 2027 as it marks 20 years of the iPhone. Its reported plans include the iPhone 20, AI-powered smart glasses, AirP
+  🔗 https://www.livemint.com/technology/apples-2027-bonanza-iphone-20-ai-smart-glasses-and-camera-equipped-airpods-what-else-is-coming-11797244782886.html
 
-- UK unveils draft AI safety standards ahead of G20 Summit
-  UK's AI Security Institute (AISI) has unveiled the first drafts of voluntary standards for advanced AI systems. AISI tests the safety of advanced artificial intelligence models.
-  🔗 https://www.livemint.com/technology/uk-unveils-draft-ai-safety-standards-ahead-of-g20-summit-11797143027064.html
+- ‘In 42 Hours, the Internet Will Shut Down’: What we know about the viral warning after back-to-back outages
+  A viral X post warning that the internet will shut down in 42 hours has sparked speculation. Microsoft Azure, Meta platforms and Kotak Mah
+  🔗 https://www.livemint.com/technology/tech-news/in-42-hours-the-internet-will-shut-down-what-we-know-about-the-viral-warning-after-back-to-back-outages-11797243824749.html
 
-- SIM binding mandatory for new WhatsApp, other messaging app accounts from Jan 1; existing users face phased logout
-  The government has mandated SIM binding for new messaging app accounts from 1 January 2027. Existing users will undergo automated verification
-  🔗 https://www.livemint.com/technology/sim-binding-mandatory-for-new-whatsapp-other-messaging-app-accounts-from-jan-1-existing-users-face-phased-logout-11797089343829.html
+- Easing memory chip prices may bring relief to smartphone buyers amid rising device costs: Report
+  Easing memory chip prices may improve smartphone affordability. Manufacturers grapple with rising device prices, weak retail sales and mounting inventories.
+  🔗 https://www.livemint.com/technology/easing-memory-chip-prices-may-bring-relief-to-smartphone-buyers-amid-rising-device-costs-report-11797240861751.html
 
-- Messaging apps to enforce SIM binding for new and existing accounts from January 1
-  New and existing accounts on major messaging apps in India will have to comply with SIM-binding requirements from January 1, 2027. Service providers directed to complete the process through automated
-  🔗 https://www.livemint.com/technology/messaging-apps-to-enforce-sim-binding-for-new-and-existing-accounts-from-january-1-11797081263156.html
+- ‘Twitter is still standing’: Users flood X with memes as WhatsApp, Instagram and Facebook go down
+   WhatsApp, Instagram and Facebook faced simultaneous outages on December 14. Users struggled to
+  🔗 https://www.livemint.com/technology/tech-news/twitter-is-still-standing-users-flood-x-with-memes-as-whatsapp-instagram-and-facebook-go-down-11797239369170.html
 
-- Dow drops 1,500 points for worst day since early November as Nvidia nears new 2026 low - CNBC
-  Dow drops 1,500 points for worst day since early November.
-  🔗 https://news.google.com/rss/articles/CBMid0FVX3lxTE9MM3lHaktGMWtzcWdKcE1EcVRFZy1uUnJGdVBPUE5DMl8welBWVTRDa1NJNXBzUVFmbGRfNnU1ME16ZU93UXd4czJOY05aczNXMGlHSVZyM3J6cF9tRDd5VGFQQXprUnIxUjRCZzZEMU13Y19pWUdR0gF8QVVfeXFMTXY4RVJ4XzgzOG42cFpLUTBqQlJPR1dJMThqSjRGX3dZU1JnRjdiUXBLRzlmeTNOWnBndGpHVzlJaHlTSUVmSlJEZTVfcVA4VXNENEhMVTRiNFcxWG0yNnRXdGxVVVcyYlMzZklCaE9LZ05wLVdUTHRIR01PcA?oc=5
+- Microsoft restores Azure services after global outage cancels 297 IndiGo flights, rules out cyberattack
+  Microsoft has restored Azure after a global outage that led IndiGo to cancel flights. Here is
+  🔗 https://www.livemint.com/technology/microsoft-restores-azure-services-after-global-outage-cancels-297-indigo-flights-rules-out-cyberattack-11797233151878.html
 
-- BofA says 4 of 10 bear market warning signs are flashing red: Chart of the Day - Yahoo Finance
-  Yahoo Finance: 4 of 10 bear market warning signs are flashing red.
-  🔗 https://news.google.com/rss/articles/CBMizwFBVV95cUxPak1Fa3ZSM0h2V0N1V0l4cWF3MUctcC1qTUs2MV9DYlFwWGFqZ0Y4c2h3aDFNbjNmLUNrXzFGVm5kc0w0cjBnRFJpbEJHa0xabXZnbjNsVE9rRGlZUzRtV0RrQnVsWU5FSF96X3A1ZzZMWkpZLUsxOGJhVGNaLWh2NnNVUUEtV3lwMGRTWHZWZTRpQmRlNm94RjVHU1Zhb1RHYkZqTEhkRkJEMzRST2I0cV9zUXRvQ0M4WkxKaUNQUnB5MThOaGl5REthTGNocVk?oc=5
+- Stock futures rise following a losing week for traders: Live updates - CNBC
+  Stock futures rise following a losing week for traders
+  🔗 https://news.google.com/rss/articles/CBMid0FVX3lxTFBjM2tpaTFfbndoRkc0Yzk5dXp2elo2NmtDSUdPaVJLZTliOHphc25XLVRkMl9qMzduYkMtMXhkQmxORE9yd0xqRk1sLVFaN2Ryel9JN3hUNi05b2xEWFhxWXUyTS1lRzBkeGVGSnBYdHd3bHE1Ynpj0gF8QVVfeXFMUFJBdHR4aVVhZ1REZEN0WjRQUVUyMExIanU5ZUNvRFBTZVpzN1JveG5FX0xrRXJHel83OHZsNEhWY21ZSk5qcjZLOHFvWFZ1NHd0Q1poaXJOY0NCckVvZklDQnh1ZGh5OGwwczlYbks3WnA0b3ZoT3NpMDdsZg?oc=5
 
-- Video: Market volatility - what’s ahead in 2027? - UBS
-  &nbsp;&n
-  🔗 https://news.google.com/rss/articles/CBMikAFBVV95cUxNQWFCTjI4cFI5ZVk3eG9FbEw0LU4ycC01SGE2SDhXNXBrT3hoZ013Y0d3RTltcXpUOVEzamY1d1FiMVVQVEF4MEgzWE1lOEs1NjhsMVdxVjJLMFJfWl9nT1pkUV9ETUxMR3A0X1c5bnlfblRUTVpSc2NiUkxBNzRySjQtTlhHc2s2TUlVZF9pelE?oc=5
+- Stock Market Today Highlights: Sensex, Nifty end flat as FMCG, IT, PSU Bank stocks weigh; Nifty closes at 25,931 - BusinessLine
+  <ol><li><a href="https://news.google.com/rss/articles/CBMixwFBVV95cUxPZkFlMm5ob1ZYYVVoalYwV2hHUWtWSW9xRlFxY1VZZlVQVmFQVUI2M0Rxblo0cGRwMjVXLWI1ZE10d2E4UU5wMFhhd0V4NlFGRGVUV19XdG0zMXhqZWFENFA1bUk1MzVabn
+  🔗 https://news.google.com/rss/articles/CBMixwFBVV95cUxPZkFlMm5ob1ZYYVVoalYwV2hHUWtWSW9xRlFxY1VZZlVQVmFQVUI2M0Rxblo0cGRwMjVXLWI1ZE10d2E4UU5wMFhhd0V4NlFGRGVUV19XdG0zMXhqZWFENFA1bUk1MzVabnFRdDBJR1FUcmxQYnhMMldVa2RfX1BUVHNEWjRONkdoYnZGRUFJdXRCM0ZrNzBDZlpfRDBlNGRsMUJxYXhYRmNva2ZLNE5ZVUJjR1kyWmlzOVVtdDNSb21xZ0haTFpF0gHOAUFVX3lxTE0taWJyWnF6WFBQLUlFdTYzTG5WMF9oODVWS2N5Zms3RWdHcGcwMWg3emhId3IyMWJqNkFFMGRJYnhFYWtyY1VtU0lKdWRjb0FINmRRNDlyUEg4NUdwblRFa05yQkVMUmdzTHlfX01RdDJfNm9HRGpoNk5xaE5YWGhqVVFzLVEwTkFkbHFLMkhHdXhLdWJBWXlyZzk0S0hjcXVidHBJc3Z6UEstc3RkU0dpMWlDelB3bHg4bXhfZ3NTd1VMOEhqNWktMU9Ua2tB?oc=5
 
-- Markets News, Dec. 11, 2026: S&P 500, Nasdaq Rise as Nvidia and Broadcom Lead Chip Stock Rebound; Airline Shares Soar as Oil Prices Sink - Investopedia
-  The S&amp;P 500, Nasdaq Rise as Nvidia and Broadcom Lead Chip Stock Rebound.
-  🔗 https://news.google.com/rss/articles/CBMimgFBVV95cUxNTEV3UUJQM0daSU9MRjlEaUloTmhidDlWelFqb0dTTmdhemVGRlhwbDIzenQ4Q21XOVAycUxIaTBtbG13cElHb3gzRTR4LUxnelBKemRNa1h6QTdqYjRYLTAzRzE5ZVo0WjJrbXF5TkxpZDFhTUJ3V21MdVZsUHQ3VFpDLXhfcjE5bHIyeXNYVzVfUnNqOWtvaUJ3?oc=5
+- Carlsberg seeks $2.65 billion valuation in India's fast-growing beer market - Reuters
+  Carlsberg seeks $2.65
+  🔗 https://news.google.com/rss/articles/CBMirAFBVV95cUxPQlViYzB4RmMyUHZOaDhKcnVWMmJ1M24tM2RoUEFSMjhRUnF2NXVHTm5Fa3ZMYWtJakkxT0R0bGhEWkpjRmg0UVpHQTNjakhuQlRtVGFWeG1JbGJQT29TQU5XaTBwLU41MUh4VGRQMVJ0UHoxOE1wdkhQSGJ3QXhCbHNfaC1ZckRXWDVMVkIxT3psNXZWTTFSaU1sRXBnRVoxRUFLM3cxU1hqWlkx?oc=5
 
-- Nasdaq jumps 1% Friday as tech stocks rally, but index notches losing week - CNBC
-  Nasdaq jumps 1% Friday as tech stocks rally
-  🔗 https://news.google.com/rss/articles/CBMid0FVX3lxTE9rcVV3aUZkT2lTMkxpU3p6Qzh3VFlKOURYeWpXOUR2aHFfNFdtWGZ3cWE4MlBVd2JOYkJrdGpMajJfNDhXbGZhSDJ6QUdSVU8tenBDWElSZFQzV1NocnZ0eXFtb0NUd2VwZDhJamd3cjdrcEpaYTBJ0gF8QVVfeXFMTnJYOWhaRlkwR0xuY0MxTWNKTGI5VnFQM1NiTjlJSWhtTHNwaVdMa2NQR0pNdDhOZFhxZC02b2wzOUFCOHlJR1VSNFppcllMZ1hsRHVld1AtNDdMMlQwelZlaGFhQ3NpVmxnRm1rZnlzM1lPTXVFVU53cEV2UQ?oc=5
+- The Vast Shadow Stock Market That Most People Can’t Partake In - The New York Times
+  The Vast Shadow Stock Market That Most People Can’
+  🔗 https://news.google.com/rss/articles/CBMihAFBVV95cUxQczI5MmpUeHRSNEhYN1Ixd0dmOENoWmE2Z3NudTA3enFyWUQ1NmZ3RmxYS1UyeHFySE5TbmdYNEhfdkNEenVmclVoODc2bmNMWnR5OUZyQjBrTlkzb21udDE1TzVkMVU4NUZoYURQYzJ4Zl9WNlZ4VkdmN1pqd2ZoeExKSjI?oc=5
 
-- Adani Power, HAL, Vedanta among 10 best all-round wealth creators in 5 years, up to 99% CAGR
-  Motilal Oswal Financial Services' annual wealth creation study identifies the top 10 all-round wealth creators between 2021 and 2026. Bharat Electronics topped the list, followed by Adani Power and CG Power
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/adani-power-hal-vedanta-among-10-best-all-round-wealth-creators-in-5-years-up-to-99-cagr/slideshow/136698308.cms
+- Stock market today: Dow, S&P 500, Nasdaq futures waver with AI trade in focus - Yahoo Finance
+  The Dow, S&amp;P 500, Nas
+  🔗 https://news.google.com/rss/articles/CBMiywFBVV95cUxPNzZOd2Zad25mazBGeUJyUUVHYkR0WEFyRy02b2JpT3pCb0piZmh3bWFaNjRZTmFQX0dQQ0RSSzJfS0F3MFM0VVJSamdENmVQZGlGQ0doRmgydEh6d05wUm9kWl80S1NrVGFQMzBuOEZVV3lsRFRIcUM2RjJULVpVelIxeWNUaE5nbFU0ZF9BNjc5MFYxMmN6ZUJnN1pBc0p0eHJfM3dUaC1uZEtIOXJhalE4Wk43djNJcVNGeUhhN0d3MmtTNTVJVEZpdw?oc=5
 
-- Market Outlook: Can Nifty bulls reclaim 26,300 this week?
-  The Nifty extended its recovery for a third consecutive week, gaining 0.87%. A sustained move above 26,150 could open the way towards 26,300. A break below 25,550 may weaken the outlook.
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/market-outlook-can-nifty-bulls-reclaim-26300-this-week/articleshow/136697015.cms
+- Gold outlook 2027: Can the yellow metal bounce back after a disappointing 2026?
+  The World Gold Council outlines potential bull and bear scenarios. Gold's 2027 outlook hinges on interest rates,
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/gold-outlook-2027-can-the-yellow-metal-bounce-back-after-a-disappointing-2026-/slideshow/136725843.cms
 
-- Adani Power, Oil India among 10 fastest midcap wealth creators over 5 years
-  Motilal Oswal Financial Services' latest annual wealth creation study identifies 10 stocks that emerged as the fastest midcap wealth creators between 2021 and 2026. Bharat Electronics topped the list with a 58% total return C
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/adani-power-oil-india-among-10-fastest-midcap-wealth-creators-over-5-years/slideshow/136696716.cms
+- India rupee hits two-week high as inflows blunt upbeat dollar
+  The rupee rose 0.26% to close at 92.18 per dollar Monday. Stock inflows and dollar sales supported it, while a stronger US dollar pressured peers. November inflation was forecast at 6.30%, potentially bolstering
+  🔗 https://economictimes.indiatimes.com/markets/forex/forex-news/india-rupee-hits-two-week-high-as-inflows-blunt-upbeat-dollar/articleshow/136724407.cms
 
-- Up to 99% CAGR in 5 years. Here are the market's 10 fastest wealth creators from 2021-2026
-  GE Vernova T&amp;D, Mazagon Dock and Hitachi Energy feature among India's fastest wealth creators over the five-year period from 2021 to 2026. According to Motilal Oswal's
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/up-to-99-cagr-in-5-years-here-are-the-markets-10-fastest-wealth-creators-from-2021-2026/slideshow/136695733.cms
+- Rupee steady; Goldman sees appeal as hedge against global growth worries
+  The rupee traded at 92.39 per dollar on Monday, with support from stock inflows and corporate demand. Foreign investors returned to Indian equities amid concerns over global technology trades and AI expectations.
+  🔗 https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-steady-goldman-sees-appeal-as-hedge-against-global-growth-worries/articleshow/136720899.cms
 
-- MSEDCL IPO may usher in new phase for state-owned power utilities in capital markets: Experts
-  The offering would be India's first listing of a state-owned electricity distribution company. MSEDCL plans to use up to Rs 9,500 crore from proceeds to repay or prepay borrowings. It served 28.03 million consumers
-  🔗 https://economictimes.indiatimes.com/markets/ipos/fpos/msedcl-ipo-may-usher-in-new-phase-for-state-owned-power-utilities-in-capital-markets-experts/articleshow/136695207.cms
+- India bonds tread water as market awaits CPI data
+  A poll put inflation at 6.30%, up from October’s 6.09%, reinforcing expectations of further tightening. Markets also monitored liquidity operations, rising overnight swap rates, weaker Brent, and shifting US Treasury yields.
+  🔗 https://economictimes.indiatimes.com/markets/bonds/india-bonds-tread-water-as-market-awaits-cpi-data/articleshow/136720944.cms
 
-- Canada Trade Pact In Bag, PM Modi Heads To Trump's G20 Meet Amid India-US Deal Buzz - NDTV
-  The two countries signed a trade pact on Monday.
-  🔗 https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQ0dBN18tNXBKRFN2ejc2bUxOQ3BkV1JVZlNJRjEyQjhrcDEwYTV1bUlVYjdFUzkzSnRZalF1RGhPeXdGandDM3RjSVVBX292bFptczVuUmVPT3lSb2laTVFWWEUyeGgydmxIa21RZV9RWnpIZkxwcEw2LUlaTWh1RW5BcEg0dHc0YzdQSDgzNTJ3SW56X2tIQlVoRGxMZmktOTl3dTE5WC1TUzhhSS1hZzFqVXVOZDVNTl8zQjVHTFBPMlNuZ0tESDdBRzlXOXpWWHFjSE54bHc0QmQ3M3pXbG56ODZRYzVUVUxF0gHzAUFVX3lxTE9tQmpIM1Mya2k0Y241bWp6S0g3QjE4RVJkdXZPWkx1WWFBeWZwU1Ixd3lhSm03amhlRWNlZDB3cm5VVzl6ZXNVbGNlaWpQdTVucDZQN2lQaFVBTGV6V1FpLWRLamJCQWxuemZpQ2h5QVJ0dlRZT0gtNDdPUThTbHlBY2tiQW1OZjJvN0ZoUXcxbkZNV3dJaTNfal9WZEljRnppZlJtMWptX2lZUkdSVUNKc3JhM1J2TjJEMkRtVkFrYUVqVF9fZngyb1NVQ0psb1N6dFhFcVFEc0RCM2NOeDctY1ZRSGp1WFU0Q3g1SkVOaUlvVQ?oc=5
+- Sebi to drop additional disclosure rules for foreign investors next week: Report
+  SEBI is expected to consider ending disclosure requirements for foreign investors. Introduced in 2023 amid scrutiny of Adani-linked funds, the rules required investors to identify their own investors.
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/sebi-to-drop-additional-disclosure-rules-for-foreign-investors-next-week-report/articleshow/136720838.cms
 
-- "'Jinnah Sahab' Worked For Our Independence": JDU MP Backs Congress Leader - NDTV
-  "Jinnah Sahab" Worked
-  🔗 https://news.google.com/rss/articles/CBMirwFBVV95cUxPTjB0Zjgzc1d1Q2ZMZWxpQlJ0OEh6ajlyN2JUTkp4RUFSTklsNWhmN2ZPbTR6RHAyX0NaUElGdHNoaS1oSHdFNHZVWUY0UjYyRnpuR09MYmx2QWxDY2xwck1hclR2SUdxcjVyRGo5Q0RtNmUyR2JMTjRuYWtPazZOaEF0U3ZwY2tCYUJpdGhHcW1oQlNhZDNmak1GX2k1N2NsNUdfTF8tM0pCVzJWN0xZ0gG3AUFVX3lxTFBqc1dhOHNLYUNabEJJM0Z3cWVScmdZLV95NnlFcFVPazJWZVZWSXBmcE8zanNlNmNoZmpCb0FXMTFza3FlOWJ2Q0N1MnBmd29BYWREZ2RqOEhMUVRySVNVYUpIOXFyZDlQbGluY3ZQSnJNLXdYS2xYci1mUjdGcG1YYUJ5WnJvd3hWRWY0QTEzTVhFaHVMeGo3Vi1JTkJjRG5ocmFSMmtRbTVqeXR6djcyNVNsTDdzWQ?oc=5
+- PM Modi to attend 21st G20 Summit in Miami; highlight India’s priorities on growth, energy and innovation - News On AIR
+  PM Modi to attend 21st G20 Summit in Miami; highlight India’s
+  🔗 https://news.google.com/rss/articles/CBMixwFBVV95cUxNTEtGWDF1b09SVXg1MWZIUEpOU2hnR3R1YkRUd2ZXZU1hNmt6M0JKWloyUVFQM0x2ZWlwZmhrbFp3RkI0OWFZekstUVlyNHpIYWVtRFZ2aGE0dXIyZmZZMnJLNi1lYmMxR3RtSFhDd0V2eWhTd1JXLUg0WERNY2x2R0JTdlFTU0JMcDRZR3plNU42N2M4TmFZUlpYTE00S3JaS1lWUk5lcFVmc3VzSVZNeVdIdld0WFdjY0I1eUVXd19SWG1VZ2Nj?oc=5
 
-- J&K Congress chief asking nations to cut ties with India over Shah’s remarks his personal views, says party - The Hindu
-  Congress chief asking nations to cut ties with India over Shah’s remarks his personal
-  🔗 https://news.google.com/rss/articles/CBMijgJBVV95cUxOUnBJOWVRRmJQNFBoWE5oYU5kaG5nSzNMS3BVMl85V05keEhSM3ZpTUFvUWJjOXV2NnNxc2pJVWxaSzJ2ZF9OUXVnbTNhZ2RJazk3cWpVdmpBdExUckl6aklIeXd3bGpVWU1Fb3kzeTk2THNJTTZ0a29GSFFpM0R3T2NWcFlSUlJZLTBYWlREcG1QdGg1Y0RTSW1NbDloXzNrZm0weEx6SDlZbUhlRGRMMVlDTlRLTUFieEdXY09JbS1qQm1aeUhIb1RWZ3dqZXZqVnYwV1FReHJFTDVWQlFzQzR5ZXlfUUNaUlI4SlpxdTZqTHpyU0dzeTJTTHdmRUJlS0syOVhaZlA1SXoteUHSAZQCQVVfeXFMUDk0QmZkc0tmNk5pOTNleGFfZjFXYkl2TGh6NWtjSENRdGdCcVI0N2Fia3dGcDNkcVhCV3NBb05kcFNQWjlSNXJTT2VrVktJUU1RbTg4V1JQcEJmYWg0QzI5b2hWUkJWMExrSmhUSFdNTXFiZ244QWtXQnhrV21paS1ZX19TeC1LZnY1Zk5NcHZYUWlWd2JRR2ROSGxmNFdHY1drVmdQMmowLW9TWXRybjkwUGtQY3NWcGJWQmJub2d5V2U0OXA0MnNzeDBXc0ZkcjVDalBHaDI2TmJEbDBBZ0NqMVVBUDlLSDVSaVUtcVJGTXc4c0k4b3dKc3hWZHg1YXppOHcxXzIyRWI5VTdfTGF0ZEsy?oc=5
+- Exclusive: Penguin Reveals For 1st Time Why Sonia Gandhi Memoir Deal Collapsed - NDTV
+  Penguin reveals for 1st time why Sonia
+  🔗 https://news.google.com/rss/articles/CBMiugFBVV95cUxPMFhhVHRLMGRJUWdha1NhVWJaMVFQNTlNN3Z6a3k3bHk1YWNGYTZDcFQ0b0xGT1FkeFlUT1dzaFcwVFVBNzUyUjhWSmxmRDRnUkJWWjNnOXcwaFdRLXJjQ1QzeW92clA4V1ZTaXNOeVppV0NZWm04UEU0LUVQMktlcURNRzd2cUdObGJBblZoN2hoR0FieGhhSVc3UDdGaHJUZDJkX2pWXy1tU1hTeGlTSWhhdmZjWENkNmfSAcIBQVVfeXFMT2JjeUtXMnZubzVUUGxxMXJWN3Z0M1ZiaG1WTGJvRUpIdnpwZjQ3aGttV0RteXl5RnBhVDM0ZzJhZG9zMWw5b0wyVUNPX1ZCZjNtc0Z1dTlVX1R3VTc2RmY3azF3Mm44NDk0eHg3dGxhcUlfTHh5STdxaWJ2UFR6dXhFZkp1eEtpWlRFblNHSVJEYUZmMFc2WFlpTzdWaWh6amNodG91MUs2NFBoX2NQcFV4dnFJOXdWSE5pVV9CUzJKUEE?oc=5
 
-- India News Highlights 12 Dec, 2026: BJP youth wing stages protest against Rajendra Pal Gautam over Jinnah remark - The Indian Express
-  The Indian Express reported that Rajendra Pal Gautam had made the remark. Rajendra
-  🔗 https://news.google.com/rss/articles/CBMi6AFBVV95cUxOR2hnOHZWSjhoVEUzbDRfNTd3cWRUQ3JCSXRkWUJIa3I3aDR6V2ZKbUYzZTc2Yng2bGxHRXBCYmZBQV9QQ1RoU2ctUzVSUnJGcWJRb29OU0V1ZEd5SE1WT0VoanZBc1RabFdTSFFFODVFN0lON3VOemN3WDNSWUIwdlB1Z2kxY1JxWnAzR0tWN0h0Z3c0Z3hWUlpXU0ZUVFRORlB4R0NEUkU2RlczVnNMMWszVzBvUkVPY2dSbGdXdkYyZTFjdEdmZlF5bjMyNWRNeVZHV3pReDhETENESHFZTXR3V3FjWkYw0gHvAUFVX3lxTE5WaW92SUhyV05iVHdCa2V3ekkxMU9aeHNQRUhjUDhuUFF3TlRYSHR5d1pzVUpPTkRMbVVIVGhuV1QwUUUzS0lOY0RHYWdMaFdob1BuekljSFFFaGNzOThOZm85VnViMFRyRm9xdk1IVFB5b3MtWk95VkZJOWhPTkR5bTJyWGJjMHNFS2d3eTBlcXdqRUZFX3Z0b3Bla2JXQjlENUJ6RURES1hoanBwWnd4cVRWTklBNnV3Z3pKSVByVVZPSUo4a2lEV3hFcjhxZXZkdXhtQ2tBLUYzWmM4R01WOTRZXzRlYTNiVE1RaV9n?oc=5
+- How India achieved 100% indigenisation of the AK-203 rifle - The Hindu
+  How India achieved 100% indigenisation
+  🔗 https://news.google.com/rss/articles/CBMixAFBVV95cUxPQ1k2MmlObkxxR3dQVl9iNnJPbWtiMEltRE1qSUVoWGc1ZWs5VEpLcW5JUTRuM29rWHJYbnQ0YTdLYTllcGFTNUpWUFM1QVpRYzBtMDJzemYxeUNSVDBCeGhkak9oQTNuTVg1WXpiT04zczU4T3d2VjJKZVRZeUZqWkFIMmFMVHZmWS1XUnFGZWtrSkJ4Vm5UVkVZbVJEbURoR3pKeDdnVXRzZ0lhOTQ1SHltdGk1TUFJZGlBRTBsRWVyYkJX0gHLAUFVX3lxTFA0RkdfNTFpMjl5ekFTM0YwNU9CZmlfR0I1WThXRVdWZE9Kai1ESEI2RDhaeW5qVXI5dGpuMU1DR0JrV2RtTThrbENSbEVQLTZCcXZtNjhpeHBsd25EeTU0MUlQYl94X3Q5bW5ORi12UXlNTzlrSzk4QXJNYVJQTi1uTFI1OEVkTkNIWXZYaE1MLWYxZi16SDNtTlFhU3BfOWZVN2FkbHFXUEo5MkxFNm5LUDBiZnUwVkFielJNaERGZ0o0dF9iODUydEMw?oc=5
 
-- Man-Eating Tiger That Escaped From Vandalur Zoo "Safely Recaptured Alive" - NDTV
-  Man-Eating Tiger That Escaped
-  🔗 https://news.google.com/rss/articles/CBMisgFBVV95cUxPcG8wSGFQRTc0OXNOYnFnNDdMd0ZDVFk4cDRHdVQ0cWl4NHlibGxyU041cXpLc3NfNExrNEYyZjJiYm9zMVhfS1l6RjJGMHRsRzNlQ3hxUjVzN2RSOVE3UmJKYlBfY0pmeFh4UXc4QldzVDVfaDJ3NnMyUE9aWGFCdllyQ1BFTm1xZUdwYVRJUUdObzhyTWlyV3lMYUlmZElrc3hiNlVDZ1VHczNQeFY5RzFR0gG6AUFVX3lxTFBnTDJRLU10endEOXBIQjV2TGY4dEdaVzJRSzJUTzdxZlFzc0dQbk91RGN3dG44dEkxM09ZMmUyMXN3d3Q5Q243djZvbUNsWGFCQ0RzXzd3WEdUZ0ZPNTdHUkRpTUNJODBTOXRCS1FvRjBHRExGMWdzR0Nwc1VGMDFNWGdXa3BxOXQxZ1ppaUx3SmJtNWJlRmVnYUE2WjhmWGpNNGZaV1RMTFdyTklEX1c0Rmo2Y3lWVUc3Zw?oc=5
+- What Trump Said On India Trade Deal Ahead Of Meet With PM Modi At G20 - NDTV
+  &nbsp;&ngt;<font color="#6
+  🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxPeU1naW1uRGxXbUY2VDZMMXk1Ny1Vdml0dUw4OGxCcHJELWtrN2U0RFFhMi1LdmdGRXpQckpTZ3VPRVBRY1dDOFJabjRBWElkcjhfaTZfQWlGdlFuaE0yUXRxQW9tU2IwOXZfVzU4SzR6UTFsTEJTMlNKMm1OX19XSXF3bTlkcndUYW9USTFEZWpUSEhVbUlfWXdsbWEwc3F1N0lNTWxiLXJfRDhhN2NuTlBGNkJyUdIBvgFBVV95cUxQQkE1R2VOa3UwMTIzUk81U0tHa2RDbllCR2x6TTFMQ3FNdzFLWUxNZGgxNEFKUjd0b2c4M3NPV20xSjlPNFg2X3hqZ3ZzTTctc19mdjRsMHN0RzhmNzM1OGRrUDloTkpieFh6QlA0NzFaZzNTZ19MOUQwa0lCSHlpeUZHbVg4bXNpN0UzeHJ4MHZDVGo2RW4wanJWQnRJS1J4aUJhZ0xNOGRMbW5meW1EblBwTFg4X2F2UG9ZMWtB?oc=5
 
-- PRISM’s Ritesh Agarwal On Building A Global Brand, IPO Timing & More
-  After two attempts, OYO parent PRISM is finally on its way to Dalal Street. Its ₹3,350 Cr
-  🔗 https://inc42.com/features/prisms-ritesh-agarwal-on-building-a-global-brand-ipo-timing-more/
+- Getting very close with India: Donald Trump on trade deal - The Hindu
+  The Hindu reports that the U.S.
+  🔗 https://news.google.com/rss/articles/CBMivAFBVV95cUxNNV9ySERpcXIteWNMaFpjcGFHM0N6aGRxUXptZTFKdTVTV25pcEMwVDFqRU5oY0FwNUJ1VjJhOThwNXlxZ1hiVzBtYV9heUI3UGN3Yl9pMTN4WDMwbzBSQi1hVUkzR1BQWE5rdXV3MGFTeDFPMUhoOEswSy1aNENCLXZuUmNHOFhlMlhkZXkxZnBLTUJiY09sN3BmaHRQQ21EZ1pUTC1zdHJLUWROS0hkcHh4dkZwZE1mSjdNU9IBwwFBVV95cUxQcmZGYjZpMFNfaGpHRmlvaVNteE5aZlpZZ1A2c050TVBRbThPRlNPSDdGcXdVMTZvNk5wWGFsM1lRenN6M29MbmJEWWhhNlVZR3JESzNRbHE5eXFLSFhFVTFmTFVtb0JIYm84SGNuM1gzZFNOOThxaHhLX1ZNTFVNeFVHajBXUHAyOTNnM2RZQTZQQzlhbVhQRHBNcUd4X0VTRld0VWE5TjZ3S0I4QkUzYUhtY2Rpb0xGcS1JRDJybC1pdDA?oc=5
 
-- Startup IPO Party Fizzles: Why 2026 Did Not Match The Highs Of 2025
-  India’s startup IPO market was poised to gather significant momentum this year, building on the pace set in 2025.
-  🔗 https://inc42.com/features/startup-ipo-party-fizzles-why-2026-did-not-match-the-highs-of-2025/
+- The Severance Divide: Why Indian Employees Feel Shortchanged
+  As global technology companies continue to trim their workforces, employees in India are increasingly confronting an uncomfortable reality.
+  🔗 https://inc42.com/features/the-severance-divide-why-indian-employees-feel-shortchanged/
 
-- Can FirstClub Beat The Quick Commerce Money Trap?
-  Bigger isn’t always better. The adage fits the current state of India’s quick commerce industry.
-  🔗 https://inc42.com/features/can-firstclub-beat-the-quick-commerce-money-trap/
+- Toy Maker Skillmatics Raises ₹600 Cr From Premji Invest, Sofina
+  Toy manufacturer Skillmatics has raised ₹600 Cr ($65 Mn) in fresh equity round.
+  🔗 https://inc42.com/buzz/toy-maker-skillmatics-raises-%e2%82%b9600-cr-from-premji-invest-sofina/
 
-- Indian Startup IPO Tracker 2026
-  Dalal Street emerged as a founder’s paradise in 2025. 18 Indian startups listing on the bourses.
-  🔗 https://inc42.com/features/indian-startup-ipo-tracker-2026/
+- Constl Raises $60 Mn To Scale Fibre Connectivity For AI, Data Centres
+  Constl, a subsidiary of Space World Group, has netted $60 (about ₹553 Cr) in equity funding round from 360
+  🔗 https://inc42.com/buzz/constl-raises-60-mn-to-scale-fibre-connectivity-for-ai-data-centres/
 
-- CBI Nabs Three Over ₹26 Cr Hack At A Fintech Platform
-  The Central Bureau of Investigation (CBI) has arrested three people in connection with a case involving an “AI-enabled cyberattack on&#8230;.
-  🔗 https://inc42.com/buzz/cbi-nabs-three-over-%e2%82%b926-cr-hack-at-a-fintech-platform/
+- Fibe IPO: Issue Subscribed 1.47X On Day 3 So Far
+  Lending tech company Fibe’s IPO sailed through during the early hours of the final day of bidding. As of 14:18&#8230;
+  🔗 https://inc42.com/buzz/fibe-ipo-issue-oversubscribed-1-47x-on-day-3-so-far/
 
-- Canada Trade Pact In Bag, PM Modi Heads To Trump's G20 Meet Amid India-US Deal Buzz - NDTV
-  The two countries signed a trade pact on Monday.
-  🔗 https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQ0dBN18tNXBKRFN2ejc2bUxOQ3BkV1JVZlNJRjEyQjhrcDEwYTV1bUlVYjdFUzkzSnRZalF1RGhPeXdGandDM3RjSVVBX292bFptczVuUmVPT3lSb2laTVFWWEUyeGgydmxIa21RZV9RWnpIZkxwcEw2LUlaTWh1RW5BcEg0dHc0YzdQSDgzNTJ3SW56X2tIQlVoRGxMZmktOTl3dTE5WC1TUzhhSS1hZzFqVXVOZDVNTl8zQjVHTFBPMlNuZ0tESDdBRzlXOXpWWHFjSE54bHc0QmQ3M3pXbG56ODZRYzVUVUxF0gHzAUFVX3lxTE9tQmpIM1Mya2k0Y241bWp6S0g3QjE4RVJkdXZPWkx1WWFBeWZwU1Ixd3lhSm03amhlRWNlZDB3cm5VVzl6ZXNVbGNlaWpQdTVucDZQN2lQaFVBTGV6V1FpLWRLamJCQWxuemZpQ2h5QVJ0dlRZT0gtNDdPUThTbHlBY2tiQW1OZjJvN0ZoUXcxbkZNV3dJaTNfal9WZEljRnppZlJtMWptX2lZUkdSVUNKc3JhM1J2TjJEMkRtVkFrYUVqVF9fZngyb1NVQ0psb1N6dFhFcVFEc0RCM2NOeDctY1ZRSGp1WFU0Q3g1SkVOaUlvVQ?oc=5
+- PRISM IPO: Issue Subscribed 61% On Day 2 So Far, Retail Quota Oversubscribed
+  OYO parent PRISM’s initial public offering (IPO) has been subscribed 61% on the second day of bidding till now.
+  🔗 https://inc42.com/buzz/prism-ipo-issue-subscribed-61-on-day-2-so-far-retail-quota-oversubscribed/
 
-- "'Jinnah Sahab' Worked For Our Independence": JDU MP Backs Congress Leader - NDTV
-  "Jinnah Sahab" Worked
-  🔗 https://news.google.com/rss/articles/CBMirwFBVV95cUxPTjB0Zjgzc1d1Q2ZMZWxpQlJ0OEh6ajlyN2JUTkp4RUFSTklsNWhmN2ZPbTR6RHAyX0NaUElGdHNoaS1oSHdFNHZVWUY0UjYyRnpuR09MYmx2QWxDY2xwck1hclR2SUdxcjVyRGo5Q0RtNmUyR2JMTjRuYWtPazZOaEF0U3ZwY2tCYUJpdGhHcW1oQlNhZDNmak1GX2k1N2NsNUdfTF8tM0pCVzJWN0xZ0gG3AUFVX3lxTFBqc1dhOHNLYUNabEJJM0Z3cWVScmdZLV95NnlFcFVPazJWZVZWSXBmcE8zanNlNmNoZmpCb0FXMTFza3FlOWJ2Q0N1MnBmd29BYWREZ2RqOEhMUVRySVNVYUpIOXFyZDlQbGluY3ZQSnJNLXdYS2xYci1mUjdGcG1YYUJ5WnJvd3hWRWY0QTEzTVhFaHVMeGo3Vi1JTkJjRG5ocmFSMmtRbTVqeXR6djcyNVNsTDdzWQ?oc=5
+- PM Modi to attend 21st G20 Summit in Miami; highlight India’s priorities on growth, energy and innovation - News On AIR
+  PM Modi to attend 21st G20 Summit in Miami; highlight India’s
+  🔗 https://news.google.com/rss/articles/CBMixwFBVV95cUxNTEtGWDF1b09SVXg1MWZIUEpOU2hnR3R1YkRUd2ZXZU1hNmt6M0JKWloyUVFQM0x2ZWlwZmhrbFp3RkI0OWFZekstUVlyNHpIYWVtRFZ2aGE0dXIyZmZZMnJLNi1lYmMxR3RtSFhDd0V2eWhTd1JXLUg0WERNY2x2R0JTdlFTU0JMcDRZR3plNU42N2M4TmFZUlpYTE00S3JaS1lWUk5lcFVmc3VzSVZNeVdIdld0WFdjY0I1eUVXd19SWG1VZ2Nj?oc=5
 
-- J&K Congress chief asking nations to cut ties with India over Shah’s remarks his personal views, says party - The Hindu
-  Congress chief asking nations to cut ties with India over Shah’s remarks his personal
-  🔗 https://news.google.com/rss/articles/CBMijgJBVV95cUxOUnBJOWVRRmJQNFBoWE5oYU5kaG5nSzNMS3BVMl85V05keEhSM3ZpTUFvUWJjOXV2NnNxc2pJVWxaSzJ2ZF9OUXVnbTNhZ2RJazk3cWpVdmpBdExUckl6aklIeXd3bGpVWU1Fb3kzeTk2THNJTTZ0a29GSFFpM0R3T2NWcFlSUlJZLTBYWlREcG1QdGg1Y0RTSW1NbDloXzNrZm0weEx6SDlZbUhlRGRMMVlDTlRLTUFieEdXY09JbS1qQm1aeUhIb1RWZ3dqZXZqVnYwV1FReHJFTDVWQlFzQzR5ZXlfUUNaUlI4SlpxdTZqTHpyU0dzeTJTTHdmRUJlS0syOVhaZlA1SXoteUHSAZQCQVVfeXFMUDk0QmZkc0tmNk5pOTNleGFfZjFXYkl2TGh6NWtjSENRdGdCcVI0N2Fia3dGcDNkcVhCV3NBb05kcFNQWjlSNXJTT2VrVktJUU1RbTg4V1JQcEJmYWg0QzI5b2hWUkJWMExrSmhUSFdNTXFiZ244QWtXQnhrV21paS1ZX19TeC1LZnY1Zk5NcHZYUWlWd2JRR2ROSGxmNFdHY1drVmdQMmowLW9TWXRybjkwUGtQY3NWcGJWQmJub2d5V2U0OXA0MnNzeDBXc0ZkcjVDalBHaDI2TmJEbDBBZ0NqMVVBUDlLSDVSaVUtcVJGTXc4c0k4b3dKc3hWZHg1YXppOHcxXzIyRWI5VTdfTGF0ZEsy?oc=5
+- Exclusive: Penguin Reveals For 1st Time Why Sonia Gandhi Memoir Deal Collapsed - NDTV
+  Penguin reveals for 1st time why Sonia
+  🔗 https://news.google.com/rss/articles/CBMiugFBVV95cUxPMFhhVHRLMGRJUWdha1NhVWJaMVFQNTlNN3Z6a3k3bHk1YWNGYTZDcFQ0b0xGT1FkeFlUT1dzaFcwVFVBNzUyUjhWSmxmRDRnUkJWWjNnOXcwaFdRLXJjQ1QzeW92clA4V1ZTaXNOeVppV0NZWm04UEU0LUVQMktlcURNRzd2cUdObGJBblZoN2hoR0FieGhhSVc3UDdGaHJUZDJkX2pWXy1tU1hTeGlTSWhhdmZjWENkNmfSAcIBQVVfeXFMT2JjeUtXMnZubzVUUGxxMXJWN3Z0M1ZiaG1WTGJvRUpIdnpwZjQ3aGttV0RteXl5RnBhVDM0ZzJhZG9zMWw5b0wyVUNPX1ZCZjNtc0Z1dTlVX1R3VTc2RmY3azF3Mm44NDk0eHg3dGxhcUlfTHh5STdxaWJ2UFR6dXhFZkp1eEtpWlRFblNHSVJEYUZmMFc2WFlpTzdWaWh6amNodG91MUs2NFBoX2NQcFV4dnFJOXdWSE5pVV9CUzJKUEE?oc=5
 
-- India News Highlights 12 Dec, 2026: BJP youth wing stages protest against Rajendra Pal Gautam over Jinnah remark - The Indian Express
-  The Indian Express reported that Rajendra Pal Gautam had made the remark. Rajendra
-  🔗 https://news.google.com/rss/articles/CBMi6AFBVV95cUxOR2hnOHZWSjhoVEUzbDRfNTd3cWRUQ3JCSXRkWUJIa3I3aDR6V2ZKbUYzZTc2Yng2bGxHRXBCYmZBQV9QQ1RoU2ctUzVSUnJGcWJRb29OU0V1ZEd5SE1WT0VoanZBc1RabFdTSFFFODVFN0lON3VOemN3WDNSWUIwdlB1Z2kxY1JxWnAzR0tWN0h0Z3c0Z3hWUlpXU0ZUVFRORlB4R0NEUkU2RlczVnNMMWszVzBvUkVPY2dSbGdXdkYyZTFjdEdmZlF5bjMyNWRNeVZHV3pReDhETENESHFZTXR3V3FjWkYw0gHvAUFVX3lxTE5WaW92SUhyV05iVHdCa2V3ekkxMU9aeHNQRUhjUDhuUFF3TlRYSHR5d1pzVUpPTkRMbVVIVGhuV1QwUUUzS0lOY0RHYWdMaFdob1BuekljSFFFaGNzOThOZm85VnViMFRyRm9xdk1IVFB5b3MtWk95VkZJOWhPTkR5bTJyWGJjMHNFS2d3eTBlcXdqRUZFX3Z0b3Bla2JXQjlENUJ6RURES1hoanBwWnd4cVRWTklBNnV3Z3pKSVByVVZPSUo4a2lEV3hFcjhxZXZkdXhtQ2tBLUYzWmM4R01WOTRZXzRlYTNiVE1RaV9n?oc=5
+- How India achieved 100% indigenisation of the AK-203 rifle - The Hindu
+  How India achieved 100% indigenisation
+  🔗 https://news.google.com/rss/articles/CBMixAFBVV95cUxPQ1k2MmlObkxxR3dQVl9iNnJPbWtiMEltRE1qSUVoWGc1ZWs5VEpLcW5JUTRuM29rWHJYbnQ0YTdLYTllcGFTNUpWUFM1QVpRYzBtMDJzemYxeUNSVDBCeGhkak9oQTNuTVg1WXpiT04zczU4T3d2VjJKZVRZeUZqWkFIMmFMVHZmWS1XUnFGZWtrSkJ4Vm5UVkVZbVJEbURoR3pKeDdnVXRzZ0lhOTQ1SHltdGk1TUFJZGlBRTBsRWVyYkJX0gHLAUFVX3lxTFA0RkdfNTFpMjl5ekFTM0YwNU9CZmlfR0I1WThXRVdWZE9Kai1ESEI2RDhaeW5qVXI5dGpuMU1DR0JrV2RtTThrbENSbEVQLTZCcXZtNjhpeHBsd25EeTU0MUlQYl94X3Q5bW5ORi12UXlNTzlrSzk4QXJNYVJQTi1uTFI1OEVkTkNIWXZYaE1MLWYxZi16SDNtTlFhU3BfOWZVN2FkbHFXUEo5MkxFNm5LUDBiZnUwVkFielJNaERGZ0o0dF9iODUydEMw?oc=5
 
-- Man-Eating Tiger That Escaped From Vandalur Zoo "Safely Recaptured Alive" - NDTV
-  Man-Eating Tiger That Escaped
-  🔗 https://news.google.com/rss/articles/CBMisgFBVV95cUxPcG8wSGFQRTc0OXNOYnFnNDdMd0ZDVFk4cDRHdVQ0cWl4NHlibGxyU041cXpLc3NfNExrNEYyZjJiYm9zMVhfS1l6RjJGMHRsRzNlQ3hxUjVzN2RSOVE3UmJKYlBfY0pmeFh4UXc4QldzVDVfaDJ3NnMyUE9aWGFCdllyQ1BFTm1xZUdwYVRJUUdObzhyTWlyV3lMYUlmZElrc3hiNlVDZ1VHczNQeFY5RzFR0gG6AUFVX3lxTFBnTDJRLU10endEOXBIQjV2TGY4dEdaVzJRSzJUTzdxZlFzc0dQbk91RGN3dG44dEkxM09ZMmUyMXN3d3Q5Q243djZvbUNsWGFCQ0RzXzd3WEdUZ0ZPNTdHUkRpTUNJODBTOXRCS1FvRjBHRExGMWdzR0Nwc1VGMDFNWGdXa3BxOXQxZ1ppaUx3SmJtNWJlRmVnYUE2WjhmWGpNNGZaV1RMTFdyTklEX1c0Rmo2Y3lWVUc3Zw?oc=5
+- What Trump Said On India Trade Deal Ahead Of Meet With PM Modi At G20 - NDTV
+  &nbsp;&ngt;<font color="#6
+  🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxPeU1naW1uRGxXbUY2VDZMMXk1Ny1Vdml0dUw4OGxCcHJELWtrN2U0RFFhMi1LdmdGRXpQckpTZ3VPRVBRY1dDOFJabjRBWElkcjhfaTZfQWlGdlFuaE0yUXRxQW9tU2IwOXZfVzU4SzR6UTFsTEJTMlNKMm1OX19XSXF3bTlkcndUYW9USTFEZWpUSEhVbUlfWXdsbWEwc3F1N0lNTWxiLXJfRDhhN2NuTlBGNkJyUdIBvgFBVV95cUxQQkE1R2VOa3UwMTIzUk81U0tHa2RDbllCR2x6TTFMQ3FNdzFLWUxNZGgxNEFKUjd0b2c4M3NPV20xSjlPNFg2X3hqZ3ZzTTctc19mdjRsMHN0RzhmNzM1OGRrUDloTkpieFh6QlA0NzFaZzNTZ19MOUQwa0lCSHlpeUZHbVg4bXNpN0UzeHJ4MHZDVGo2RW4wanJWQnRJS1J4aUJhZ0xNOGRMbW5meW1EblBwTFg4X2F2UG9ZMWtB?oc=5
 
-- Canada Trade Pact In Bag, PM Modi Heads To Trump's G20 Meet Amid India-US Deal Buzz - NDTV
-  The two countries signed a trade pact on Monday.
-  🔗 https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQ0dBN18tNXBKRFN2ejc2bUxOQ3BkV1JVZlNJRjEyQjhrcDEwYTV1bUlVYjdFUzkzSnRZalF1RGhPeXdGandDM3RjSVVBX292bFptczVuUmVPT3lSb2laTVFWWEUyeGgydmxIa21RZV9RWnpIZkxwcEw2LUlaTWh1RW5BcEg0dHc0YzdQSDgzNTJ3SW56X2tIQlVoRGxMZmktOTl3dTE5WC1TUzhhSS1hZzFqVXVOZDVNTl8zQjVHTFBPMlNuZ0tESDdBRzlXOXpWWHFjSE54bHc0QmQ3M3pXbG56ODZRYzVUVUxF0gHzAUFVX3lxTE9tQmpIM1Mya2k0Y241bWp6S0g3QjE4RVJkdXZPWkx1WWFBeWZwU1Ixd3lhSm03amhlRWNlZDB3cm5VVzl6ZXNVbGNlaWpQdTVucDZQN2lQaFVBTGV6V1FpLWRLamJCQWxuemZpQ2h5QVJ0dlRZT0gtNDdPUThTbHlBY2tiQW1OZjJvN0ZoUXcxbkZNV3dJaTNfal9WZEljRnppZlJtMWptX2lZUkdSVUNKc3JhM1J2TjJEMkRtVkFrYUVqVF9fZngyb1NVQ0psb1N6dFhFcVFEc0RCM2NOeDctY1ZRSGp1WFU0Q3g1SkVOaUlvVQ?oc=5
+- Getting very close with India: Donald Trump on trade deal - The Hindu
+  The Hindu reports that the U.S.
+  🔗 https://news.google.com/rss/articles/CBMivAFBVV95cUxNNV9ySERpcXIteWNMaFpjcGFHM0N6aGRxUXptZTFKdTVTV25pcEMwVDFqRU5oY0FwNUJ1VjJhOThwNXlxZ1hiVzBtYV9heUI3UGN3Yl9pMTN4WDMwbzBSQi1hVUkzR1BQWE5rdXV3MGFTeDFPMUhoOEswSy1aNENCLXZuUmNHOFhlMlhkZXkxZnBLTUJiY09sN3BmaHRQQ21EZ1pUTC1zdHJLUWROS0hkcHh4dkZwZE1mSjdNU9IBwwFBVV95cUxQcmZGYjZpMFNfaGpHRmlvaVNteE5aZlpZZ1A2c050TVBRbThPRlNPSDdGcXdVMTZvNk5wWGFsM1lRenN6M29MbmJEWWhhNlVZR3JESzNRbHE5eXFLSFhFVTFmTFVtb0JIYm84SGNuM1gzZFNOOThxaHhLX1ZNTFVNeFVHajBXUHAyOTNnM2RZQTZQQzlhbVhQRHBNcUd4X0VTRld0VWE5TjZ3S0I4QkUzYUhtY2Rpb0xGcS1JRDJybC1pdDA?oc=5
 
-- "'Jinnah Sahab' Worked For Our Independence": JDU MP Backs Congress Leader - NDTV
-  "Jinnah Sahab" Worked
-  🔗 https://news.google.com/rss/articles/CBMirwFBVV95cUxPTjB0Zjgzc1d1Q2ZMZWxpQlJ0OEh6ajlyN2JUTkp4RUFSTklsNWhmN2ZPbTR6RHAyX0NaUElGdHNoaS1oSHdFNHZVWUY0UjYyRnpuR09MYmx2QWxDY2xwck1hclR2SUdxcjVyRGo5Q0RtNmUyR2JMTjRuYWtPazZOaEF0U3ZwY2tCYUJpdGhHcW1oQlNhZDNmak1GX2k1N2NsNUdfTF8tM0pCVzJWN0xZ0gG3AUFVX3lxTFBqc1dhOHNLYUNabEJJM0Z3cWVScmdZLV95NnlFcFVPazJWZVZWSXBmcE8zanNlNmNoZmpCb0FXMTFza3FlOWJ2Q0N1MnBmd29BYWREZ2RqOEhMUVRySVNVYUpIOXFyZDlQbGluY3ZQSnJNLXdYS2xYci1mUjdGcG1YYUJ5WnJvd3hWRWY0QTEzTVhFaHVMeGo3Vi1JTkJjRG5ocmFSMmtRbTVqeXR6djcyNVNsTDdzWQ?oc=5
+- PM Modi to attend 21st G20 Summit in Miami; highlight India’s priorities on growth, energy and innovation - News On AIR
+  PM Modi to attend 21st G20 Summit in Miami; highlight India’s
+  🔗 https://news.google.com/rss/articles/CBMixwFBVV95cUxNTEtGWDF1b09SVXg1MWZIUEpOU2hnR3R1YkRUd2ZXZU1hNmt6M0JKWloyUVFQM0x2ZWlwZmhrbFp3RkI0OWFZekstUVlyNHpIYWVtRFZ2aGE0dXIyZmZZMnJLNi1lYmMxR3RtSFhDd0V2eWhTd1JXLUg0WERNY2x2R0JTdlFTU0JMcDRZR3plNU42N2M4TmFZUlpYTE00S3JaS1lWUk5lcFVmc3VzSVZNeVdIdld0WFdjY0I1eUVXd19SWG1VZ2Nj?oc=5
 
-- J&K Congress chief asking nations to cut ties with India over Shah’s remarks his personal views, says party - The Hindu
-  Congress chief asking nations to cut ties with India over Shah’s remarks his personal
-  🔗 https://news.google.com/rss/articles/CBMijgJBVV95cUxOUnBJOWVRRmJQNFBoWE5oYU5kaG5nSzNMS3BVMl85V05keEhSM3ZpTUFvUWJjOXV2NnNxc2pJVWxaSzJ2ZF9OUXVnbTNhZ2RJazk3cWpVdmpBdExUckl6aklIeXd3bGpVWU1Fb3kzeTk2THNJTTZ0a29GSFFpM0R3T2NWcFlSUlJZLTBYWlREcG1QdGg1Y0RTSW1NbDloXzNrZm0weEx6SDlZbUhlRGRMMVlDTlRLTUFieEdXY09JbS1qQm1aeUhIb1RWZ3dqZXZqVnYwV1FReHJFTDVWQlFzQzR5ZXlfUUNaUlI4SlpxdTZqTHpyU0dzeTJTTHdmRUJlS0syOVhaZlA1SXoteUHSAZQCQVVfeXFMUDk0QmZkc0tmNk5pOTNleGFfZjFXYkl2TGh6NWtjSENRdGdCcVI0N2Fia3dGcDNkcVhCV3NBb05kcFNQWjlSNXJTT2VrVktJUU1RbTg4V1JQcEJmYWg0QzI5b2hWUkJWMExrSmhUSFdNTXFiZ244QWtXQnhrV21paS1ZX19TeC1LZnY1Zk5NcHZYUWlWd2JRR2ROSGxmNFdHY1drVmdQMmowLW9TWXRybjkwUGtQY3NWcGJWQmJub2d5V2U0OXA0MnNzeDBXc0ZkcjVDalBHaDI2TmJEbDBBZ0NqMVVBUDlLSDVSaVUtcVJGTXc4c0k4b3dKc3hWZHg1YXppOHcxXzIyRWI5VTdfTGF0ZEsy?oc=5
+- Exclusive: Penguin Reveals For 1st Time Why Sonia Gandhi Memoir Deal Collapsed - NDTV
+  Penguin reveals for 1st time why Sonia
+  🔗 https://news.google.com/rss/articles/CBMiugFBVV95cUxPMFhhVHRLMGRJUWdha1NhVWJaMVFQNTlNN3Z6a3k3bHk1YWNGYTZDcFQ0b0xGT1FkeFlUT1dzaFcwVFVBNzUyUjhWSmxmRDRnUkJWWjNnOXcwaFdRLXJjQ1QzeW92clA4V1ZTaXNOeVppV0NZWm04UEU0LUVQMktlcURNRzd2cUdObGJBblZoN2hoR0FieGhhSVc3UDdGaHJUZDJkX2pWXy1tU1hTeGlTSWhhdmZjWENkNmfSAcIBQVVfeXFMT2JjeUtXMnZubzVUUGxxMXJWN3Z0M1ZiaG1WTGJvRUpIdnpwZjQ3aGttV0RteXl5RnBhVDM0ZzJhZG9zMWw5b0wyVUNPX1ZCZjNtc0Z1dTlVX1R3VTc2RmY3azF3Mm44NDk0eHg3dGxhcUlfTHh5STdxaWJ2UFR6dXhFZkp1eEtpWlRFblNHSVJEYUZmMFc2WFlpTzdWaWh6amNodG91MUs2NFBoX2NQcFV4dnFJOXdWSE5pVV9CUzJKUEE?oc=5
 
-- India News Highlights 12 Dec, 2026: BJP youth wing stages protest against Rajendra Pal Gautam over Jinnah remark - The Indian Express
-  The Indian Express reported that Rajendra Pal Gautam had made the remark. Rajendra
-  🔗 https://news.google.com/rss/articles/CBMi6AFBVV95cUxOR2hnOHZWSjhoVEUzbDRfNTd3cWRUQ3JCSXRkWUJIa3I3aDR6V2ZKbUYzZTc2Yng2bGxHRXBCYmZBQV9QQ1RoU2ctUzVSUnJGcWJRb29OU0V1ZEd5SE1WT0VoanZBc1RabFdTSFFFODVFN0lON3VOemN3WDNSWUIwdlB1Z2kxY1JxWnAzR0tWN0h0Z3c0Z3hWUlpXU0ZUVFRORlB4R0NEUkU2RlczVnNMMWszVzBvUkVPY2dSbGdXdkYyZTFjdEdmZlF5bjMyNWRNeVZHV3pReDhETENESHFZTXR3V3FjWkYw0gHvAUFVX3lxTE5WaW92SUhyV05iVHdCa2V3ekkxMU9aeHNQRUhjUDhuUFF3TlRYSHR5d1pzVUpPTkRMbVVIVGhuV1QwUUUzS0lOY0RHYWdMaFdob1BuekljSFFFaGNzOThOZm85VnViMFRyRm9xdk1IVFB5b3MtWk95VkZJOWhPTkR5bTJyWGJjMHNFS2d3eTBlcXdqRUZFX3Z0b3Bla2JXQjlENUJ6RURES1hoanBwWnd4cVRWTklBNnV3Z3pKSVByVVZPSUo4a2lEV3hFcjhxZXZkdXhtQ2tBLUYzWmM4R01WOTRZXzRlYTNiVE1RaV9n?oc=5
+- How India achieved 100% indigenisation of the AK-203 rifle - The Hindu
+  How India achieved 100% indigenisation
+  🔗 https://news.google.com/rss/articles/CBMixAFBVV95cUxPQ1k2MmlObkxxR3dQVl9iNnJPbWtiMEltRE1qSUVoWGc1ZWs5VEpLcW5JUTRuM29rWHJYbnQ0YTdLYTllcGFTNUpWUFM1QVpRYzBtMDJzemYxeUNSVDBCeGhkak9oQTNuTVg1WXpiT04zczU4T3d2VjJKZVRZeUZqWkFIMmFMVHZmWS1XUnFGZWtrSkJ4Vm5UVkVZbVJEbURoR3pKeDdnVXRzZ0lhOTQ1SHltdGk1TUFJZGlBRTBsRWVyYkJX0gHLAUFVX3lxTFA0RkdfNTFpMjl5ekFTM0YwNU9CZmlfR0I1WThXRVdWZE9Kai1ESEI2RDhaeW5qVXI5dGpuMU1DR0JrV2RtTThrbENSbEVQLTZCcXZtNjhpeHBsd25EeTU0MUlQYl94X3Q5bW5ORi12UXlNTzlrSzk4QXJNYVJQTi1uTFI1OEVkTkNIWXZYaE1MLWYxZi16SDNtTlFhU3BfOWZVN2FkbHFXUEo5MkxFNm5LUDBiZnUwVkFielJNaERGZ0o0dF9iODUydEMw?oc=5
 
-- Man-Eating Tiger That Escaped From Vandalur Zoo "Safely Recaptured Alive" - NDTV
-  Man-Eating Tiger That Escaped
-  🔗 https://news.google.com/rss/articles/CBMisgFBVV95cUxPcG8wSGFQRTc0OXNOYnFnNDdMd0ZDVFk4cDRHdVQ0cWl4NHlibGxyU041cXpLc3NfNExrNEYyZjJiYm9zMVhfS1l6RjJGMHRsRzNlQ3hxUjVzN2RSOVE3UmJKYlBfY0pmeFh4UXc4QldzVDVfaDJ3NnMyUE9aWGFCdllyQ1BFTm1xZUdwYVRJUUdObzhyTWlyV3lMYUlmZElrc3hiNlVDZ1VHczNQeFY5RzFR0gG6AUFVX3lxTFBnTDJRLU10endEOXBIQjV2TGY4dEdaVzJRSzJUTzdxZlFzc0dQbk91RGN3dG44dEkxM09ZMmUyMXN3d3Q5Q243djZvbUNsWGFCQ0RzXzd3WEdUZ0ZPNTdHUkRpTUNJODBTOXRCS1FvRjBHRExGMWdzR0Nwc1VGMDFNWGdXa3BxOXQxZ1ppaUx3SmJtNWJlRmVnYUE2WjhmWGpNNGZaV1RMTFdyTklEX1c0Rmo2Y3lWVUc3Zw?oc=5
+- What Trump Said On India Trade Deal Ahead Of Meet With PM Modi At G20 - NDTV
+  &nbsp;&ngt;<font color="#6
+  🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxPeU1naW1uRGxXbUY2VDZMMXk1Ny1Vdml0dUw4OGxCcHJELWtrN2U0RFFhMi1LdmdGRXpQckpTZ3VPRVBRY1dDOFJabjRBWElkcjhfaTZfQWlGdlFuaE0yUXRxQW9tU2IwOXZfVzU4SzR6UTFsTEJTMlNKMm1OX19XSXF3bTlkcndUYW9USTFEZWpUSEhVbUlfWXdsbWEwc3F1N0lNTWxiLXJfRDhhN2NuTlBGNkJyUdIBvgFBVV95cUxQQkE1R2VOa3UwMTIzUk81U0tHa2RDbllCR2x6TTFMQ3FNdzFLWUxNZGgxNEFKUjd0b2c4M3NPV20xSjlPNFg2X3hqZ3ZzTTctc19mdjRsMHN0RzhmNzM1OGRrUDloTkpieFh6QlA0NzFaZzNTZ19MOUQwa0lCSHlpeUZHbVg4bXNpN0UzeHJ4MHZDVGo2RW4wanJWQnRJS1J4aUJhZ0xNOGRMbW5meW1EblBwTFg4X2F2UG9ZMWtB?oc=5
+
+- Getting very close with India: Donald Trump on trade deal - The Hindu
+  The Hindu reports that the U.S.
+  🔗 https://news.google.com/rss/articles/CBMivAFBVV95cUxNNV9ySERpcXIteWNMaFpjcGFHM0N6aGRxUXptZTFKdTVTV25pcEMwVDFqRU5oY0FwNUJ1VjJhOThwNXlxZ1hiVzBtYV9heUI3UGN3Yl9pMTN4WDMwbzBSQi1hVUkzR1BQWE5rdXV3MGFTeDFPMUhoOEswSy1aNENCLXZuUmNHOFhlMlhkZXkxZnBLTUJiY09sN3BmaHRQQ21EZ1pUTC1zdHJLUWROS0hkcHh4dkZwZE1mSjdNU9IBwwFBVV95cUxQcmZGYjZpMFNfaGpHRmlvaVNteE5aZlpZZ1A2c050TVBRbThPRlNPSDdGcXdVMTZvNk5wWGFsM1lRenN6M29MbmJEWWhhNlVZR3JESzNRbHE5eXFLSFhFVTFmTFVtb0JIYm84SGNuM1gzZFNOOThxaHhLX1ZNTFVNeFVHajBXUHAyOTNnM2RZQTZQQzlhbVhQRHBNcUd4X0VTRld0VWE5TjZ3S0I4QkUzYUhtY2Rpb0xGcS1JRDJybC1pdDA?oc=5
 
 - Buy HDFC Bank; target of Rs 1,850: ICICI Securities
   ICICI Securities is bullish on HDFC Bank has recommended buy rating on the stock with a target price of Rs 1,850.
@@ -249,4 +249,4 @@
   🔗 https://www.moneycontrol.com/news/technology/india-travel-trends-search-for-spiritual-destinations-surges-97-delhi-scores-highinquiries_17530161.html
 
 
-_Last updated: 2026-12-13 20:49:24 UTC_
+_Last updated: 2026-12-14 12:04:03 UTC_
