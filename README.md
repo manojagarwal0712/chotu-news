@@ -1,224 +1,224 @@
 # 📰 Daily News Summaries
 
-- PM Modi to attend 21st G20 Summit in Miami; highlight India’s priorities on growth, energy and innovation - News On AIR
-  PM Modi to attend 21st G20 Summit in Miami; highlight India’s
-  🔗 https://news.google.com/rss/articles/CBMixwFBVV95cUxNTEtGWDF1b09SVXg1MWZIUEpOU2hnR3R1YkRUd2ZXZU1hNmt6M0JKWloyUVFQM0x2ZWlwZmhrbFp3RkI0OWFZekstUVlyNHpIYWVtRFZ2aGE0dXIyZmZZMnJLNi1lYmMxR3RtSFhDd0V2eWhTd1JXLUg0WERNY2x2R0JTdlFTU0JMcDRZR3plNU42N2M4TmFZUlpYTE00S3JaS1lWUk5lcFVmc3VzSVZNeVdIdld0WFdjY0I1eUVXd19SWG1VZ2Nj?oc=5
+- From Orwell to Arundhati Roy, Bihar wants them all on its library shelves
+  
+  🔗 https://indianexpress.com/article/india/bihar-libraries-george-orwell-arundhati-roy-tintin-plan-11006586/
 
-- Exclusive: Penguin Reveals For 1st Time Why Sonia Gandhi Memoir Deal Collapsed - NDTV
-  Penguin reveals for 1st time why Sonia
-  🔗 https://news.google.com/rss/articles/CBMiugFBVV95cUxPMFhhVHRLMGRJUWdha1NhVWJaMVFQNTlNN3Z6a3k3bHk1YWNGYTZDcFQ0b0xGT1FkeFlUT1dzaFcwVFVBNzUyUjhWSmxmRDRnUkJWWjNnOXcwaFdRLXJjQ1QzeW92clA4V1ZTaXNOeVppV0NZWm04UEU0LUVQMktlcURNRzd2cUdObGJBblZoN2hoR0FieGhhSVc3UDdGaHJUZDJkX2pWXy1tU1hTeGlTSWhhdmZjWENkNmfSAcIBQVVfeXFMT2JjeUtXMnZubzVUUGxxMXJWN3Z0M1ZiaG1WTGJvRUpIdnpwZjQ3aGttV0RteXl5RnBhVDM0ZzJhZG9zMWw5b0wyVUNPX1ZCZjNtc0Z1dTlVX1R3VTc2RmY3azF3Mm44NDk0eHg3dGxhcUlfTHh5STdxaWJ2UFR6dXhFZkp1eEtpWlRFblNHSVJEYUZmMFc2WFlpTzdWaWh6amNodG91MUs2NFBoX2NQcFV4dnFJOXdWSE5pVV9CUzJKUEE?oc=5
+- Tinted car windows are banned. Rohit Sharma got the only exception in Maharashtra
+  
+  🔗 https://indianexpress.com/article/india/tinted-car-windows-are-banned-rohit-sharma-got-the-only-exception-in-maharashtra-11006490/
 
-- How India achieved 100% indigenisation of the AK-203 rifle - The Hindu
-  How India achieved 100% indigenisation
-  🔗 https://news.google.com/rss/articles/CBMixAFBVV95cUxPQ1k2MmlObkxxR3dQVl9iNnJPbWtiMEltRE1qSUVoWGc1ZWs5VEpLcW5JUTRuM29rWHJYbnQ0YTdLYTllcGFTNUpWUFM1QVpRYzBtMDJzemYxeUNSVDBCeGhkak9oQTNuTVg1WXpiT04zczU4T3d2VjJKZVRZeUZqWkFIMmFMVHZmWS1XUnFGZWtrSkJ4Vm5UVkVZbVJEbURoR3pKeDdnVXRzZ0lhOTQ1SHltdGk1TUFJZGlBRTBsRWVyYkJX0gHLAUFVX3lxTFA0RkdfNTFpMjl5ekFTM0YwNU9CZmlfR0I1WThXRVdWZE9Kai1ESEI2RDhaeW5qVXI5dGpuMU1DR0JrV2RtTThrbENSbEVQLTZCcXZtNjhpeHBsd25EeTU0MUlQYl94X3Q5bW5ORi12UXlNTzlrSzk4QXJNYVJQTi1uTFI1OEVkTkNIWXZYaE1MLWYxZi16SDNtTlFhU3BfOWZVN2FkbHFXUEo5MkxFNm5LUDBiZnUwVkFielJNaERGZ0o0dF9iODUydEMw?oc=5
+- India, US have only agreed to a trade agreement. When will the actual trade deal be signed?
+  
+  🔗 https://indianexpress.com/article/india/india-us-trade-deal-signing-on-hold-section-301-probe-what-next-11006364/
 
-- What Trump Said On India Trade Deal Ahead Of Meet With PM Modi At G20 - NDTV
-  &nbsp;&ngt;<font color="#6
-  🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxPeU1naW1uRGxXbUY2VDZMMXk1Ny1Vdml0dUw4OGxCcHJELWtrN2U0RFFhMi1LdmdGRXpQckpTZ3VPRVBRY1dDOFJabjRBWElkcjhfaTZfQWlGdlFuaE0yUXRxQW9tU2IwOXZfVzU4SzR6UTFsTEJTMlNKMm1OX19XSXF3bTlkcndUYW9USTFEZWpUSEhVbUlfWXdsbWEwc3F1N0lNTWxiLXJfRDhhN2NuTlBGNkJyUdIBvgFBVV95cUxQQkE1R2VOa3UwMTIzUk81U0tHa2RDbllCR2x6TTFMQ3FNdzFLWUxNZGgxNEFKUjd0b2c4M3NPV20xSjlPNFg2X3hqZ3ZzTTctc19mdjRsMHN0RzhmNzM1OGRrUDloTkpieFh6QlA0NzFaZzNTZ19MOUQwa0lCSHlpeUZHbVg4bXNpN0UzeHJ4MHZDVGo2RW4wanJWQnRJS1J4aUJhZ0xNOGRMbW5meW1EblBwTFg4X2F2UG9ZMWtB?oc=5
+- ‘Trading India future for photo-op’? Rahul Gandhi’s barb at PM-Trump meeting
+  
+  🔗 https://indianexpress.com/article/india/pm-narendra-modi-donald-trump-india-us-trade-deal-congress-rahul-gandhi-11006453/
 
-- Getting very close with India: Donald Trump on trade deal - The Hindu
-  The Hindu reports that the U.S.
-  🔗 https://news.google.com/rss/articles/CBMivAFBVV95cUxNNV9ySERpcXIteWNMaFpjcGFHM0N6aGRxUXptZTFKdTVTV25pcEMwVDFqRU5oY0FwNUJ1VjJhOThwNXlxZ1hiVzBtYV9heUI3UGN3Yl9pMTN4WDMwbzBSQi1hVUkzR1BQWE5rdXV3MGFTeDFPMUhoOEswSy1aNENCLXZuUmNHOFhlMlhkZXkxZnBLTUJiY09sN3BmaHRQQ21EZ1pUTC1zdHJLUWROS0hkcHh4dkZwZE1mSjdNU9IBwwFBVV95cUxQcmZGYjZpMFNfaGpHRmlvaVNteE5aZlpZZ1A2c050TVBRbThPRlNPSDdGcXdVMTZvNk5wWGFsM1lRenN6M29MbmJEWWhhNlVZR3JESzNRbHE5eXFLSFhFVTFmTFVtb0JIYm84SGNuM1gzZFNOOThxaHhLX1ZNTFVNeFVHajBXUHAyOTNnM2RZQTZQQzlhbVhQRHBNcUd4X0VTRld0VWE5TjZ3S0I4QkUzYUhtY2Rpb0xGcS1JRDJybC1pdDA?oc=5
+- A Tamil Nadu festival comes to Uttarakhand: Karthigai Deepam celebrations begin in Rudraprayag today
+  
+  🔗 https://indianexpress.com/article/india/uttarakhand-karthigai-deepam-celebrations-rudraprayag-tamil-nadu-festival-11006396/
 
-- Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned - CNBC
-  Anthropic CEO Amodei says AI technology is 'unp
-  🔗 https://news.google.com/rss/articles/CBMieEFVX3lxTE1YNk1iM0VJb2dQTXN2MFhQRlp5QTdWNDEwUFVJRS1nRWJvcU5pV1BGVkZKVWxPc1BzMTQ2WXNkUDdpS1BRWE9JZzc2YTJGVGRRMDIyZzZvY1dzSnF4YjUtYU4wemZuZVRKaWtIdVVhTXpkRVhTUV9UVNIBfkFVX3lxTE9Ic01TRUJKcWNuVXFBNzZqVmRiTkxMMlgwQndNc0tQZGVRV1NCalJraWxlT0VuMGFSN24wQnQwbWNJSE41aTVKZEdGS0JvRk0zMmxrX0tHTzdwQ3ZET2FJOTFXUE5SWnZOUjZtdFgxVTFMbXAtVTJGek9HeWxFUQ?oc=5
+- Google launches new Gemini agent to take on Meta’s Muse: Here’s what it can do
+  
+  🔗 https://indianexpress.com/article/technology/artificial-intelligence/google-new-gemini-agent-to-take-on-muse-what-it-can-do-11006525/
 
-- Made in India, powered by foreign defence technology - The Hindu
-  The Indian government is planning to
-  🔗 https://news.google.com/rss/articles/CBMirgFBVV95cUxOcWs2T0p4aHREeGZHYkx3dlk1VUtBRkpWOFRmaEhmNF8wM1cwMTNxa3FQVnhYYUVvaTVLU1BVUTZGTHZLMG4wR3dnamphaVhwQWtDNGZZdjJtRUVQcUlfbkkwT0h2UkpnekVTMURBdk9ZNW43Zlh6cFZ2eVgyb3NsbmxkVnpnSkpMMDBwcGZqT0twemRyUjFWX244ZDFrZFhuUUIyTTF0b0VfWHkwUVHSAbQBQVVfeXFMTzhZUHhQTU9wb1dZOVFXenI5d0NKTHFaUFFTY0FoRjdwblNPUlBYTkdhVjBNVzY0UTg0eFcwcWZzR1FkRk5OclFXdEdKWlQtMFFpc2dPblRJZlZOSFBtcTBieXBUTG1ScnU2RjZCeWw5cEdYRTZjbGwzenl6WEVON3dpU3RDMGJHejJXZnBsb0JsQlU4blVRYXMwQURjczh4MGJqbU5idlR0R09pZzE0Q0dWcDJ4?oc=5
+- The deepening challenges facing AI data centre companies
+  
+  🔗 https://indianexpress.com/article/technology/artificial-intelligence/the-deepening-challenges-facing-ai-data-centre-companies-11006105/
 
-- 21 agreements signed in trade, investment, energy, critical minerals, defence and technology - News On AIR
-  21 agreements signed in trade, investment, energy, critical minerals
-  🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxNU0tac05YelBzcVdxNXV1alNwLXhQU2Z1UVloUmRtZHFzOWRrYW5OeUE3SERLYW1xdmhrRGJJeTJkbDZuU1cxTWkwTWZsejh1My1uMFg4WjkwaWtIOFZsVnZmb3NuWFBmMTBYMlJabmNZV0xNM3c2WGFzS1ZuQm9rSGF5N2M5ZXhKcWx6S0VJVjQwbC13WTFtcGVuX0ZYMDIxTTlReFY1MDVtaTRCSHZZXzlvWXY?oc=5
+- US space, energy and patent agencies hit by new AI hacking wave, data shows
+  
+  🔗 https://indianexpress.com/article/technology/tech-news-technology/us-space-energy-and-patent-agencies-hit-by-new-ai-hacking-wave-data-shows-11006098/
 
-- The technology that could transform space travel - BBC
-  The technology that could transform
-  🔗 https://news.google.com/rss/articles/CBMiWEFVX3lxTE1PMFJKX19uSHNWUHRYakhGVW5sdFZwUkZGaTBuaFFYQ0xTdTZqd0FOd0F3TWl4QzJzMEFjYVJxVFl1QnB4LUR4RWI1QVlhd0lKUU9aYVo2emY?oc=5
+- UK’s competition watchdog orders Meta to allow rival AI agents to operate on WhatsApp
+  
+  🔗 https://indianexpress.com/article/technology/tech-news-technology/uks-competition-watchdog-orders-meta-to-allow-rival-ai-agents-to-operate-on-whatsapp-11006095/
 
-- AI keeps stranding hikers in the wilderness: ‘Talk to a human’ - The Guardian
-  AI keeps stranding hikers in the wilderness: �
-  🔗 https://news.google.com/rss/articles/CBMigwFBVV95cUxOWG5laXFmekdjSzduVFRkNXhpTmpXOFE1VlV4c2NLOHRaUXJsSEd3MWNIT2xXVTEtaGg2SWU1TkVJRmNwLUZqM1ZhU3ZRS3ZVMUpORm5hTzFmZVhXNlJtNUNscldxdFFxRFM4c2JYcmRxSmluSUxjdXdfVDQ3WlJ5OHB3OA?oc=5
+- Apple delays controversial Siri Recap and Live Rewind features for Apple Watch
+  
+  🔗 https://indianexpress.com/article/technology/tech-news-technology/apple-delays-controversial-siri-recap-and-live-rewind-features-for-apple-watch-11006038/
 
-- SpiceJet’s auditor exits draw Sebi scrutiny amid financial oversight concerns
-  Kalyaniwalla &amp;amp; Mistry LLP resigned as SpiceJet's
-  🔗 https://www.livemint.com/companies/news/spicejet-auditor-exits-draw-sebi-scrutiny-amid-financial-oversight-concerns-11797244957808.html
+- Nvidia offers Amazon extended payment window of up to a year for AI chips, Meta gets 90 days; here's why
+  N Nvidia reportedly gives Amazon up to 364 days and Meta 90 days to pay for AI chips. Move marks a shift in its usual payment terms as major customers ramp up
+  🔗 https://www.livemint.com/companies/news/nvidia-offers-amazon-extended-payment-window-of-up-to-a-year-for-ai-chips-meta-gets-90-days-heres-why-11797326320892.html
 
-- Govt extends support to SpiceJet, sets Dec 17 deadline to resolve dues: 'Don't want any airline to shut shop'
-  Kinjarapu Ram Mohan Naidu acknowledged SpiceJet’s financial challenges. N
-  🔗 https://www.livemint.com/companies/news/govt-extends-support-to-spicejet-sets-dec-17-deadline-to-resolve-dues-dont-want-any-airline-to-shut-shop-11797243586444.html
+- Kauvery Hospitals engages bankers for $200 million IPO
+  India's multispecialty hospital sector is seeing growing interest in public listings. At least seven hospital chains
+  🔗 https://www.livemint.com/companies/news/kauvery-hospitals-ipo-hospital-industry-india-kotak-mahindra-capital-axis-capital-11797320433585.html
 
-- Constl raises $60 million from 360 One Asset to expand AI-ready network
-  Constl provides high-capacity, high-speed and ultra-low latency network infrastructure.
-  🔗 https://www.livemint.com/companies/constl-raises-60-million-360-one-asset-expand-ai-ready-network-data-transmission-digital-infrastructure-hubs-11797236581452.html
+- Presence of CEO’s wife at company meetings comes to spotlight amid reports of PepsiCo eying to replace Ramon Laguarta
+  Maria Soler is the wife of PepsiCo CEO Ramon Laguarta. Employees say her involvement has caused stress and extra work
+  🔗 https://www.livemint.com/companies/news/presence-of-ceo-s-wife-at-company-meetings-comes-to-spotlight-amid-reports-of-pepsico-eying-to-replace-ramon-laguarta-11797322347629.html
 
-- Vedanta faces refinery shutdown risk as Odisha miner opposes bauxite supply
-  Vedanta has offered to pay prevailing rates as it contests Odisha Mining Corp.'s  ₹5,
-  🔗 https://www.livemint.com/companies/news/vedanta-faces-refinery-shutdown-risk-as-odisha-miner-opposes-bauxite-supply-11797239782252.html
+- Virtusa taps Kotak to lead India IPO at potential $7 billion valuation
+  The Massachusetts-based IT services firm is preparing for a 2027 listing as it weighs the jurisdiction for its
+  🔗 https://www.livemint.com/companies/news/virtusa-picks-kotak-to-lead-india-ipo-7-billion-valuation-11797316876932.html
 
-- SpiceJet, promoter-linked firms see five auditor exits in 16 months
-  A Mint review found that auditor exits were spread across three companies owned by Ajay Singh and five SpiceJet subsidiaries, apart from the airline itself. It raised questions
-  🔗 https://www.livemint.com/companies/news/spicejet-financial-crisis-cash-crunch-liabilities-flight-operations-11797234696680.html
+- Country Delight raises $25 million from existing investor Temasek
+  Country Delight will use the fresh capital towards capex and capacity expansion
+  🔗 https://www.livemint.com/companies/news/country-delight-raises-25-million-from-investor-temasek-11797317333448.html
 
-- BSE, Navin Fluorine International shares: Top 2 stocks to buy on 15 Dec; check expected returns, stop loss, target price
-  Sensex closed nearly flat and Nifty edged higher. Investors booked profits in IT, PSU banking and FMCG shares. Analyst Chandan Taparia recommended BSE and Navin Fluorine.
-  🔗 https://www.livemint.com/market/stock-market-news/bse-navin-fluorine-international-shares-top-2-stocks-to-buy-on-15-dec-check-expected-returns-stop-loss-target-price-11797246434216.html
+- Godrej Properties share price: ICICI Securities raises target, sees 36% upside despite 14% rally - Buy, sell or hold?
+  ICICI Securities expects a strong launch pipeline and improved cash flows to support growth. Godrej Properties reported first-half FY27 gross sales
+  🔗 https://www.livemint.com/market/stock-market-news/godrej-properties-share-price-icici-securities-raises-target-sees-36-upside-despite-14-rally-buy-sell-or-hold-11797321741644.html
 
-- Gold, silver price forecast: Will US inflation data trigger a recovery or deepen market losses this week?
-  Gold and silver prices face pressure ahead of US PPI data. Fed rate hike expectations persist
-  🔗 https://www.livemint.com/market/commodities/gold-silver-price-forecast-will-us-inflation-data-trigger-a-recovery-or-deepen-market-losses-this-week-11797243275228.html
+- Svatantra Microfin IPO: rapid growth, low bad loans and a credit-cycle risk
+  Ananya Birla-backed Svatantra Microfin has expanded rapidly despite a two-year industry downturn.
+  🔗 https://www.livemint.com/market/ipo/svatantra-microfin-ipo-rapid-growth-low-bad-loans-credit-cycle-risk-11797312835792.html
 
-- Penny stock under  ₹5 jumps over 7% despite weak trends on Dalal Street; has 1:10 stock split, 2:1 bonus shares history
-  Nandan Denim drew investor attention after an intraday rally of more than 7% against a subdued market. The stock has recently gained weekly but remains lower over one, 3 and 6 months and YTD. Key technical
-  🔗 https://www.livemint.com/market/stock-market-news/penny-stock-under-rs-5-jumps-over-7-despite-weak-trends-on-dalal-street-has-1-10-stock-split-2-1-bonus-shares-history-11797242543692.html
+- Guaranteed 12% fixed return: Explore this bond with A credit rating; check maturity date, interest payout
+  Yeemak bond comes with an annual fixed interest rate of 12 per cent and an ‘A’ credit rating.
+  🔗 https://www.livemint.com/market/stock-market-news/guaranteed-12-fixed-return-explore-this-bond-with-a-credit-rating-check-maturity-date-interest-payout-11797324934507.html
 
-- InterGlobe Aviation shares edge lower as Microsoft Azure outage triggers mass IndiGo flight cancellations
-  The disruption reportedly affected more than 51,000 passengers. IndiGo’s parent, InterGlobe Aviation, closed down 1.4%.
-  🔗 https://www.livemint.com/market/stock-market-news/interglobe-aviation-shares-edge-lower-as-microsoft-azure-outage-triggers-mass-indigo-flight-cancellations-11797242136488.html
+- Silver price forecast: White metal tanks 42% in 2026 YTD, worst annual fall since 1981; can silver rate recover in 2027?
+  Silver has plunged about 65% from its January 2026 record. Higher-rate expectations, a stronger dollar, market turmoil and ETF outflows have weighed on prices.
+  🔗 https://www.livemint.com/market/commodities/silver-price-forecast-white-metal-tanks-42-in-2026-ytd-worst-annual-fall-since-1981-can-silver-rate-recover-in-2027-11797322082214.html
 
-- Best stocks to buy for 2027: SBI, ITC Hotels, HCL Tech, Garden Reach, 5 more for up to 27% returns; check targets | List
-  ICICI Securities has recommended 9 stocks to buy for the next 1 year. SBI, ITC Hotels, HCL Tech, Siemens Energy, Garden
-  🔗 https://www.livemint.com/market/stock-market-news/best-stocks-to-buy-for-2027-sbi-itc-hotels-hcl-tech-garden-reach-5-more-for-up-to-27-returns-check-targets-list-11797244197319.html
+- 15% rally in one month! Penny stock Kellton Tech Solutions jumps despite choppy trends on Dalal Street; do you own?
+  Kellton Tech Solutions shares rose 6% despite choppy trading on Dalal Street. Sensex slipped 0.24% to 84,400 and the Nifty 50 trading nearly flat at 25,930
+  🔗 https://www.livemint.com/market/stock-market-news/15-rally-in-one-month-penny-stock-kellton-tech-solutions-jumps-despite-choppy-trends-on-dalal-street-do-you-own-11797319368903.html
 
-- Apple’s 2027 bonanza: iPhone 20, AI smart glasses and camera-equipped AirPods: What else is coming?
-  Apple could have a busy 2027 as it marks 20 years of the iPhone. Its reported plans include the iPhone 20, AI-powered smart glasses, AirP
-  🔗 https://www.livemint.com/technology/apples-2027-bonanza-iphone-20-ai-smart-glasses-and-camera-equipped-airpods-what-else-is-coming-11797244782886.html
+- Voice AI in education needs to move beyond chatbots, focus on authentication and infrastructure: Report
+  Adoption of voice artificial intelligence (AI) in the education sector needs to move beyond chatbots and human-like conversations. authentication, security, and integration with existing institutional
+  🔗 https://www.livemint.com/technology/voice-ai-in-education-needs-to-move-beyond-chatbots-focus-on-authentication-and-infrastructure-report-11797324753578.html
 
-- ‘In 42 Hours, the Internet Will Shut Down’: What we know about the viral warning after back-to-back outages
-  A viral X post warning that the internet will shut down in 42 hours has sparked speculation. Microsoft Azure, Meta platforms and Kotak Mah
-  🔗 https://www.livemint.com/technology/tech-news/in-42-hours-the-internet-will-shut-down-what-we-know-about-the-viral-warning-after-back-to-back-outages-11797243824749.html
+- Apple iOS 27.3 update adds new Siri AI features but introduces daily usage limits: All you need to know
+  Apple has released iOS 27.3 with major Siri AI upgrades. The update also brings new features to iPhone Duo and expands language support.
+  🔗 https://www.livemint.com/technology/apps/apple-ios-27-3-update-adds-new-siri-ai-features-but-introduces-daily-usage-limits-all-you-need-to-know-11797321751582.html
 
-- Easing memory chip prices may bring relief to smartphone buyers amid rising device costs: Report
-  Easing memory chip prices may improve smartphone affordability. Manufacturers grapple with rising device prices, weak retail sales and mounting inventories.
-  🔗 https://www.livemint.com/technology/easing-memory-chip-prices-may-bring-relief-to-smartphone-buyers-amid-rising-device-costs-report-11797240861751.html
+- Lava Bold N4 Pro with 7,000mAh battery goes on sale on Amazon at  ₹9,499: Check features
+  Lava Bold N4 Pro has gone on sale on Amazon India at an introductory price of  ₹9,499. The budget smartphone features a 7,000mAh battery
+  🔗 https://www.livemint.com/technology/tech-news/lava-bold-n4-pro-with-7-000mah-battery-goes-on-sale-on-amazon-at-rs-9-499-check-features-11797316024409.html
 
-- ‘Twitter is still standing’: Users flood X with memes as WhatsApp, Instagram and Facebook go down
-   WhatsApp, Instagram and Facebook faced simultaneous outages on December 14. Users struggled to
-  🔗 https://www.livemint.com/technology/tech-news/twitter-is-still-standing-users-flood-x-with-memes-as-whatsapp-instagram-and-facebook-go-down-11797239369170.html
+- Oracle resells Microsoft's abandoned AI GPUs at 12% premium, finds new customer in just 6.5 hours
+  Oracle said it resold the AI GPU cluster previously leased to Microsoft at a 12% premium. Oracle said it secured
+  🔗 https://www.livemint.com/technology/tech-news/oracle-resells-microsofts-abandoned-ai-gpus-at-12-premium-finds-new-customer-in-just-6-5-hours-11797305454895.html
 
-- Microsoft restores Azure services after global outage cancels 297 IndiGo flights, rules out cyberattack
-  Microsoft has restored Azure after a global outage that led IndiGo to cancel flights. Here is
-  🔗 https://www.livemint.com/technology/microsoft-restores-azure-services-after-global-outage-cancels-297-indigo-flights-rules-out-cyberattack-11797233151878.html
+- A Saturday night warning fuels Burnhams global AI push
+  A Saturday night warning fuels
+  🔗 https://www.livemint.com/technology/a-saturday-night-warning-fuels-burnhams-global-ai-push-11797279665819.html
 
-- Stock futures rise following a losing week for traders: Live updates - CNBC
-  Stock futures rise following a losing week for traders
-  🔗 https://news.google.com/rss/articles/CBMid0FVX3lxTFBjM2tpaTFfbndoRkc0Yzk5dXp2elo2NmtDSUdPaVJLZTliOHphc25XLVRkMl9qMzduYkMtMXhkQmxORE9yd0xqRk1sLVFaN2Ryel9JN3hUNi05b2xEWFhxWXUyTS1lRzBkeGVGSnBYdHd3bHE1Ynpj0gF8QVVfeXFMUFJBdHR4aVVhZ1REZEN0WjRQUVUyMExIanU5ZUNvRFBTZVpzN1JveG5FX0xrRXJHel83OHZsNEhWY21ZSk5qcjZLOHFvWFZ1NHd0Q1poaXJOY0NCckVvZklDQnh1ZGh5OGwwczlYbks3WnA0b3ZoT3NpMDdsZg?oc=5
+- Stock futures are higher as investors await wholesale inflation report: Live updates - CNBC
+  Stock futures are higher as investors await wholesale inflation report
+  🔗 https://news.google.com/rss/articles/CBMid0FVX3lxTE5YdEpCT1U1YzFIa01CNkcyNXROQkVkV21tb2lxMTBOUkM0a3JBUWlzMHhxazZaYjRpREhWSnJKdWtzcEVEcFVyZ2VNckI5NEhxXzVwU2JGY09tVWtuMEZKZ0k2UTg5cVVJQ0szeEFoc3dkZzhBVmVz0gF8QVVfeXFMTkp5emMyQmpXaHdqemxBY1FRNjFnNmlsT0JVaDUyWWVQWWRySE5jTTJWb1E1RkI4WmZxX2h0VWVtYm4zRmxsemtKTWFzbkhXbTQzMTNxZ3AzT0NHZ3hldXl3azB5RTZ5bmVNaGg1LXg3NTNCd3hyTHNFYy1sZQ?oc=5
 
-- Stock Market Today Highlights: Sensex, Nifty end flat as FMCG, IT, PSU Bank stocks weigh; Nifty closes at 25,931 - BusinessLine
-  <ol><li><a href="https://news.google.com/rss/articles/CBMixwFBVV95cUxPZkFlMm5ob1ZYYVVoalYwV2hHUWtWSW9xRlFxY1VZZlVQVmFQVUI2M0Rxblo0cGRwMjVXLWI1ZE10d2E4UU5wMFhhd0V4NlFGRGVUV19XdG0zMXhqZWFENFA1bUk1MzVabn
-  🔗 https://news.google.com/rss/articles/CBMixwFBVV95cUxPZkFlMm5ob1ZYYVVoalYwV2hHUWtWSW9xRlFxY1VZZlVQVmFQVUI2M0Rxblo0cGRwMjVXLWI1ZE10d2E4UU5wMFhhd0V4NlFGRGVUV19XdG0zMXhqZWFENFA1bUk1MzVabnFRdDBJR1FUcmxQYnhMMldVa2RfX1BUVHNEWjRONkdoYnZGRUFJdXRCM0ZrNzBDZlpfRDBlNGRsMUJxYXhYRmNva2ZLNE5ZVUJjR1kyWmlzOVVtdDNSb21xZ0haTFpF0gHOAUFVX3lxTE0taWJyWnF6WFBQLUlFdTYzTG5WMF9oODVWS2N5Zms3RWdHcGcwMWg3emhId3IyMWJqNkFFMGRJYnhFYWtyY1VtU0lKdWRjb0FINmRRNDlyUEg4NUdwblRFa05yQkVMUmdzTHlfX01RdDJfNm9HRGpoNk5xaE5YWGhqVVFzLVEwTkFkbHFLMkhHdXhLdWJBWXlyZzk0S0hjcXVidHBJc3Z6UEstc3RkU0dpMWlDelB3bHg4bXhfZ3NTd1VMOEhqNWktMU9Ua2tB?oc=5
+- Asian Tech Stocks May Get Support From Oracle Beat: Markets Wrap - Bloomberg
+  Asian Tech Stocks May Get Support From Oracle
+  🔗 https://news.google.com/rss/articles/CBMilAFBVV95cUxOOEVNcDZxRU5hQnFRMHBiWUI4Q0poQThjNW45UVV2UWJGX2hNTnNSQXpXMHFyT3Q4bHBVRndWTHJnTDhPNkVSazlXQXJrYmVYeWlpeTVGNTU1WWhEaXB5SUVLMk5HMnh3SjlkMkxaNmttM09KSlVNd1BCNzBPdmVxYVBzRzRUTEhITWRiRGpmVnFjWkRT?oc=5
 
-- Carlsberg seeks $2.65 billion valuation in India's fast-growing beer market - Reuters
-  Carlsberg seeks $2.65
-  🔗 https://news.google.com/rss/articles/CBMirAFBVV95cUxPQlViYzB4RmMyUHZOaDhKcnVWMmJ1M24tM2RoUEFSMjhRUnF2NXVHTm5Fa3ZMYWtJakkxT0R0bGhEWkpjRmg0UVpHQTNjakhuQlRtVGFWeG1JbGJQT29TQU5XaTBwLU41MUh4VGRQMVJ0UHoxOE1wdkhQSGJ3QXhCbHNfaC1ZckRXWDVMVkIxT3psNXZWTTFSaU1sRXBnRVoxRUFLM3cxU1hqWlkx?oc=5
+- Stock Market LIVE: Sensex falls 100 pts; GE Shipping, Sterlite Tech top MidCap losers - Business Standard
+  Business Standard: Sensex falls 100 pts; GE Shipping, Ster
+  🔗 https://news.google.com/rss/articles/CBMi-gFBVV95cUxNbEVjMElOREVHakdNcXBfaXQ0bnk5cW42V1NER2JVZXFMMEcyVW53OGQ0YVAwTEp2aXVBS0xwZjVIV2M5aEZELWdGTzNkQ0s4R1hlS1d6aXF3cWw3RjVVSzFuYkN1bFEzRzV3RklYM3lhUm9qMGc2b0JPSzZ0TlR3TGg2QlROdE40UnU4dEVreGJZMVFJQm5HdTgyLUI2UzdKd1A2S2FVaDJjeHl5Z1RKWXdIOXVWNUNTdEh0RkdYQnl6eXVOWXpuejYxUzhMa3Zyb09KWTZjVWo5cFNZLVl6MmZBcXNZbjc3TTZiaTMwcm4teUxNQnpYb2Z30gH_AUFVX3lxTE1TcElVdUhVV0xNYmthTG16YzkwWnVDUW5KWklMMUZWeDFoWHhUNTk3NWcyNnN6ajRJc2U5bnJIUVhxYnNQSXBOV0VXNE0wUDd0dUJ2UmhzaV9lRzRtZF9YeXVhLXBjSXZ4N0JLNUNYd2d4UTdQTl9adjRUVW4yQjZkVkZUNzdmX0hONU52S2xQeWpSR2ZGczRGQS1NSzBCZTE5d3BVQXloRG1NcHhGYzN2aGNPSVR5ZUxTal9DXzg1Zkt6SUtYMmxVSVRnTElWWTFoS1lydmZnN3VWMGVrVEduLXJwejNjN1B3ZDdkblQ5cUh1OElPNm5LNEhCckJycw?oc=5
 
-- The Vast Shadow Stock Market That Most People Can’t Partake In - The New York Times
-  The Vast Shadow Stock Market That Most People Can’
-  🔗 https://news.google.com/rss/articles/CBMihAFBVV95cUxQczI5MmpUeHRSNEhYN1Ixd0dmOENoWmE2Z3NudTA3enFyWUQ1NmZ3RmxYS1UyeHFySE5TbmdYNEhfdkNEenVmclVoODc2bmNMWnR5OUZyQjBrTlkzb21udDE1TzVkMVU4NUZoYURQYzJ4Zl9WNlZ4VkdmN1pqd2ZoeExKSjI?oc=5
+- Europe's market rally faces a 2027 stress test - Reuters
+  Europe's market rally faces a
+  🔗 https://news.google.com/rss/articles/CBMinAFBVV95cUxPSWVSekt2V1FqaDNBVlpSaWh4b08zbThDblpvNEpLQ1UzTl91OEw0SWE5cjhZMjg1cTNyU3dUeDQ1ZTZkcmVwcGtLTThMS1RyUW9kbTNlNTRPaXRJS3I5UEZfdlgtYTA0ZWZyMUl6azN0UHZjbjA5c1dhVERjdFhSblNzZnlRdHAwM1k3b1FGNFVmU2tNV1VFbDdmLVY?oc=5
 
-- Stock market today: Dow, S&P 500, Nasdaq futures waver with AI trade in focus - Yahoo Finance
-  The Dow, S&amp;P 500, Nas
-  🔗 https://news.google.com/rss/articles/CBMiywFBVV95cUxPNzZOd2Zad25mazBGeUJyUUVHYkR0WEFyRy02b2JpT3pCb0piZmh3bWFaNjRZTmFQX0dQQ0RSSzJfS0F3MFM0VVJSamdENmVQZGlGQ0doRmgydEh6d05wUm9kWl80S1NrVGFQMzBuOEZVV3lsRFRIcUM2RjJULVpVelIxeWNUaE5nbFU0ZF9BNjc5MFYxMmN6ZUJnN1pBc0p0eHJfM3dUaC1uZEtIOXJhalE4Wk43djNJcVNGeUhhN0d3MmtTNTVJVEZpdw?oc=5
+- Explained: How India-US Trade Deal Will Change Tariffs And Market Access - NDTV
+  <ol><li><a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxQdEVaNnNUV3YxMERRMTF2bDhNUGRRbnpiaHp6c0dIOVNhNE1sT3VhNGR3WGp2T3BSLURlckpwMnEwZVBWU2dVSlFxVEZXcS1mSEJkQV9XbU5UZ3hOVnJtcGlNVEtnOHkwTk
+  🔗 https://news.google.com/rss/articles/CBMisAFBVV95cUxQdEVaNnNUV3YxMERRMTF2bDhNUGRRbnpiaHp6c0dIOVNhNE1sT3VhNGR3WGp2T3BSLURlckpwMnEwZVBWU2dVSlFxVEZXcS1mSEJkQV9XbU5UZ3hOVnJtcGlNVEtnOHkwTkVZVUlQWEJGbTVPR3BmNzNoTXVIVzI2SEs5Z2NaZ0tFbGl5a1JmaC1HZzlYUUpmYktGZkRSNTk4ekg2RjdZMkk5NHp2TzB4UtIBuAFBVV95cUxNU0hyWXVmRXRrb0w5WlRCX1hYVm1pUGtqbWJZa19qS0lXajFYU1BJdW5oZmhVVWF4c1lYemZNakM3aFBadjd3Q1FoWG9UNDBRa0VKUTBxQThpWV9XdU9LeHVuX2F2TzdVblhoWUd3eDRzWXQ1WWh4YW1UNHFXRkRVMmZieXdnQjZVRDRReDJMM2wxVV9qeTI1MC1HTzNyTVhCcHdJREpSNHBKUHRqMkNxX3NaWm9VaDFj?oc=5
 
-- Gold outlook 2027: Can the yellow metal bounce back after a disappointing 2026?
-  The World Gold Council outlines potential bull and bear scenarios. Gold's 2027 outlook hinges on interest rates,
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/gold-outlook-2027-can-the-yellow-metal-bounce-back-after-a-disappointing-2026-/slideshow/136725843.cms
+- Pernod Ricard India likely to file papers for $1 billion IPO in December
+  Pernod Ricard India is preparing to confidentially file draft IPO papers this month for a potential $1 billion listing
+  🔗 https://economictimes.indiatimes.com/markets/ipos/fpos/pernod-ricard-india-likely-to-file-papers-for-1-billion-ipo-in-december/articleshow/136752356.cms
 
-- India rupee hits two-week high as inflows blunt upbeat dollar
-  The rupee rose 0.26% to close at 92.18 per dollar Monday. Stock inflows and dollar sales supported it, while a stronger US dollar pressured peers. November inflation was forecast at 6.30%, potentially bolstering
-  🔗 https://economictimes.indiatimes.com/markets/forex/forex-news/india-rupee-hits-two-week-high-as-inflows-blunt-upbeat-dollar/articleshow/136724407.cms
+- 10 fastest wealth creating smallcap multibagger stocks that delivered up to 99% return CAGR in 5 years. Do you own any?
+  Motilal Oswal's wealth creation study identifies 10 smallcap stocks that emerged as the fastest wealth creators
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/10-fastest-wealth-creating-smallcap-multibagger-stocks-that-delivered-up-to-99-return-cagr-in-5-years-do-you-own-any/slideshow/136751540.cms
 
-- Rupee steady; Goldman sees appeal as hedge against global growth worries
-  The rupee traded at 92.39 per dollar on Monday, with support from stock inflows and corporate demand. Foreign investors returned to Indian equities amid concerns over global technology trades and AI expectations.
-  🔗 https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-steady-goldman-sees-appeal-as-hedge-against-global-growth-worries/articleshow/136720899.cms
+- India-US trade deal winners? 6 sectors, 50 listed companies that could become big beneficiaries
+  The India-US trade agreement could benefit 48 stocks across textiles, auto components, pharma, leather
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/india-us-trade-deal-winners-6-sectors-50-listed-companies-that-could-become-big-beneficiaries/slideshow/136749276.cms
 
-- India bonds tread water as market awaits CPI data
-  A poll put inflation at 6.30%, up from October’s 6.09%, reinforcing expectations of further tightening. Markets also monitored liquidity operations, rising overnight swap rates, weaker Brent, and shifting US Treasury yields.
-  🔗 https://economictimes.indiatimes.com/markets/bonds/india-bonds-tread-water-as-market-awaits-cpi-data/articleshow/136720944.cms
+- HDFC Bank, TCS, among 10 most attractive stocks to bet on, Motilal Oswal study shows. See full list
+  India’s top 100 wealth creators added Rs 122 lakh crore from 2021 to 2026. Wealth compounded at 23% annually, against the Sensex's 8%. HDFC Bank, Hindustan Zinc and Britannia Industries scored
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/hdfc-bank-tcs-among-10-most-attractive-stocks-to-bet-on-motilal-oswal-study-shows-see-full-list/slideshow/136748749.cms
 
-- Sebi to drop additional disclosure rules for foreign investors next week: Report
-  SEBI is expected to consider ending disclosure requirements for foreign investors. Introduced in 2023 amid scrutiny of Adani-linked funds, the rules required investors to identify their own investors.
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/sebi-to-drop-additional-disclosure-rules-for-foreign-investors-next-week-report/articleshow/136720838.cms
+- Adani Ports, BEL among Motilal Oswal’s top 10 least attractive stocks. Do you own any?
+  Motilal Oswal identified ten top-100 companies trading above their own ten-year average price-to-earnings ratios. Torrent Pharma topped the group at 80.8, compared with its historical average of 45.1.
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/adani-ports-bel-among-motilal-oswals-top-10-least-attractive-stocks-do-you-own-any/slideshow/136748517.cms
 
-- PM Modi to attend 21st G20 Summit in Miami; highlight India’s priorities on growth, energy and innovation - News On AIR
-  PM Modi to attend 21st G20 Summit in Miami; highlight India’s
-  🔗 https://news.google.com/rss/articles/CBMixwFBVV95cUxNTEtGWDF1b09SVXg1MWZIUEpOU2hnR3R1YkRUd2ZXZU1hNmt6M0JKWloyUVFQM0x2ZWlwZmhrbFp3RkI0OWFZekstUVlyNHpIYWVtRFZ2aGE0dXIyZmZZMnJLNi1lYmMxR3RtSFhDd0V2eWhTd1JXLUg0WERNY2x2R0JTdlFTU0JMcDRZR3plNU42N2M4TmFZUlpYTE00S3JaS1lWUk5lcFVmc3VzSVZNeVdIdld0WFdjY0I1eUVXd19SWG1VZ2Nj?oc=5
+- Explained: How India-US Trade Deal Will Change Tariffs And Market Access - NDTV
+  <ol><li><a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxQdEVaNnNUV3YxMERRMTF2bDhNUGRRbnpiaHp6c0dIOVNhNE1sT3VhNGR3WGp2T3BSLURlckpwMnEwZVBWU2dVSlFxVEZXcS1mSEJkQV9XbU5UZ3hOVnJtcGlNVEtnOHkwTk
+  🔗 https://news.google.com/rss/articles/CBMisAFBVV95cUxQdEVaNnNUV3YxMERRMTF2bDhNUGRRbnpiaHp6c0dIOVNhNE1sT3VhNGR3WGp2T3BSLURlckpwMnEwZVBWU2dVSlFxVEZXcS1mSEJkQV9XbU5UZ3hOVnJtcGlNVEtnOHkwTkVZVUlQWEJGbTVPR3BmNzNoTXVIVzI2SEs5Z2NaZ0tFbGl5a1JmaC1HZzlYUUpmYktGZkRSNTk4ekg2RjdZMkk5NHp2TzB4UtIBuAFBVV95cUxNU0hyWXVmRXRrb0w5WlRCX1hYVm1pUGtqbWJZa19qS0lXajFYU1BJdW5oZmhVVWF4c1lYemZNakM3aFBadjd3Q1FoWG9UNDBRa0VKUTBxQThpWV9XdU9LeHVuX2F2TzdVblhoWUd3eDRzWXQ1WWh4YW1UNHFXRkRVMmZieXdnQjZVRDRReDJMM2wxVV9qeTI1MC1HTzNyTVhCcHdJREpSNHBKUHRqMkNxX3NaWm9VaDFj?oc=5
 
-- Exclusive: Penguin Reveals For 1st Time Why Sonia Gandhi Memoir Deal Collapsed - NDTV
-  Penguin reveals for 1st time why Sonia
-  🔗 https://news.google.com/rss/articles/CBMiugFBVV95cUxPMFhhVHRLMGRJUWdha1NhVWJaMVFQNTlNN3Z6a3k3bHk1YWNGYTZDcFQ0b0xGT1FkeFlUT1dzaFcwVFVBNzUyUjhWSmxmRDRnUkJWWjNnOXcwaFdRLXJjQ1QzeW92clA4V1ZTaXNOeVppV0NZWm04UEU0LUVQMktlcURNRzd2cUdObGJBblZoN2hoR0FieGhhSVc3UDdGaHJUZDJkX2pWXy1tU1hTeGlTSWhhdmZjWENkNmfSAcIBQVVfeXFMT2JjeUtXMnZubzVUUGxxMXJWN3Z0M1ZiaG1WTGJvRUpIdnpwZjQ3aGttV0RteXl5RnBhVDM0ZzJhZG9zMWw5b0wyVUNPX1ZCZjNtc0Z1dTlVX1R3VTc2RmY3azF3Mm44NDk0eHg3dGxhcUlfTHh5STdxaWJ2UFR6dXhFZkp1eEtpWlRFblNHSVJEYUZmMFc2WFlpTzdWaWh6amNodG91MUs2NFBoX2NQcFV4dnFJOXdWSE5pVV9CUzJKUEE?oc=5
+- Defence Pact With No Obligation: Inside Landmark India-EU Naval Pact - NDTV
+  The India-EU Naval Pact was signed
+  🔗 https://news.google.com/rss/articles/CBMirAFBVV95cUxNaTNodGlGOXBCcUpITWVxaUNoX0ZqWG1abjdKdkFZMUpyMXdSXzhzQkRMVEVJWTF2bE5mNjlHTEJueXdJb3A5UHUwc29xQjdYeVAwV0F4cnVoeFBpZ19ORTFHSkN1VzBSN1VQM0M1T1psbXg0RUR3cHhJcXdZbjc1d0lRTVo2ckFqU3l3aHdwV0hpc2J3cFFxVWE1bEJkbGRnTV9RRkczRE12MElC0gG0AUFVX3lxTE1iMFFyNTc2YzlvTTFwSFYtZHp0aFNtVG9yblVRSjNCRXhuQlZKcW9sd284UmpEQ1hCQ2Y0WUd4akE4ZFV0NHVGRVdLWWhPLVVKRUJUeE5EbFdDenV5UWl1aDRORjQwMm5mQW1PSlZRdkZwcUp4aUZOeVJsTEJESmdQOC14aDB3VnJubnZ2V0h5dW9MYVBxNi10aWhud0c3b0xWd1FFNVhDQ1B6ZHRYVEVycHdMMA?oc=5
 
-- How India achieved 100% indigenisation of the AK-203 rifle - The Hindu
-  How India achieved 100% indigenisation
-  🔗 https://news.google.com/rss/articles/CBMixAFBVV95cUxPQ1k2MmlObkxxR3dQVl9iNnJPbWtiMEltRE1qSUVoWGc1ZWs5VEpLcW5JUTRuM29rWHJYbnQ0YTdLYTllcGFTNUpWUFM1QVpRYzBtMDJzemYxeUNSVDBCeGhkak9oQTNuTVg1WXpiT04zczU4T3d2VjJKZVRZeUZqWkFIMmFMVHZmWS1XUnFGZWtrSkJ4Vm5UVkVZbVJEbURoR3pKeDdnVXRzZ0lhOTQ1SHltdGk1TUFJZGlBRTBsRWVyYkJX0gHLAUFVX3lxTFA0RkdfNTFpMjl5ekFTM0YwNU9CZmlfR0I1WThXRVdWZE9Kai1ESEI2RDhaeW5qVXI5dGpuMU1DR0JrV2RtTThrbENSbEVQLTZCcXZtNjhpeHBsd25EeTU0MUlQYl94X3Q5bW5ORi12UXlNTzlrSzk4QXJNYVJQTi1uTFI1OEVkTkNIWXZYaE1MLWYxZi16SDNtTlFhU3BfOWZVN2FkbHFXUEo5MkxFNm5LUDBiZnUwVkFielJNaERGZ0o0dF9iODUydEMw?oc=5
+- ‘All we want is news’: Families wait in tears outside West Bengal mine as rescue continues | India News - Hindustan Times
+  ‘All we want is news’: Families wait in tears outside West Bengal mine
+  🔗 https://news.google.com/rss/articles/CBMi5AFBVV95cUxOR2htYTBZaEpyNjZ0b0hXVWxPdzBMMXE1WW1SVTJHeHdlbUE0OTlSVTQyak5qRXVDSC1hWEVza2c5RXJKamh5UjJabU8tWEM0OVNNUmh1c2lvVlU4dVVNQlpUS1V0NUZ1aE5td1dXTU03dUVlTmJPTFdyQmtWekpYV0NuZTg1TGVOdHowd1Z0MG1aeS1BZDBTV2lqazBTZ2hmbTN5ekh2dFpucjI5SXE5eC1ncFd3ZGxqQmR5T19vcTN1clVsWTB5RjkzZ3BpdDBaYVpRR1lrWEk0UG9JSGZzaGFRY3bSAeoBQVVfeXFMT0VVLUh0R0lnX3ljQVc0ODhRREw1a0FYdE5iODd3ZDlOUWhzYnNLYjBiR29WZ1lkMjJTdjdsM0ZYSDROc3dJNFVvVDNkdFg4TXFsLXZ4dlh4TUh3MEtqSnViV29ndThDN2xuZzAweXBMQUVsLU1CU1NSZW1SWDlReG5HdUpYdUh2UVhLUU9wY2xyUnZyQ3pWVWxPbzVIQS04cnFfaGRVa1d1WjVXNWpxQVlfcWRLOUktNVJpVFNyVjdFN0pqQlk3YXJuYUkwUDZqWHRrckdra1JoQXNfdTN1djh3dk43b0xCUVhn?oc=5
 
-- What Trump Said On India Trade Deal Ahead Of Meet With PM Modi At G20 - NDTV
-  &nbsp;&ngt;<font color="#6
-  🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxPeU1naW1uRGxXbUY2VDZMMXk1Ny1Vdml0dUw4OGxCcHJELWtrN2U0RFFhMi1LdmdGRXpQckpTZ3VPRVBRY1dDOFJabjRBWElkcjhfaTZfQWlGdlFuaE0yUXRxQW9tU2IwOXZfVzU4SzR6UTFsTEJTMlNKMm1OX19XSXF3bTlkcndUYW9USTFEZWpUSEhVbUlfWXdsbWEwc3F1N0lNTWxiLXJfRDhhN2NuTlBGNkJyUdIBvgFBVV95cUxQQkE1R2VOa3UwMTIzUk81U0tHa2RDbllCR2x6TTFMQ3FNdzFLWUxNZGgxNEFKUjd0b2c4M3NPV20xSjlPNFg2X3hqZ3ZzTTctc19mdjRsMHN0RzhmNzM1OGRrUDloTkpieFh6QlA0NzFaZzNTZ19MOUQwa0lCSHlpeUZHbVg4bXNpN0UzeHJ4MHZDVGo2RW4wanJWQnRJS1J4aUJhZ0xNOGRMbW5meW1EblBwTFg4X2F2UG9ZMWtB?oc=5
+- Asansol coal mine blast highlights: Over 50 remain trapped; Union coal minister says probe to examine ‘any human error’ | Hindustan Times - Hindustan Times
+  Asansol coal mine blast highlights: Over 50 remain trapped. Union coal minister says probe to examine �
+  🔗 https://news.google.com/rss/articles/CBMiiwJBVV95cUxPMnNKeHdkaEJ0UHZoSVU2MmVZQzhvOU5fcXhlU0xmblkwT1RUbk5LUXRIN08zMm8tVFNheWtVLUZ0Q1pZbHBwdWxzYUNuNTUxNGRPbC1xQUxFQ25CYzAzcFJTNmx2MjF3SUY5ZlNZRHQ0dnR3SWE5MW1VeXdiM0Z3eXc2WFR1aTA1eUdReG1kLU03QjNaQVRWNmQ4dXMxdXVQZ0xuNXNod1FGbWpDM0g5cFRYZndSb3RleTdYaHFIeFV2X0hMZ3BZYkFzNnRkZDVTNlRzckVCLV9JT0F2VnBoeEdSdnlHVEd1OW9YdlhTT3R1VmEwdVdrZnM3R1NIQjlDTFlNcU8yVFdIbzjSAZACQVVfeXFMTTB0Tlg3UzdCaldjTG1NcEgybHhWMTNhMHIzdHJJaEIwdEdhSVJSMEs4UnljUngtMjN3N2tNYTRWYWs5STU5R3RhSkl3aGdIU3BvOXJrOXphLXUyeEZyVFVBXzRUakpoellKTnFLbkpVN1lVQ3VzZXY2VjFxWFZBcVlxNjBuY1JrZ09ZV3d0dFk3X0pWS0Z3TEJvX1RzenkwaS1WSG9iUXZwVGxyaS01Rmt4YlpMRkhDcXM3ZFp2eVR4MTAxQUN2b3dCTmdIYm1iQVMxWm1CbjdPZWZQNlUtTUVCOEs5QzlYYnZPMHFxYU1fWXYyZE1nZk9vdFFWT2tPd2t2Z0NTdHpUWGJmNzlzNjA?oc=5
 
-- Getting very close with India: Donald Trump on trade deal - The Hindu
-  The Hindu reports that the U.S.
-  🔗 https://news.google.com/rss/articles/CBMivAFBVV95cUxNNV9ySERpcXIteWNMaFpjcGFHM0N6aGRxUXptZTFKdTVTV25pcEMwVDFqRU5oY0FwNUJ1VjJhOThwNXlxZ1hiVzBtYV9heUI3UGN3Yl9pMTN4WDMwbzBSQi1hVUkzR1BQWE5rdXV3MGFTeDFPMUhoOEswSy1aNENCLXZuUmNHOFhlMlhkZXkxZnBLTUJiY09sN3BmaHRQQ21EZ1pUTC1zdHJLUWROS0hkcHh4dkZwZE1mSjdNU9IBwwFBVV95cUxQcmZGYjZpMFNfaGpHRmlvaVNteE5aZlpZZ1A2c050TVBRbThPRlNPSDdGcXdVMTZvNk5wWGFsM1lRenN6M29MbmJEWWhhNlVZR3JESzNRbHE5eXFLSFhFVTFmTFVtb0JIYm84SGNuM1gzZFNOOThxaHhLX1ZNTFVNeFVHajBXUHAyOTNnM2RZQTZQQzlhbVhQRHBNcUd4X0VTRld0VWE5TjZ3S0I4QkUzYUhtY2Rpb0xGcS1JRDJybC1pdDA?oc=5
+- West Bengal: More than 50 workers trapped after coal mine explosion in Paschim Bardhaman district - BBC
+  West Bengal: More than 50 workers trapped after coal mine explosion.
+  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFa2R3ekhpVmhwV2pkelFZdWxQeTFGMkliSzJ0bnplMS1IUzBzek9FOG9USkpJM0NaVjgyd0ZjeGF2LWhyMWNKYkFtRGhtT3hZYlZzSEpGWlVzTGs?oc=5
 
-- The Severance Divide: Why Indian Employees Feel Shortchanged
-  As global technology companies continue to trim their workforces, employees in India are increasingly confronting an uncomfortable reality.
-  🔗 https://inc42.com/features/the-severance-divide-why-indian-employees-feel-shortchanged/
+- IndigoEdge’s Shivakumar Ramaswami On AI’s Funding Boom, Startup Corrections And Capital Discipline
+  Nearly 20 Indian startups have made their Dalal Street debut in 2026, compared to 2025 that saw 18&#8230.
+  🔗 https://inc42.com/features/indigoedges-shivakumar-ramaswami-on-ais-funding-boom-startup-corrections-and-capital-discipline/
 
-- Toy Maker Skillmatics Raises ₹600 Cr From Premji Invest, Sofina
-  Toy manufacturer Skillmatics has raised ₹600 Cr ($65 Mn) in fresh equity round.
-  🔗 https://inc42.com/buzz/toy-maker-skillmatics-raises-%e2%82%b9600-cr-from-premji-invest-sofina/
+- Home Appliances Brand SOLARA Bags ₹250 Cr For Manufacturing, Offline Expansion
+  Home and kitchen appliances brand SOLARA has raised ₹250 Cr (about $27 Mn) in first institutional funding round.
+  🔗 https://inc42.com/buzz/home-appliances-brand-solara-bags-%e2%82%b9250-cr-for-manufacturing-offline-expansion/
 
-- Constl Raises $60 Mn To Scale Fibre Connectivity For AI, Data Centres
-  Constl, a subsidiary of Space World Group, has netted $60 (about ₹553 Cr) in equity funding round from 360
-  🔗 https://inc42.com/buzz/constl-raises-60-mn-to-scale-fibre-connectivity-for-ai-data-centres/
+- OYO Parent PRISM’s IPO Crosses Full Subscription On Final Day
+  The IPO of OYO parent PRISM crossed full subscription on the third and final day of bidding today.
+  🔗 https://inc42.com/buzz/oyo-parent-prisms-ipo-crosses-full-subscription-on-final-day/
 
-- Fibe IPO: Issue Subscribed 1.47X On Day 3 So Far
-  Lending tech company Fibe’s IPO sailed through during the early hours of the final day of bidding. As of 14:18&#8230;
-  🔗 https://inc42.com/buzz/fibe-ipo-issue-oversubscribed-1-47x-on-day-3-so-far/
+- Yatra Shares Zoom 9.7% After ixigo Signs Majority Acquisition Deal
+  Shares of online travel aggregator Yatra Online opened 9.7% higher at ₹108 on the BSE today after rival ixigo signed a deal.
+  🔗 https://inc42.com/buzz/yatra-shares-zoom-9-7-after-ixigo-signs-majority-acquisition-deal/
 
-- PRISM IPO: Issue Subscribed 61% On Day 2 So Far, Retail Quota Oversubscribed
-  OYO parent PRISM’s initial public offering (IPO) has been subscribed 61% on the second day of bidding till now.
-  🔗 https://inc42.com/buzz/prism-ipo-issue-subscribed-61-on-day-2-so-far-retail-quota-oversubscribed/
+- Navi Gains UPI Market Share In November, Google Pay And Paytm Slip
+  Sachin Bansal-led Navi increased its share of UPI transaction volumes to 5.50% in November 2026 from 5% in October.
+  🔗 https://inc42.com/buzz/navi-gains-upi-market-share-in-november-google-pay-and-paytm-slip/
 
-- PM Modi to attend 21st G20 Summit in Miami; highlight India’s priorities on growth, energy and innovation - News On AIR
-  PM Modi to attend 21st G20 Summit in Miami; highlight India’s
-  🔗 https://news.google.com/rss/articles/CBMixwFBVV95cUxNTEtGWDF1b09SVXg1MWZIUEpOU2hnR3R1YkRUd2ZXZU1hNmt6M0JKWloyUVFQM0x2ZWlwZmhrbFp3RkI0OWFZekstUVlyNHpIYWVtRFZ2aGE0dXIyZmZZMnJLNi1lYmMxR3RtSFhDd0V2eWhTd1JXLUg0WERNY2x2R0JTdlFTU0JMcDRZR3plNU42N2M4TmFZUlpYTE00S3JaS1lWUk5lcFVmc3VzSVZNeVdIdld0WFdjY0I1eUVXd19SWG1VZ2Nj?oc=5
+- Explained: How India-US Trade Deal Will Change Tariffs And Market Access - NDTV
+  <ol><li><a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxQdEVaNnNUV3YxMERRMTF2bDhNUGRRbnpiaHp6c0dIOVNhNE1sT3VhNGR3WGp2T3BSLURlckpwMnEwZVBWU2dVSlFxVEZXcS1mSEJkQV9XbU5UZ3hOVnJtcGlNVEtnOHkwTk
+  🔗 https://news.google.com/rss/articles/CBMisAFBVV95cUxQdEVaNnNUV3YxMERRMTF2bDhNUGRRbnpiaHp6c0dIOVNhNE1sT3VhNGR3WGp2T3BSLURlckpwMnEwZVBWU2dVSlFxVEZXcS1mSEJkQV9XbU5UZ3hOVnJtcGlNVEtnOHkwTkVZVUlQWEJGbTVPR3BmNzNoTXVIVzI2SEs5Z2NaZ0tFbGl5a1JmaC1HZzlYUUpmYktGZkRSNTk4ekg2RjdZMkk5NHp2TzB4UtIBuAFBVV95cUxNU0hyWXVmRXRrb0w5WlRCX1hYVm1pUGtqbWJZa19qS0lXajFYU1BJdW5oZmhVVWF4c1lYemZNakM3aFBadjd3Q1FoWG9UNDBRa0VKUTBxQThpWV9XdU9LeHVuX2F2TzdVblhoWUd3eDRzWXQ1WWh4YW1UNHFXRkRVMmZieXdnQjZVRDRReDJMM2wxVV9qeTI1MC1HTzNyTVhCcHdJREpSNHBKUHRqMkNxX3NaWm9VaDFj?oc=5
 
-- Exclusive: Penguin Reveals For 1st Time Why Sonia Gandhi Memoir Deal Collapsed - NDTV
-  Penguin reveals for 1st time why Sonia
-  🔗 https://news.google.com/rss/articles/CBMiugFBVV95cUxPMFhhVHRLMGRJUWdha1NhVWJaMVFQNTlNN3Z6a3k3bHk1YWNGYTZDcFQ0b0xGT1FkeFlUT1dzaFcwVFVBNzUyUjhWSmxmRDRnUkJWWjNnOXcwaFdRLXJjQ1QzeW92clA4V1ZTaXNOeVppV0NZWm04UEU0LUVQMktlcURNRzd2cUdObGJBblZoN2hoR0FieGhhSVc3UDdGaHJUZDJkX2pWXy1tU1hTeGlTSWhhdmZjWENkNmfSAcIBQVVfeXFMT2JjeUtXMnZubzVUUGxxMXJWN3Z0M1ZiaG1WTGJvRUpIdnpwZjQ3aGttV0RteXl5RnBhVDM0ZzJhZG9zMWw5b0wyVUNPX1ZCZjNtc0Z1dTlVX1R3VTc2RmY3azF3Mm44NDk0eHg3dGxhcUlfTHh5STdxaWJ2UFR6dXhFZkp1eEtpWlRFblNHSVJEYUZmMFc2WFlpTzdWaWh6amNodG91MUs2NFBoX2NQcFV4dnFJOXdWSE5pVV9CUzJKUEE?oc=5
+- Defence Pact With No Obligation: Inside Landmark India-EU Naval Pact - NDTV
+  The India-EU Naval Pact was signed
+  🔗 https://news.google.com/rss/articles/CBMirAFBVV95cUxNaTNodGlGOXBCcUpITWVxaUNoX0ZqWG1abjdKdkFZMUpyMXdSXzhzQkRMVEVJWTF2bE5mNjlHTEJueXdJb3A5UHUwc29xQjdYeVAwV0F4cnVoeFBpZ19ORTFHSkN1VzBSN1VQM0M1T1psbXg0RUR3cHhJcXdZbjc1d0lRTVo2ckFqU3l3aHdwV0hpc2J3cFFxVWE1bEJkbGRnTV9RRkczRE12MElC0gG0AUFVX3lxTE1iMFFyNTc2YzlvTTFwSFYtZHp0aFNtVG9yblVRSjNCRXhuQlZKcW9sd284UmpEQ1hCQ2Y0WUd4akE4ZFV0NHVGRVdLWWhPLVVKRUJUeE5EbFdDenV5UWl1aDRORjQwMm5mQW1PSlZRdkZwcUp4aUZOeVJsTEJESmdQOC14aDB3VnJubnZ2V0h5dW9MYVBxNi10aWhud0c3b0xWd1FFNVhDQ1B6ZHRYVEVycHdMMA?oc=5
 
-- How India achieved 100% indigenisation of the AK-203 rifle - The Hindu
-  How India achieved 100% indigenisation
-  🔗 https://news.google.com/rss/articles/CBMixAFBVV95cUxPQ1k2MmlObkxxR3dQVl9iNnJPbWtiMEltRE1qSUVoWGc1ZWs5VEpLcW5JUTRuM29rWHJYbnQ0YTdLYTllcGFTNUpWUFM1QVpRYzBtMDJzemYxeUNSVDBCeGhkak9oQTNuTVg1WXpiT04zczU4T3d2VjJKZVRZeUZqWkFIMmFMVHZmWS1XUnFGZWtrSkJ4Vm5UVkVZbVJEbURoR3pKeDdnVXRzZ0lhOTQ1SHltdGk1TUFJZGlBRTBsRWVyYkJX0gHLAUFVX3lxTFA0RkdfNTFpMjl5ekFTM0YwNU9CZmlfR0I1WThXRVdWZE9Kai1ESEI2RDhaeW5qVXI5dGpuMU1DR0JrV2RtTThrbENSbEVQLTZCcXZtNjhpeHBsd25EeTU0MUlQYl94X3Q5bW5ORi12UXlNTzlrSzk4QXJNYVJQTi1uTFI1OEVkTkNIWXZYaE1MLWYxZi16SDNtTlFhU3BfOWZVN2FkbHFXUEo5MkxFNm5LUDBiZnUwVkFielJNaERGZ0o0dF9iODUydEMw?oc=5
+- ‘All we want is news’: Families wait in tears outside West Bengal mine as rescue continues | India News - Hindustan Times
+  ‘All we want is news’: Families wait in tears outside West Bengal mine
+  🔗 https://news.google.com/rss/articles/CBMi5AFBVV95cUxOR2htYTBZaEpyNjZ0b0hXVWxPdzBMMXE1WW1SVTJHeHdlbUE0OTlSVTQyak5qRXVDSC1hWEVza2c5RXJKamh5UjJabU8tWEM0OVNNUmh1c2lvVlU4dVVNQlpUS1V0NUZ1aE5td1dXTU03dUVlTmJPTFdyQmtWekpYV0NuZTg1TGVOdHowd1Z0MG1aeS1BZDBTV2lqazBTZ2hmbTN5ekh2dFpucjI5SXE5eC1ncFd3ZGxqQmR5T19vcTN1clVsWTB5RjkzZ3BpdDBaYVpRR1lrWEk0UG9JSGZzaGFRY3bSAeoBQVVfeXFMT0VVLUh0R0lnX3ljQVc0ODhRREw1a0FYdE5iODd3ZDlOUWhzYnNLYjBiR29WZ1lkMjJTdjdsM0ZYSDROc3dJNFVvVDNkdFg4TXFsLXZ4dlh4TUh3MEtqSnViV29ndThDN2xuZzAweXBMQUVsLU1CU1NSZW1SWDlReG5HdUpYdUh2UVhLUU9wY2xyUnZyQ3pWVWxPbzVIQS04cnFfaGRVa1d1WjVXNWpxQVlfcWRLOUktNVJpVFNyVjdFN0pqQlk3YXJuYUkwUDZqWHRrckdra1JoQXNfdTN1djh3dk43b0xCUVhn?oc=5
 
-- What Trump Said On India Trade Deal Ahead Of Meet With PM Modi At G20 - NDTV
-  &nbsp;&ngt;<font color="#6
-  🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxPeU1naW1uRGxXbUY2VDZMMXk1Ny1Vdml0dUw4OGxCcHJELWtrN2U0RFFhMi1LdmdGRXpQckpTZ3VPRVBRY1dDOFJabjRBWElkcjhfaTZfQWlGdlFuaE0yUXRxQW9tU2IwOXZfVzU4SzR6UTFsTEJTMlNKMm1OX19XSXF3bTlkcndUYW9USTFEZWpUSEhVbUlfWXdsbWEwc3F1N0lNTWxiLXJfRDhhN2NuTlBGNkJyUdIBvgFBVV95cUxQQkE1R2VOa3UwMTIzUk81U0tHa2RDbllCR2x6TTFMQ3FNdzFLWUxNZGgxNEFKUjd0b2c4M3NPV20xSjlPNFg2X3hqZ3ZzTTctc19mdjRsMHN0RzhmNzM1OGRrUDloTkpieFh6QlA0NzFaZzNTZ19MOUQwa0lCSHlpeUZHbVg4bXNpN0UzeHJ4MHZDVGo2RW4wanJWQnRJS1J4aUJhZ0xNOGRMbW5meW1EblBwTFg4X2F2UG9ZMWtB?oc=5
+- Asansol coal mine blast highlights: Over 50 remain trapped; Union coal minister says probe to examine ‘any human error’ | Hindustan Times - Hindustan Times
+  Asansol coal mine blast highlights: Over 50 remain trapped. Union coal minister says probe to examine �
+  🔗 https://news.google.com/rss/articles/CBMiiwJBVV95cUxPMnNKeHdkaEJ0UHZoSVU2MmVZQzhvOU5fcXhlU0xmblkwT1RUbk5LUXRIN08zMm8tVFNheWtVLUZ0Q1pZbHBwdWxzYUNuNTUxNGRPbC1xQUxFQ25CYzAzcFJTNmx2MjF3SUY5ZlNZRHQ0dnR3SWE5MW1VeXdiM0Z3eXc2WFR1aTA1eUdReG1kLU03QjNaQVRWNmQ4dXMxdXVQZ0xuNXNod1FGbWpDM0g5cFRYZndSb3RleTdYaHFIeFV2X0hMZ3BZYkFzNnRkZDVTNlRzckVCLV9JT0F2VnBoeEdSdnlHVEd1OW9YdlhTT3R1VmEwdVdrZnM3R1NIQjlDTFlNcU8yVFdIbzjSAZACQVVfeXFMTTB0Tlg3UzdCaldjTG1NcEgybHhWMTNhMHIzdHJJaEIwdEdhSVJSMEs4UnljUngtMjN3N2tNYTRWYWs5STU5R3RhSkl3aGdIU3BvOXJrOXphLXUyeEZyVFVBXzRUakpoellKTnFLbkpVN1lVQ3VzZXY2VjFxWFZBcVlxNjBuY1JrZ09ZV3d0dFk3X0pWS0Z3TEJvX1RzenkwaS1WSG9iUXZwVGxyaS01Rmt4YlpMRkhDcXM3ZFp2eVR4MTAxQUN2b3dCTmdIYm1iQVMxWm1CbjdPZWZQNlUtTUVCOEs5QzlYYnZPMHFxYU1fWXYyZE1nZk9vdFFWT2tPd2t2Z0NTdHpUWGJmNzlzNjA?oc=5
 
-- Getting very close with India: Donald Trump on trade deal - The Hindu
-  The Hindu reports that the U.S.
-  🔗 https://news.google.com/rss/articles/CBMivAFBVV95cUxNNV9ySERpcXIteWNMaFpjcGFHM0N6aGRxUXptZTFKdTVTV25pcEMwVDFqRU5oY0FwNUJ1VjJhOThwNXlxZ1hiVzBtYV9heUI3UGN3Yl9pMTN4WDMwbzBSQi1hVUkzR1BQWE5rdXV3MGFTeDFPMUhoOEswSy1aNENCLXZuUmNHOFhlMlhkZXkxZnBLTUJiY09sN3BmaHRQQ21EZ1pUTC1zdHJLUWROS0hkcHh4dkZwZE1mSjdNU9IBwwFBVV95cUxQcmZGYjZpMFNfaGpHRmlvaVNteE5aZlpZZ1A2c050TVBRbThPRlNPSDdGcXdVMTZvNk5wWGFsM1lRenN6M29MbmJEWWhhNlVZR3JESzNRbHE5eXFLSFhFVTFmTFVtb0JIYm84SGNuM1gzZFNOOThxaHhLX1ZNTFVNeFVHajBXUHAyOTNnM2RZQTZQQzlhbVhQRHBNcUd4X0VTRld0VWE5TjZ3S0I4QkUzYUhtY2Rpb0xGcS1JRDJybC1pdDA?oc=5
+- West Bengal: More than 50 workers trapped after coal mine explosion in Paschim Bardhaman district - BBC
+  West Bengal: More than 50 workers trapped after coal mine explosion.
+  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFa2R3ekhpVmhwV2pkelFZdWxQeTFGMkliSzJ0bnplMS1IUzBzek9FOG9USkpJM0NaVjgyd0ZjeGF2LWhyMWNKYkFtRGhtT3hZYlZzSEpGWlVzTGs?oc=5
 
-- PM Modi to attend 21st G20 Summit in Miami; highlight India’s priorities on growth, energy and innovation - News On AIR
-  PM Modi to attend 21st G20 Summit in Miami; highlight India’s
-  🔗 https://news.google.com/rss/articles/CBMixwFBVV95cUxNTEtGWDF1b09SVXg1MWZIUEpOU2hnR3R1YkRUd2ZXZU1hNmt6M0JKWloyUVFQM0x2ZWlwZmhrbFp3RkI0OWFZekstUVlyNHpIYWVtRFZ2aGE0dXIyZmZZMnJLNi1lYmMxR3RtSFhDd0V2eWhTd1JXLUg0WERNY2x2R0JTdlFTU0JMcDRZR3plNU42N2M4TmFZUlpYTE00S3JaS1lWUk5lcFVmc3VzSVZNeVdIdld0WFdjY0I1eUVXd19SWG1VZ2Nj?oc=5
+- Explained: How India-US Trade Deal Will Change Tariffs And Market Access - NDTV
+  <ol><li><a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxQdEVaNnNUV3YxMERRMTF2bDhNUGRRbnpiaHp6c0dIOVNhNE1sT3VhNGR3WGp2T3BSLURlckpwMnEwZVBWU2dVSlFxVEZXcS1mSEJkQV9XbU5UZ3hOVnJtcGlNVEtnOHkwTk
+  🔗 https://news.google.com/rss/articles/CBMisAFBVV95cUxQdEVaNnNUV3YxMERRMTF2bDhNUGRRbnpiaHp6c0dIOVNhNE1sT3VhNGR3WGp2T3BSLURlckpwMnEwZVBWU2dVSlFxVEZXcS1mSEJkQV9XbU5UZ3hOVnJtcGlNVEtnOHkwTkVZVUlQWEJGbTVPR3BmNzNoTXVIVzI2SEs5Z2NaZ0tFbGl5a1JmaC1HZzlYUUpmYktGZkRSNTk4ekg2RjdZMkk5NHp2TzB4UtIBuAFBVV95cUxNU0hyWXVmRXRrb0w5WlRCX1hYVm1pUGtqbWJZa19qS0lXajFYU1BJdW5oZmhVVWF4c1lYemZNakM3aFBadjd3Q1FoWG9UNDBRa0VKUTBxQThpWV9XdU9LeHVuX2F2TzdVblhoWUd3eDRzWXQ1WWh4YW1UNHFXRkRVMmZieXdnQjZVRDRReDJMM2wxVV9qeTI1MC1HTzNyTVhCcHdJREpSNHBKUHRqMkNxX3NaWm9VaDFj?oc=5
 
-- Exclusive: Penguin Reveals For 1st Time Why Sonia Gandhi Memoir Deal Collapsed - NDTV
-  Penguin reveals for 1st time why Sonia
-  🔗 https://news.google.com/rss/articles/CBMiugFBVV95cUxPMFhhVHRLMGRJUWdha1NhVWJaMVFQNTlNN3Z6a3k3bHk1YWNGYTZDcFQ0b0xGT1FkeFlUT1dzaFcwVFVBNzUyUjhWSmxmRDRnUkJWWjNnOXcwaFdRLXJjQ1QzeW92clA4V1ZTaXNOeVppV0NZWm04UEU0LUVQMktlcURNRzd2cUdObGJBblZoN2hoR0FieGhhSVc3UDdGaHJUZDJkX2pWXy1tU1hTeGlTSWhhdmZjWENkNmfSAcIBQVVfeXFMT2JjeUtXMnZubzVUUGxxMXJWN3Z0M1ZiaG1WTGJvRUpIdnpwZjQ3aGttV0RteXl5RnBhVDM0ZzJhZG9zMWw5b0wyVUNPX1ZCZjNtc0Z1dTlVX1R3VTc2RmY3azF3Mm44NDk0eHg3dGxhcUlfTHh5STdxaWJ2UFR6dXhFZkp1eEtpWlRFblNHSVJEYUZmMFc2WFlpTzdWaWh6amNodG91MUs2NFBoX2NQcFV4dnFJOXdWSE5pVV9CUzJKUEE?oc=5
+- Defence Pact With No Obligation: Inside Landmark India-EU Naval Pact - NDTV
+  The India-EU Naval Pact was signed
+  🔗 https://news.google.com/rss/articles/CBMirAFBVV95cUxNaTNodGlGOXBCcUpITWVxaUNoX0ZqWG1abjdKdkFZMUpyMXdSXzhzQkRMVEVJWTF2bE5mNjlHTEJueXdJb3A5UHUwc29xQjdYeVAwV0F4cnVoeFBpZ19ORTFHSkN1VzBSN1VQM0M1T1psbXg0RUR3cHhJcXdZbjc1d0lRTVo2ckFqU3l3aHdwV0hpc2J3cFFxVWE1bEJkbGRnTV9RRkczRE12MElC0gG0AUFVX3lxTE1iMFFyNTc2YzlvTTFwSFYtZHp0aFNtVG9yblVRSjNCRXhuQlZKcW9sd284UmpEQ1hCQ2Y0WUd4akE4ZFV0NHVGRVdLWWhPLVVKRUJUeE5EbFdDenV5UWl1aDRORjQwMm5mQW1PSlZRdkZwcUp4aUZOeVJsTEJESmdQOC14aDB3VnJubnZ2V0h5dW9MYVBxNi10aWhud0c3b0xWd1FFNVhDQ1B6ZHRYVEVycHdMMA?oc=5
 
-- How India achieved 100% indigenisation of the AK-203 rifle - The Hindu
-  How India achieved 100% indigenisation
-  🔗 https://news.google.com/rss/articles/CBMixAFBVV95cUxPQ1k2MmlObkxxR3dQVl9iNnJPbWtiMEltRE1qSUVoWGc1ZWs5VEpLcW5JUTRuM29rWHJYbnQ0YTdLYTllcGFTNUpWUFM1QVpRYzBtMDJzemYxeUNSVDBCeGhkak9oQTNuTVg1WXpiT04zczU4T3d2VjJKZVRZeUZqWkFIMmFMVHZmWS1XUnFGZWtrSkJ4Vm5UVkVZbVJEbURoR3pKeDdnVXRzZ0lhOTQ1SHltdGk1TUFJZGlBRTBsRWVyYkJX0gHLAUFVX3lxTFA0RkdfNTFpMjl5ekFTM0YwNU9CZmlfR0I1WThXRVdWZE9Kai1ESEI2RDhaeW5qVXI5dGpuMU1DR0JrV2RtTThrbENSbEVQLTZCcXZtNjhpeHBsd25EeTU0MUlQYl94X3Q5bW5ORi12UXlNTzlrSzk4QXJNYVJQTi1uTFI1OEVkTkNIWXZYaE1MLWYxZi16SDNtTlFhU3BfOWZVN2FkbHFXUEo5MkxFNm5LUDBiZnUwVkFielJNaERGZ0o0dF9iODUydEMw?oc=5
+- ‘All we want is news’: Families wait in tears outside West Bengal mine as rescue continues | India News - Hindustan Times
+  ‘All we want is news’: Families wait in tears outside West Bengal mine
+  🔗 https://news.google.com/rss/articles/CBMi5AFBVV95cUxOR2htYTBZaEpyNjZ0b0hXVWxPdzBMMXE1WW1SVTJHeHdlbUE0OTlSVTQyak5qRXVDSC1hWEVza2c5RXJKamh5UjJabU8tWEM0OVNNUmh1c2lvVlU4dVVNQlpUS1V0NUZ1aE5td1dXTU03dUVlTmJPTFdyQmtWekpYV0NuZTg1TGVOdHowd1Z0MG1aeS1BZDBTV2lqazBTZ2hmbTN5ekh2dFpucjI5SXE5eC1ncFd3ZGxqQmR5T19vcTN1clVsWTB5RjkzZ3BpdDBaYVpRR1lrWEk0UG9JSGZzaGFRY3bSAeoBQVVfeXFMT0VVLUh0R0lnX3ljQVc0ODhRREw1a0FYdE5iODd3ZDlOUWhzYnNLYjBiR29WZ1lkMjJTdjdsM0ZYSDROc3dJNFVvVDNkdFg4TXFsLXZ4dlh4TUh3MEtqSnViV29ndThDN2xuZzAweXBMQUVsLU1CU1NSZW1SWDlReG5HdUpYdUh2UVhLUU9wY2xyUnZyQ3pWVWxPbzVIQS04cnFfaGRVa1d1WjVXNWpxQVlfcWRLOUktNVJpVFNyVjdFN0pqQlk3YXJuYUkwUDZqWHRrckdra1JoQXNfdTN1djh3dk43b0xCUVhn?oc=5
 
-- What Trump Said On India Trade Deal Ahead Of Meet With PM Modi At G20 - NDTV
-  &nbsp;&ngt;<font color="#6
-  🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxPeU1naW1uRGxXbUY2VDZMMXk1Ny1Vdml0dUw4OGxCcHJELWtrN2U0RFFhMi1LdmdGRXpQckpTZ3VPRVBRY1dDOFJabjRBWElkcjhfaTZfQWlGdlFuaE0yUXRxQW9tU2IwOXZfVzU4SzR6UTFsTEJTMlNKMm1OX19XSXF3bTlkcndUYW9USTFEZWpUSEhVbUlfWXdsbWEwc3F1N0lNTWxiLXJfRDhhN2NuTlBGNkJyUdIBvgFBVV95cUxQQkE1R2VOa3UwMTIzUk81U0tHa2RDbllCR2x6TTFMQ3FNdzFLWUxNZGgxNEFKUjd0b2c4M3NPV20xSjlPNFg2X3hqZ3ZzTTctc19mdjRsMHN0RzhmNzM1OGRrUDloTkpieFh6QlA0NzFaZzNTZ19MOUQwa0lCSHlpeUZHbVg4bXNpN0UzeHJ4MHZDVGo2RW4wanJWQnRJS1J4aUJhZ0xNOGRMbW5meW1EblBwTFg4X2F2UG9ZMWtB?oc=5
+- Asansol coal mine blast highlights: Over 50 remain trapped; Union coal minister says probe to examine ‘any human error’ | Hindustan Times - Hindustan Times
+  Asansol coal mine blast highlights: Over 50 remain trapped. Union coal minister says probe to examine �
+  🔗 https://news.google.com/rss/articles/CBMiiwJBVV95cUxPMnNKeHdkaEJ0UHZoSVU2MmVZQzhvOU5fcXhlU0xmblkwT1RUbk5LUXRIN08zMm8tVFNheWtVLUZ0Q1pZbHBwdWxzYUNuNTUxNGRPbC1xQUxFQ25CYzAzcFJTNmx2MjF3SUY5ZlNZRHQ0dnR3SWE5MW1VeXdiM0Z3eXc2WFR1aTA1eUdReG1kLU03QjNaQVRWNmQ4dXMxdXVQZ0xuNXNod1FGbWpDM0g5cFRYZndSb3RleTdYaHFIeFV2X0hMZ3BZYkFzNnRkZDVTNlRzckVCLV9JT0F2VnBoeEdSdnlHVEd1OW9YdlhTT3R1VmEwdVdrZnM3R1NIQjlDTFlNcU8yVFdIbzjSAZACQVVfeXFMTTB0Tlg3UzdCaldjTG1NcEgybHhWMTNhMHIzdHJJaEIwdEdhSVJSMEs4UnljUngtMjN3N2tNYTRWYWs5STU5R3RhSkl3aGdIU3BvOXJrOXphLXUyeEZyVFVBXzRUakpoellKTnFLbkpVN1lVQ3VzZXY2VjFxWFZBcVlxNjBuY1JrZ09ZV3d0dFk3X0pWS0Z3TEJvX1RzenkwaS1WSG9iUXZwVGxyaS01Rmt4YlpMRkhDcXM3ZFp2eVR4MTAxQUN2b3dCTmdIYm1iQVMxWm1CbjdPZWZQNlUtTUVCOEs5QzlYYnZPMHFxYU1fWXYyZE1nZk9vdFFWT2tPd2t2Z0NTdHpUWGJmNzlzNjA?oc=5
 
-- Getting very close with India: Donald Trump on trade deal - The Hindu
-  The Hindu reports that the U.S.
-  🔗 https://news.google.com/rss/articles/CBMivAFBVV95cUxNNV9ySERpcXIteWNMaFpjcGFHM0N6aGRxUXptZTFKdTVTV25pcEMwVDFqRU5oY0FwNUJ1VjJhOThwNXlxZ1hiVzBtYV9heUI3UGN3Yl9pMTN4WDMwbzBSQi1hVUkzR1BQWE5rdXV3MGFTeDFPMUhoOEswSy1aNENCLXZuUmNHOFhlMlhkZXkxZnBLTUJiY09sN3BmaHRQQ21EZ1pUTC1zdHJLUWROS0hkcHh4dkZwZE1mSjdNU9IBwwFBVV95cUxQcmZGYjZpMFNfaGpHRmlvaVNteE5aZlpZZ1A2c050TVBRbThPRlNPSDdGcXdVMTZvNk5wWGFsM1lRenN6M29MbmJEWWhhNlVZR3JESzNRbHE5eXFLSFhFVTFmTFVtb0JIYm84SGNuM1gzZFNOOThxaHhLX1ZNTFVNeFVHajBXUHAyOTNnM2RZQTZQQzlhbVhQRHBNcUd4X0VTRld0VWE5TjZ3S0I4QkUzYUhtY2Rpb0xGcS1JRDJybC1pdDA?oc=5
+- West Bengal: More than 50 workers trapped after coal mine explosion in Paschim Bardhaman district - BBC
+  West Bengal: More than 50 workers trapped after coal mine explosion.
+  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFa2R3ekhpVmhwV2pkelFZdWxQeTFGMkliSzJ0bnplMS1IUzBzek9FOG9USkpJM0NaVjgyd0ZjeGF2LWhyMWNKYkFtRGhtT3hZYlZzSEpGWlVzTGs?oc=5
 
 - Buy HDFC Bank; target of Rs 1,850: ICICI Securities
   ICICI Securities is bullish on HDFC Bank has recommended buy rating on the stock with a target price of Rs 1,850.
@@ -249,4 +249,4 @@
   🔗 https://www.moneycontrol.com/news/technology/india-travel-trends-search-for-spiritual-destinations-surges-97-delhi-scores-highinquiries_17530161.html
 
 
-_Last updated: 2026-12-14 12:04:03 UTC_
+_Last updated: 2026-12-15 09:48:35 UTC_
