@@ -1,224 +1,224 @@
 # 📰 Daily News Summaries
 
-- From Orwell to Arundhati Roy, Bihar wants them all on its library shelves
+- CRPF scraps instruction seeking officers’ caste for Republic Day medals
   
-  🔗 https://indianexpress.com/article/india/bihar-libraries-george-orwell-arundhati-roy-tintin-plan-11006586/
+  🔗 https://indianexpress.com/article/india/crpf-withdraws-caste-details-order-republic-day-president-medal-nominees-11007769/
 
-- Tinted car windows are banned. Rohit Sharma got the only exception in Maharashtra
+- Gold Rate Today, December 15: Check 18, 22 and 24 carat gold prices in Chennai, Mumbai, Delhi, Kolkata and other cities
   
-  🔗 https://indianexpress.com/article/india/tinted-car-windows-are-banned-rohit-sharma-got-the-only-exception-in-maharashtra-11006490/
+  🔗 https://indianexpress.com/article/india/gold-rate-today-december-15-check-18-22-and-24-carat-gold-prices-in-chennai-mumbai-delhi-kolkata-and-other-cities-11007714/
 
-- India, US have only agreed to a trade agreement. When will the actual trade deal be signed?
+- India News Live Updates, 16 December 2026: PM Modi pays tribute to soldiers on Vijay Diwas, recalls 1971 war victory
   
-  🔗 https://indianexpress.com/article/india/india-us-trade-deal-signing-on-hold-section-301-probe-what-next-11006364/
+  🔗 https://indianexpress.com/article/india/india-news-live-updates-16-december-2026-delhi-mumbai-lucknow-rain-up-weather-breaking-news-punjab-elections-11007710/
 
-- ‘Trading India future for photo-op’? Rahul Gandhi’s barb at PM-Trump meeting
+- Ensuring energy security for a country as vast as India is important for all humanity: PM Modi at G20 leaders’ summit
   
-  🔗 https://indianexpress.com/article/india/pm-narendra-modi-donald-trump-india-us-trade-deal-congress-rahul-gandhi-11006453/
+  🔗 https://indianexpress.com/article/india/pm-narendra-modi-g20-summit-energy-security-ai-proposals-11007435/
 
-- A Tamil Nadu festival comes to Uttarakhand: Karthigai Deepam celebrations begin in Rudraprayag today
+- Government to send teams to Arunachal Pradesh for consultation on Siang dam project
   
-  🔗 https://indianexpress.com/article/india/uttarakhand-karthigai-deepam-celebrations-rudraprayag-tamil-nadu-festival-11006396/
+  🔗 https://indianexpress.com/article/india/arunachal-pradesh-siang-mega-dam-project-consultation-11007472/
 
-- Google launches new Gemini agent to take on Meta’s Muse: Here’s what it can do
+- Microsoft Solitaire is no longer free, but you can still play ad-free
   
-  🔗 https://indianexpress.com/article/technology/artificial-intelligence/google-new-gemini-agent-to-take-on-muse-what-it-can-do-11006525/
+  🔗 https://indianexpress.com/article/technology/gaming/microsoft-solitaire-is-no-longer-free-but-you-can-still-play-ad-free-11007750/
 
-- The deepening challenges facing AI data centre companies
+- Meta brings personal AI agent Muse to India: Here’s what makes it different
   
-  🔗 https://indianexpress.com/article/technology/artificial-intelligence/the-deepening-challenges-facing-ai-data-centre-companies-11006105/
+  🔗 https://indianexpress.com/article/technology/artificial-intelligence/meta-launches-muse-ai-agent-in-india-11007555/
 
-- US space, energy and patent agencies hit by new AI hacking wave, data shows
+- Michigan sues Meta over allegedly profiting from scam advertisements
   
-  🔗 https://indianexpress.com/article/technology/tech-news-technology/us-space-energy-and-patent-agencies-hit-by-new-ai-hacking-wave-data-shows-11006098/
+  🔗 https://indianexpress.com/article/technology/tech-news-technology/michigan-sues-meta-over-allegedly-profiting-from-scam-advertisements-11007641/
 
-- UK’s competition watchdog orders Meta to allow rival AI agents to operate on WhatsApp
+- Nvidia halts China shipments of several AI chips that meet US export rules
   
-  🔗 https://indianexpress.com/article/technology/tech-news-technology/uks-competition-watchdog-orders-meta-to-allow-rival-ai-agents-to-operate-on-whatsapp-11006095/
+  🔗 https://indianexpress.com/article/technology/tech-news-technology/nvidia-halts-china-shipments-of-several-ai-chips-that-meet-us-export-rules-11007633/
 
-- Apple delays controversial Siri Recap and Live Rewind features for Apple Watch
+- How Tetris and other vintage video games could derail AI agent-led cyber attacks
   
-  🔗 https://indianexpress.com/article/technology/tech-news-technology/apple-delays-controversial-siri-recap-and-live-rewind-features-for-apple-watch-11006038/
+  🔗 https://indianexpress.com/article/technology/artificial-intelligence/how-tetris-vintage-video-games-derail-ai-agent-cyber-attacks-11006995/
 
-- Nvidia offers Amazon extended payment window of up to a year for AI chips, Meta gets 90 days; here's why
-  N Nvidia reportedly gives Amazon up to 364 days and Meta 90 days to pay for AI chips. Move marks a shift in its usual payment terms as major customers ramp up
-  🔗 https://www.livemint.com/companies/news/nvidia-offers-amazon-extended-payment-window-of-up-to-a-year-for-ai-chips-meta-gets-90-days-heres-why-11797326320892.html
+- ED searches against Subhash Chandra, Essel Group
+  
+  🔗 https://www.livemint.com/companies/news/ed-searches-against-subhash-chandra-essel-group-11797398108586.html
 
-- Kauvery Hospitals engages bankers for $200 million IPO
-  India's multispecialty hospital sector is seeing growing interest in public listings. At least seven hospital chains
-  🔗 https://www.livemint.com/companies/news/kauvery-hospitals-ipo-hospital-industry-india-kotak-mahindra-capital-axis-capital-11797320433585.html
+- Beyond venture capital: Blockmaze, Minerva FC test community-led equity fundraising
+  Community capital markets offer businesses a way to raise funds from the very communities that
+  🔗 https://www.livemint.com/companies/start-ups/beyond-venture-capital-blockmaze-minerva-fc-test-community-led-equity-fundraising-11797394760846.html
 
-- Presence of CEO’s wife at company meetings comes to spotlight amid reports of PepsiCo eying to replace Ramon Laguarta
-  Maria Soler is the wife of PepsiCo CEO Ramon Laguarta. Employees say her involvement has caused stress and extra work
-  🔗 https://www.livemint.com/companies/news/presence-of-ceo-s-wife-at-company-meetings-comes-to-spotlight-amid-reports-of-pepsico-eying-to-replace-ramon-laguarta-11797322347629.html
+- What is Nvidia CEO Jensen Huang hiding? New personal revelations raise uncomfortable questions
+  Nvidia CEO Jensen Huang disclosed relationships with foreign nationals, including a woman in Taiwan. His testimony comes amid scrutiny over chip exports to China and national security concerns.
+  🔗 https://www.livemint.com/companies/news/what-is-nvidia-ceo-jensen-huang-hiding-new-personal-revelations-raise-uncomfortable-questions-11797390580084.html
 
-- Virtusa taps Kotak to lead India IPO at potential $7 billion valuation
-  The Massachusetts-based IT services firm is preparing for a 2027 listing as it weighs the jurisdiction for its
-  🔗 https://www.livemint.com/companies/news/virtusa-picks-kotak-to-lead-india-ipo-7-billion-valuation-11797316876932.html
+- 360One Asset weighs minority stake in Synthimed Labs in pre-IPO round
+  The proposed fundraise underscores rising investor appetite for scaled API platforms. India’s pharma supply chain strengthens its position in regulated markets.
+  🔗 https://www.livemint.com/companies/news/360one-asset-synthimed-labs-ipo-pre-ipo-fundraising-pharma-industry-india-11797346807985.html
 
-- Country Delight raises $25 million from existing investor Temasek
-  Country Delight will use the fresh capital towards capex and capacity expansion
-  🔗 https://www.livemint.com/companies/news/country-delight-raises-25-million-from-investor-temasek-11797317333448.html
+- No platform fees, promises Rapido’s Ownly as it expands to more cities
+  Ownly believes its zero-commission model for restaurants and Rapido’s logistics
+  🔗 https://www.livemint.com/companies/people/rapido-food-delivery-ownly-no-platform-fees-aravind-sanka-11797334983607.html
 
-- Godrej Properties share price: ICICI Securities raises target, sees 36% upside despite 14% rally - Buy, sell or hold?
-  ICICI Securities expects a strong launch pipeline and improved cash flows to support growth. Godrej Properties reported first-half FY27 gross sales
-  🔗 https://www.livemint.com/market/stock-market-news/godrej-properties-share-price-icici-securities-raises-target-sees-36-upside-despite-14-rally-buy-sell-or-hold-11797321741644.html
+- Stock market crash: Nifty 50 dips 125 points, Sensex below 84,000; RIL, HCL Tech, Infosys, Canara Bank among major drags
+  Among the key benchmark indices, the BSE Sensex and the Nifty 50 are down by 0.50% and
+  🔗 https://www.livemint.com/market/stock-market-news/stock-market-crash-nifty-50-dips-125-points-sensex-below-84-000-ril-hcl-tech-infosys-canara-bank-among-major-drags-11797396804840.html
 
-- Svatantra Microfin IPO: rapid growth, low bad loans and a credit-cycle risk
-  Ananya Birla-backed Svatantra Microfin has expanded rapidly despite a two-year industry downturn.
-  🔗 https://www.livemint.com/market/ipo/svatantra-microfin-ipo-rapid-growth-low-bad-loans-credit-cycle-risk-11797312835792.html
+- Biggest fall since June 2024! PSU Bank stock Bank of Maharashtra share price crashes 11% - What's spooking investors?
+  Bank of Maharashtra shares fell 11.6% on Wednesday, their steepest single-day drop in two-and-a-half years. Investors are concerned about pension liabilities,
+  🔗 https://www.livemint.com/market/stock-market-news/biggest-fall-since-june-2024-psu-bank-stock-bank-of-maharashtra-share-price-crashes-11-whats-spooking-investors-11797397324134.html
 
-- Guaranteed 12% fixed return: Explore this bond with A credit rating; check maturity date, interest payout
-  Yeemak bond comes with an annual fixed interest rate of 12 per cent and an ‘A’ credit rating.
-  🔗 https://www.livemint.com/market/stock-market-news/guaranteed-12-fixed-return-explore-this-bond-with-a-credit-rating-check-maturity-date-interest-payout-11797324934507.html
+- This smallcap stock zooms 14% after signing  ₹10,000-crore steel plant MoU with Maharashtra government; should you buy?
+  Jai Balaji Industries shares jumped 14% in early trade on Wednesday. The company signed an MoU with the Maharashtra government for a proposed ₹10,000-crore
+  🔗 https://www.livemint.com/market/stock-market-news/this-smallcap-stock-zooms-14-after-signing-10-000-crore-steel-plant-mou-with-maharashtra-government-should-you-buy-11797394959171.html
 
-- Silver price forecast: White metal tanks 42% in 2026 YTD, worst annual fall since 1981; can silver rate recover in 2027?
-  Silver has plunged about 65% from its January 2026 record. Higher-rate expectations, a stronger dollar, market turmoil and ETF outflows have weighed on prices.
-  🔗 https://www.livemint.com/market/commodities/silver-price-forecast-white-metal-tanks-42-in-2026-ytd-worst-annual-fall-since-1981-can-silver-rate-recover-in-2027-11797322082214.html
+- Merger News: ITC Infotech acquires 1.67 cr shares of Happiest Minds; separate listing planned - Know ratio; stock impact
+  Happiest Minds will be merged with ITC Infotech. The shares of the merged entity will list separately. The share ratio has already been fixed.
+  🔗 https://www.livemint.com/market/stock-market-news/merger-news-itc-infotech-acquires-1-67-cr-shares-of-happiest-minds-separate-listing-planned-know-ratio-stock-impact-11797396700271.html
 
-- 15% rally in one month! Penny stock Kellton Tech Solutions jumps despite choppy trends on Dalal Street; do you own?
-  Kellton Tech Solutions shares rose 6% despite choppy trading on Dalal Street. Sensex slipped 0.24% to 84,400 and the Nifty 50 trading nearly flat at 25,930
-  🔗 https://www.livemint.com/market/stock-market-news/15-rally-in-one-month-penny-stock-kellton-tech-solutions-jumps-despite-choppy-trends-on-dalal-street-do-you-own-11797319368903.html
+- Vedanta Aluminium Metal shares up 8% in 3 days: Why is it most valuable demerged stock in Anil Agarwal's Vedanta Group?
+  Vedanta Aluminium Metal shares rose about 4% on Wednesday. Investors responded to plans to lift billet capacity at BALCO to 1.25 million tonnes annually.
+  🔗 https://www.livemint.com/market/stock-market-news/vedanta-aluminium-metal-shares-up-8-in-3-days-why-is-it-most-valuable-demerged-stock-in-anil-agarwals-vedanta-group-11797394357531.html
 
-- Voice AI in education needs to move beyond chatbots, focus on authentication and infrastructure: Report
-  Adoption of voice artificial intelligence (AI) in the education sector needs to move beyond chatbots and human-like conversations. authentication, security, and integration with existing institutional
-  🔗 https://www.livemint.com/technology/voice-ai-in-education-needs-to-move-beyond-chatbots-focus-on-authentication-and-infrastructure-report-11797324753578.html
+- Apple iPhone 18, 18e and Air 2 launch timeline leaked: Mass production tipped for March 2027
+  Apple is reportedly preparing to begin trial production of the iPhone 18, iPhone 18e and iPhone Air 2 ahead of their expected 2027 launches. Mass
+  🔗 https://www.livemint.com/technology/gadgets/apple-iphone-18-18e-and-air-2-launch-timeline-leaked-mass-production-tipped-for-march-2027-11797394353870.html
 
-- Apple iOS 27.3 update adds new Siri AI features but introduces daily usage limits: All you need to know
-  Apple has released iOS 27.3 with major Siri AI upgrades. The update also brings new features to iPhone Duo and expands language support.
-  🔗 https://www.livemint.com/technology/apps/apple-ios-27-3-update-adds-new-siri-ai-features-but-introduces-daily-usage-limits-all-you-need-to-know-11797321751582.html
+- iOS 28 tipped to bring multitasking changes to iPhone Duo and future iPhone Pro models: What could Apple change next?
+  Apple is reportedly planning a multitasking overhaul with iOS 28. The update could improve how users switch between apps. The changes may be shown in June 2027.
+  🔗 https://www.livemint.com/technology/ios-28-tipped-to-bring-multitasking-changes-to-iphone-duo-and-future-iphone-pro-models-what-could-apple-change-next-11797355566377.html
 
-- Lava Bold N4 Pro with 7,000mAh battery goes on sale on Amazon at  ₹9,499: Check features
-  Lava Bold N4 Pro has gone on sale on Amazon India at an introductory price of  ₹9,499. The budget smartphone features a 7,000mAh battery
-  🔗 https://www.livemint.com/technology/tech-news/lava-bold-n4-pro-with-7-000mah-battery-goes-on-sale-on-amazon-at-rs-9-499-check-features-11797316024409.html
+- Apple Watch’s planned listening features paused: What are Siri Recap and Live Rewind, and why are they delayed?
+  Apple has delayed two Apple Watch AI features. Siri Recap and Live Rewind can analyse conversations and create summaries or transcripts. Privacy concerns and user feedback have pushed the company to keep both
+  🔗 https://www.livemint.com/technology/apple-watch-s-planned-listening-features-paused-what-are-siri-recap-and-live-rewind-and-why-are-they-delayed-11797350589414.html
 
-- Oracle resells Microsoft's abandoned AI GPUs at 12% premium, finds new customer in just 6.5 hours
-  Oracle said it resold the AI GPU cluster previously leased to Microsoft at a 12% premium. Oracle said it secured
-  🔗 https://www.livemint.com/technology/tech-news/oracle-resells-microsofts-abandoned-ai-gpus-at-12-premium-finds-new-customer-in-just-6-5-hours-11797305454895.html
+- Google launches new Gemini Agent to manage emails, plan trips and handle daily tasks: How the new AI assistant works
+  Gemini Agent can manage emails, check calendars, plan trips and handle several tasks in one conversation. The AI assistant can work in the background and send updates, while asking
+  🔗 https://www.livemint.com/technology/google-launches-new-gemini-agent-to-manage-emails-plan-trips-and-handle-daily-tasks-how-the-new-ai-assistant-works-11797336555004.html
 
-- A Saturday night warning fuels Burnhams global AI push
-  A Saturday night warning fuels
-  🔗 https://www.livemint.com/technology/a-saturday-night-warning-fuels-burnhams-global-ai-push-11797279665819.html
+- Safety-essential infra for scaling AI, not a barrier: Googles India VP Preeti Lobana
+  Google's India VP Preeti Lob
+  🔗 https://www.livemint.com/technology/safetyessential-infra-for-scaling-ai-not-a-barrier-googles-india-vp-preeti-lobana-11797335876167.html
 
-- Stock futures are higher as investors await wholesale inflation report: Live updates - CNBC
-  Stock futures are higher as investors await wholesale inflation report
-  🔗 https://news.google.com/rss/articles/CBMid0FVX3lxTE5YdEpCT1U1YzFIa01CNkcyNXROQkVkV21tb2lxMTBOUkM0a3JBUWlzMHhxazZaYjRpREhWSnJKdWtzcEVEcFVyZ2VNckI5NEhxXzVwU2JGY09tVWtuMEZKZ0k2UTg5cVVJQ0szeEFoc3dkZzhBVmVz0gF8QVVfeXFMTkp5emMyQmpXaHdqemxBY1FRNjFnNmlsT0JVaDUyWWVQWWRySE5jTTJWb1E1RkI4WmZxX2h0VWVtYm4zRmxsemtKTWFzbkhXbTQzMTNxZ3AzT0NHZ3hldXl3azB5RTZ5bmVNaGg1LXg3NTNCd3hyTHNFYy1sZQ?oc=5
+- Markets News, Dec. 14, 2026: Major Indexes Tumble to Start Week as Nvidia, Intel Lead Chip Stock Sell-Off - Investopedia
+  &nbsp;&ngt;<font color="#6f6
+  🔗 https://news.google.com/rss/articles/CBMimgFBVV95cUxNb0RVZ0FGZGR0YlRaZHgxWEdOd01rajlYOExPTFZ5ZlZqdDg1WTBTbjM3djJ1cTR4b1dXQmlfUnRmam43N0VsZnM2b0V5MzZTYjBTaWN2ZkdVYzN6WWxkbzZJRTljcGRNS2k3WjlFM1FyeWVhZkQ2N0JtdFp5MVZPY3MwdXZ3TkRMN2pTY2Y1aTRLbkVkU2pkVTNB?oc=5
 
-- Asian Tech Stocks May Get Support From Oracle Beat: Markets Wrap - Bloomberg
-  Asian Tech Stocks May Get Support From Oracle
+- US Futures Rise After Oracle Beat, Bitcoin Falls: Markets Wrap - Bloomberg
+  US Futures Rise After Oracle Beat,
   🔗 https://news.google.com/rss/articles/CBMilAFBVV95cUxOOEVNcDZxRU5hQnFRMHBiWUI4Q0poQThjNW45UVV2UWJGX2hNTnNSQXpXMHFyT3Q4bHBVRndWTHJnTDhPNkVSazlXQXJrYmVYeWlpeTVGNTU1WWhEaXB5SUVLMk5HMnh3SjlkMkxaNmttM09KSlVNd1BCNzBPdmVxYVBzRzRUTEhITWRiRGpmVnFjWkRT?oc=5
 
-- Stock Market LIVE: Sensex falls 100 pts; GE Shipping, Sterlite Tech top MidCap losers - Business Standard
-  Business Standard: Sensex falls 100 pts; GE Shipping, Ster
-  🔗 https://news.google.com/rss/articles/CBMi-gFBVV95cUxNbEVjMElOREVHakdNcXBfaXQ0bnk5cW42V1NER2JVZXFMMEcyVW53OGQ0YVAwTEp2aXVBS0xwZjVIV2M5aEZELWdGTzNkQ0s4R1hlS1d6aXF3cWw3RjVVSzFuYkN1bFEzRzV3RklYM3lhUm9qMGc2b0JPSzZ0TlR3TGg2QlROdE40UnU4dEVreGJZMVFJQm5HdTgyLUI2UzdKd1A2S2FVaDJjeHl5Z1RKWXdIOXVWNUNTdEh0RkdYQnl6eXVOWXpuejYxUzhMa3Zyb09KWTZjVWo5cFNZLVl6MmZBcXNZbjc3TTZiaTMwcm4teUxNQnpYb2Z30gH_AUFVX3lxTE1TcElVdUhVV0xNYmthTG16YzkwWnVDUW5KWklMMUZWeDFoWHhUNTk3NWcyNnN6ajRJc2U5bnJIUVhxYnNQSXBOV0VXNE0wUDd0dUJ2UmhzaV9lRzRtZF9YeXVhLXBjSXZ4N0JLNUNYd2d4UTdQTl9adjRUVW4yQjZkVkZUNzdmX0hONU52S2xQeWpSR2ZGczRGQS1NSzBCZTE5d3BVQXloRG1NcHhGYzN2aGNPSVR5ZUxTal9DXzg1Zkt6SUtYMmxVSVRnTElWWTFoS1lydmZnN3VWMGVrVEduLXJwejNjN1B3ZDdkblQ5cUh1OElPNm5LNEhCckJycw?oc=5
+- Stock futures fall as S&P 500 teeters on brink of losing gains for 2026: Live updates - CNBC
+  Stock futures fall as S&amp;P 500 teeters on brink
+  🔗 https://news.google.com/rss/articles/CBMid0FVX3lxTE85QmZ5UG5odVdWMHRzb2c4SEJJYXdBRVJoazhpZWtYcmpmLXFHS2pmTm56TExBWW82YzIzZ3lwVHpseFVINktRYXlZWHZ6SjA0LU9ZeXhIdnV6RHZiU2h5dDFUSUYwTEpwYU5uZmo2WmdDSmhjaUx30gF8QVVfeXFMTkJJeW5kS282dU1ZQzFYUVJfdWxjUTNBTE9uVGdfeVFBc0d6Z3Q3VDduMC0xakJSYUp4LU1GNk1aUE1VTVZ1Z1FILUNEWEREelo0Q1FwZXB3cFR6YVZjVVdjVnZyR3ZDX0hlRXVmZGY1T0RNZlhiV1lKXzlZYQ?oc=5
+
+- Stock Market LIVE Updates, Sensex Today: Sensex Drops 200 Points, Asian Markets Fall - NDTV
+  <ol><li><a href="https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSjZtME1MelItdTF0bmhPOXY4dkNKQVhCcjhpckhhZXNlZlFMSlNVeHlwMUJscV8zVHV5ZTRMMU1tcE1HYjdmTjRIanBNUURNWnVzbW9aUlU3bkUtcjZTUEpfVWFRR3RvSm
+  🔗 https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSjZtME1MelItdTF0bmhPOXY4dkNKQVhCcjhpckhhZXNlZlFMSlNVeHlwMUJscV8zVHV5ZTRMMU1tcE1HYjdmTjRIanBNUURNWnVzbW9aUlU3bkUtcjZTUEpfVWFRR3RvSmNrV3llM01fSEpVVUlYcUp0ZmxacDBiRDg5YWZzNEpWVjYydmNUV3BhSG9qcVowdi11d2E4Y3BkaVRROHo3bXp4dkdtMzNoZ3haZ2NVdFVqRkpYbUtNMFpETmM5U1FaWHlhVXhKbUtkY0pqOTN6WdIB3wFBVV95cUxQOEYzci1pblRfWWpBU1lodkMtMWFqLUs5Z01uTjdpZm1XeGc1anM3Tl9CZnVHWklqcTd1bFprYUhvS1dFblk4VGc0U3RfMmR3ZWhGbFpLZ3plVWFOZHVRNkNhMHV1amwydjlHc1Q2UkNsc2VmUjZibmpLMjJncng0dk9nRzdzOFNzdFowY3VJZjVHMUZkX3UtNTVJMzQxS0RuYUhOTDduVlZPWGhzTTNfdHVEc21NWllodmxKSHdLQTlYQkk5SmFEZWNRLURtcTV0akwyZFU0LV9qUGpsNzdJ?oc=5
 
 - Europe's market rally faces a 2027 stress test - Reuters
   Europe's market rally faces a
   🔗 https://news.google.com/rss/articles/CBMinAFBVV95cUxPSWVSekt2V1FqaDNBVlpSaWh4b08zbThDblpvNEpLQ1UzTl91OEw0SWE5cjhZMjg1cTNyU3dUeDQ1ZTZkcmVwcGtLTThMS1RyUW9kbTNlNTRPaXRJS3I5UEZfdlgtYTA0ZWZyMUl6azN0UHZjbjA5c1dhVERjdFhSblNzZnlRdHAwM1k3b1FGNFVmU2tNV1VFbDdmLVY?oc=5
 
-- Explained: How India-US Trade Deal Will Change Tariffs And Market Access - NDTV
-  <ol><li><a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxQdEVaNnNUV3YxMERRMTF2bDhNUGRRbnpiaHp6c0dIOVNhNE1sT3VhNGR3WGp2T3BSLURlckpwMnEwZVBWU2dVSlFxVEZXcS1mSEJkQV9XbU5UZ3hOVnJtcGlNVEtnOHkwTk
-  🔗 https://news.google.com/rss/articles/CBMisAFBVV95cUxQdEVaNnNUV3YxMERRMTF2bDhNUGRRbnpiaHp6c0dIOVNhNE1sT3VhNGR3WGp2T3BSLURlckpwMnEwZVBWU2dVSlFxVEZXcS1mSEJkQV9XbU5UZ3hOVnJtcGlNVEtnOHkwTkVZVUlQWEJGbTVPR3BmNzNoTXVIVzI2SEs5Z2NaZ0tFbGl5a1JmaC1HZzlYUUpmYktGZkRSNTk4ekg2RjdZMkk5NHp2TzB4UtIBuAFBVV95cUxNU0hyWXVmRXRrb0w5WlRCX1hYVm1pUGtqbWJZa19qS0lXajFYU1BJdW5oZmhVVWF4c1lYemZNakM3aFBadjd3Q1FoWG9UNDBRa0VKUTBxQThpWV9XdU9LeHVuX2F2TzdVblhoWUd3eDRzWXQ1WWh4YW1UNHFXRkRVMmZieXdnQjZVRDRReDJMM2wxVV9qeTI1MC1HTzNyTVhCcHdJREpSNHBKUHRqMkNxX3NaWm9VaDFj?oc=5
+- HDFC Bank, Maruti among 10 stocks with fresh ‘buy’ calls offering up to 36% upside
+  Domestic brokerages have issued buy recommendations on ten stocks. The picks cover banking, healthcare, automobiles and technology. Fortis Healthcare has the highest projected gain, while Shoppers Stop remains Neutral.
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/hdfc-bank-maruti-among-10-stocks-with-fresh-buy-calls-offering-up-to-36-upside/slideshow/136778249.cms
 
-- Pernod Ricard India likely to file papers for $1 billion IPO in December
-  Pernod Ricard India is preparing to confidentially file draft IPO papers this month for a potential $1 billion listing
-  🔗 https://economictimes.indiatimes.com/markets/ipos/fpos/pernod-ricard-india-likely-to-file-papers-for-1-billion-ipo-in-december/articleshow/136752356.cms
+- Rupee falls by 11 paise to 92.10 against US dollar in early trade
+  The rupee fell 11 paise to 92.10 against the US dollar in Wednesday trading. A stronger dollar and crude prices weighed on the currency, while foreign inflows limited losses.
+  🔗 https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-by-11-paise-to-92-10-against-us-dollar-in-early-trade/articleshow/136778000.cms
 
-- 10 fastest wealth creating smallcap multibagger stocks that delivered up to 99% return CAGR in 5 years. Do you own any?
-  Motilal Oswal's wealth creation study identifies 10 smallcap stocks that emerged as the fastest wealth creators
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/10-fastest-wealth-creating-smallcap-multibagger-stocks-that-delivered-up-to-99-return-cagr-in-5-years-do-you-own-any/slideshow/136751540.cms
+- ​Jefferies trims weight in Reliance, exits 5 stocks and adds 3 in latest model portfolio rejig. See full list of changes
+  Jefferies reshaped its India model portfolio by trimming technology exposure and favoring large banks. It cited retail concerns, currency risks, falling commodity prices, and funding costs behind several exits.
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/jefferies-trims-weight-in-reliance-exits-5-stocks-and-adds-3-in-latest-model-portfolio-rejig-see-full-list-of-changes/slideshow/136777897.cms
 
-- India-US trade deal winners? 6 sectors, 50 listed companies that could become big beneficiaries
-  The India-US trade agreement could benefit 48 stocks across textiles, auto components, pharma, leather
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/india-us-trade-deal-winners-6-sectors-50-listed-companies-that-could-become-big-beneficiaries/slideshow/136749276.cms
+- Nifty's next bull run? ICICI Direct flags key signals for 2027
+  The Nifty is nearing the end of a 26
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/niftys-next-bull-run-icici-direct-flags-key-signals-for-2027/slideshow/136777331.cms
 
-- HDFC Bank, TCS, among 10 most attractive stocks to bet on, Motilal Oswal study shows. See full list
-  India’s top 100 wealth creators added Rs 122 lakh crore from 2021 to 2026. Wealth compounded at 23% annually, against the Sensex's 8%. HDFC Bank, Hindustan Zinc and Britannia Industries scored
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/hdfc-bank-tcs-among-10-most-attractive-stocks-to-bet-on-motilal-oswal-study-shows-see-full-list/slideshow/136748749.cms
+- Acme Solar Holdings among 5 stocks that dropped below their VWAPs
+  VWAP represents a stock’s average traded price during the day, weighted by volume. A close below VWAP
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/acme-solar-holdings-among-5-stocks-that-dropped-below-their-vwaps/slideshow/136777177.cms
 
-- Adani Ports, BEL among Motilal Oswal’s top 10 least attractive stocks. Do you own any?
-  Motilal Oswal identified ten top-100 companies trading above their own ten-year average price-to-earnings ratios. Torrent Pharma topped the group at 80.8, compared with its historical average of 45.1.
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/adani-ports-bel-among-motilal-oswals-top-10-least-attractive-stocks-do-you-own-any/slideshow/136748517.cms
+- 'India To Buy Most Of Its Coal From US': Trump's Big $500 Billion Trade Claim - NDTV
+  <ol><li><a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxNN1prbGRlNmZRSnRqVzRWQzh2N2tmSFJsTkw3bE5KT002R2tZMGlYOWNDSHE2U0hBRkFING5hWXdNMHZmVkRUVWJZc193RnhVSTJia2VFVThQd3kyRlNLNjNDeU9BYklFWi
+  🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxNN1prbGRlNmZRSnRqVzRWQzh2N2tmSFJsTkw3bE5KT002R2tZMGlYOWNDSHE2U0hBRkFING5hWXdNMHZmVkRUVWJZc193RnhVSTJia2VFVThQd3kyRlNLNjNDeU9BYklFWi00RXdWYlhpeGJMZnlNNXMtb3ZWeFRRV2RvZnZRSk9sUnRkYUxYWU5DczI5N2x6ZkpzM2NtODNXRThGREJBbUROM1FjSU5wc1RZMNIBuwFBVV95cUxPSmgwckxQSU9nN0FyLUNfYXZSeXNNLWJfSzkwRVp2VzhpWVVjTV9qRGltVmVtbDQyNmRoYWl6akUzdGljZmV4ZEgxdUVXcVY3WG1OOFNEZTBhTnBIQ2w2SWxjNURfSjVxYnNQRWdsaXloU2Q2bHl0Nk1KcUUydnV1dFJMQy1qLUVycC1wQXgzUUQ4cFk5Y3dvMGlvTnFqSE1ITjVFWGhxaU43dWlMeHpBMmJ2MDh2emd1WDRJ?oc=5
 
-- Explained: How India-US Trade Deal Will Change Tariffs And Market Access - NDTV
-  <ol><li><a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxQdEVaNnNUV3YxMERRMTF2bDhNUGRRbnpiaHp6c0dIOVNhNE1sT3VhNGR3WGp2T3BSLURlckpwMnEwZVBWU2dVSlFxVEZXcS1mSEJkQV9XbU5UZ3hOVnJtcGlNVEtnOHkwTk
-  🔗 https://news.google.com/rss/articles/CBMisAFBVV95cUxQdEVaNnNUV3YxMERRMTF2bDhNUGRRbnpiaHp6c0dIOVNhNE1sT3VhNGR3WGp2T3BSLURlckpwMnEwZVBWU2dVSlFxVEZXcS1mSEJkQV9XbU5UZ3hOVnJtcGlNVEtnOHkwTkVZVUlQWEJGbTVPR3BmNzNoTXVIVzI2SEs5Z2NaZ0tFbGl5a1JmaC1HZzlYUUpmYktGZkRSNTk4ekg2RjdZMkk5NHp2TzB4UtIBuAFBVV95cUxNU0hyWXVmRXRrb0w5WlRCX1hYVm1pUGtqbWJZa19qS0lXajFYU1BJdW5oZmhVVWF4c1lYemZNakM3aFBadjd3Q1FoWG9UNDBRa0VKUTBxQThpWV9XdU9LeHVuX2F2TzdVblhoWUd3eDRzWXQ1WWh4YW1UNHFXRkRVMmZieXdnQjZVRDRReDJMM2wxVV9qeTI1MC1HTzNyTVhCcHdJREpSNHBKUHRqMkNxX3NaWm9VaDFj?oc=5
+- India hosts first ACITI Leaders’ Summit in Miami to boost trilateral cooperation in critical technologies - News On AIR
+  India hosts first ACITI Leaders’ Summit in Miami to boost tr
+  🔗 https://news.google.com/rss/articles/CBMiygFBVV95cUxOQWFIVnEyTGR4b0RRb0VuZjhXNzhLOE53MXRlSmpHbEd3TmN0a2tWZ1R3OWtDTVdkR1MzdWVlMlc0U01WUWRqbklscTNsNmU1cFB5d3c3N0hKRXdYbEN4ZElLNHVSNDJteHVHWG92MlNXUkVkclN3MkFQZVVpX21LdXhVb3VVblRQM2NEdTd1bXkxZEh5SzdFOFBZWnZ2S19Ka2hmLW1KampQNGZBTWk5OVlHQnN6UzlEdExET29hS1ZNbGdIYk1iZkdR?oc=5
 
-- Defence Pact With No Obligation: Inside Landmark India-EU Naval Pact - NDTV
-  The India-EU Naval Pact was signed
-  🔗 https://news.google.com/rss/articles/CBMirAFBVV95cUxNaTNodGlGOXBCcUpITWVxaUNoX0ZqWG1abjdKdkFZMUpyMXdSXzhzQkRMVEVJWTF2bE5mNjlHTEJueXdJb3A5UHUwc29xQjdYeVAwV0F4cnVoeFBpZ19ORTFHSkN1VzBSN1VQM0M1T1psbXg0RUR3cHhJcXdZbjc1d0lRTVo2ckFqU3l3aHdwV0hpc2J3cFFxVWE1bEJkbGRnTV9RRkczRE12MElC0gG0AUFVX3lxTE1iMFFyNTc2YzlvTTFwSFYtZHp0aFNtVG9yblVRSjNCRXhuQlZKcW9sd284UmpEQ1hCQ2Y0WUd4akE4ZFV0NHVGRVdLWWhPLVVKRUJUeE5EbFdDenV5UWl1aDRORjQwMm5mQW1PSlZRdkZwcUp4aUZOeVJsTEJESmdQOC14aDB3VnJubnZ2V0h5dW9MYVBxNi10aWhud0c3b0xWd1FFNVhDQ1B6ZHRYVEVycHdMMA?oc=5
+- ‘Carney is a realist, he sees India valuable’ - The Hindu
+  ‘Carney is a real
+  🔗 https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUGdZNFpoV1AxdUd5VVk0Z0ZvOHNfOW9XYTljUWFvTXpScUVwdlA0TUZiS2NNdWJVTEU1WC1GelFVWllYWllFU1cwam9nRGNoOXlDbENVa2p0SERhNF9neVc4WDZId0N2YTJGS2k3a0lRV2hnUWFMVGdxbS1oUVZqOEpIeURhbEkzR3BYbHdMOFpnaGpla0I5N0lsN2x3SmowYmtwbldaRWJjOGJMYzB1eUFsUFI5TUFESDZXZTUzNnlmaDBHeHRocXJEakxGbE1EMnVBcjRIVVRfeDdz0gHjAUFVX3lxTE84ZS1lVUlZSzJVTDhiWkhVUjlmaU9ZdlgyeS1jQVE3UU45SWVGUzlRX05KSjBicHhTVEN2RFZFTlpCdllhZC1PM0pQZFctaGRhRy1SdnV1R1N4U2hrY3FjOW1NZ04xWmdFdENzTEN1UmpyTUNmUGNkTHdWd00yUl94ZHhwSnVIN25rTklsSHkzTVlXYzYzZDZfVzNGM0lJMkZ1UjNIRVU3RldpeHFHbjRsRjMzZlBQLUlSSjc2MkUtZzNJYmRTdEdmaWw2Nl9fTUVWOTdKNkhOZW90Y1huamUzNUpv?oc=5
 
-- ‘All we want is news’: Families wait in tears outside West Bengal mine as rescue continues | India News - Hindustan Times
-  ‘All we want is news’: Families wait in tears outside West Bengal mine
-  🔗 https://news.google.com/rss/articles/CBMi5AFBVV95cUxOR2htYTBZaEpyNjZ0b0hXVWxPdzBMMXE1WW1SVTJHeHdlbUE0OTlSVTQyak5qRXVDSC1hWEVza2c5RXJKamh5UjJabU8tWEM0OVNNUmh1c2lvVlU4dVVNQlpUS1V0NUZ1aE5td1dXTU03dUVlTmJPTFdyQmtWekpYV0NuZTg1TGVOdHowd1Z0MG1aeS1BZDBTV2lqazBTZ2hmbTN5ekh2dFpucjI5SXE5eC1ncFd3ZGxqQmR5T19vcTN1clVsWTB5RjkzZ3BpdDBaYVpRR1lrWEk0UG9JSGZzaGFRY3bSAeoBQVVfeXFMT0VVLUh0R0lnX3ljQVc0ODhRREw1a0FYdE5iODd3ZDlOUWhzYnNLYjBiR29WZ1lkMjJTdjdsM0ZYSDROc3dJNFVvVDNkdFg4TXFsLXZ4dlh4TUh3MEtqSnViV29ndThDN2xuZzAweXBMQUVsLU1CU1NSZW1SWDlReG5HdUpYdUh2UVhLUU9wY2xyUnZyQ3pWVWxPbzVIQS04cnFfaGRVa1d1WjVXNWpxQVlfcWRLOUktNVJpVFNyVjdFN0pqQlk3YXJuYUkwUDZqWHRrckdra1JoQXNfdTN1djh3dk43b0xCUVhn?oc=5
+- Video: Moment Lawrence Bishnoi Gang Members Fired At Ekta Kapoor's Mumbai Office - NDTV
+  The gang members were fired at Ekta Kapoor
+  🔗 https://news.google.com/rss/articles/CBMiuwFBVV95cUxPajZ2YUZRWGFVY1lkX05pVXVzSzFMRkktdS1GMkdCdkpWTzQ0b2pJTUMxLXhvc1VRLXE0aW4tTVpObTZBcGQwSUtWMVk4VWRoSVFZMTNtcmFyTGx5OEtDNzNqaXdFd0RibEZ4TFlaTHVCTmE0V3h6ZXctQ1VaWWtIRGV5RXdFc0xFUGNKXzEzUXRKYzU5b2RUMHMxMlA4bWRyR0J2MlRkcFJrMUdoVGd4MnJmcHJBUGNZR2pv0gHDAUFVX3lxTE16SlNNUGFrNzJQTFlfemp2NzQ5Unc0R1VOVVN5Q1c3T0psUXhUQUVPb2J2aFVHZXhCc1E4WkdjNldXN2ppblFGWUhYTF9zSkR0azViend4M2l1WGJoVC1xMnZQVHBQdm5pN2RzV0ZSQlNxSW43VFJ5Y0tLZl9PaHFyMEhHN25xY2hsbS1mNm0zSkNMWUtUT1VGNFJtTzNRa0JqejNOell4eC1ieExFZ2pyOU9YaGcxRzFISkFNUkczR1JIQQ?oc=5
 
-- Asansol coal mine blast highlights: Over 50 remain trapped; Union coal minister says probe to examine ‘any human error’ | Hindustan Times - Hindustan Times
-  Asansol coal mine blast highlights: Over 50 remain trapped. Union coal minister says probe to examine �
-  🔗 https://news.google.com/rss/articles/CBMiiwJBVV95cUxPMnNKeHdkaEJ0UHZoSVU2MmVZQzhvOU5fcXhlU0xmblkwT1RUbk5LUXRIN08zMm8tVFNheWtVLUZ0Q1pZbHBwdWxzYUNuNTUxNGRPbC1xQUxFQ25CYzAzcFJTNmx2MjF3SUY5ZlNZRHQ0dnR3SWE5MW1VeXdiM0Z3eXc2WFR1aTA1eUdReG1kLU03QjNaQVRWNmQ4dXMxdXVQZ0xuNXNod1FGbWpDM0g5cFRYZndSb3RleTdYaHFIeFV2X0hMZ3BZYkFzNnRkZDVTNlRzckVCLV9JT0F2VnBoeEdSdnlHVEd1OW9YdlhTT3R1VmEwdVdrZnM3R1NIQjlDTFlNcU8yVFdIbzjSAZACQVVfeXFMTTB0Tlg3UzdCaldjTG1NcEgybHhWMTNhMHIzdHJJaEIwdEdhSVJSMEs4UnljUngtMjN3N2tNYTRWYWs5STU5R3RhSkl3aGdIU3BvOXJrOXphLXUyeEZyVFVBXzRUakpoellKTnFLbkpVN1lVQ3VzZXY2VjFxWFZBcVlxNjBuY1JrZ09ZV3d0dFk3X0pWS0Z3TEJvX1RzenkwaS1WSG9iUXZwVGxyaS01Rmt4YlpMRkhDcXM3ZFp2eVR4MTAxQUN2b3dCTmdIYm1iQVMxWm1CbjdPZWZQNlUtTUVCOEs5QzlYYnZPMHFxYU1fWXYyZE1nZk9vdFFWT2tPd2t2Z0NTdHpUWGJmNzlzNjA?oc=5
+- India's flash composite PMI rises to 58.2 in December as orders pick up - Business Standard
+  India's flash composite PMI rises to 58.2 in
+  🔗 https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdGxZMW1GR1B5d1BDSXo4ekpCU3pHbmotMnVzWlRpTEZtV2dqMWpfUk54TlNXdkc2QXc2eWJRSDM2ZGhiS3pyVkNoSEZ6N19rVEhyMVFadjQ4SWpNUG9hTC1kZnVYWEh2S0NJWnV0dUFaWHlvV3M4MDZZN0pkcl90ZEJjVWNFUUprUHl6bkR0MTV0MGNXNWphcnk0UlBtNTlISDVZMG9KRmJZUTBjenMyeXVNd3hrNkh5VENGY1d3QVZCVXlYNGdwWk5KSFI4cnNfMlVPMtIB2gFBVV95cUxPUXVSSmxpbWlGazFCSzJoR29iblZBdFJqME1RM3VReEJ4M0tmbGN3MXc5a2RYWmdKY1lYb0diM1ZZYy1WdjR3eEVNQU9xX3lhZ3JRdl9vTTV2anpvM2F6SE9LYWJtZ0lJaXlaS1R4emxnNXgxMkV3NHkyVExvZ3JTLXEwNXpReGNyME5ZVXZ5WHNlZWdYdzV4OWdEVklKYW9Kdk9BSFc1c1R0WlpQZ1M5UXYwU0c1TDlTeGVCY3RRZndrYmVGQWtqdXlWY1pMSzdUMDk3WTF3R1J3Zw?oc=5
 
-- West Bengal: More than 50 workers trapped after coal mine explosion in Paschim Bardhaman district - BBC
-  West Bengal: More than 50 workers trapped after coal mine explosion.
-  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFa2R3ekhpVmhwV2pkelFZdWxQeTFGMkliSzJ0bnplMS1IUzBzek9FOG9USkpJM0NaVjgyd0ZjeGF2LWhyMWNKYkFtRGhtT3hZYlZzSEpGWlVzTGs?oc=5
+- InCred Holdings Shares List At 0.77% Discount On BSE
+  InCred Holdings, the parent of lending tech unicorn InCred Financial Services, made a muted stock market debut today, listing at&#8230.
+  🔗 https://inc42.com/buzz/incred-holdings-shares-list-at-0-77-discount-on-bse/
 
-- IndigoEdge’s Shivakumar Ramaswami On AI’s Funding Boom, Startup Corrections And Capital Discipline
-  Nearly 20 Indian startups have made their Dalal Street debut in 2026, compared to 2025 that saw 18&#8230.
-  🔗 https://inc42.com/features/indigoedges-shivakumar-ramaswami-on-ais-funding-boom-startup-corrections-and-capital-discipline/
+- Nykaa To Acquire Majority Stake In Deepika Padukone’s 82°E For ₹40 Cr
+  Beauty and fashion ecommerce major Nykaa’s board has approved the acquisition of a 55% stake in DPKA Universal Consumer Ventures.
+  🔗 https://inc42.com/buzz/nykaa-to-acquire-majority-stake-in-deepika-padukones-82e-for-%e2%82%b940-cr/
 
-- Home Appliances Brand SOLARA Bags ₹250 Cr For Manufacturing, Offline Expansion
-  Home and kitchen appliances brand SOLARA has raised ₹250 Cr (about $27 Mn) in first institutional funding round.
-  🔗 https://inc42.com/buzz/home-appliances-brand-solara-bags-%e2%82%b9250-cr-for-manufacturing-offline-expansion/
+- Kello Nets $3.7 Mn To Build An AI-Powered Recruitment Platform
+  Mona Gandhi and Subramanya Jingade’s new AI-powered recruitment platform Kello has emerged out of stealth mode.
+  🔗 https://inc42.com/buzz/kello-nets-3-7-mn-to-build-an-ai-powered-recruitment-platform/
 
-- OYO Parent PRISM’s IPO Crosses Full Subscription On Final Day
-  The IPO of OYO parent PRISM crossed full subscription on the third and final day of bidding today.
-  🔗 https://inc42.com/buzz/oyo-parent-prisms-ipo-crosses-full-subscription-on-final-day/
+- PhonePe’s New Tune, Flipkart’s Shopsy Faces Cut & More
+  A year ago, PhonePe&#8217;s over-reliance on payments looked like a problem. In 2026, it pivoted to a credit check.
+  🔗 https://inc42.com/buzz/phonepes-new-tune-flipkarts-shopsy-faces-cut-more/
 
-- Yatra Shares Zoom 9.7% After ixigo Signs Majority Acquisition Deal
-  Shares of online travel aggregator Yatra Online opened 9.7% higher at ₹108 on the BSE today after rival ixigo signed a deal.
-  🔗 https://inc42.com/buzz/yatra-shares-zoom-9-7-after-ixigo-signs-majority-acquisition-deal/
+- The Next Frontier In India’s EV Market: Electronics, Software And Components
+  Rising fuel prices, an ever-escalating conflict in West Asia, the ethanol-petrol blending controversy — these may have dented the automobile
+  🔗 https://inc42.com/features/the-next-frontier-in-india-ev-market-electronics-software-and-components/
 
-- Navi Gains UPI Market Share In November, Google Pay And Paytm Slip
-  Sachin Bansal-led Navi increased its share of UPI transaction volumes to 5.50% in November 2026 from 5% in October.
-  🔗 https://inc42.com/buzz/navi-gains-upi-market-share-in-november-google-pay-and-paytm-slip/
+- 'India To Buy Most Of Its Coal From US': Trump's Big $500 Billion Trade Claim - NDTV
+  <ol><li><a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxNN1prbGRlNmZRSnRqVzRWQzh2N2tmSFJsTkw3bE5KT002R2tZMGlYOWNDSHE2U0hBRkFING5hWXdNMHZmVkRUVWJZc193RnhVSTJia2VFVThQd3kyRlNLNjNDeU9BYklFWi
+  🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxNN1prbGRlNmZRSnRqVzRWQzh2N2tmSFJsTkw3bE5KT002R2tZMGlYOWNDSHE2U0hBRkFING5hWXdNMHZmVkRUVWJZc193RnhVSTJia2VFVThQd3kyRlNLNjNDeU9BYklFWi00RXdWYlhpeGJMZnlNNXMtb3ZWeFRRV2RvZnZRSk9sUnRkYUxYWU5DczI5N2x6ZkpzM2NtODNXRThGREJBbUROM1FjSU5wc1RZMNIBuwFBVV95cUxPSmgwckxQSU9nN0FyLUNfYXZSeXNNLWJfSzkwRVp2VzhpWVVjTV9qRGltVmVtbDQyNmRoYWl6akUzdGljZmV4ZEgxdUVXcVY3WG1OOFNEZTBhTnBIQ2w2SWxjNURfSjVxYnNQRWdsaXloU2Q2bHl0Nk1KcUUydnV1dFJMQy1qLUVycC1wQXgzUUQ4cFk5Y3dvMGlvTnFqSE1ITjVFWGhxaU43dWlMeHpBMmJ2MDh2emd1WDRJ?oc=5
 
-- Explained: How India-US Trade Deal Will Change Tariffs And Market Access - NDTV
-  <ol><li><a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxQdEVaNnNUV3YxMERRMTF2bDhNUGRRbnpiaHp6c0dIOVNhNE1sT3VhNGR3WGp2T3BSLURlckpwMnEwZVBWU2dVSlFxVEZXcS1mSEJkQV9XbU5UZ3hOVnJtcGlNVEtnOHkwTk
-  🔗 https://news.google.com/rss/articles/CBMisAFBVV95cUxQdEVaNnNUV3YxMERRMTF2bDhNUGRRbnpiaHp6c0dIOVNhNE1sT3VhNGR3WGp2T3BSLURlckpwMnEwZVBWU2dVSlFxVEZXcS1mSEJkQV9XbU5UZ3hOVnJtcGlNVEtnOHkwTkVZVUlQWEJGbTVPR3BmNzNoTXVIVzI2SEs5Z2NaZ0tFbGl5a1JmaC1HZzlYUUpmYktGZkRSNTk4ekg2RjdZMkk5NHp2TzB4UtIBuAFBVV95cUxNU0hyWXVmRXRrb0w5WlRCX1hYVm1pUGtqbWJZa19qS0lXajFYU1BJdW5oZmhVVWF4c1lYemZNakM3aFBadjd3Q1FoWG9UNDBRa0VKUTBxQThpWV9XdU9LeHVuX2F2TzdVblhoWUd3eDRzWXQ1WWh4YW1UNHFXRkRVMmZieXdnQjZVRDRReDJMM2wxVV9qeTI1MC1HTzNyTVhCcHdJREpSNHBKUHRqMkNxX3NaWm9VaDFj?oc=5
+- India hosts first ACITI Leaders’ Summit in Miami to boost trilateral cooperation in critical technologies - News On AIR
+  India hosts first ACITI Leaders’ Summit in Miami to boost tr
+  🔗 https://news.google.com/rss/articles/CBMiygFBVV95cUxOQWFIVnEyTGR4b0RRb0VuZjhXNzhLOE53MXRlSmpHbEd3TmN0a2tWZ1R3OWtDTVdkR1MzdWVlMlc0U01WUWRqbklscTNsNmU1cFB5d3c3N0hKRXdYbEN4ZElLNHVSNDJteHVHWG92MlNXUkVkclN3MkFQZVVpX21LdXhVb3VVblRQM2NEdTd1bXkxZEh5SzdFOFBZWnZ2S19Ka2hmLW1KampQNGZBTWk5OVlHQnN6UzlEdExET29hS1ZNbGdIYk1iZkdR?oc=5
 
-- Defence Pact With No Obligation: Inside Landmark India-EU Naval Pact - NDTV
-  The India-EU Naval Pact was signed
-  🔗 https://news.google.com/rss/articles/CBMirAFBVV95cUxNaTNodGlGOXBCcUpITWVxaUNoX0ZqWG1abjdKdkFZMUpyMXdSXzhzQkRMVEVJWTF2bE5mNjlHTEJueXdJb3A5UHUwc29xQjdYeVAwV0F4cnVoeFBpZ19ORTFHSkN1VzBSN1VQM0M1T1psbXg0RUR3cHhJcXdZbjc1d0lRTVo2ckFqU3l3aHdwV0hpc2J3cFFxVWE1bEJkbGRnTV9RRkczRE12MElC0gG0AUFVX3lxTE1iMFFyNTc2YzlvTTFwSFYtZHp0aFNtVG9yblVRSjNCRXhuQlZKcW9sd284UmpEQ1hCQ2Y0WUd4akE4ZFV0NHVGRVdLWWhPLVVKRUJUeE5EbFdDenV5UWl1aDRORjQwMm5mQW1PSlZRdkZwcUp4aUZOeVJsTEJESmdQOC14aDB3VnJubnZ2V0h5dW9MYVBxNi10aWhud0c3b0xWd1FFNVhDQ1B6ZHRYVEVycHdMMA?oc=5
+- ‘Carney is a realist, he sees India valuable’ - The Hindu
+  ‘Carney is a real
+  🔗 https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUGdZNFpoV1AxdUd5VVk0Z0ZvOHNfOW9XYTljUWFvTXpScUVwdlA0TUZiS2NNdWJVTEU1WC1GelFVWllYWllFU1cwam9nRGNoOXlDbENVa2p0SERhNF9neVc4WDZId0N2YTJGS2k3a0lRV2hnUWFMVGdxbS1oUVZqOEpIeURhbEkzR3BYbHdMOFpnaGpla0I5N0lsN2x3SmowYmtwbldaRWJjOGJMYzB1eUFsUFI5TUFESDZXZTUzNnlmaDBHeHRocXJEakxGbE1EMnVBcjRIVVRfeDdz0gHjAUFVX3lxTE84ZS1lVUlZSzJVTDhiWkhVUjlmaU9ZdlgyeS1jQVE3UU45SWVGUzlRX05KSjBicHhTVEN2RFZFTlpCdllhZC1PM0pQZFctaGRhRy1SdnV1R1N4U2hrY3FjOW1NZ04xWmdFdENzTEN1UmpyTUNmUGNkTHdWd00yUl94ZHhwSnVIN25rTklsSHkzTVlXYzYzZDZfVzNGM0lJMkZ1UjNIRVU3RldpeHFHbjRsRjMzZlBQLUlSSjc2MkUtZzNJYmRTdEdmaWw2Nl9fTUVWOTdKNkhOZW90Y1huamUzNUpv?oc=5
 
-- ‘All we want is news’: Families wait in tears outside West Bengal mine as rescue continues | India News - Hindustan Times
-  ‘All we want is news’: Families wait in tears outside West Bengal mine
-  🔗 https://news.google.com/rss/articles/CBMi5AFBVV95cUxOR2htYTBZaEpyNjZ0b0hXVWxPdzBMMXE1WW1SVTJHeHdlbUE0OTlSVTQyak5qRXVDSC1hWEVza2c5RXJKamh5UjJabU8tWEM0OVNNUmh1c2lvVlU4dVVNQlpUS1V0NUZ1aE5td1dXTU03dUVlTmJPTFdyQmtWekpYV0NuZTg1TGVOdHowd1Z0MG1aeS1BZDBTV2lqazBTZ2hmbTN5ekh2dFpucjI5SXE5eC1ncFd3ZGxqQmR5T19vcTN1clVsWTB5RjkzZ3BpdDBaYVpRR1lrWEk0UG9JSGZzaGFRY3bSAeoBQVVfeXFMT0VVLUh0R0lnX3ljQVc0ODhRREw1a0FYdE5iODd3ZDlOUWhzYnNLYjBiR29WZ1lkMjJTdjdsM0ZYSDROc3dJNFVvVDNkdFg4TXFsLXZ4dlh4TUh3MEtqSnViV29ndThDN2xuZzAweXBMQUVsLU1CU1NSZW1SWDlReG5HdUpYdUh2UVhLUU9wY2xyUnZyQ3pWVWxPbzVIQS04cnFfaGRVa1d1WjVXNWpxQVlfcWRLOUktNVJpVFNyVjdFN0pqQlk3YXJuYUkwUDZqWHRrckdra1JoQXNfdTN1djh3dk43b0xCUVhn?oc=5
+- Video: Moment Lawrence Bishnoi Gang Members Fired At Ekta Kapoor's Mumbai Office - NDTV
+  The gang members were fired at Ekta Kapoor
+  🔗 https://news.google.com/rss/articles/CBMiuwFBVV95cUxPajZ2YUZRWGFVY1lkX05pVXVzSzFMRkktdS1GMkdCdkpWTzQ0b2pJTUMxLXhvc1VRLXE0aW4tTVpObTZBcGQwSUtWMVk4VWRoSVFZMTNtcmFyTGx5OEtDNzNqaXdFd0RibEZ4TFlaTHVCTmE0V3h6ZXctQ1VaWWtIRGV5RXdFc0xFUGNKXzEzUXRKYzU5b2RUMHMxMlA4bWRyR0J2MlRkcFJrMUdoVGd4MnJmcHJBUGNZR2pv0gHDAUFVX3lxTE16SlNNUGFrNzJQTFlfemp2NzQ5Unc0R1VOVVN5Q1c3T0psUXhUQUVPb2J2aFVHZXhCc1E4WkdjNldXN2ppblFGWUhYTF9zSkR0azViend4M2l1WGJoVC1xMnZQVHBQdm5pN2RzV0ZSQlNxSW43VFJ5Y0tLZl9PaHFyMEhHN25xY2hsbS1mNm0zSkNMWUtUT1VGNFJtTzNRa0JqejNOell4eC1ieExFZ2pyOU9YaGcxRzFISkFNUkczR1JIQQ?oc=5
 
-- Asansol coal mine blast highlights: Over 50 remain trapped; Union coal minister says probe to examine ‘any human error’ | Hindustan Times - Hindustan Times
-  Asansol coal mine blast highlights: Over 50 remain trapped. Union coal minister says probe to examine �
-  🔗 https://news.google.com/rss/articles/CBMiiwJBVV95cUxPMnNKeHdkaEJ0UHZoSVU2MmVZQzhvOU5fcXhlU0xmblkwT1RUbk5LUXRIN08zMm8tVFNheWtVLUZ0Q1pZbHBwdWxzYUNuNTUxNGRPbC1xQUxFQ25CYzAzcFJTNmx2MjF3SUY5ZlNZRHQ0dnR3SWE5MW1VeXdiM0Z3eXc2WFR1aTA1eUdReG1kLU03QjNaQVRWNmQ4dXMxdXVQZ0xuNXNod1FGbWpDM0g5cFRYZndSb3RleTdYaHFIeFV2X0hMZ3BZYkFzNnRkZDVTNlRzckVCLV9JT0F2VnBoeEdSdnlHVEd1OW9YdlhTT3R1VmEwdVdrZnM3R1NIQjlDTFlNcU8yVFdIbzjSAZACQVVfeXFMTTB0Tlg3UzdCaldjTG1NcEgybHhWMTNhMHIzdHJJaEIwdEdhSVJSMEs4UnljUngtMjN3N2tNYTRWYWs5STU5R3RhSkl3aGdIU3BvOXJrOXphLXUyeEZyVFVBXzRUakpoellKTnFLbkpVN1lVQ3VzZXY2VjFxWFZBcVlxNjBuY1JrZ09ZV3d0dFk3X0pWS0Z3TEJvX1RzenkwaS1WSG9iUXZwVGxyaS01Rmt4YlpMRkhDcXM3ZFp2eVR4MTAxQUN2b3dCTmdIYm1iQVMxWm1CbjdPZWZQNlUtTUVCOEs5QzlYYnZPMHFxYU1fWXYyZE1nZk9vdFFWT2tPd2t2Z0NTdHpUWGJmNzlzNjA?oc=5
+- India's flash composite PMI rises to 58.2 in December as orders pick up - Business Standard
+  India's flash composite PMI rises to 58.2 in
+  🔗 https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdGxZMW1GR1B5d1BDSXo4ekpCU3pHbmotMnVzWlRpTEZtV2dqMWpfUk54TlNXdkc2QXc2eWJRSDM2ZGhiS3pyVkNoSEZ6N19rVEhyMVFadjQ4SWpNUG9hTC1kZnVYWEh2S0NJWnV0dUFaWHlvV3M4MDZZN0pkcl90ZEJjVWNFUUprUHl6bkR0MTV0MGNXNWphcnk0UlBtNTlISDVZMG9KRmJZUTBjenMyeXVNd3hrNkh5VENGY1d3QVZCVXlYNGdwWk5KSFI4cnNfMlVPMtIB2gFBVV95cUxPUXVSSmxpbWlGazFCSzJoR29iblZBdFJqME1RM3VReEJ4M0tmbGN3MXc5a2RYWmdKY1lYb0diM1ZZYy1WdjR3eEVNQU9xX3lhZ3JRdl9vTTV2anpvM2F6SE9LYWJtZ0lJaXlaS1R4emxnNXgxMkV3NHkyVExvZ3JTLXEwNXpReGNyME5ZVXZ5WHNlZWdYdzV4OWdEVklKYW9Kdk9BSFc1c1R0WlpQZ1M5UXYwU0c1TDlTeGVCY3RRZndrYmVGQWtqdXlWY1pMSzdUMDk3WTF3R1J3Zw?oc=5
 
-- West Bengal: More than 50 workers trapped after coal mine explosion in Paschim Bardhaman district - BBC
-  West Bengal: More than 50 workers trapped after coal mine explosion.
-  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFa2R3ekhpVmhwV2pkelFZdWxQeTFGMkliSzJ0bnplMS1IUzBzek9FOG9USkpJM0NaVjgyd0ZjeGF2LWhyMWNKYkFtRGhtT3hZYlZzSEpGWlVzTGs?oc=5
+- 'India To Buy Most Of Its Coal From US': Trump's Big $500 Billion Trade Claim - NDTV
+  <ol><li><a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxNN1prbGRlNmZRSnRqVzRWQzh2N2tmSFJsTkw3bE5KT002R2tZMGlYOWNDSHE2U0hBRkFING5hWXdNMHZmVkRUVWJZc193RnhVSTJia2VFVThQd3kyRlNLNjNDeU9BYklFWi
+  🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxNN1prbGRlNmZRSnRqVzRWQzh2N2tmSFJsTkw3bE5KT002R2tZMGlYOWNDSHE2U0hBRkFING5hWXdNMHZmVkRUVWJZc193RnhVSTJia2VFVThQd3kyRlNLNjNDeU9BYklFWi00RXdWYlhpeGJMZnlNNXMtb3ZWeFRRV2RvZnZRSk9sUnRkYUxYWU5DczI5N2x6ZkpzM2NtODNXRThGREJBbUROM1FjSU5wc1RZMNIBuwFBVV95cUxPSmgwckxQSU9nN0FyLUNfYXZSeXNNLWJfSzkwRVp2VzhpWVVjTV9qRGltVmVtbDQyNmRoYWl6akUzdGljZmV4ZEgxdUVXcVY3WG1OOFNEZTBhTnBIQ2w2SWxjNURfSjVxYnNQRWdsaXloU2Q2bHl0Nk1KcUUydnV1dFJMQy1qLUVycC1wQXgzUUQ4cFk5Y3dvMGlvTnFqSE1ITjVFWGhxaU43dWlMeHpBMmJ2MDh2emd1WDRJ?oc=5
 
-- Explained: How India-US Trade Deal Will Change Tariffs And Market Access - NDTV
-  <ol><li><a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxQdEVaNnNUV3YxMERRMTF2bDhNUGRRbnpiaHp6c0dIOVNhNE1sT3VhNGR3WGp2T3BSLURlckpwMnEwZVBWU2dVSlFxVEZXcS1mSEJkQV9XbU5UZ3hOVnJtcGlNVEtnOHkwTk
-  🔗 https://news.google.com/rss/articles/CBMisAFBVV95cUxQdEVaNnNUV3YxMERRMTF2bDhNUGRRbnpiaHp6c0dIOVNhNE1sT3VhNGR3WGp2T3BSLURlckpwMnEwZVBWU2dVSlFxVEZXcS1mSEJkQV9XbU5UZ3hOVnJtcGlNVEtnOHkwTkVZVUlQWEJGbTVPR3BmNzNoTXVIVzI2SEs5Z2NaZ0tFbGl5a1JmaC1HZzlYUUpmYktGZkRSNTk4ekg2RjdZMkk5NHp2TzB4UtIBuAFBVV95cUxNU0hyWXVmRXRrb0w5WlRCX1hYVm1pUGtqbWJZa19qS0lXajFYU1BJdW5oZmhVVWF4c1lYemZNakM3aFBadjd3Q1FoWG9UNDBRa0VKUTBxQThpWV9XdU9LeHVuX2F2TzdVblhoWUd3eDRzWXQ1WWh4YW1UNHFXRkRVMmZieXdnQjZVRDRReDJMM2wxVV9qeTI1MC1HTzNyTVhCcHdJREpSNHBKUHRqMkNxX3NaWm9VaDFj?oc=5
+- India hosts first ACITI Leaders’ Summit in Miami to boost trilateral cooperation in critical technologies - News On AIR
+  India hosts first ACITI Leaders’ Summit in Miami to boost tr
+  🔗 https://news.google.com/rss/articles/CBMiygFBVV95cUxOQWFIVnEyTGR4b0RRb0VuZjhXNzhLOE53MXRlSmpHbEd3TmN0a2tWZ1R3OWtDTVdkR1MzdWVlMlc0U01WUWRqbklscTNsNmU1cFB5d3c3N0hKRXdYbEN4ZElLNHVSNDJteHVHWG92MlNXUkVkclN3MkFQZVVpX21LdXhVb3VVblRQM2NEdTd1bXkxZEh5SzdFOFBZWnZ2S19Ka2hmLW1KampQNGZBTWk5OVlHQnN6UzlEdExET29hS1ZNbGdIYk1iZkdR?oc=5
 
-- Defence Pact With No Obligation: Inside Landmark India-EU Naval Pact - NDTV
-  The India-EU Naval Pact was signed
-  🔗 https://news.google.com/rss/articles/CBMirAFBVV95cUxNaTNodGlGOXBCcUpITWVxaUNoX0ZqWG1abjdKdkFZMUpyMXdSXzhzQkRMVEVJWTF2bE5mNjlHTEJueXdJb3A5UHUwc29xQjdYeVAwV0F4cnVoeFBpZ19ORTFHSkN1VzBSN1VQM0M1T1psbXg0RUR3cHhJcXdZbjc1d0lRTVo2ckFqU3l3aHdwV0hpc2J3cFFxVWE1bEJkbGRnTV9RRkczRE12MElC0gG0AUFVX3lxTE1iMFFyNTc2YzlvTTFwSFYtZHp0aFNtVG9yblVRSjNCRXhuQlZKcW9sd284UmpEQ1hCQ2Y0WUd4akE4ZFV0NHVGRVdLWWhPLVVKRUJUeE5EbFdDenV5UWl1aDRORjQwMm5mQW1PSlZRdkZwcUp4aUZOeVJsTEJESmdQOC14aDB3VnJubnZ2V0h5dW9MYVBxNi10aWhud0c3b0xWd1FFNVhDQ1B6ZHRYVEVycHdMMA?oc=5
+- ‘Carney is a realist, he sees India valuable’ - The Hindu
+  ‘Carney is a real
+  🔗 https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUGdZNFpoV1AxdUd5VVk0Z0ZvOHNfOW9XYTljUWFvTXpScUVwdlA0TUZiS2NNdWJVTEU1WC1GelFVWllYWllFU1cwam9nRGNoOXlDbENVa2p0SERhNF9neVc4WDZId0N2YTJGS2k3a0lRV2hnUWFMVGdxbS1oUVZqOEpIeURhbEkzR3BYbHdMOFpnaGpla0I5N0lsN2x3SmowYmtwbldaRWJjOGJMYzB1eUFsUFI5TUFESDZXZTUzNnlmaDBHeHRocXJEakxGbE1EMnVBcjRIVVRfeDdz0gHjAUFVX3lxTE84ZS1lVUlZSzJVTDhiWkhVUjlmaU9ZdlgyeS1jQVE3UU45SWVGUzlRX05KSjBicHhTVEN2RFZFTlpCdllhZC1PM0pQZFctaGRhRy1SdnV1R1N4U2hrY3FjOW1NZ04xWmdFdENzTEN1UmpyTUNmUGNkTHdWd00yUl94ZHhwSnVIN25rTklsSHkzTVlXYzYzZDZfVzNGM0lJMkZ1UjNIRVU3RldpeHFHbjRsRjMzZlBQLUlSSjc2MkUtZzNJYmRTdEdmaWw2Nl9fTUVWOTdKNkhOZW90Y1huamUzNUpv?oc=5
 
-- ‘All we want is news’: Families wait in tears outside West Bengal mine as rescue continues | India News - Hindustan Times
-  ‘All we want is news’: Families wait in tears outside West Bengal mine
-  🔗 https://news.google.com/rss/articles/CBMi5AFBVV95cUxOR2htYTBZaEpyNjZ0b0hXVWxPdzBMMXE1WW1SVTJHeHdlbUE0OTlSVTQyak5qRXVDSC1hWEVza2c5RXJKamh5UjJabU8tWEM0OVNNUmh1c2lvVlU4dVVNQlpUS1V0NUZ1aE5td1dXTU03dUVlTmJPTFdyQmtWekpYV0NuZTg1TGVOdHowd1Z0MG1aeS1BZDBTV2lqazBTZ2hmbTN5ekh2dFpucjI5SXE5eC1ncFd3ZGxqQmR5T19vcTN1clVsWTB5RjkzZ3BpdDBaYVpRR1lrWEk0UG9JSGZzaGFRY3bSAeoBQVVfeXFMT0VVLUh0R0lnX3ljQVc0ODhRREw1a0FYdE5iODd3ZDlOUWhzYnNLYjBiR29WZ1lkMjJTdjdsM0ZYSDROc3dJNFVvVDNkdFg4TXFsLXZ4dlh4TUh3MEtqSnViV29ndThDN2xuZzAweXBMQUVsLU1CU1NSZW1SWDlReG5HdUpYdUh2UVhLUU9wY2xyUnZyQ3pWVWxPbzVIQS04cnFfaGRVa1d1WjVXNWpxQVlfcWRLOUktNVJpVFNyVjdFN0pqQlk3YXJuYUkwUDZqWHRrckdra1JoQXNfdTN1djh3dk43b0xCUVhn?oc=5
+- Video: Moment Lawrence Bishnoi Gang Members Fired At Ekta Kapoor's Mumbai Office - NDTV
+  The gang members were fired at Ekta Kapoor
+  🔗 https://news.google.com/rss/articles/CBMiuwFBVV95cUxPajZ2YUZRWGFVY1lkX05pVXVzSzFMRkktdS1GMkdCdkpWTzQ0b2pJTUMxLXhvc1VRLXE0aW4tTVpObTZBcGQwSUtWMVk4VWRoSVFZMTNtcmFyTGx5OEtDNzNqaXdFd0RibEZ4TFlaTHVCTmE0V3h6ZXctQ1VaWWtIRGV5RXdFc0xFUGNKXzEzUXRKYzU5b2RUMHMxMlA4bWRyR0J2MlRkcFJrMUdoVGd4MnJmcHJBUGNZR2pv0gHDAUFVX3lxTE16SlNNUGFrNzJQTFlfemp2NzQ5Unc0R1VOVVN5Q1c3T0psUXhUQUVPb2J2aFVHZXhCc1E4WkdjNldXN2ppblFGWUhYTF9zSkR0azViend4M2l1WGJoVC1xMnZQVHBQdm5pN2RzV0ZSQlNxSW43VFJ5Y0tLZl9PaHFyMEhHN25xY2hsbS1mNm0zSkNMWUtUT1VGNFJtTzNRa0JqejNOell4eC1ieExFZ2pyOU9YaGcxRzFISkFNUkczR1JIQQ?oc=5
 
-- Asansol coal mine blast highlights: Over 50 remain trapped; Union coal minister says probe to examine ‘any human error’ | Hindustan Times - Hindustan Times
-  Asansol coal mine blast highlights: Over 50 remain trapped. Union coal minister says probe to examine �
-  🔗 https://news.google.com/rss/articles/CBMiiwJBVV95cUxPMnNKeHdkaEJ0UHZoSVU2MmVZQzhvOU5fcXhlU0xmblkwT1RUbk5LUXRIN08zMm8tVFNheWtVLUZ0Q1pZbHBwdWxzYUNuNTUxNGRPbC1xQUxFQ25CYzAzcFJTNmx2MjF3SUY5ZlNZRHQ0dnR3SWE5MW1VeXdiM0Z3eXc2WFR1aTA1eUdReG1kLU03QjNaQVRWNmQ4dXMxdXVQZ0xuNXNod1FGbWpDM0g5cFRYZndSb3RleTdYaHFIeFV2X0hMZ3BZYkFzNnRkZDVTNlRzckVCLV9JT0F2VnBoeEdSdnlHVEd1OW9YdlhTT3R1VmEwdVdrZnM3R1NIQjlDTFlNcU8yVFdIbzjSAZACQVVfeXFMTTB0Tlg3UzdCaldjTG1NcEgybHhWMTNhMHIzdHJJaEIwdEdhSVJSMEs4UnljUngtMjN3N2tNYTRWYWs5STU5R3RhSkl3aGdIU3BvOXJrOXphLXUyeEZyVFVBXzRUakpoellKTnFLbkpVN1lVQ3VzZXY2VjFxWFZBcVlxNjBuY1JrZ09ZV3d0dFk3X0pWS0Z3TEJvX1RzenkwaS1WSG9iUXZwVGxyaS01Rmt4YlpMRkhDcXM3ZFp2eVR4MTAxQUN2b3dCTmdIYm1iQVMxWm1CbjdPZWZQNlUtTUVCOEs5QzlYYnZPMHFxYU1fWXYyZE1nZk9vdFFWT2tPd2t2Z0NTdHpUWGJmNzlzNjA?oc=5
-
-- West Bengal: More than 50 workers trapped after coal mine explosion in Paschim Bardhaman district - BBC
-  West Bengal: More than 50 workers trapped after coal mine explosion.
-  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFa2R3ekhpVmhwV2pkelFZdWxQeTFGMkliSzJ0bnplMS1IUzBzek9FOG9USkpJM0NaVjgyd0ZjeGF2LWhyMWNKYkFtRGhtT3hZYlZzSEpGWlVzTGs?oc=5
+- India's flash composite PMI rises to 58.2 in December as orders pick up - Business Standard
+  India's flash composite PMI rises to 58.2 in
+  🔗 https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdGxZMW1GR1B5d1BDSXo4ekpCU3pHbmotMnVzWlRpTEZtV2dqMWpfUk54TlNXdkc2QXc2eWJRSDM2ZGhiS3pyVkNoSEZ6N19rVEhyMVFadjQ4SWpNUG9hTC1kZnVYWEh2S0NJWnV0dUFaWHlvV3M4MDZZN0pkcl90ZEJjVWNFUUprUHl6bkR0MTV0MGNXNWphcnk0UlBtNTlISDVZMG9KRmJZUTBjenMyeXVNd3hrNkh5VENGY1d3QVZCVXlYNGdwWk5KSFI4cnNfMlVPMtIB2gFBVV95cUxPUXVSSmxpbWlGazFCSzJoR29iblZBdFJqME1RM3VReEJ4M0tmbGN3MXc5a2RYWmdKY1lYb0diM1ZZYy1WdjR3eEVNQU9xX3lhZ3JRdl9vTTV2anpvM2F6SE9LYWJtZ0lJaXlaS1R4emxnNXgxMkV3NHkyVExvZ3JTLXEwNXpReGNyME5ZVXZ5WHNlZWdYdzV4OWdEVklKYW9Kdk9BSFc1c1R0WlpQZ1M5UXYwU0c1TDlTeGVCY3RRZndrYmVGQWtqdXlWY1pMSzdUMDk3WTF3R1J3Zw?oc=5
 
 - Buy HDFC Bank; target of Rs 1,850: ICICI Securities
   ICICI Securities is bullish on HDFC Bank has recommended buy rating on the stock with a target price of Rs 1,850.
@@ -249,4 +249,4 @@
   🔗 https://www.moneycontrol.com/news/technology/india-travel-trends-search-for-spiritual-destinations-surges-97-delhi-scores-highinquiries_17530161.html
 
 
-_Last updated: 2026-12-15 09:48:35 UTC_
+_Last updated: 2026-12-16 05:32:35 UTC_
