@@ -1,44 +1,88 @@
 # 📰 Daily News Summaries
 
-- Svatantra Microfin IPO: 'I am not selling anything' — Ananya Birla vows to keep over 51% promoter control
-  Ananya Birla says Svatantra Microfin also plans to gradually reduce its dependence on unsecured lending. The company aims to bring the share of unsec
-  🔗 https://www.livemint.com/companies/news/svatantra-microfin-ipo-i-am-not-selling-anything-ananya-birla-vows-to-keep-over-51-promoter-control-11797435472057.html
+- 'India To Buy Most Of Its Coal From US': Trump's Big $500 Billion Trade Claim - NDTV
+  'India To Buy Most Of Its Coal From US': Trump's
+  🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxNN1prbGRlNmZRSnRqVzRWQzh2N2tmSFJsTkw3bE5KT002R2tZMGlYOWNDSHE2U0hBRkFING5hWXdNMHZmVkRUVWJZc193RnhVSTJia2VFVThQd3kyRlNLNjNDeU9BYklFWi00RXdWYlhpeGJMZnlNNXMtb3ZWeFRRV2RvZnZRSk9sUnRkYUxYWU5DczI5N2x6ZkpzM2NtODNXRThGREJBbUROM1FjSU5wc1RZMNIBuwFBVV95cUxPSmgwckxQSU9nN0FyLUNfYXZSeXNNLWJfSzkwRVp2VzhpWVVjTV9qRGltVmVtbDQyNmRoYWl6akUzdGljZmV4ZEgxdUVXcVY3WG1OOFNEZTBhTnBIQ2w2SWxjNURfSjVxYnNQRWdsaXloU2Q2bHl0Nk1KcUUydnV1dFJMQy1qLUVycC1wQXgzUUQ4cFk5Y3dvMGlvTnFqSE1ITjVFWGhxaU43dWlMeHpBMmJ2MDh2emd1WDRJ?oc=5
 
-- AM Naik death: Sajjan Jindal, Amitabh Kant mourn L&amp;T veteran as they hail his legacy and leadership – ‘Nation builder’
-  L&amp;amp;T Chairman Emeritus AM Naik died in Mumbai at 84. He joined the company as a junior engineer in 1965 and rose to lead the conglomerate.
-  🔗 https://www.livemint.com/companies/people/am-naik-death-sajjan-jindal-amitabh-kant-mourn-l-t-veteran-as-they-hail-his-legacy-and-leadership-nation-builde-11797431411604.html
+- ‘Trump ko surrender, kar diya Narendra’: Congress slams PM on India-U.S. trade deal talks - The Hindu
+  ‘Trump ko surrender, kar diya Narendra’
+  🔗 https://news.google.com/rss/articles/CBMi2gFBVV95cUxQejRISVJ5UUlNak1COXZ3RTVYRExiYUFhWDVBX2hmSmUtVzBLN0tKWUdzT2hSdGtJLWxPbmo5Q3d2NGtPTURBdlZ2SU5jaWVxQWVrNm5mQjYwcm9UVkllTGlTSEZNTFNSbzNEVHBHRGg2WTVhdFJwZGJGeWNrZF9IQkxfTmRZTWdENktzWmZGMkhwZjdsd19uaEZLUVhYbnpmNUZLVU1JM1hBRjd5T1pqaENZNlZOdkJRWHhleENBMjkxX3BnYWY5OXdmSzJLckUyMkt2OUlYZ2M0d9IB4AFBVV95cUxPY0RxTzAxZ1pVNDVXTmV4OTA4VWdKaVFuUGFJaS1FSWhyUW9wTW9ibGthdFJqRDU1eldwSjVKVWxMQ3diamZNMFJfaFhBZGtHd2VLMmlpWnR6azN4WERLQW9pLXpiY01rUFdyZlhkUnVmNEs3SGdRQ2ptV1UzeU16UnJYTzJaWG1YQlU4eFF6eG83SGtVREUzTjh6NkRJaFJzRzBxUV9wZV9LWU1PbjlUbk4zeVVHR3R0dkZnTVB5YzlGaDYwcTlKOW0ycHVsVFZNdUF1azAzWnhqTDRTd3B5RQ?oc=5
 
-- Who was AM Naik? Junior engineer to L&amp;T chairman emeritus, the man who spent 58 years transforming the engineering giant
-  Anil Manibhai Naik, who joined L&amp;amp;T as a junior engineer in 1965 and rose to become its chairman, died at 84. Across
-  🔗 https://www.livemint.com/companies/people/who-was-am-naik-junior-engineer-to-l-t-chairman-emeritus-the-man-who-spent-58-years-transforming-the-engineering-g-11797431214151.html
+- India, US sign joint statement wrapping up interim trade deal talks; Trump, Modi hail new chapter in ties | India News - Hindustan Times
+  India, US sign joint statement wrapping up interim trade deal talks; Trump, Modi hail new chapter in
+  🔗 https://news.google.com/rss/articles/CBMi3wFBVV95cUxQckxIaGQ0VTFrcHhsOW5DOXRBSXpHZVFMM0twVU5jZUdsNm9jZUVWTmN5eldDX3llOURvT3hGd0Y2X2JxMldmU3N4bnBxeE5IMnI3WlpZcTQyaXYxNTFfeEt3aE1Ga3JOVEtQblJsYlNiQllsUGFWZ044QWk4emhtVzFwV3dXUkV2V1J3MXBsYnI5MlVnTXVlbVFGSkhZOWg0UEJIRDFsbjZhdDRGU2hGeUYyS0lPZ3hrbnlUWEw0VnUxbU1vTWpZeVZaT3hNSFUtaWRCMjNhb185WERiLVk40gHkAUFVX3lxTFB5enNPTENYT1dWVlVuY2d5UEpvSTZjYzFCdEpYcVN6c2xzeElIMVN5SnQ2czltX3ByVHJpR01fM21ERmt3a09heXNBUmpxSWIwOUg0S1FiSzBGbnUwMmlzRTYzVXVuTEE1aW9TUzgzZFhHR3c5b3gtaHJBNXhRUFRtakZtZFhzbno3cU9PVXVGbDJHc19EUm5PbGs4amNsYTd2cWZVVzRUUjRVaFVETU5Ebl9CcnBxQndDaklfcTUyeXg1OHVuYzhDbUJmZ0VjNGdlRFdCV21oa3pTeGNrdllicFZiMA?oc=5
 
-- YouTube sharpens child safety focus in India as NCPCR readies social media rules
-  YouTube outlined child-safety measures in India, including limits on repeated exposure to sensitive content. The company said discussions with parents shaped its
-  🔗 https://www.livemint.com/companies/news/youtube-sharpens-child-safety-focus-in-india-as-ncpcr-readies-social-media-rules-11797429425742.html
+- "World Should Learn From India": Ex-Norwegian Minister Praises Tamil Nadu's Tiger Rescue, Minister Responds - NDTV
+  "World Should Learn From India": Ex-Norwegian Minister
+  🔗 https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWEQtOHpkWl92VTlPQUJubjBscVEwVU9sNlhTOVNqZ2RjMU11aF92NWRMMm0yVGpCdHpma19xY1c5b1dPVlBNX0tPYllhNGdDdGNtN2lNUlpDd1ZMZjh5N1hlN0RpZHRFOVRENjFPUzBidVIzREd5MVI4QnpBSGhXeG1JbEE0VTdZdkw4Y1pfclMxY09WZmIzQ0FzZEFIVGpHazhVSXRNWGlPNTdsaWRsWGV0WXFqQ2cySkRIMENTeHlKMk5pdjdNUDh2eXRoUy1nS1pnaUt4UnBWLUXSAeMBQVVfeXFMTVVqblVaemQycm9uTFFKcks0cDBuWGxIX1ZGcldRSWRiUWpCNk1kQzNmOXlUNEt4emFoOUhIVkJ0cDgyOE5oc3lVRDFtX0JkaklwaDNxOWdNWkFldVYwVG1oNGZpWGFVUHozUjE5b0Rrd0VDVzQ2OExVY1NvbTZXXzZFc05waUIwMFhKOUZiT0hFOU82Mm1TeHZndW9yRDJSMDhBc3NBYjQzZFp4NnBvNlZvWlhpblZKUWtjb1NJWk5tSDkwYkVkRVNpQlBWMHZOZ2NpeXhLa24wNWVhX2xKQzY4bXM?oc=5
 
-- SpiceJet revival: Laxmi Prasad's Cow Group to submit €3 billion turnaround plan to MoCA on December 18
-  Laxmi Prasad's Cow Group will submit an Expression of Interest for Spice
-  🔗 https://www.livemint.com/companies/news/spicejet-revival-laxmi-prasads-cow-group-to-submit-3-billion-turnaround-plan-on-december-18-11797428139160.html
+- India-EU Trade Deal Live Updates: PM Modi Signs "Mother Of All Deals" In Brussels - NDTV
+  <ol><li><a href="https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTlFoVVF3NVhod3loSk9BR3RLQXVqTk4wU29rbmdOeEF6aFJCNmc1OUNIX2pqX2dRa19FSlRuU0N0R3hqWXBLM2VNMU12cHlQWUFvX3FMWE4wUm1wZjZWczRxREQyQWxUVm
+  🔗 https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTlFoVVF3NVhod3loSk9BR3RLQXVqTk4wU29rbmdOeEF6aFJCNmc1OUNIX2pqX2dRa19FSlRuU0N0R3hqWXBLM2VNMU12cHlQWUFvX3FMWE4wUm1wZjZWczRxREQyQWxUVm5jVGQ0YVgxZWpvd0xtdHFkc1o5U1BYTW1wT1lJcFU4eXU2Qm1Yajl1U3R1Uk02UVpHWHN0aFBfMzZiMnVSWU1LWVk2MDFwc19DMkRhRzNKVm9UY1YwVDhKOUFrQ3d1Y3Vkcm13SGxfcllOMzU1eWQwWmJWNExmQW1jVDlyeXVjTXJid0lYZ2HSAfgBQVVfeXFMTi1fVmVGaUlTbE1YdG1ka0VxMHgtRi0wb1ZlOVh6YlJNMGNYeFVCeElpdmgwVzVDVjZoZWtJa3FGNDBvNHJPc3RSNEluUkxMVndUVkxPZFBUSGw2SG5faWlxdzM1cTJFeldGVnZsV2JGTGc5OVc0Q2xwT1pXZnZRdkxUV1ZqRnhVRVp1SVYtN3VJX09RUkNzM2hMT2NmUVJYVFNRM1VkUXMzUDRqb1JHNlhKMzh1TVhHZGJyT3NLUkhVSlV0NjV5Mm9CeXVGWWdTdFFXMV9qamN5OGh2b1MtSEpTUk8tOGhsX3loaFJCR1JnYjBXMnBBRk4?oc=5
 
-- Micron Technology stock: Why did shares surge over 7.5% after $8.5 billion Apple deal? Stock up 173% in 2026
-  Micron shares rose 7.6% after the company and Apple announced agreements involving about $8.5 billion in memory purchases. Micron will invest $1 billion to expand its
-  🔗 https://www.livemint.com/market/stock-market-news/micron-technology-stock-why-did-shares-surge-over-7-5-after-8-5-billion-apple-deal-stock-up-173-in-2026-11797437877067.html
+- Introducing AI @ Work - MIT Technology Review
+  MIT Technology Review
+  🔗 https://news.google.com/rss/articles/CBMifEFVX3lxTE9CX1hzWk9RVHZWN0Y0Qk5xZmtLTnE3a2JtMzRuSk8wRTRSOXJacHlZX0w3Mi1TTDd2R3VWY2YtS1B1RGwtaHBRNmY5NjFfMnM2aXJWZmdJLWY5X2hBaHBhOHFkaWZXRUdVUUlKLTQxQXFhczRTTnA1Y0JHM2bSAYIBQVVfeXFMT2gwME5ZWkd0N1ZReGowcFJrNzZFZVR0NU10VmtJN3lMSEVxM3ltdWVaUC1mSUhpVlNfTXctaFNodkxlNHhrSVBhdDAtb1BPN0dvdVRNVTJaNnZUZzRRZFpNeVVKUkJfOXo0R2RyQVVaYzEtS19GbklUdXBPaGktcHNJdw?oc=5
 
-- Honasa Consumer block deal: Peak XV, Sequoia among investors likely to sell 10% stake: Report
-  Honasa Consumer shares may be in focus after a reported block deal in which investors plan to sell 9.9% of the company. The potential sale follows an 84.4% share
-  🔗 https://www.livemint.com/market/stock-market-news/honasa-consumer-block-deal-peak-xv-sequoia-among-investors-likely-to-sell-10-stake-report-11797434390378.html
+- Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned - CNBC
+  Anthropic CEO Amodei says AI technology is 'unp
+  🔗 https://news.google.com/rss/articles/CBMieEFVX3lxTE1YNk1iM0VJb2dQTXN2MFhQRlp5QTdWNDEwUFVJRS1nRWJvcU5pV1BGVkZKVWxPc1BzMTQ2WXNkUDdpS1BRWE9JZzc2YTJGVGRRMDIyZzZvY1dzSnF4YjUtYU4wemZuZVRKaWtIdVVhTXpkRVhTUV9UVNIBfkFVX3lxTE9Ic01TRUJKcWNuVXFBNzZqVmRiTkxMMlgwQndNc0tQZGVRV1NCalJraWxlT0VuMGFSN24wQnQwbWNJSE41aTVKZEdGS0JvRk0zMmxrX0tHTzdwQ3ZET2FJOTFXUE5SWnZOUjZtdFgxVTFMbXAtVTJGek9HeWxFUQ?oc=5
 
-- Will Nifty hit 29,500 level in 2027? Jefferies sees Indian stocks outperforming emerging markets - Know full details
-  Jefferies' optimistic outlook comes amid renewed foreign investor interest in Indian
-  🔗 https://www.livemint.com/market/stock-market-news/will-nifty-hit-29-500-level-in-2027-jefferies-sees-indian-stocks-outperforming-emerging-markets-know-full-details-11797428815381.html
+- US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI - BBC
+  US states sue OpenAI, Anthropic and
+  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE82RUtkY1ZiYkc1aUhsXzJJSWJnTEtmWm9yYXhjdUlRV0U3ZUZjVHQ0MWpNekstT1JfcXZYcllXQktwamg4X3BaVk51bGlONU1qSU56S3RES2pvNjA?oc=5
 
-- ₹1 lakh invested in this pharma stock at the start of 2026 would be worth over  ₹2 lakh today. Do you own it?
-  Divi’s Laboratories has emerged as the Nifty 100's top performer, gaining about
-  🔗 https://www.livemint.com/market/stock-market-news/divis-laboratories-rs-1-lakh-invested-in-this-pharma-major-at-the-start-of-2026-how-much-would-it-be-worth-today-11797431727168.html
+- Google agrees to $1bn settlement over AI use in schools - Al Jazeera
+  Google agrees to $1bn settlement over AI
+  🔗 https://news.google.com/rss/articles/CBMioAFBVV95cUxQM1JjYl9UNGhlNURzRkdza0xCYngwVmp5Rm1Od3dyZDMzcllSb2JZVDZVWXhPRndoVHRkTUt2d1A2SkV5X3drRkFJN2NQcUdfZ2JoZlVXTmhuV0RwN0lBS09GWm0tLXhLaE15aERhajRCdE16cFRkYjRNVkx3dktTY08yZUR3azN1YlJ6aW5nYUVfSUtUQVlKRnc4eWlKc25w0gGmAUFVX3lxTE80ZGFHN0hCWG45Tk82OWJTekZKWXR3VWJ4OUNXSXRpZUZaQVBMRVZFcTdpejFBUFQyQWNXMFVCN0dZYmpIanp1Nnp1aUIzMWlONWI0WmNUVlo3WE9CTGNGNVNYMHRYdHlHOG1kR2JqMElfNkxrVjJ1U3pXUDYzQUtCbmtiR3YwLXJkellsUmY5b1pkNENjUjRGWEN2d3o5S0pES2JleFE?oc=5
 
-- Stocks to buy tomorrow: Lupin, HAL, Groww, Bajaj Auto; check price targets
-  Harish Jujarey of Prithvi Finmart has recommended four stocks to buy for swing trading. Lupin, HAL, Groww
-  🔗 https://www.livemint.com/market/stock-market-news/stocks-to-buy-tomorrow-lupin-hal-groww-bajaj-auto-check-price-targets-11797428731089.html
+- Centre mobilises global expertise, Army and AI technology to rescue trapped miners; toll at 18 - The New Indian Express
+  Centre mobilises global expertise, Army and AI technology to rescue trapped miners.
+  🔗 https://news.google.com/rss/articles/CBMi7AFBVV95cUxPMldVNEtZUWlObG51OHg1NnR3V0IwWVQ1a2l5bDFORDFqM2FIVWlEaFBCYi1QbVVrVXhjTFFwREw4c1dBNk1nd0g3V25Tc3UzbzZVSEl4OGY0YW9scnkycWNVODVfTUNybUswZS1QU082OUhLQ3AwRUZrblY4RXZaNS1qcnAzWXJOVE5mQUJLWUxiYVJwUDhXMWNYbkJFTXVMQjhjNXZzOGl2TFduejlRZmMxUFFJS0NlY2ViRHFNTTBLSjVrLUhFaVhKWFFNU1RyTE9BamE3VEhsaURYeWNaSXkwRnM3OHJEckYwSNIB-gFBVV95cUxQd3FRZ1h0d3pvNnptd1BsMDA3RVRSVHAzUzNqUTdZRlZmVHVPOXM1UFFoaG83YUJGY2k2bC04TEdkMDJXS29PQjBFUEhiLTc0UkhLenF2c0o3TXFCVlFlaG9PdmItYmZibGluUndmcXV2ZzFabjlKcW9MVzhnQTdvRUZQbkx4aHRSNy1Vb3ltX0lSeWJEZmVXS043WTIxSDltN0NSWlZwcG0xelk3ZlV4b2pCYkpUYV9PQUJoU2xLblRyRnVyRXBUMGpYREVuLWdmVm1DRldEQU92Qkc3ZG5HTnZYekNlZUZrVXRkc2xvaUpEU3RCYjMzM0p3?oc=5
+
+- Google says it will let schools turn off its AI features following a $1B settlement
+  Google says it will let schools turn off its AI
+  🔗 https://www.livemint.com/companies/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement-11797456758820.html
+
+- US Backs Fervo’s Geothermal Expansion With $4.3 Billion Loan
+  The Trump administration is offering Fervo Energy Co. $4.3 billion in financing to expand a Utah geothermal energy project.
+  🔗 https://www.livemint.com/companies/us-backs-fervo-s-geothermal-expansion-with-4-3-billion-loan-11797450100099.html
+
+- Kwality Wall’s India to acquire ‘wellness’ ice-cream brand Go Zero for  ₹430 crore
+  The ice-cream company, spun off from former parent HUL in December last year, will acquire 63.67% of SKKY Desserts.
+  🔗 https://www.livemint.com/companies/news/kwality-walls-india-wellness-ice-cream-go-zero-acquisition-11797445589532.html
+
+- Ramps valuation soars to $78 billion as investors bet big on AI fintech
+  Ramp's valuation soars to $
+  🔗 https://www.livemint.com/companies/ramps-valuation-soars-to-78-billion-as-investors-bet-big-on-ai-fintech-11797447201525.html
+
+- Apple, Micron join hands in $8.5 billion deal to make advanced memory chips in US amid Trump's manufacturing push
+  Apple and Micron signed an $8.5 billion deal for US-made advanced memory chips. Production is expected to begin in 2028, while Micron plans to invest more
+  🔗 https://www.livemint.com/companies/news/apple-micron-join-hands-in-8-5-billion-deal-to-make-advanced-memory-chips-in-us-amid-trumps-manufacturing-push-11797443692070.html
+
+- Arabica coffee lower as exchange stocks climb, robusta gains
+  Arabica coffee lower as exchange
+  🔗 https://www.livemint.com/market/arabica-coffee-lower-as-exchange-stocks-climb-robusta-gains-11797455016180.html
+
+- Dollar scales new highs on hawkish Fed projections, fresh US data
+  Dollar scales new highs on
+  🔗 https://www.livemint.com/market/dollar-scales-new-highs-on-hawkish-fed-projections-fresh-us-data-11797453458839.html
+
+- US stocks jump, powered by tech shares
+  US stocks jump, powered by
+  🔗 https://www.livemint.com/market/us-stocks-jump-powered-by-tech-shares-11797451039924.html
+
+- Gold, silver extend slide: Four developments investors need to watch
+  Gold and silver prices fall sharply on Comex; silver drops nearly
+  🔗 https://www.livemint.com/market/commodities/gold-silver-extend-slide-four-developments-investors-need-to-watch-11797445247464.html
+
+- Patanjali Foods shares in focus: What investors need to know about the  ₹965 crore buyback at  ₹400 per share
+  Patanjali Foods board approved a share buyback of up to  ₹965 crore. Promoters and related parties are excluded. The company could repurchase up to 2.41 crore shares.
+  🔗 https://www.livemint.com/market/stock-market-news/patanjali-foods-shares-in-focus-what-investors-need-to-know-about-the-rs-965-crore-buyback-at-rs-400-per-share-11797443288839.html
+
+- iPhone 17 vs Galaxy S25 Ultra vs Vivo X500: How do their prices, features and specifications stack up? Details here
+  The Samsung Galaxy S25 Ultra, Apple iPhone 17 and Vivo X500 offer distinct flagship strengths in India. Samsung pairs versatile cameras and S Pen support with a discounted price. Apple brings its A19 chip and iOS
+  🔗 https://www.livemint.com/technology/iphone-17-vs-galaxy-s25-ultra-vs-vivo-x500-how-do-their-prices-features-and-specifications-stack-up-details-here-11797443658918.html
 
 - AI anxiety moves from layoff worries to existential fears
   AI anxiety moves from layoff
@@ -56,9 +100,29 @@
   Ministry of Electronics and Information Technology (MeitY), through Software Technology Parks of India (STPI), has established an incubation centre in Dehradun to help startups develop indigenous technologies
   🔗 https://www.livemint.com/technology/meitybacked-centre-in-dehradun-to-help-startups-build-indigenous-industry-4-0-technologies-11797404350927.html
 
-- UKs Burnham highlights risks to financial system to underline cyber threat
-  UK's Burnham highlights risks to
-  🔗 https://www.livemint.com/technology/uks-burnham-highlights-risks-to-financial-system-to-underline-cyber-threat-11797400902137.html
+- Stock Market Close: Sensex falls 923 pts, Nifty ends at 25,668; FMCG, metal sectors defy slump - Business Standard
+  The Sensex fell 923 pts, Nifty ends at 25,668
+  🔗 https://news.google.com/rss/articles/CBMi9gFBVV95cUxQdTV4bElPZVFzYUhSYmRwcWN2MmhrUkFnRVNRZVRNZm04QTdualZCSWNzNl9qTjcyWGdDU0JlY0VfU1BpMGNaMWR3Mmljc1N5T3ZqN1Q5b2U4ODh6aE9lZVo1V3gwMGMzT1I1aloxQ1EweUZGVWN2U0g4b3lvaDFWSS1MYkxnTzY5dW1zVnJEVzRpSmczWDBMeERjWkJJbV9RWWF1b25haDN5Ynp6emJuSWVCdnNtVVJzNnRtUnhQYW9URmlTTzFESTQ5U3lxQWdKdWVhNUdZNHdHc2wya0NVbmxLVnBLUlkxU1VIRnJRWWNuOHpPdnc?oc=5
+
+- US Stocks Rise With Tech Higher; Dollar Advances: Markets Wrap - Bloomberg
+  US Stocks Rise With Tech Higher;
+  🔗 https://news.google.com/rss/articles/CBMilAFBVV95cUxOcnNRWUg2aEx6OU5RRFdCR0RISDl1bU5RS3hETzRWUkYxUmlXdjczWVVPWU5CX1UwdFpiYzRJZWdrQm1CY1gtZUxOclh0cVVIbnpGNFZEV0NWdHd4UWVHZ3dRcmZ3LWVScDJRSjE3TXVoQzFwdmEtdVY5ZEg3RjRneHZ5NC1EaGhuYW1CTzB2RFRvalJU?oc=5
+
+- Stock Market Today: Nasdaq Rises as Chip Stocks Bounce Back — Live Updates - WSJ
+  The WSJ reports that the Nasdaq rose on
+  🔗 https://news.google.com/rss/articles/CBMihwFBVV95cUxPdTRCbXNJYVROWUtGYTlHNEg0UWxlY2doTG1lc0JjeG9sX19RLUlCbWZKb1FZMHRpeWN3QTFsejJaeTliUlE4QUxWVXVYS2JiQVN1UnhEZjRuSFB6dzNoT0I2ZnBPU01ZR21PZjNkNFBzUGY4TnFfZzY2QkdMekJrcVV5cU1IVHM?oc=5
+
+- US markets open mixed: NASDAQ and S&P 500 rise, led by tech stocks; Dow Jones dips 100 points - Upstox
+  US markets open mixed: NASDAQ and S&amp;P 500 rise,
+  🔗 https://news.google.com/rss/articles/CBMi7AFBVV95cUxOeWl4ZFpacU9GekNuMTA0T2NjT3lRa0dTbjZ4X1JVS1pnYW5uSW9FeFN5N3NZYXdpZGNUVUdfMFIzajJsbGpKdlpzeGt6SExsbV9tcWpmYjNSSFZSaDdvX2NEMzRLNkxpdVN2N2ozN3ZIRVRsZE1sTEc3OUdkYy05T0dCUnFyQ2FiQVYwRUh3bXVIa0Z3eV9tLV9hcVJFYkZtZkNSMVNDVTRaYms5S0V6NGN2ZzZHVk04cHN2NFQtNGU2am9Lak5kUlozZHhxakVnRzlaQWxNeHJZZFNzVkdORF9GNWh5RkFnNWxiRw?oc=5
+
+- AI Leads Bounce With Lutnick, Micron Due; 7 Stocks In Buy Areas - Investor's Business Daily
+  Investor's Business Daily reports that Micron Due and AI
+  🔗 https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTE1HRnV6QTN4WTNRYjhHNmVZZU9nN0E1TUdYWGVScEgtcjJyT0xHYkNNVWpCLU5UVHpORE1FN1czNE9DdzdJZVFLalV2VXRwV0hjbTJQNFI1RHdjcHV0MThHMU5PRTF3clZDLWhnOEtnNTNRQWNYU3daQkViSVZ5aVRpZ0hRZGFFNl8yTldGWXFqN3J2clpFZ2ZUZjRkNVJuLTgtd0JEMG0yS1lnZG5GWTJncG8yZWU5VWtMWnVRMHRnd2plVWtpaXhYZUotRXBOa3hN?oc=5
+
+- Carlsberg India secures Rs 1,102 crore from anchor investors; Rs 3,673-crore IPO all set to open
+  Carlsberg India has raised Rs 1,102 crore from 98 anchor investors, including BlackRock, Goldman Sachs and Morgan Stanley. The offer is entirely an offer for sale
+  🔗 https://economictimes.indiatimes.com/markets/ipos/fpos/carlsberg-india-secures-rs-1102-crore-from-anchor-investors-rs-3673-crore-ipo-all-set-to-open/articleshow/136799413.cms
 
 - Market Trading Guide: Lupin, Allied Blenders among 5 stocks to buy on Thursday for strong returns
   Analysts recommend five stocks for Thursday, including Lupin, Allied Blenders, Lotus Developers, Swan Corp and Britannia. Indian equities corrected sharply amid global risk aversion, technology stock weakness
@@ -76,29 +140,37 @@
   The government repurchased 1.25 trillion rupees of bonds due in 2027-28 from the Reserve Bank of India. The central bank reported prices ranging from 95.78 to 102.20 rupees. The transaction spreads repay
   🔗 https://economictimes.indiatimes.com/markets/bonds/india-swaps-fiscal-2028-maturity-bonds-with-central-bank-for-longer-dated-securities/articleshow/136792627.cms
 
-- HSBC takes $8.5 billion equity hit in change to how it values BoCom stake
-  HSBC plans to cut its reported equity by $8.5 billion after changing how it accounts for its 16% stake in BoCom. From January 1, 2027, the bank will value the holding at market prices.
-  🔗 https://economictimes.indiatimes.com/markets/us-stocks/news/hsbc-takes-8-5-billion-equity-hit-in-change-to-how-it-values-bocom-stake/articleshow/136792573.cms
+- 'India To Buy Most Of Its Coal From US': Trump's Big $500 Billion Trade Claim - NDTV
+  'India To Buy Most Of Its Coal From US': Trump's
+  🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxNN1prbGRlNmZRSnRqVzRWQzh2N2tmSFJsTkw3bE5KT002R2tZMGlYOWNDSHE2U0hBRkFING5hWXdNMHZmVkRUVWJZc193RnhVSTJia2VFVThQd3kyRlNLNjNDeU9BYklFWi00RXdWYlhpeGJMZnlNNXMtb3ZWeFRRV2RvZnZRSk9sUnRkYUxYWU5DczI5N2x6ZkpzM2NtODNXRThGREJBbUROM1FjSU5wc1RZMNIBuwFBVV95cUxPSmgwckxQSU9nN0FyLUNfYXZSeXNNLWJfSzkwRVp2VzhpWVVjTV9qRGltVmVtbDQyNmRoYWl6akUzdGljZmV4ZEgxdUVXcVY3WG1OOFNEZTBhTnBIQ2w2SWxjNURfSjVxYnNQRWdsaXloU2Q2bHl0Nk1KcUUydnV1dFJMQy1qLUVycC1wQXgzUUQ4cFk5Y3dvMGlvTnFqSE1ITjVFWGhxaU43dWlMeHpBMmJ2MDh2emd1WDRJ?oc=5
 
-- India aims to achieve 100 gigawatts of nuclear power capacity by 2047, says PM Modi at G20 Leaders’ Summit - News On AIR
-  India aims to achieve 100 gigawatts of nuclear power capacity by 2047, says PM Modi.
-  🔗 https://news.google.com/rss/articles/CBMioAFBVV95cUxNM2Nndm5zMmdwMF9hYkFINnQtTFhFak1kS0hSN0RZWWcwWkt6c0J1LXhvbFlfTXZkQlZFcWozVGhaNkQtRHdsU1l1NmE1TjRSZ1RIUTZSZ29ZZVNGWG9WUTJGTVBnOVBtZmY3aWpmQVl4NkpQbUFra19Iek5kdDYzZ3FwcUhaSVhra1JmUjhRX29CNDNxMXEyMDdRMS1kU0pZ?oc=5
+- ‘Trump ko surrender, kar diya Narendra’: Congress slams PM on India-U.S. trade deal talks - The Hindu
+  ‘Trump ko surrender, kar diya Narendra’
+  🔗 https://news.google.com/rss/articles/CBMi2gFBVV95cUxQejRISVJ5UUlNak1COXZ3RTVYRExiYUFhWDVBX2hmSmUtVzBLN0tKWUdzT2hSdGtJLWxPbmo5Q3d2NGtPTURBdlZ2SU5jaWVxQWVrNm5mQjYwcm9UVkllTGlTSEZNTFNSbzNEVHBHRGg2WTVhdFJwZGJGeWNrZF9IQkxfTmRZTWdENktzWmZGMkhwZjdsd19uaEZLUVhYbnpmNUZLVU1JM1hBRjd5T1pqaENZNlZOdkJRWHhleENBMjkxX3BnYWY5OXdmSzJLckUyMkt2OUlYZ2M0d9IB4AFBVV95cUxPY0RxTzAxZ1pVNDVXTmV4OTA4VWdKaVFuUGFJaS1FSWhyUW9wTW9ibGthdFJqRDU1eldwSjVKVWxMQ3diamZNMFJfaFhBZGtHd2VLMmlpWnR6azN4WERLQW9pLXpiY01rUFdyZlhkUnVmNEs3SGdRQ2ptV1UzeU16UnJYTzJaWG1YQlU4eFF6eG83SGtVREUzTjh6NkRJaFJzRzBxUV9wZV9LWU1PbjlUbk4zeVVHR3R0dkZnTVB5YzlGaDYwcTlKOW0ycHVsVFZNdUF1azAzWnhqTDRTd3B5RQ?oc=5
 
-- Energy Security, Fossil Fuels, AI: What PM Modi Said At G20 Summit In Miami - NDTV
-  PM Modi spoke at the G20 Summit in Miami, Florida
-  🔗 https://news.google.com/rss/articles/CBMipgFBVV95cUxOa0llZ0lnMm5EVXJ1Z1NUZzFTU2hKdVFjbXp3dTQ5SG1tdEhId1BoTktyY19Zc3pxNW9hcVFseEpjemRfRWdpcnJPc0g4QW40NDlXbHYtQzYtVTQwODh4NGZDMDdoV1FPRWQ5Sjdsb2owd2U4TnpqZ0htVVNXdFROTWxVRWNSLXVpSk5tT3JBQ3JRS21MTmJYZFkwVkthQUNoWUt6c3ln0gGuAUFVX3lxTE5lOFNQaEpGVE0zZ1liVThMRERTY0J3ejNkRE94WWN1SmNKdVUyOE5vOGNqaFdoU09FWmhxMEdjejNfTXNJNlYtUHdKX3M4VUo2NktfSHp3UF9VODFwT0JaUl9LY1JubUpCM1F4enEyZm5DTS0zRGZtalY2T3hWQUdNWmEwTkhweUE4b2NnblloX3FPTGtHVkxBUFJtS3Jjd0NoR3pXMFhfdDY4T0RYUQ?oc=5
+- India, US sign joint statement wrapping up interim trade deal talks; Trump, Modi hail new chapter in ties | India News - Hindustan Times
+  India, US sign joint statement wrapping up interim trade deal talks; Trump, Modi hail new chapter in
+  🔗 https://news.google.com/rss/articles/CBMi3wFBVV95cUxQckxIaGQ0VTFrcHhsOW5DOXRBSXpHZVFMM0twVU5jZUdsNm9jZUVWTmN5eldDX3llOURvT3hGd0Y2X2JxMldmU3N4bnBxeE5IMnI3WlpZcTQyaXYxNTFfeEt3aE1Ga3JOVEtQblJsYlNiQllsUGFWZ044QWk4emhtVzFwV3dXUkV2V1J3MXBsYnI5MlVnTXVlbVFGSkhZOWg0UEJIRDFsbjZhdDRGU2hGeUYyS0lPZ3hrbnlUWEw0VnUxbU1vTWpZeVZaT3hNSFUtaWRCMjNhb185WERiLVk40gHkAUFVX3lxTFB5enNPTENYT1dWVlVuY2d5UEpvSTZjYzFCdEpYcVN6c2xzeElIMVN5SnQ2czltX3ByVHJpR01fM21ERmt3a09heXNBUmpxSWIwOUg0S1FiSzBGbnUwMmlzRTYzVXVuTEE1aW9TUzgzZFhHR3c5b3gtaHJBNXhRUFRtakZtZFhzbno3cU9PVXVGbDJHc19EUm5PbGs4amNsYTd2cWZVVzRUUjRVaFVETU5Ebl9CcnBxQndDaklfcTUyeXg1OHVuYzhDbUJmZ0VjNGdlRFdCV21oa3pTeGNrdllicFZiMA?oc=5
 
-- G20 Doral Declaration reflects India's economic priorities, says Assocham - Business Standard
-  G20 Doral Declaration reflects India's
-  🔗 https://news.google.com/rss/articles/CBMi1wFBVV95cUxNR1R1RFVSV2NpV0NBbS1lNGZtRzNwNnp5Vk4yVjJadzVvMmYtY1M5ajh6eV9xYlc5bzR3LUI3dkkxcHRGdkQ0TTdHTHJXcXBOQW1pU09ybTRkLUg3ZGtBSm1wR0lzd0QtTmJGUlFtaS00NVczYXA1Umgya1E4c2NYenpmODc4SjhfMUVwU3FEai1nbFZNQ1plQzFlSFFNbWhmSUdOOUdwN1liaFk4VjZ4c2N6Wm5SX3dkVWNPa1FjLWhlbmlzb2VBbnkxYmYxQXpmSkVmUVVURQ?oc=5
+- "World Should Learn From India": Ex-Norwegian Minister Praises Tamil Nadu's Tiger Rescue, Minister Responds - NDTV
+  "World Should Learn From India": Ex-Norwegian Minister
+  🔗 https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWEQtOHpkWl92VTlPQUJubjBscVEwVU9sNlhTOVNqZ2RjMU11aF92NWRMMm0yVGpCdHpma19xY1c5b1dPVlBNX0tPYllhNGdDdGNtN2lNUlpDd1ZMZjh5N1hlN0RpZHRFOVRENjFPUzBidVIzREd5MVI4QnpBSGhXeG1JbEE0VTdZdkw4Y1pfclMxY09WZmIzQ0FzZEFIVGpHazhVSXRNWGlPNTdsaWRsWGV0WXFqQ2cySkRIMENTeHlKMk5pdjdNUDh2eXRoUy1nS1pnaUt4UnBWLUXSAeMBQVVfeXFMTVVqblVaemQycm9uTFFKcks0cDBuWGxIX1ZGcldRSWRiUWpCNk1kQzNmOXlUNEt4emFoOUhIVkJ0cDgyOE5oc3lVRDFtX0JkaklwaDNxOWdNWkFldVYwVG1oNGZpWGFVUHozUjE5b0Rrd0VDVzQ2OExVY1NvbTZXXzZFc05waUIwMFhKOUZiT0hFOU82Mm1TeHZndW9yRDJSMDhBc3NBYjQzZFp4NnBvNlZvWlhpblZKUWtjb1NJWk5tSDkwYkVkRVNpQlBWMHZOZ2NpeXhLa24wNWVhX2xKQzY4bXM?oc=5
 
-- India-EU Trade Deal Live Updates: PM Modi Lands In Belgium To Sign "Mother Of All Deals" - NDTV
-  India-EU Trade Deal Live Updates: PM Modi Lands In Belgium To
+- India-EU Trade Deal Live Updates: PM Modi Signs "Mother Of All Deals" In Brussels - NDTV
+  <ol><li><a href="https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTlFoVVF3NVhod3loSk9BR3RLQXVqTk4wU29rbmdOeEF6aFJCNmc1OUNIX2pqX2dRa19FSlRuU0N0R3hqWXBLM2VNMU12cHlQWUFvX3FMWE4wUm1wZjZWczRxREQyQWxUVm
   🔗 https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTlFoVVF3NVhod3loSk9BR3RLQXVqTk4wU29rbmdOeEF6aFJCNmc1OUNIX2pqX2dRa19FSlRuU0N0R3hqWXBLM2VNMU12cHlQWUFvX3FMWE4wUm1wZjZWczRxREQyQWxUVm5jVGQ0YVgxZWpvd0xtdHFkc1o5U1BYTW1wT1lJcFU4eXU2Qm1Yajl1U3R1Uk02UVpHWHN0aFBfMzZiMnVSWU1LWVk2MDFwc19DMkRhRzNKVm9UY1YwVDhKOUFrQ3d1Y3Vkcm13SGxfcllOMzU1eWQwWmJWNExmQW1jVDlyeXVjTXJid0lYZ2HSAfgBQVVfeXFMTi1fVmVGaUlTbE1YdG1ka0VxMHgtRi0wb1ZlOVh6YlJNMGNYeFVCeElpdmgwVzVDVjZoZWtJa3FGNDBvNHJPc3RSNEluUkxMVndUVkxPZFBUSGw2SG5faWlxdzM1cTJFeldGVnZsV2JGTGc5OVc0Q2xwT1pXZnZRdkxUV1ZqRnhVRVp1SVYtN3VJX09RUkNzM2hMT2NmUVJYVFNRM1VkUXMzUDRqb1JHNlhKMzh1TVhHZGJyT3NLUkhVSlV0NjV5Mm9CeXVGWWdTdFFXMV9qamN5OGh2b1MtSEpTUk8tOGhsX3loaFJCR1JnYjBXMnBBRk4?oc=5
 
-- India-EU FTA opens new farm export avenues, phytosanitary concerns remain - Business Standard
-  India-EU FTA opens new farm export avenues
-  🔗 https://news.google.com/rss/articles/CBMi1gFBVV95cUxQR2lHejBTa09DT2YzamQ0c1V4bFZSY2VyY0xqaXlEQWQ3aDZ4SzRoNEhIazhMcXhPenlKYkxVelRabkRnN0M3bUdvc3haaS1QTjRzZ05qT0tuWUVBa2ZfbTJWeVVDR3FXU3Bvci1MWGx4VjlGeDV2VWRyc2gtU1pNYnV1Zk1EaDB4ZWhTQmVLWWVCSFpRdFhRXzlvNDE4Q2I2b0QyakkwR2YxeXR1dTAwVlozT3lIXzFjMU1YYXFMdHBlWTJDVEJMRWJoRnRUY3l0eE83aWF30gHbAUFVX3lxTFBObVVwTHNwQ3ByTFBoeHIydHo1ZTZhdzlsZUVWWlZXd0Z6Zy13YkIwQUh1dzlPRTdXNDdJYTM0bGRuVXRZbWFnbzg0dGppVldCTThTLXNoRWpsTDVqSGozeXBRdjVYRm5YVmhrcC05NlVKQU80WkdjV0xRN2dGVkVQaElCajYxb0RIRTQ3SEc5RnFaZ1JGdnhDeUlqQkJrS0N6c1Nsek9FcUd4NU1wbkR3U0FCM2FMY3h0TkRiZnY0b0lOQ05UWGVzYkdWUGJZMzhpenJHdW1zaS1pUQ?oc=5
+- Kwality Wall’s To Pick Up 63.7% Stake In Go Zero At ₹600 Cr Valuation
+  Ice cream maker Kwality Wall’s (India) Ltd (KWIL) has signed an agreement to acquire a 63.7
+  🔗 https://inc42.com/buzz/kwality-walls-to-pick-up-63-7-stake-in-go-zero-at-%e2%82%b9600-cr-valuation/
+
+- Starlink Seeks Spectrum To Test India-Made Equipment: Report
+  Elon Musk-led satcom operator Starlink has reportedly asked the telecom department (DoT) for a two-year allocation of experimental spectrum.
+  🔗 https://inc42.com/buzz/starlink-seeks-spectrum-to-test-india-made-equipment-report/
+
+- Fibe Takes Its Unsecured Lending Bet To Dalal Street
+  Fibe began in 2015 as EarlySalary, offering credit to young salaried professionals. Today, the company founded by Akshay Mehrotra and&#8230
+  🔗 https://inc42.com/buzz/fibe-takes-its-unsecured-lending-bet-to-dalal-street/
 
 - Rapido Expands Its Food Delivery App Ownly To 8 New Cities
   Rapido has expanded its commission-free food delivery service, Ownly, to seven new cities beyond Bengaluru.
@@ -108,17 +180,45 @@
   Rapido is no stranger to a David-versus-Goliath battle. Having challenged India&#8217;s ride-hailing incumb
   🔗 https://inc42.com/features/2026-when-rapido-declared-war-on-swiggy-zomato/
 
-- [Update] InCred Shares End Debut Session 8.53% Above IPO Price On NSE
-  InCred Holdings Shares List At 0.77% Discount On BSE. Shares of InCred Financial Services, parent of lending tech unicorn, recovered.
-  🔗 https://inc42.com/buzz/incred-holdings-shares-list-at-0-77-discount-on-bse/
+- 'India To Buy Most Of Its Coal From US': Trump's Big $500 Billion Trade Claim - NDTV
+  'India To Buy Most Of Its Coal From US': Trump's
+  🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxNN1prbGRlNmZRSnRqVzRWQzh2N2tmSFJsTkw3bE5KT002R2tZMGlYOWNDSHE2U0hBRkFING5hWXdNMHZmVkRUVWJZc193RnhVSTJia2VFVThQd3kyRlNLNjNDeU9BYklFWi00RXdWYlhpeGJMZnlNNXMtb3ZWeFRRV2RvZnZRSk9sUnRkYUxYWU5DczI5N2x6ZkpzM2NtODNXRThGREJBbUROM1FjSU5wc1RZMNIBuwFBVV95cUxPSmgwckxQSU9nN0FyLUNfYXZSeXNNLWJfSzkwRVp2VzhpWVVjTV9qRGltVmVtbDQyNmRoYWl6akUzdGljZmV4ZEgxdUVXcVY3WG1OOFNEZTBhTnBIQ2w2SWxjNURfSjVxYnNQRWdsaXloU2Q2bHl0Nk1KcUUydnV1dFJMQy1qLUVycC1wQXgzUUQ4cFk5Y3dvMGlvTnFqSE1ITjVFWGhxaU43dWlMeHpBMmJ2MDh2emd1WDRJ?oc=5
 
-- Fibe IPO: TPG Pockets ₹210 Cr, Chiratae Fetches 10.1X Returns
-  TPG’s The Rise Fund III SF pocketed ₹209.7 Cr through the IPO of Social Worth Technologies. Chiratae Fetches 10.1X
-  🔗 https://inc42.com/buzz/fibe-ipo-tpg-pockets-%e2%82%b9210-cr-chiratae-fetches-10-1x-returns/
+- ‘Trump ko surrender, kar diya Narendra’: Congress slams PM on India-U.S. trade deal talks - The Hindu
+  ‘Trump ko surrender, kar diya Narendra’
+  🔗 https://news.google.com/rss/articles/CBMi2gFBVV95cUxQejRISVJ5UUlNak1COXZ3RTVYRExiYUFhWDVBX2hmSmUtVzBLN0tKWUdzT2hSdGtJLWxPbmo5Q3d2NGtPTURBdlZ2SU5jaWVxQWVrNm5mQjYwcm9UVkllTGlTSEZNTFNSbzNEVHBHRGg2WTVhdFJwZGJGeWNrZF9IQkxfTmRZTWdENktzWmZGMkhwZjdsd19uaEZLUVhYbnpmNUZLVU1JM1hBRjd5T1pqaENZNlZOdkJRWHhleENBMjkxX3BnYWY5OXdmSzJLckUyMkt2OUlYZ2M0d9IB4AFBVV95cUxPY0RxTzAxZ1pVNDVXTmV4OTA4VWdKaVFuUGFJaS1FSWhyUW9wTW9ibGthdFJqRDU1eldwSjVKVWxMQ3diamZNMFJfaFhBZGtHd2VLMmlpWnR6azN4WERLQW9pLXpiY01rUFdyZlhkUnVmNEs3SGdRQ2ptV1UzeU16UnJYTzJaWG1YQlU4eFF6eG83SGtVREUzTjh6NkRJaFJzRzBxUV9wZV9LWU1PbjlUbk4zeVVHR3R0dkZnTVB5YzlGaDYwcTlKOW0ycHVsVFZNdUF1azAzWnhqTDRTd3B5RQ?oc=5
 
-- VyomIC Bags $11.5 Mn To Manufacture Satellites
-  Bengaluru-based spacetech startup VyomIC has raised $11.5 Mn (about ₹106.5 Cr) in a funding
-  🔗 https://inc42.com/buzz/vyomic-bags-11-5-mn-to-manufacture-satellites/
+- India, US sign joint statement wrapping up interim trade deal talks; Trump, Modi hail new chapter in ties | India News - Hindustan Times
+  India, US sign joint statement wrapping up interim trade deal talks; Trump, Modi hail new chapter in
+  🔗 https://news.google.com/rss/articles/CBMi3wFBVV95cUxQckxIaGQ0VTFrcHhsOW5DOXRBSXpHZVFMM0twVU5jZUdsNm9jZUVWTmN5eldDX3llOURvT3hGd0Y2X2JxMldmU3N4bnBxeE5IMnI3WlpZcTQyaXYxNTFfeEt3aE1Ga3JOVEtQblJsYlNiQllsUGFWZ044QWk4emhtVzFwV3dXUkV2V1J3MXBsYnI5MlVnTXVlbVFGSkhZOWg0UEJIRDFsbjZhdDRGU2hGeUYyS0lPZ3hrbnlUWEw0VnUxbU1vTWpZeVZaT3hNSFUtaWRCMjNhb185WERiLVk40gHkAUFVX3lxTFB5enNPTENYT1dWVlVuY2d5UEpvSTZjYzFCdEpYcVN6c2xzeElIMVN5SnQ2czltX3ByVHJpR01fM21ERmt3a09heXNBUmpxSWIwOUg0S1FiSzBGbnUwMmlzRTYzVXVuTEE1aW9TUzgzZFhHR3c5b3gtaHJBNXhRUFRtakZtZFhzbno3cU9PVXVGbDJHc19EUm5PbGs4amNsYTd2cWZVVzRUUjRVaFVETU5Ebl9CcnBxQndDaklfcTUyeXg1OHVuYzhDbUJmZ0VjNGdlRFdCV21oa3pTeGNrdllicFZiMA?oc=5
+
+- "World Should Learn From India": Ex-Norwegian Minister Praises Tamil Nadu's Tiger Rescue, Minister Responds - NDTV
+  "World Should Learn From India": Ex-Norwegian Minister
+  🔗 https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWEQtOHpkWl92VTlPQUJubjBscVEwVU9sNlhTOVNqZ2RjMU11aF92NWRMMm0yVGpCdHpma19xY1c5b1dPVlBNX0tPYllhNGdDdGNtN2lNUlpDd1ZMZjh5N1hlN0RpZHRFOVRENjFPUzBidVIzREd5MVI4QnpBSGhXeG1JbEE0VTdZdkw4Y1pfclMxY09WZmIzQ0FzZEFIVGpHazhVSXRNWGlPNTdsaWRsWGV0WXFqQ2cySkRIMENTeHlKMk5pdjdNUDh2eXRoUy1nS1pnaUt4UnBWLUXSAeMBQVVfeXFMTVVqblVaemQycm9uTFFKcks0cDBuWGxIX1ZGcldRSWRiUWpCNk1kQzNmOXlUNEt4emFoOUhIVkJ0cDgyOE5oc3lVRDFtX0JkaklwaDNxOWdNWkFldVYwVG1oNGZpWGFVUHozUjE5b0Rrd0VDVzQ2OExVY1NvbTZXXzZFc05waUIwMFhKOUZiT0hFOU82Mm1TeHZndW9yRDJSMDhBc3NBYjQzZFp4NnBvNlZvWlhpblZKUWtjb1NJWk5tSDkwYkVkRVNpQlBWMHZOZ2NpeXhLa24wNWVhX2xKQzY4bXM?oc=5
+
+- India-EU Trade Deal Live Updates: PM Modi Signs "Mother Of All Deals" In Brussels - NDTV
+  <ol><li><a href="https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTlFoVVF3NVhod3loSk9BR3RLQXVqTk4wU29rbmdOeEF6aFJCNmc1OUNIX2pqX2dRa19FSlRuU0N0R3hqWXBLM2VNMU12cHlQWUFvX3FMWE4wUm1wZjZWczRxREQyQWxUVm
+  🔗 https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTlFoVVF3NVhod3loSk9BR3RLQXVqTk4wU29rbmdOeEF6aFJCNmc1OUNIX2pqX2dRa19FSlRuU0N0R3hqWXBLM2VNMU12cHlQWUFvX3FMWE4wUm1wZjZWczRxREQyQWxUVm5jVGQ0YVgxZWpvd0xtdHFkc1o5U1BYTW1wT1lJcFU4eXU2Qm1Yajl1U3R1Uk02UVpHWHN0aFBfMzZiMnVSWU1LWVk2MDFwc19DMkRhRzNKVm9UY1YwVDhKOUFrQ3d1Y3Vkcm13SGxfcllOMzU1eWQwWmJWNExmQW1jVDlyeXVjTXJid0lYZ2HSAfgBQVVfeXFMTi1fVmVGaUlTbE1YdG1ka0VxMHgtRi0wb1ZlOVh6YlJNMGNYeFVCeElpdmgwVzVDVjZoZWtJa3FGNDBvNHJPc3RSNEluUkxMVndUVkxPZFBUSGw2SG5faWlxdzM1cTJFeldGVnZsV2JGTGc5OVc0Q2xwT1pXZnZRdkxUV1ZqRnhVRVp1SVYtN3VJX09RUkNzM2hMT2NmUVJYVFNRM1VkUXMzUDRqb1JHNlhKMzh1TVhHZGJyT3NLUkhVSlV0NjV5Mm9CeXVGWWdTdFFXMV9qamN5OGh2b1MtSEpTUk8tOGhsX3loaFJCR1JnYjBXMnBBRk4?oc=5
+
+- 'India To Buy Most Of Its Coal From US': Trump's Big $500 Billion Trade Claim - NDTV
+  'India To Buy Most Of Its Coal From US': Trump's
+  🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxNN1prbGRlNmZRSnRqVzRWQzh2N2tmSFJsTkw3bE5KT002R2tZMGlYOWNDSHE2U0hBRkFING5hWXdNMHZmVkRUVWJZc193RnhVSTJia2VFVThQd3kyRlNLNjNDeU9BYklFWi00RXdWYlhpeGJMZnlNNXMtb3ZWeFRRV2RvZnZRSk9sUnRkYUxYWU5DczI5N2x6ZkpzM2NtODNXRThGREJBbUROM1FjSU5wc1RZMNIBuwFBVV95cUxPSmgwckxQSU9nN0FyLUNfYXZSeXNNLWJfSzkwRVp2VzhpWVVjTV9qRGltVmVtbDQyNmRoYWl6akUzdGljZmV4ZEgxdUVXcVY3WG1OOFNEZTBhTnBIQ2w2SWxjNURfSjVxYnNQRWdsaXloU2Q2bHl0Nk1KcUUydnV1dFJMQy1qLUVycC1wQXgzUUQ4cFk5Y3dvMGlvTnFqSE1ITjVFWGhxaU43dWlMeHpBMmJ2MDh2emd1WDRJ?oc=5
+
+- ‘Trump ko surrender, kar diya Narendra’: Congress slams PM on India-U.S. trade deal talks - The Hindu
+  ‘Trump ko surrender, kar diya Narendra’
+  🔗 https://news.google.com/rss/articles/CBMi2gFBVV95cUxQejRISVJ5UUlNak1COXZ3RTVYRExiYUFhWDVBX2hmSmUtVzBLN0tKWUdzT2hSdGtJLWxPbmo5Q3d2NGtPTURBdlZ2SU5jaWVxQWVrNm5mQjYwcm9UVkllTGlTSEZNTFNSbzNEVHBHRGg2WTVhdFJwZGJGeWNrZF9IQkxfTmRZTWdENktzWmZGMkhwZjdsd19uaEZLUVhYbnpmNUZLVU1JM1hBRjd5T1pqaENZNlZOdkJRWHhleENBMjkxX3BnYWY5OXdmSzJLckUyMkt2OUlYZ2M0d9IB4AFBVV95cUxPY0RxTzAxZ1pVNDVXTmV4OTA4VWdKaVFuUGFJaS1FSWhyUW9wTW9ibGthdFJqRDU1eldwSjVKVWxMQ3diamZNMFJfaFhBZGtHd2VLMmlpWnR6azN4WERLQW9pLXpiY01rUFdyZlhkUnVmNEs3SGdRQ2ptV1UzeU16UnJYTzJaWG1YQlU4eFF6eG83SGtVREUzTjh6NkRJaFJzRzBxUV9wZV9LWU1PbjlUbk4zeVVHR3R0dkZnTVB5YzlGaDYwcTlKOW0ycHVsVFZNdUF1azAzWnhqTDRTd3B5RQ?oc=5
+
+- India, US sign joint statement wrapping up interim trade deal talks; Trump, Modi hail new chapter in ties | India News - Hindustan Times
+  India, US sign joint statement wrapping up interim trade deal talks; Trump, Modi hail new chapter in
+  🔗 https://news.google.com/rss/articles/CBMi3wFBVV95cUxQckxIaGQ0VTFrcHhsOW5DOXRBSXpHZVFMM0twVU5jZUdsNm9jZUVWTmN5eldDX3llOURvT3hGd0Y2X2JxMldmU3N4bnBxeE5IMnI3WlpZcTQyaXYxNTFfeEt3aE1Ga3JOVEtQblJsYlNiQllsUGFWZ044QWk4emhtVzFwV3dXUkV2V1J3MXBsYnI5MlVnTXVlbVFGSkhZOWg0UEJIRDFsbjZhdDRGU2hGeUYyS0lPZ3hrbnlUWEw0VnUxbU1vTWpZeVZaT3hNSFUtaWRCMjNhb185WERiLVk40gHkAUFVX3lxTFB5enNPTENYT1dWVlVuY2d5UEpvSTZjYzFCdEpYcVN6c2xzeElIMVN5SnQ2czltX3ByVHJpR01fM21ERmt3a09heXNBUmpxSWIwOUg0S1FiSzBGbnUwMmlzRTYzVXVuTEE1aW9TUzgzZFhHR3c5b3gtaHJBNXhRUFRtakZtZFhzbno3cU9PVXVGbDJHc19EUm5PbGs4amNsYTd2cWZVVzRUUjRVaFVETU5Ebl9CcnBxQndDaklfcTUyeXg1OHVuYzhDbUJmZ0VjNGdlRFdCV21oa3pTeGNrdllicFZiMA?oc=5
+
+- "World Should Learn From India": Ex-Norwegian Minister Praises Tamil Nadu's Tiger Rescue, Minister Responds - NDTV
+  "World Should Learn From India": Ex-Norwegian Minister
+  🔗 https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWEQtOHpkWl92VTlPQUJubjBscVEwVU9sNlhTOVNqZ2RjMU11aF92NWRMMm0yVGpCdHpma19xY1c5b1dPVlBNX0tPYllhNGdDdGNtN2lNUlpDd1ZMZjh5N1hlN0RpZHRFOVRENjFPUzBidVIzREd5MVI4QnpBSGhXeG1JbEE0VTdZdkw4Y1pfclMxY09WZmIzQ0FzZEFIVGpHazhVSXRNWGlPNTdsaWRsWGV0WXFqQ2cySkRIMENTeHlKMk5pdjdNUDh2eXRoUy1nS1pnaUt4UnBWLUXSAeMBQVVfeXFMTVVqblVaemQycm9uTFFKcks0cDBuWGxIX1ZGcldRSWRiUWpCNk1kQzNmOXlUNEt4emFoOUhIVkJ0cDgyOE5oc3lVRDFtX0JkaklwaDNxOWdNWkFldVYwVG1oNGZpWGFVUHozUjE5b0Rrd0VDVzQ2OExVY1NvbTZXXzZFc05waUIwMFhKOUZiT0hFOU82Mm1TeHZndW9yRDJSMDhBc3NBYjQzZFp4NnBvNlZvWlhpblZKUWtjb1NJWk5tSDkwYkVkRVNpQlBWMHZOZ2NpeXhLa24wNWVhX2xKQzY4bXM?oc=5
+
+- India-EU Trade Deal Live Updates: PM Modi Signs "Mother Of All Deals" In Brussels - NDTV
+  <ol><li><a href="https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTlFoVVF3NVhod3loSk9BR3RLQXVqTk4wU29rbmdOeEF6aFJCNmc1OUNIX2pqX2dRa19FSlRuU0N0R3hqWXBLM2VNMU12cHlQWUFvX3FMWE4wUm1wZjZWczRxREQyQWxUVm
+  🔗 https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTlFoVVF3NVhod3loSk9BR3RLQXVqTk4wU29rbmdOeEF6aFJCNmc1OUNIX2pqX2dRa19FSlRuU0N0R3hqWXBLM2VNMU12cHlQWUFvX3FMWE4wUm1wZjZWczRxREQyQWxUVm5jVGQ0YVgxZWpvd0xtdHFkc1o5U1BYTW1wT1lJcFU4eXU2Qm1Yajl1U3R1Uk02UVpHWHN0aFBfMzZiMnVSWU1LWVk2MDFwc19DMkRhRzNKVm9UY1YwVDhKOUFrQ3d1Y3Vkcm13SGxfcllOMzU1eWQwWmJWNExmQW1jVDlyeXVjTXJid0lYZ2HSAfgBQVVfeXFMTi1fVmVGaUlTbE1YdG1ka0VxMHgtRi0wb1ZlOVh6YlJNMGNYeFVCeElpdmgwVzVDVjZoZWtJa3FGNDBvNHJPc3RSNEluUkxMVndUVkxPZFBUSGw2SG5faWlxdzM1cTJFeldGVnZsV2JGTGc5OVc0Q2xwT1pXZnZRdkxUV1ZqRnhVRVp1SVYtN3VJX09RUkNzM2hMT2NmUVJYVFNRM1VkUXMzUDRqb1JHNlhKMzh1TVhHZGJyT3NLUkhVSlV0NjV5Mm9CeXVGWWdTdFFXMV9qamN5OGh2b1MtSEpTUk8tOGhsX3loaFJCR1JnYjBXMnBBRk4?oc=5
 
 - Buy HDFC Bank; target of Rs 1,850: ICICI Securities
   ICICI Securities is bullish on HDFC Bank has recommended buy rating on the stock with a target price of Rs 1,850.
@@ -149,4 +249,4 @@
   🔗 https://www.moneycontrol.com/news/technology/india-travel-trends-search-for-spiritual-destinations-surges-97-delhi-scores-highinquiries_17530161.html
 
 
-_Last updated: 2026-12-16 16:40:49 UTC_
+_Last updated: 2026-12-16 23:47:57 UTC_
