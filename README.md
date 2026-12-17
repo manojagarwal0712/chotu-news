@@ -4,221 +4,221 @@
   "World Should Learn From India": Ex-Norwegian Minister
   🔗 https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWEQtOHpkWl92VTlPQUJubjBscVEwVU9sNlhTOVNqZ2RjMU11aF92NWRMMm0yVGpCdHpma19xY1c5b1dPVlBNX0tPYllhNGdDdGNtN2lNUlpDd1ZMZjh5N1hlN0RpZHRFOVRENjFPUzBidVIzREd5MVI4QnpBSGhXeG1JbEE0VTdZdkw4Y1pfclMxY09WZmIzQ0FzZEFIVGpHazhVSXRNWGlPNTdsaWRsWGV0WXFqQ2cySkRIMENTeHlKMk5pdjdNUDh2eXRoUy1nS1pnaUt4UnBWLUXSAeMBQVVfeXFMTVVqblVaemQycm9uTFFKcks0cDBuWGxIX1ZGcldRSWRiUWpCNk1kQzNmOXlUNEt4emFoOUhIVkJ0cDgyOE5oc3lVRDFtX0JkaklwaDNxOWdNWkFldVYwVG1oNGZpWGFVUHozUjE5b0Rrd0VDVzQ2OExVY1NvbTZXXzZFc05waUIwMFhKOUZiT0hFOU82Mm1TeHZndW9yRDJSMDhBc3NBYjQzZFp4NnBvNlZvWlhpblZKUWtjb1NJWk5tSDkwYkVkRVNpQlBWMHZOZ2NpeXhLa24wNWVhX2xKQzY4bXM?oc=5
 
-- Hyderabad accounts for 30% of India’s office space absorption, 47% of GCC leasing - The Hindu
-  Hyderabad accounts for 30% of India’s
-  🔗 https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTnRKWDluSklFU0FZWlZCTkFFbE11am9MVlA4eHA3S1R2R25SXzg4a2JWMEdGbHFhNUF3WGxkUWhhbnAxNlhvLTNEWFFNMHY3eHgwQkljV0FEZk82dC0yamlLSFlZZDk0andwajBwUHFmYk9LZ0t3OThUNmhXZXFaazZJeHFRcExTQmI3SzRiN2ZabGVLSkRRUEU2T0VOV202bGVCUy00OEZJaHhNRUk5dlctZWNpLVFLMXM1a0NnRkhfVmpfcEZ2QXpUQXA2RU1jbU9SQ1ZfYVdMcVJu0gHjAUFVX3lxTFBGN1ZjYXRXY1JIb1B2VEpuOEFadW9KQk9yaFlCdXpLQVBsNmY5MFgtaklIOWxlZlFwLWJpWlFWQzBHZWI0T3ppbWw2MHZVVkVuUFg1MkhaWjFpdnBYZWpWclVDVkprUGR3WXBDbVFMLUNrVnQxWnBjYVBVZm5WcU5rZVBjTUt6S0FDbFFRWFhEX0hqQnpoOF9xUGJtUUtnVDgtMXJENXV4U1BNQkYtdUxaMjAtNTlTSFBmckFfcVhwaE9IQ0VRbFQyWC1aY3F2WDFQV3VHT24zNzdySlZTM0w1eU5F?oc=5
+- Pakistan extends airspace ban on Indian aircraft till January 24, 2027 - The Hindu
+  Pakistan extends airspace ban on Indian aircraft till January 24
+  🔗 https://news.google.com/rss/articles/CBMizgFBVV95cUxOYzNQWWxSNDZQeVBLalhlUEg1SFE5Yi1fY2RXenBvdUt4Rzd3VnByS3dLMlZYcGYxSDM2MXFRcDBXOHMxQ09KWGdxaW82NVFfUURSWWV6aGFOdlQyVlhPUDRFRC1uV3p6VVFpZHNOTThuM1pLQ2JqeDhaUkpuX2hFZGN5TWlXcVpvUGxQVGViX0RWRXZMU2VHQnI4eG10dDI0eV8zS1RDZnZXbDdRSThrOThsWnMzRjl0TWZGX2hqcUZpdlQ5VkNvT1VWMEk5Z9IB1AFBVV95cUxOeEpGNkdHZ2hwT2N1aHI1UFhHSkRXZDU1YUFhcVlYR2FpNUhoS3JHbWJEUXZTMVY2bDNjUDJqZlNqSFU4VmtIYm05VEhkT2JPLXFQM0ZsTWZ5ajdUa0U0aWJ3MWdId3VUUzNEemwyRXlpUkNqdzZWQy1DNE1GOE1Lb05pVVJsU08xRnJGNVFUeXpNMVJ2T0dQaE8yUnlrN0xWbTZJYTB1VTczSURaTWRUZmFwN0NzZWlIN0I4bFhtNjFIS1hHVUlkZTdkTjlWZ0VrMTd3aw?oc=5
 
-- First Winter Fog Blankets Delhi-NCR, Weather Body Warns Of More Cold Days - NDTV
-  First Winter Fog Blankets Delhi-NCR,
-  🔗 https://news.google.com/rss/articles/CBMi3wFBVV95cUxNT1NNenhjUzlwMDBWWXlkLU1vQ2pJeTUzR2lDczJLZnVVQWdfV2pPUHRmbzBMRnZpRmtsQUN4RXpvMWJlaEc2Q0tET0tVclh2Z0s4NzNKNFdXd1plUmNkbG5sVDMyenBtNUtIM1BEVmVyVmh2Ul9yYXNCNjY4ZHB2R1kzMi1tay0tbDRIRkhYal9SbzhCT29FTzBhQlZ4WFNDX2p4MkRYUm5PY1NrRV93d0JLa3U3bnBWVTlwOVdpOG5yWDcwMHdNQmxJMy1jSFhBRUJxcDNJN0hxWUVQVDhn0gHnAUFVX3lxTE9hREdmUDBuTTVmQ2FOVUthNWIzLTA0RGg4dDJVckx5aGcyMlZZdXcweExRaF9CSFBDRmx5S0czZDR5dTdaWm9aN1NiSllqMm0xYUlKQko3MVA0dm10NHBhNDVPXzV5Ty1rblN0dkZSMjBaY1U3MmpGMElNZEJHV091ZUh0b2RmTkJ0TmRic1hjcTdYdlJxN1BhQ0tINHBrbV91Y3Y4WmZhdk1qOW5Ib1A5YWU4OHptcVlnSlJJdkR2V2xOa3dseGRiclJiSHNkZURocmxPel96SFZCOEtfVkJPRUNHZ1B2bw?oc=5
+- BMW Cars To Wines, What Gets Cheaper After India-EU Trade Deal - NDTV
+  BMW Cars To Wines, What Gets
+  🔗 https://news.google.com/rss/articles/CBMi2wFBVV95cUxQeWphOGlXNEpFZGoxQ0ZlZlhmN2ZMbFVIaWVXUGp3QUxGaXNWRk1CYlJCdHVFNDFQcGlKNWtyVzNtZkZfaVBuakdoVDJVTXU1eUNaU2lGYXBUbmFsQXRVWThRZDE5R0dpa1gtT1hWVF9UNnZ1Ny1jV2I4am5IdVJiM0VMRVZfeFVla2RweXVhR3ZkdE55bXJDMHRGWDIzWTVNVVFrNDJCMTdTX19iMjROcjh2QU96Q216N2ltYlZTMG90TzRUcm5la1NkanR4RmZEdjE1SzF3dXZzSGvSAeMBQVVfeXFMUHRldHY3VUNqT3J2N2ZVMW12cVFWSTNtc2tpMjFpMUpIbEM4dk1vN3V5MENOZy1pemlGNUNsd2tUa0VnY0U1N2dvUnhBUVBxYXFFMGtJaGNBekFCcW9KTVNMcG9od2pjejZrVDVfbFQ3TDJzR2FJdkF2dm9ZV05hZ1NKTDM0T25DSW80bVNrSGpYMG85eVBrbk1kaVNxTzB6ZlhoNmFEeWR6TUdHbUxrQ1c0YUNXeGxrX3drZlVKUWxpbUxRd1o1YXlFdVdORmlHTFFwbjl6Q09zNHR3bERTVjF0clU?oc=5
 
-- Tribal protesters demanding land and jobs storm India state parliament - Al Jazeera
-  &nbsp;<font color="#6
-  🔗 https://news.google.com/rss/articles/CBMisgFBVV95cUxNWXpQSGNpQ0VJa1hWaWoxeE5RbzR6emJNZ1U4ZkNNRG1lSlZvcDZVRHVvWFZQRkNxTldJN0N3c0hBRFNMY0drbnVfY0xQLVJubS13TDF2TTNvY3k3VG1URkphdmlfb25EVWxoUm1seE13QlB1Y0pnWVNqN2hTN0NkMjl6LUs5ZWhmNmlLZkotU09nMkxDUE1IOGY1UlYxSnBPSTA1ZEdqa2syTldFOTd5SERn0gG3AUFVX3lxTE81QUVSSkVsQUNwcDNGbmRUbk5uUFN1TUNfX2pPMG9lV2hMOGhIMHRVZzFsaE1NMDFCQXEtS0xVYmJSNlh1SzVETElTZnVGT1lhclIweklRX2o1d2ZTaWwxc1dQb0x0RWpCT2xwbjJyNVA5clVYV2tKTzBVQzdzc3JHZVZ5TWRkZVlwenExeDFRakNmN2t0R0Fqay1RQWw2R0g2SG1hNGJCVXdrNUJBckpKZHZ5ZVV6MA?oc=5
+- HM Amit Shah hails India-EU trade agreement, says it reflects global aspirations of New India - News On AIR
+  HM Amit Shah hails India-EU trade agreement, says it reflects global
+  🔗 https://news.google.com/rss/articles/CBMiugFBVV95cUxQUVEyekVyNlV1RE14Z1FrRHkwcXAwMkNlXzh1TFpmTDFwQlZLOXN2Z2gxQ0VhVDRxQmVfUjNEYWJhUENocmRfRUxPV0duOW5lNnpaTVdiTkgtUzlpWEVJekpFUHZOQXl5TG43eDRRNFhORUhVMUhqQTJpeXFzR1RSVVBBVGQydkNhTDB3WlRURG82b3NGOEJpNk9UMGFHLTRCbWJNbzBEUGpzbkJNZmdnT1o1blFEMW5Zb2c?oc=5
 
-- India-EU Trade Deal Live Updates: PM Modi Signs "Mother Of All Deals" In Brussels - NDTV
-  <ol><li><a href="https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTlFoVVF3NVhod3loSk9BR3RLQXVqTk4wU29rbmdOeEF6aFJCNmc1OUNIX2pqX2dRa19FSlRuU0N0R3hqWXBLM2VNMU12cHlQWUFvX3FMWE4wUm1wZjZWczRxREQyQWxUVm
-  🔗 https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTlFoVVF3NVhod3loSk9BR3RLQXVqTk4wU29rbmdOeEF6aFJCNmc1OUNIX2pqX2dRa19FSlRuU0N0R3hqWXBLM2VNMU12cHlQWUFvX3FMWE4wUm1wZjZWczRxREQyQWxUVm5jVGQ0YVgxZWpvd0xtdHFkc1o5U1BYTW1wT1lJcFU4eXU2Qm1Yajl1U3R1Uk02UVpHWHN0aFBfMzZiMnVSWU1LWVk2MDFwc19DMkRhRzNKVm9UY1YwVDhKOUFrQ3d1Y3Vkcm13SGxfcllOMzU1eWQwWmJWNExmQW1jVDlyeXVjTXJid0lYZ2HSAfgBQVVfeXFMTi1fVmVGaUlTbE1YdG1ka0VxMHgtRi0wb1ZlOVh6YlJNMGNYeFVCeElpdmgwVzVDVjZoZWtJa3FGNDBvNHJPc3RSNEluUkxMVndUVkxPZFBUSGw2SG5faWlxdzM1cTJFeldGVnZsV2JGTGc5OVc0Q2xwT1pXZnZRdkxUV1ZqRnhVRVp1SVYtN3VJX09RUkNzM2hMT2NmUVJYVFNRM1VkUXMzUDRqb1JHNlhKMzh1TVhHZGJyT3NLUkhVSlV0NjV5Mm9CeXVGWWdTdFFXMV9qamN5OGh2b1MtSEpTUk8tOGhsX3loaFJCR1JnYjBXMnBBRk4?oc=5
+- India-EU FTA timeline: How the two sides sealed 'mother of all deals' - Business Standard
+  India-EU FTA timeline: How the two sides sealed
+  🔗 https://news.google.com/rss/articles/CBMizgFBVV95cUxOc3M0UnJmdko5ZTY0UF9SNllrUmJQSDNhSC03a0V2NnZhR1NORFV1b0Q3QXgyWWpDbVc2dk8yRmd4aWFDYWp3d1lEcWMzeS1aWmVvQkxDbk9ZdnE2TGJXN09rcmI2aDJpR3BEdDVJQkRSc0xuVFluVllCbXhMWmM3MUdjRk5Yd01iMnZIcDNCYVB6NnRHWFY2S3RCQllTUTUzUGJzM2tkOFR2c3NQdmxXNmVzTDhRYno0Qi1TR3ZlLVZicDc2R0dtNmVEeFRoUdIB0wFBVV95cUxNS2Nwc2lyaTU0RjhSMlI4QjZzNFk1T1c2dlBHRGpWU2NOcWEzVDZtYm1hX2c4QW03cWd5bzhIV1dNbVgwRmt5ZWVoMEtRVTFpQVQ1Um4tSTY3NjYwbW9KdGdibFlQQjVEUnJxYVZxS2ZUSmNjalZIWW9LMVRWN1J2VmU1QWVYeEMzUzVOY2lYVzJ4VVNiZFp4OEU3WVpONndJamR1dHUwMUU3QVBHVGtOek1NZWtQQ3U2czBZcUl1QmUzanNPMVB6MnpjVXgyLW43bmhF?oc=5
 
 - Introducing AI @ Work - MIT Technology Review
   MIT Technology Review
   🔗 https://news.google.com/rss/articles/CBMifEFVX3lxTE9CX1hzWk9RVHZWN0Y0Qk5xZmtLTnE3a2JtMzRuSk8wRTRSOXJacHlZX0w3Mi1TTDd2R3VWY2YtS1B1RGwtaHBRNmY5NjFfMnM2aXJWZmdJLWY5X2hBaHBhOHFkaWZXRUdVUUlKLTQxQXFhczRTTnA1Y0JHM2bSAYIBQVVfeXFMT2gwME5ZWkd0N1ZReGowcFJrNzZFZVR0NU10VmtJN3lMSEVxM3ltdWVaUC1mSUhpVlNfTXctaFNodkxlNHhrSVBhdDAtb1BPN0dvdVRNVTJaNnZUZzRRZFpNeVVKUkJfOXo0R2RyQVVaYzEtS19GbklUdXBPaGktcHNJdw?oc=5
 
-- Technology Designed to Get Astronauts Home From Mars Is Now Being Used to Make Better Beer - ZME Science
-  Technology Designed to Get Astronauts Home From Mars Is Now Being Used to Make
-  🔗 https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcEFweTJPcUZ4aU9BYU0xOGJZYm9yQk91ck5hSmJYVkZvT2N0YzU4Unp2N0ZYLWJqcm5VRUFYemlMTG5xckVMNElUY0RnLW1aemktUTVtZmkwaVVFMW9leHVJZmtsSXRNTXNyTUMxcUk1aHVDYWFhX3RGSTFBem1NaWFwcHNDSWRvd1M3M2tRa0RpNW4xaVdUM0dHRkt4WmExLWFaX3BfWHJLYlpOVGtRNEQyaHpFMTVqODUyVVdfWDBFTzV1YWJrUGo4WERZdW45MDhJSTFn?oc=5
+- Why science needs a new deal with technology companies - Nature
+  Science and technology need to
+  🔗 https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xVVdTd1I3R1g2THRPN0I1eVJpMmhoblh5VXRFejM4U1RUQ0QxbEh6MDhyeXBPNEZFeWJNTTVZOVJSX1lheXdxdmVvcjdxR1BHMXJvZmRiaHMtTFlGUUxB?oc=5
 
-- US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI - BBC
-  US states sue OpenAI, Anthropic and
-  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE82RUtkY1ZiYkc1aUhsXzJJSWJnTEtmWm9yYXhjdUlRV0U3ZUZjVHQ0MWpNekstT1JfcXZYcllXQktwamg4X3BaVk51bGlONU1qSU56S3RES2pvNjA?oc=5
+- IIITDM Kurnool completes AICTE-QIP-PG Programme on Drone Technology - The Hindu
+  IIITDM Kurnool completes
+  🔗 https://news.google.com/rss/articles/CBMi2AFBVV95cUxQX3FWQU5vc240VThRZ3E3YjZwR0JiQ01wMVZhMzhCRjFzRUxobGFoUUM1ZkFwdGVpSDlmVENZQzJDdXE1cE9VeUYzXzFJT0JzLUg1MGlaUFZwMnl0aFdqUW9aTFNMV2l1aHhQTHN5bWVJYTRyV1kyd1hYcEc4bC0wbXQyaHl5OTdwU0N1YVpGQXhMODVhSlZDeWhJNmFNanNySjVucDQ2NTRNRmRveTREYlF2R2QtLS1kNl9QWlhUWUdDSnY5NHhQaHVEWVpjNC1xVmtwSHJpbGvSAd8BQVVfeXFMUHEzdVJDNzFJZWNaajZhUHNtV3JWRFRMVC14V052U0c0aWQzSkR3bjR3cTFLdHVBMk5MVDEtX1pKTHlPTlVpUVViaDdlTEFJUk5ZTmxZSTNJMjlPTmIwRG51Q1hYVW9ZdURUMVVaR29GVFdmZGRSTWZ4YUZJZWpxcWUzeTlnN2NpRi0xR3dHNnJjd2ZqNEhKdGNWZ0Z6UXpxRG5PS05kNlVDZENrVTJjUVBjckdyNkhvb2sxWXBBYVlKWl9ZUnpfYTVfOE5sQ0RVZ0NieklNR3F2M3dsdV9QMA?oc=5
 
-- Centre mobilises global expertise, Army and AI technology to rescue trapped miners; toll at 18 - The New Indian Express
-  Centre mobilises global expertise, Army and AI technology to rescue trapped miners.
-  🔗 https://news.google.com/rss/articles/CBMi7AFBVV95cUxPMldVNEtZUWlObG51OHg1NnR3V0IwWVQ1a2l5bDFORDFqM2FIVWlEaFBCYi1QbVVrVXhjTFFwREw4c1dBNk1nd0g3V25Tc3UzbzZVSEl4OGY0YW9scnkycWNVODVfTUNybUswZS1QU082OUhLQ3AwRUZrblY4RXZaNS1qcnAzWXJOVE5mQUJLWUxiYVJwUDhXMWNYbkJFTXVMQjhjNXZzOGl2TFduejlRZmMxUFFJS0NlY2ViRHFNTTBLSjVrLUhFaVhKWFFNU1RyTE9BamE3VEhsaURYeWNaSXkwRnM3OHJEckYwSNIB-gFBVV95cUxQd3FRZ1h0d3pvNnptd1BsMDA3RVRSVHAzUzNqUTdZRlZmVHVPOXM1UFFoaG83YUJGY2k2bC04TEdkMDJXS29PQjBFUEhiLTc0UkhLenF2c0o3TXFCVlFlaG9PdmItYmZibGluUndmcXV2ZzFabjlKcW9MVzhnQTdvRUZQbkx4aHRSNy1Vb3ltX0lSeWJEZmVXS043WTIxSDltN0NSWlZwcG0xelk3ZlV4b2pCYkpUYV9PQUJoU2xLblRyRnVyRXBUMGpYREVuLWdmVm1DRldEQU92Qkc3ZG5HTnZYekNlZUZrVXRkc2xvaUpEU3RCYjMzM0p3?oc=5
+- Amazon Sells ‘Walled Garden’ Cloud Technology to Israel Military - Bloomberg.com
+  Amazon sells ‘Walled Garden
+  🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ3JCNXl2SjFJSE5KaGZVWVFsZ0xsRmdFc3pJYmJPdERTSXdEaWJsUF8xQTcyajJkSi1lb1EtdGxwVkNpaU9IRWRUd2FUbl9YY0lpdW9QU0ZybkVGSU85X1RzOU9jN052M1B6SUlnRGJOZUZ0dE51VFgxWHhPUmlwcG1LZEZQcHlCejdKSnVtaVU0XzA1b3RxSktqaXFjMW53N18xMl9lNzdtU1E1RFpFYlpIRQ?oc=5
 
-- Google agrees to $1bn settlement over AI use in schools - Al Jazeera
-  Google agrees to $1bn settlement over AI
-  🔗 https://news.google.com/rss/articles/CBMioAFBVV95cUxQM1JjYl9UNGhlNURzRkdza0xCYngwVmp5Rm1Od3dyZDMzcllSb2JZVDZVWXhPRndoVHRkTUt2d1A2SkV5X3drRkFJN2NQcUdfZ2JoZlVXTmhuV0RwN0lBS09GWm0tLXhLaE15aERhajRCdE16cFRkYjRNVkx3dktTY08yZUR3azN1YlJ6aW5nYUVfSUtUQVlKRnc4eWlKc25w0gGmAUFVX3lxTE80ZGFHN0hCWG45Tk82OWJTekZKWXR3VWJ4OUNXSXRpZUZaQVBMRVZFcTdpejFBUFQyQWNXMFVCN0dZYmpIanp1Nnp1aUIzMWlONWI0WmNUVlo3WE9CTGNGNVNYMHRYdHlHOG1kR2JqMElfNkxrVjJ1U3pXUDYzQUtCbmtiR3YwLXJkellsUmY5b1pkNENjUjRGWEN2d3o5S0pES2JleFE?oc=5
+- The AI-powered tech that could help us see around corners - BBC
+  The AI-powered tech that could help
+  🔗 https://news.google.com/rss/articles/CBMilAFBVV95cUxNLXZBNDE2eXFQa3dvcjNNS3lmVnBDMEtERG1BMUVuTWhOUG9aaFF1RjJaWE1QMEhTSEJoV1ltSW5kaF9vQjduTUU1R0xRa1p1Ti1TUlVya21MLW9ST0dteGM3NFVTcW9adUdMdEdjcjVCNzR2NU9wa01wMUhHUWltQURjOFp5U19jeEtpT2gyYV9mbFJa?oc=5
 
-- Reliance enters Venezuela's oil exploration and production sector with $7.5 billion project alongside Repsol, ONGC
-  Reliance Industries has joined a $7.5 billion oil project in Venezuela's Orinoco Belt. The partners aim to raise output to 210,000 barrels per day
-  🔗 https://www.livemint.com/companies/news/reliance-enters-venezuelas-oil-exploration-and-production-sector-with-7-5-billion-project-alongside-repsol-ongc-11797477735318.html
+- Godrej Petcare aims to anchor India’s pet-food market
+  A  ₹500 crore investment and expansion into Maharashtra and Delhi-NCR mark the company's push
+  🔗 https://www.livemint.com/companies/news/godrej-petcare-aims-to-anchor-india-s-pet-food-market-11797502635145.html
 
-- Centre to appoint legal, market advisers for longer terms for PSU stake sales, IPOs
-  The current practice is to appoint advisers for individual
-  🔗 https://www.livemint.com/companies/news/centre-appoint-legal-market-advisers-longer-terms-psu-stake-sales-ipo-11797404579118.html
+- Vijay Mallya case: SC stays Diageo’s win in  ₹2,700-crore UBL share dispute
+  The State Bank of India-led consortium of banks maintains that more than  ₹8
+  🔗 https://www.livemint.com/companies/vijay-mallya-case-supreme-court-stays-diageo-win-in-2-700-crore-ubl-share-dispute-11797497169589.html
 
-- Google says it will let schools turn off its AI features following a $1B settlement
-  Google says it will let schools turn off its AI
-  🔗 https://www.livemint.com/companies/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement-11797456758820.html
+- India-EU FTA brings competition, export opportunities for Indian winemakers
+  The India-EU FTA lowers retail prices of European wines, challenging Indian producers in premium categories. The deal may also expand the small domestic
+  🔗 https://www.livemint.com/companies/news/india-eu-fta-competition-export-opportunities-indian-winemakers-11797490071427.html
 
-- US Backs Fervo’s Geothermal Expansion With $4.3 Billion Loan
-  The Trump administration is offering Fervo Energy Co. $4.3 billion in financing to expand a Utah geothermal energy project.
-  🔗 https://www.livemint.com/companies/us-backs-fervo-s-geothermal-expansion-with-4-3-billion-loan-11797450100099.html
+- Amazon Pay's India CEO Vikas Bansal resigns: Who is he, why did he step down, and what's next?
+  Vikas Bansal resigned as Amazon Pay's India Chief Executive Officer (
+  🔗 https://www.livemint.com/companies/people/amazon-pays-india-ceo-vikas-bansal-resigns-who-is-he-why-did-he-step-down-and-whats-next-11797496958216.html
 
-- Kwality Wall’s India to acquire ‘wellness’ ice-cream brand Go Zero for  ₹430 crore
-  The ice-cream company, spun off from former parent HUL in December last year, will acquire 63.67% of SKKY Desserts.
-  🔗 https://www.livemint.com/companies/news/kwality-walls-india-wellness-ice-cream-go-zero-acquisition-11797445589532.html
+- Amazon Pay India CEO Vikas Bansal quits to pursue opportunities outside company
+  Amazon Pay has yet to name a successor to Bansal. Mahendra Nerurkar, vice-president, Payments IES, will work closely with the Amazon Pay team to ensure continuity.
+  🔗 https://www.livemint.com/companies/news/amazon-pay-ceo-vikas-bansal-quits-to-pursue-opportunities-outside-company-11797493904917.html
 
-- Stock market crash: Nifty near 25,500, Sensex tanks 1500 points in two days; why is market down today? 5 reasons
-  Despite big deals like India-EU trade deal and India-Canada trade deals, the Indian stock market continued to
-  🔗 https://www.livemint.com/market/stock-market-news/stock-market-crash-nifty-near-25-500-sensex-tanks-1500-points-in-two-days-why-is-market-down-today-5-reasons-11797479626537.html
+- Private banks may outperform PSBs, says Motilal Oswal; ICICI Bank, HDFC Bank, Kotak among top picks | What lies ahead?
+  Motilal Oswal identifies ICICI Bank, HDFC Bank, Kotak Mahindra Bank, AU Small Finance Bank and SBI as its top picks. It expects private banks to outper
+  🔗 https://www.livemint.com/market/stock-market-news/private-banks-may-outperform-psbs-says-motilal-oswal-icici-bank-hdfc-bank-kotak-among-top-picks-what-lies-ahead-11797506070706.html
 
-- Demerger News: HFCL promoter group MNV Alliances raises stake ahead of business split - What should investors know
-  HFCL demerger will create a new company HFCL Connectivity Systems. Its shares will list separately on exchanges. MNV Alliances, a promoter group
-  🔗 https://www.livemint.com/market/stock-market-news/demerger-news-hfcl-promoter-group-mnv-alliances-raises-stake-ahead-of-business-split-what-should-investors-know-11797480390769.html
+- Silver price prediction: MCX silver close to  ₹1.52 lakh; can rate reclaim  ₹1.60 lakh or slide towards  ₹1.40 lakh?
+  MCX silver rate today climbed over  ₹4,000 after depreciation
+  🔗 https://www.livemint.com/market/commodities/silver-price-prediction-mcx-silver-close-to-rs-1-52-lakh-can-rate-reclaim-rs-1-60-lakh-or-slide-towards-rs-1-40-lakh-11797504476559.html
 
-- Infosys, TCS, LTM shares: Why are IT stocks falling? 3 reasons behind Nifty IT's 8% sell-off in 6 sessions; Explained
-  Indian IT stocks fell for a sixth straight session, with the Nifty IT index down 2.1%. Jefferies’ downgrade, a stronger rupee, subdued client spending, pricing
-  🔗 https://www.livemint.com/market/stock-market-news/infosys-tcs-ltm-shares-why-are-it-stocks-falling-3-reasons-behind-nifty-its-8-sell-off-in-6-sessions-explained-11797480178307.html
+- Gold ETF inflows in India: November flows hit $1 billion, highest since January; should you invest in yellow metal now?
+  Indian gold ETFs attracted nearly $1 billion in November, defying global trend of investor outflows. Domestic buyers used falling prices to add gold to their portfolios. But with prices still volatile, is this the right
+  🔗 https://www.livemint.com/market/stock-market-news/gold-etf-inflows-in-india-november-flows-hit-1-billion-highest-since-january-should-you-invest-in-yellow-metal-now-11797504670574.html
 
-- MiniMax’s New Model Sparks Valuation Rethink With 150% Rally
-  A nearly 150% rally since November has prompted a fresh look at MiniMax Group Inc. The Chinese AI lab’s low cost-
-  🔗 https://www.livemint.com/market/minimaxs-new-model-sparks-valuation-rethink-with-150-rally-11797480258065.html
+- Groww, Motilal Oswal and Angel One shares: 360 ONE Capital sees up to 23% returns in broking stocks. Right time to buy?
+  360 ONE Capital initiated bullish coverage on Groww and Motilal Oswal Financial Services. 360 ONE Capital maintained a buy rating
+  🔗 https://www.livemint.com/market/stock-market-news/groww-motilal-oswal-and-angel-one-shares-360-one-capital-sees-up-to-23-returns-in-broking-stocks-right-time-to-buy-11797503829195.html
 
-- Taiwanese Stocks Rise on Stabilization Fund Hopes, Tech Rally
-  Taiwanese stocks extend gains, outperforming regional peers. Growing calls to expand the island
-  🔗 https://www.livemint.com/market/taiwanese-stocks-rise-on-stabilization-fund-hopes-tech-rally-11797478462130.html
+- Atomberg IPO allotment status check online by PAN number on NSE, BSE,  MUFG Intime website; massive 132 times subscribed
+  Atomberg Technologies’ IPO allotment has been finalised. Investors can check their status on the NSE, MUFG Intime or BSE websites. The issue was subscribed
+  🔗 https://www.livemint.com/market/ipo/atomberg-ipo-allotment-status-check-online-by-pan-number-on-nse-bse-mufg-intime-website-massive-132-times-subscribed-11797504322119.html
 
-- iPhone 17 vs Galaxy S25 Ultra vs Vivo X500: How do their prices, features and specifications stack up? Details here
-  The Samsung Galaxy S25 Ultra, Apple iPhone 17 and Vivo X500 offer distinct flagship strengths in India. Samsung pairs versatile cameras and S Pen support with a discounted price. Apple brings its A19 chip and iOS
-  🔗 https://www.livemint.com/technology/iphone-17-vs-galaxy-s25-ultra-vs-vivo-x500-how-do-their-prices-features-and-specifications-stack-up-details-here-11797443658918.html
+- Bank of Baroda services down? Customers flag net banking disruptions, app glitches; bank suggests alternative channels
+  Bank of Baroda customers have reported disruptions to net banking and mobile app services. Downdetector recorded a spike in complaints on December 17. In an X post, the bank also acknowledged the issue and promised
+  🔗 https://www.livemint.com/technology/bank-of-baroda-services-down-customers-flag-net-banking-disruptions-app-glitches-bank-suggests-alternative-channels-11797507526062.html
 
-- AI anxiety moves from layoff worries to existential fears
-  AI anxiety moves from layoff
-  🔗 https://www.livemint.com/technology/ai-anxiety-moves-from-layoff-worries-to-existential-fears-11797426113421.html
+- Nothing hikes Phone 4a, 4a Pro prices by  ₹2,000 in India from December 23: Check revised rates, variants and details
+  Nothing is raising prices of its Phone 4a and Phone 4 Pro smartphones by  ₹2,000 across all variants from December 23 in India.
+  🔗 https://www.livemint.com/technology/nothing-hikes-phone-4a-4a-pro-prices-by-2-000-in-india-from-december-23-check-revised-rates-variants-and-details-11797504477614.html
 
-- Indian govt should accelerate DPDP Act implementation as data threats to biz grow globally: Acronis chief
-  Indian govt should accelerate DPDP Act implementation,
-  🔗 https://www.livemint.com/technology/indian-govt-should-accelerate-dpdp-act-implementation-as-data-threats-to-biz-grow-globally-acronis-chief-11797423113136.html
+- Sustainable tech funding rebounds as investors make fewer, bigger bets
+  Sustainable tech funding rebounds as
+  🔗 https://www.livemint.com/technology/sustainable-tech-funding-rebounds-as-investors-make-fewer-bigger-bets-11797505626950.html
 
-- India leads global AI talent pool with 7.29 lakh professionals, ahead of US and China: Report
-  India has emerged as the world's largest artificial intelligence (AI) development talent hub. It has approximately 7.29 lakh professionals, ahead
-  🔗 https://www.livemint.com/technology/india-leads-global-ai-talent-pool-with-7-29-lakh-professionals-ahead-of-us-and-china-report-11797412061774.html
+- Microsoft systems at US agencies targeted by AI hacks; DOJ alert system breached, data stolen: Report
+  The full extent of the data exposure and the identities of those affected have not been disclosed. The reported theft raises concerns about the
+  🔗 https://www.livemint.com/technology/microsoft-systems-at-us-agencies-targeted-by-ai-hacks-doj-alert-system-breached-data-stolen-report-11797501006932.html
 
-- MeitY-backed centre in Dehradun to help startups build indigenous Industry 4.0 technologies
-  Ministry of Electronics and Information Technology (MeitY), through Software Technology Parks of India (STPI), has established an incubation centre in Dehradun to help startups develop indigenous technologies
-  🔗 https://www.livemint.com/technology/meitybacked-centre-in-dehradun-to-help-startups-build-indigenous-industry-4-0-technologies-11797404350927.html
+- Microsoft 365 outage hits again: Users report login failures and HTTP 503 errors across cities
+  Microsoft 365 users are reporting login failures, repeated sign-in prompts and HTTP 503 errors. The disruption is affecting access to multiple applications, including Teams and OneDrive.
+  🔗 https://www.livemint.com/technology/tech-news/microsoft-365-outage-hits-india-again-users-report-login-failures-and-http-503-errors-across-cities-11797502460211.html
 
-- Stock futures inch higher as S&P 500 fights to maintain 2026 gains: Live updates - CNBC
-  Stock futures inch higher as S&amp;P 500 fights
-  🔗 https://news.google.com/rss/articles/CBMid0FVX3lxTE13SVRXMUs1NExncFRkUHgzTXo2NzdpcDRyWl9ITFo1ZkNDZHA4bERabFpFbzFvMXlLb2UwRXNEOGNFb1pGUDVhNXEzTFkxdGRxcnhYNEFmel9BeWg5dENWRVNTQ19zb3Bvam1VVENRTXlFT2wzSU9z0gF8QVVfeXFMUExwLWxteUduY3B1MnBhVXRZUUJKRE5OaXNvU2cxXzhhdkR3UjRCM3NuZGQ0d29qUDBWMnd3N2Y0UHBGM3JSOGk1LXpTWnlCVHVkZXIyVTYzYmxWMGpnN2h1NlBodkl6cW5NeGI4MFl5UlRtMW5DZmFqOF9GOQ?oc=5
+- Sensex today | Stock Market Highlights: Sensex, Nifty end flat after trimming losses on banking support; FMCG, Pharma end in green - BusinessLine
+  <ol><li><a href="https://news.google.com/rss/articles/CBMixwFBVV95cUxPVE5xZ2ZLMmZFYWEwdGZOdndpa2pCa2piaklRRW5ONEt6NVRwQUUyWE9oOWRQVy11RG1UeGd3QklQUUpBOVIzeGoxV0xrUHF0UC1kdlpKWjBicW9qQ2Q5cmVJWXE2YWJhZ2
+  🔗 https://news.google.com/rss/articles/CBMixwFBVV95cUxPVE5xZ2ZLMmZFYWEwdGZOdndpa2pCa2piaklRRW5ONEt6NVRwQUUyWE9oOWRQVy11RG1UeGd3QklQUUpBOVIzeGoxV0xrUHF0UC1kdlpKWjBicW9qQ2Q5cmVJWXE2YWJhZ2VfcGp1V3R3d3pDNEF0QkR6dy1ONjUwMi0wYmZZTW94NUVwOVpuWnU4YUpMWVE1SU5iaU5oYndLT2szTUVqLWF6dmtPLWY3N1JrRzNGSW1IVUZ5RFVTZ3hnVl9Ecklz?oc=5
 
-- US Stocks Rise With Tech Higher; Dollar Advances: Markets Wrap - Bloomberg
-  US Stocks Rise With Tech Higher;
-  🔗 https://news.google.com/rss/articles/CBMilAFBVV95cUxOcnNRWUg2aEx6OU5RRFdCR0RISDl1bU5RS3hETzRWUkYxUmlXdjczWVVPWU5CX1UwdFpiYzRJZWdrQm1CY1gtZUxOclh0cVVIbnpGNFZEV0NWdHd4UWVHZ3dRcmZ3LWVScDJRSjE3TXVoQzFwdmEtdVY5ZEg3RjRneHZ5NC1EaGhuYW1CTzB2RFRvalJU?oc=5
+- Gold gains as dollar softens; Fed rate concerns linger - Reuters
+  Gold gains as dollar softens;
+  🔗 https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbGVXb0VYbm9NejRFdkpmZ3BJN0pIU2JOcmtISS1xZVQtRkdMUmtBU2QzTWQtbjRHS3J3U25tNTc5Yk1yNXF4SVE3c1BzMjNVck9jTjBzTTE2LWJQYVA4RU9hbXZxMzE4YnlqYW9pS2FaUWJ5X3p6dUFQV1VFbkNEYmRMMGx3cjlUZ09xTUZzSUlfS3RKMmFNQWlvT080bmRBLWRzS1RZNVFuUQ?oc=5
 
-- Stock Market News, Dec. 16, 2026: Stocks Bounce Back After Two-Day Decline - WSJ
-  Stock Market News, Dec. 16, 2026
-  🔗 https://news.google.com/rss/articles/CBMihwFBVV95cUxPdTRCbXNJYVROWUtGYTlHNEg0UWxlY2doTG1lc0JjeG9sX19RLUlCbWZKb1FZMHRpeWN3QTFsejJaeTliUlE4QUxWVXVYS2JiQVN1UnhEZjRuSFB6dzNoT0I2ZnBPU01ZR21PZjNkNFBzUGY4TnFfZzY2QkdMekJrcVV5cU1IVHM?oc=5
+- FTSE 100 Live: Bank of England Keeps Interest Rate Unchanged at 4% - Bloomberg.com
+  Bank of England Keeps Interest Rate Unchanged at
+  🔗 https://news.google.com/rss/articles/CBMilwJBVV95cUxPY3pVUUFSRnV3U0V4ZkItTTVOVnhiTE83ZGh0SWZiYV9qSG5QLURZRUZCOGd3VzdySmUyMUlIa2JlT04xMXZhcTllRWFJY3NDS1h4VXJac00zdWtPOS11T2UxSHVMNzVSVEpBbUlzZk9hSldZdGVLdzU2ZHlVem1UM3NIYVhrVDRpRGxXalVzUFFDNk1heFpodEZoem5BZUFNNHJIbnZBcWpydG4yNDJNcXl4UTNzVDRTbW5XTmlHOVhJNG5pZFJuVlY3cHJUNW1lSTEtT2NwdXZ1S2NNbXNiaUM4YjdzWWQtTEluX3FDN3BibnpzUGpWQWwxUDF6Ylhha2JqVmdhRHJGVFo5YTBoai1GQTVycjQ?oc=5
 
-- Asian Stocks Set for Gains as US Tech Firms Rally: Markets Wrap - Bloomberg.com
-  Asian Stocks Set for Gains as US Tech
-  🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxQZklXeUI0OXFyNHNsTGVEWUV6MThNbFR0QUIyTHZmaDdtZWJvUUFUaTl0U1BSVUViMUJoWGZCZkg4RW1yZGZCSXpvVDNEbF9iUjBGR3NZdnVnR2RrZURDTThiUzg1VHUta1lmTzFHUDgwZmJLcEdyQ2VMbW9fQ2J3cnl5eFJxUHUxNkN5SEp6ZlJvQUJzNDZPTVFiMHpPSUMwcmhsdnhsdzd1bVM3U2pRWUJnbw?oc=5
+- Milan-listed Stellantis shares fall nearly 5% as investors question turnaround strategy - CNBC
+  Milan-listed Stellantis shares fall
+  🔗 https://news.google.com/rss/articles/CBMihgFBVV95cUxQSEpSbVpSZTBzRXFtZEVWSE5MMVgxTXlOX2FnMU81cFYyc2dmQ1pVMnV5MXJtamhqQ21MQnFLeHlSVVlhdDJUZWROUTlvU2dOZy1wbFBqeVVaRXRhY0kzQjd0bjVmUTRoSllQMDFBNENJNzdsZzE5RF9qRTBfdV9RYUhzRXR0Z9IBiwFBVV95cUxNYjRkeHM4eWFiemRPTl9iSFFCX1ZUQXBXSEdqMkpUWjU2b3Q1UXhTbDFfSEk1NktKYm4wWnhXWkF0UHpkY3oxeDVUQzVsR25LMnR0Ukp1VXlNSC1qTjBtODVJX2Itd0xpRlh6NVNwSlNWcjNMdHItd0pZcnFkVkdpcGtmaFRJc2xqNGJz?oc=5
 
-- Stock Market LIVE: Sensex declines 400 pts, Nifty around 25,500; Nifty PSU Bank rebounds - Business Standard
-  <ol><li><a href="https://news.google.com/rss/articles/CBMigAJBVV95cUxNbVlKbDdQRU9MS1J5cmtBLTRRNXRtTndUNnVnbUdWMUx5dXVpSWFFZVpaZmJaLTREQ3ExUFppX0JmT1dTTVQtZHdaYlJIQ1pZcVhuVkpnaHFEelNXMDJhTjRGUk1zTlMxMX
-  🔗 https://news.google.com/rss/articles/CBMigAJBVV95cUxNbVlKbDdQRU9MS1J5cmtBLTRRNXRtTndUNnVnbUdWMUx5dXVpSWFFZVpaZmJaLTREQ3ExUFppX0JmT1dTTVQtZHdaYlJIQ1pZcVhuVkpnaHFEelNXMDJhTjRGUk1zTlMxMXRLUUJJZ2pwVGloUGsxUlU5SW45MjJpQVdaTnc3dDJtODRJTkVKV3VLQ2NNZHA1SjhiR2ljeDQ5VTM2M2JOMWtFeHRZaTZBYjVyMVRNTjNyOFljeXhBM3RWeVBPQldVTmtBZUdGcDM2Z2lLVDJUWEY3aWtEV0lCS2N5RzFPblNtWHoxM1d3WFRUeWFUczRjR09PRlRUeXhq0gGGAkFVX3lxTE9fbXk3c212blRXV0VSN3RPVk40eFR2aTVYdVRybUN6SlRJN3ltck1DOVVPTlhTOW9EREt1ZnozSGVWZ05OYlRIalEyNlFPb1ZHMnlxd3lINFVEQUlqbUtXWlNyWm8tNUxubGQ1LVRrbzdlVzFqYU5pS0RKWmVSeWpXd1NaYTBhaWRMRk1aeUxyTTZWWTR2MUZMc3JUV0dLczFWT1dhSjNpNl85WUdyeDV1cWVqV0U2b09BN2t6Mmc0UzZDamFxUWFjRllYSVM0S25wY3BsenpRcnBLTy0zZVhoWWJSOWhxWEV4cXZMbmY0S3ZiWnRfWjVveXNsd3JEcnVwRy16Rmc?oc=5
+- Asian stock markets climb amid renewed faith in AI boom - Al Jazeera
+  Asian stock markets climb amid renewed faith in AI
+  🔗 https://news.google.com/rss/articles/CBMiogFBVV95cUxPS042a2F1WGg5U2RhRlZSZFBWYlU3WjNCaS1zOVdlLS1ZU25QSzFxc3dMLXdEN2RTbHNERnNGb1g3Q0wyQURuR043Z29DWmVNcEFWVnF6QXJHS1JvOW03NFlFcnlBZ0Mtcm1nbXA2TEJlUnFrQV94cFJlUTFOQTlzcExqV3FCYTRhdVFfU3JjdHFUaGFhZjFoWXVFY1c0a3R5N0HSAacBQVVfeXFMTmNhc3pxd283S1k3RGhINGFxczdIVGozZ1FVYWxLUUttQ1BPZW9mY1pvUHJSQ2FZWERiemlzUmpjcG56T2JDOUJ5b0sxMVZickZOTlcyUjZmZVpaUjJwRV9jZGpIUXUwSWljSTFYdlEwUE9pUGdZTEJjSHU3WW9yYTRvNXM4cmk2ZnNrTFljX041SkhMRTJ3bWxXSVJoeG5fUnhUWHZHak0?oc=5
 
-- Laurus Labs among 5 stocks close crossing below VWAP
-  Five Nifty500 stocks closed more than 1.5% below their volume-weighted average
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/laurus-labs-among-5-stocks-close-crossing-below-vwap/slideshow/136808911.cms
+- NSE among 5 stocks that hit 52-week highs and rallied up to 27% in a month
+  Five BSE 200 stocks, including Apollo Hospitals, Marico, NSE, Sun Pharma and Zydus Lifesciences, touched fresh 52-
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/nse-among-5-stocks-that-hit-52-week-highs-and-rallied-up-to-27-in-a-month/slideshow/136819912.cms
 
-- From HDFC Bank to Groww: Jefferies bets on these 10 stocks for 2027
-  Jefferies expects Indian equities to outperform emerging markets in 2027. Its December 2027 Nifty target of 29,500 signals roughly 12% upside. Foreign investor inflows offering further support.
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/from-hdfc-bank-to-groww-jefferies-bets-on-these-10-stocks-for-2027/slideshow/136808495.cms
+- Bitcoin and memecoins among 5 asset categories investors choose as their first investment. Check details
+  Stablecoins emerged as the top first investment choice among crypto investors in 2026, attracting 42%. Altcoins at 29%, Bitcoin at 15% and Ethereum at
+  🔗 https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/bitcoin-and-memecoins-among-5-asset-categories-investors-choose-as-their-first-investment-check-details/slideshow/136819696.cms
 
-- Negative Breakout: These 6 stocks closed below their 200-DMAs
-  Six Nifty500 stocks closed below their 200-day moving averages on December 16, signalling weakness in
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/negative-breakout-these-6-stocks-closed-below-their-200-dmas/slideshow/136807926.cms
+- Rupee edges down, volatility expectations dampen
+  The rupee ended Thursday 0.2% lower at 92.2925 per dollar. Brent climbed 2% to $87.8 a barrel amid tanker-fire concerns.
+  🔗 https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-edges-down-volatility-expectations-dampen/articleshow/136819057.cms
 
-- India tech stocks’ lead over Asian peers faces Accenture earnings test
-  Indian equities outperformed Asian peers this quarter. Nifty IT climbed nearly 19%, while its regional benchmark fell 28%. Accenture is expected to post revenue growth, but bookings and forecast changes will matter.
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/india-tech-stocks-lead-over-asian-peers-faces-accenture-earnings-test/articleshow/136807592.cms
+- SanDisk stock jumps 12%: What's driving the rally and where could shares be headed next?
+  SanDisk shares surged nearly 12% as memory and semiconductor stocks rebounded on Wall Street ahead of Micron's quarterly earnings. Optimism over AI-driven memory demand, potential US-China semiconductor cooperation and bargain
+  🔗 https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/sandisk-stock-jumps-12-whats-driving-the-rally-and-where-could-shares-be-headed-next/slideshow/136812295.cms
 
-- Anthropic eyes $17 billion debt for Nvidia chips
-  Goldman Sachs, Apollo Global Management and Blackstone are reportedly exploring ways to arrange the financing. The deal would be the first under Nvidia’s $500 billion partnership.
-  🔗 https://economictimes.indiatimes.com/markets/us-stocks/news/anthropic-eyes-17-billion-debt-for-nvidia-chips/articleshow/136807497.cms
-
-- "World Should Learn From India": Ex-Norwegian Minister Praises Tamil Nadu's Tiger Rescue, Minister Responds - NDTV
-  "World Should Learn From India": Ex-Norwegian Minister
-  🔗 https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWEQtOHpkWl92VTlPQUJubjBscVEwVU9sNlhTOVNqZ2RjMU11aF92NWRMMm0yVGpCdHpma19xY1c5b1dPVlBNX0tPYllhNGdDdGNtN2lNUlpDd1ZMZjh5N1hlN0RpZHRFOVRENjFPUzBidVIzREd5MVI4QnpBSGhXeG1JbEE0VTdZdkw4Y1pfclMxY09WZmIzQ0FzZEFIVGpHazhVSXRNWGlPNTdsaWRsWGV0WXFqQ2cySkRIMENTeHlKMk5pdjdNUDh2eXRoUy1nS1pnaUt4UnBWLUXSAeMBQVVfeXFMTVVqblVaemQycm9uTFFKcks0cDBuWGxIX1ZGcldRSWRiUWpCNk1kQzNmOXlUNEt4emFoOUhIVkJ0cDgyOE5oc3lVRDFtX0JkaklwaDNxOWdNWkFldVYwVG1oNGZpWGFVUHozUjE5b0Rrd0VDVzQ2OExVY1NvbTZXXzZFc05waUIwMFhKOUZiT0hFOU82Mm1TeHZndW9yRDJSMDhBc3NBYjQzZFp4NnBvNlZvWlhpblZKUWtjb1NJWk5tSDkwYkVkRVNpQlBWMHZOZ2NpeXhLa24wNWVhX2xKQzY4bXM?oc=5
-
-- Hyderabad accounts for 30% of India’s office space absorption, 47% of GCC leasing - The Hindu
-  Hyderabad accounts for 30% of India’s
-  🔗 https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTnRKWDluSklFU0FZWlZCTkFFbE11am9MVlA4eHA3S1R2R25SXzg4a2JWMEdGbHFhNUF3WGxkUWhhbnAxNlhvLTNEWFFNMHY3eHgwQkljV0FEZk82dC0yamlLSFlZZDk0andwajBwUHFmYk9LZ0t3OThUNmhXZXFaazZJeHFRcExTQmI3SzRiN2ZabGVLSkRRUEU2T0VOV202bGVCUy00OEZJaHhNRUk5dlctZWNpLVFLMXM1a0NnRkhfVmpfcEZ2QXpUQXA2RU1jbU9SQ1ZfYVdMcVJu0gHjAUFVX3lxTFBGN1ZjYXRXY1JIb1B2VEpuOEFadW9KQk9yaFlCdXpLQVBsNmY5MFgtaklIOWxlZlFwLWJpWlFWQzBHZWI0T3ppbWw2MHZVVkVuUFg1MkhaWjFpdnBYZWpWclVDVkprUGR3WXBDbVFMLUNrVnQxWnBjYVBVZm5WcU5rZVBjTUt6S0FDbFFRWFhEX0hqQnpoOF9xUGJtUUtnVDgtMXJENXV4U1BNQkYtdUxaMjAtNTlTSFBmckFfcVhwaE9IQ0VRbFQyWC1aY3F2WDFQV3VHT24zNzdySlZTM0w1eU5F?oc=5
-
-- First Winter Fog Blankets Delhi-NCR, Weather Body Warns Of More Cold Days - NDTV
-  First Winter Fog Blankets Delhi-NCR,
-  🔗 https://news.google.com/rss/articles/CBMi3wFBVV95cUxNT1NNenhjUzlwMDBWWXlkLU1vQ2pJeTUzR2lDczJLZnVVQWdfV2pPUHRmbzBMRnZpRmtsQUN4RXpvMWJlaEc2Q0tET0tVclh2Z0s4NzNKNFdXd1plUmNkbG5sVDMyenBtNUtIM1BEVmVyVmh2Ul9yYXNCNjY4ZHB2R1kzMi1tay0tbDRIRkhYal9SbzhCT29FTzBhQlZ4WFNDX2p4MkRYUm5PY1NrRV93d0JLa3U3bnBWVTlwOVdpOG5yWDcwMHdNQmxJMy1jSFhBRUJxcDNJN0hxWUVQVDhn0gHnAUFVX3lxTE9hREdmUDBuTTVmQ2FOVUthNWIzLTA0RGg4dDJVckx5aGcyMlZZdXcweExRaF9CSFBDRmx5S0czZDR5dTdaWm9aN1NiSllqMm0xYUlKQko3MVA0dm10NHBhNDVPXzV5Ty1rblN0dkZSMjBaY1U3MmpGMElNZEJHV091ZUh0b2RmTkJ0TmRic1hjcTdYdlJxN1BhQ0tINHBrbV91Y3Y4WmZhdk1qOW5Ib1A5YWU4OHptcVlnSlJJdkR2V2xOa3dseGRiclJiSHNkZURocmxPel96SFZCOEtfVkJPRUNHZ1B2bw?oc=5
-
-- Tribal protesters demanding land and jobs storm India state parliament - Al Jazeera
-  &nbsp;<font color="#6
-  🔗 https://news.google.com/rss/articles/CBMisgFBVV95cUxNWXpQSGNpQ0VJa1hWaWoxeE5RbzR6emJNZ1U4ZkNNRG1lSlZvcDZVRHVvWFZQRkNxTldJN0N3c0hBRFNMY0drbnVfY0xQLVJubS13TDF2TTNvY3k3VG1URkphdmlfb25EVWxoUm1seE13QlB1Y0pnWVNqN2hTN0NkMjl6LUs5ZWhmNmlLZkotU09nMkxDUE1IOGY1UlYxSnBPSTA1ZEdqa2syTldFOTd5SERn0gG3AUFVX3lxTE81QUVSSkVsQUNwcDNGbmRUbk5uUFN1TUNfX2pPMG9lV2hMOGhIMHRVZzFsaE1NMDFCQXEtS0xVYmJSNlh1SzVETElTZnVGT1lhclIweklRX2o1d2ZTaWwxc1dQb0x0RWpCT2xwbjJyNVA5clVYV2tKTzBVQzdzc3JHZVZ5TWRkZVlwenExeDFRakNmN2t0R0Fqay1RQWw2R0g2SG1hNGJCVXdrNUJBckpKZHZ5ZVV6MA?oc=5
-
-- India-EU Trade Deal Live Updates: PM Modi Signs "Mother Of All Deals" In Brussels - NDTV
-  <ol><li><a href="https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTlFoVVF3NVhod3loSk9BR3RLQXVqTk4wU29rbmdOeEF6aFJCNmc1OUNIX2pqX2dRa19FSlRuU0N0R3hqWXBLM2VNMU12cHlQWUFvX3FMWE4wUm1wZjZWczRxREQyQWxUVm
-  🔗 https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTlFoVVF3NVhod3loSk9BR3RLQXVqTk4wU29rbmdOeEF6aFJCNmc1OUNIX2pqX2dRa19FSlRuU0N0R3hqWXBLM2VNMU12cHlQWUFvX3FMWE4wUm1wZjZWczRxREQyQWxUVm5jVGQ0YVgxZWpvd0xtdHFkc1o5U1BYTW1wT1lJcFU4eXU2Qm1Yajl1U3R1Uk02UVpHWHN0aFBfMzZiMnVSWU1LWVk2MDFwc19DMkRhRzNKVm9UY1YwVDhKOUFrQ3d1Y3Vkcm13SGxfcllOMzU1eWQwWmJWNExmQW1jVDlyeXVjTXJid0lYZ2HSAfgBQVVfeXFMTi1fVmVGaUlTbE1YdG1ka0VxMHgtRi0wb1ZlOVh6YlJNMGNYeFVCeElpdmgwVzVDVjZoZWtJa3FGNDBvNHJPc3RSNEluUkxMVndUVkxPZFBUSGw2SG5faWlxdzM1cTJFeldGVnZsV2JGTGc5OVc0Q2xwT1pXZnZRdkxUV1ZqRnhVRVp1SVYtN3VJX09RUkNzM2hMT2NmUVJYVFNRM1VkUXMzUDRqb1JHNlhKMzh1TVhHZGJyT3NLUkhVSlV0NjV5Mm9CeXVGWWdTdFFXMV9qamN5OGh2b1MtSEpTUk8tOGhsX3loaFJCR1JnYjBXMnBBRk4?oc=5
-
-- Rapido’s Foodtech War, EV Market’s Next Frontier & More
-  Rapido spent most of 2026 challenging Swiggy and Zomato with its zero-commission food delivery.
-  🔗 https://inc42.com/buzz/rapidos-foodtech-war-ev-markets-next-frontier-more/
-
-- Kwality Wall’s To Pick Up 63.7% Stake In Go Zero At ₹600 Cr Valuation
-  Ice cream maker Kwality Wall’s (India) Ltd (KWIL) has signed an agreement to acquire a 63.7
-  🔗 https://inc42.com/buzz/kwality-walls-to-pick-up-63-7-stake-in-go-zero-at-%e2%82%b9600-cr-valuation/
-
-- Starlink Seeks Spectrum To Test India-Made Equipment: Report
-  Elon Musk-led satcom operator Starlink has reportedly asked the telecom department (DoT) for a two-year allocation of experimental spectrum.
-  🔗 https://inc42.com/buzz/starlink-seeks-spectrum-to-test-india-made-equipment-report/
-
-- Fibe Takes Its Unsecured Lending Bet To Dalal Street
-  Fibe began in 2015 as EarlySalary, offering credit to young salaried professionals. Today, the company founded by Akshay Mehrotra and&#8230
-  🔗 https://inc42.com/buzz/fibe-takes-its-unsecured-lending-bet-to-dalal-street/
-
-- Rapido Expands Its Food Delivery App Ownly To 8 New Cities
-  Rapido has expanded its commission-free food delivery service, Ownly, to seven new cities beyond Bengaluru.
-  🔗 https://inc42.com/buzz/rapido-expands-its-food-delivery-app-ownly-to-8-new-cities/
+- India bonds slip as Brent surges 5.5% in two sessions, fans inflation worries
+  The 2036 bond yield rose to 7.2355%, while Brent crude hit $88 a barrel. November inflation was 6.17%, above the RBI’s tolerance band for a second month.
+  🔗 https://economictimes.indiatimes.com/markets/bonds/india-bonds-slip-as-brent-surges-5-5-in-two-sessions-fans-inflation-worries/articleshow/136810686.cms
 
 - "World Should Learn From India": Ex-Norwegian Minister Praises Tamil Nadu's Tiger Rescue, Minister Responds - NDTV
   "World Should Learn From India": Ex-Norwegian Minister
   🔗 https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWEQtOHpkWl92VTlPQUJubjBscVEwVU9sNlhTOVNqZ2RjMU11aF92NWRMMm0yVGpCdHpma19xY1c5b1dPVlBNX0tPYllhNGdDdGNtN2lNUlpDd1ZMZjh5N1hlN0RpZHRFOVRENjFPUzBidVIzREd5MVI4QnpBSGhXeG1JbEE0VTdZdkw4Y1pfclMxY09WZmIzQ0FzZEFIVGpHazhVSXRNWGlPNTdsaWRsWGV0WXFqQ2cySkRIMENTeHlKMk5pdjdNUDh2eXRoUy1nS1pnaUt4UnBWLUXSAeMBQVVfeXFMTVVqblVaemQycm9uTFFKcks0cDBuWGxIX1ZGcldRSWRiUWpCNk1kQzNmOXlUNEt4emFoOUhIVkJ0cDgyOE5oc3lVRDFtX0JkaklwaDNxOWdNWkFldVYwVG1oNGZpWGFVUHozUjE5b0Rrd0VDVzQ2OExVY1NvbTZXXzZFc05waUIwMFhKOUZiT0hFOU82Mm1TeHZndW9yRDJSMDhBc3NBYjQzZFp4NnBvNlZvWlhpblZKUWtjb1NJWk5tSDkwYkVkRVNpQlBWMHZOZ2NpeXhLa24wNWVhX2xKQzY4bXM?oc=5
 
-- Hyderabad accounts for 30% of India’s office space absorption, 47% of GCC leasing - The Hindu
-  Hyderabad accounts for 30% of India’s
-  🔗 https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTnRKWDluSklFU0FZWlZCTkFFbE11am9MVlA4eHA3S1R2R25SXzg4a2JWMEdGbHFhNUF3WGxkUWhhbnAxNlhvLTNEWFFNMHY3eHgwQkljV0FEZk82dC0yamlLSFlZZDk0andwajBwUHFmYk9LZ0t3OThUNmhXZXFaazZJeHFRcExTQmI3SzRiN2ZabGVLSkRRUEU2T0VOV202bGVCUy00OEZJaHhNRUk5dlctZWNpLVFLMXM1a0NnRkhfVmpfcEZ2QXpUQXA2RU1jbU9SQ1ZfYVdMcVJu0gHjAUFVX3lxTFBGN1ZjYXRXY1JIb1B2VEpuOEFadW9KQk9yaFlCdXpLQVBsNmY5MFgtaklIOWxlZlFwLWJpWlFWQzBHZWI0T3ppbWw2MHZVVkVuUFg1MkhaWjFpdnBYZWpWclVDVkprUGR3WXBDbVFMLUNrVnQxWnBjYVBVZm5WcU5rZVBjTUt6S0FDbFFRWFhEX0hqQnpoOF9xUGJtUUtnVDgtMXJENXV4U1BNQkYtdUxaMjAtNTlTSFBmckFfcVhwaE9IQ0VRbFQyWC1aY3F2WDFQV3VHT24zNzdySlZTM0w1eU5F?oc=5
+- Pakistan extends airspace ban on Indian aircraft till January 24, 2027 - The Hindu
+  Pakistan extends airspace ban on Indian aircraft till January 24
+  🔗 https://news.google.com/rss/articles/CBMizgFBVV95cUxOYzNQWWxSNDZQeVBLalhlUEg1SFE5Yi1fY2RXenBvdUt4Rzd3VnByS3dLMlZYcGYxSDM2MXFRcDBXOHMxQ09KWGdxaW82NVFfUURSWWV6aGFOdlQyVlhPUDRFRC1uV3p6VVFpZHNOTThuM1pLQ2JqeDhaUkpuX2hFZGN5TWlXcVpvUGxQVGViX0RWRXZMU2VHQnI4eG10dDI0eV8zS1RDZnZXbDdRSThrOThsWnMzRjl0TWZGX2hqcUZpdlQ5VkNvT1VWMEk5Z9IB1AFBVV95cUxOeEpGNkdHZ2hwT2N1aHI1UFhHSkRXZDU1YUFhcVlYR2FpNUhoS3JHbWJEUXZTMVY2bDNjUDJqZlNqSFU4VmtIYm05VEhkT2JPLXFQM0ZsTWZ5ajdUa0U0aWJ3MWdId3VUUzNEemwyRXlpUkNqdzZWQy1DNE1GOE1Lb05pVVJsU08xRnJGNVFUeXpNMVJ2T0dQaE8yUnlrN0xWbTZJYTB1VTczSURaTWRUZmFwN0NzZWlIN0I4bFhtNjFIS1hHVUlkZTdkTjlWZ0VrMTd3aw?oc=5
 
-- First Winter Fog Blankets Delhi-NCR, Weather Body Warns Of More Cold Days - NDTV
-  First Winter Fog Blankets Delhi-NCR,
-  🔗 https://news.google.com/rss/articles/CBMi3wFBVV95cUxNT1NNenhjUzlwMDBWWXlkLU1vQ2pJeTUzR2lDczJLZnVVQWdfV2pPUHRmbzBMRnZpRmtsQUN4RXpvMWJlaEc2Q0tET0tVclh2Z0s4NzNKNFdXd1plUmNkbG5sVDMyenBtNUtIM1BEVmVyVmh2Ul9yYXNCNjY4ZHB2R1kzMi1tay0tbDRIRkhYal9SbzhCT29FTzBhQlZ4WFNDX2p4MkRYUm5PY1NrRV93d0JLa3U3bnBWVTlwOVdpOG5yWDcwMHdNQmxJMy1jSFhBRUJxcDNJN0hxWUVQVDhn0gHnAUFVX3lxTE9hREdmUDBuTTVmQ2FOVUthNWIzLTA0RGg4dDJVckx5aGcyMlZZdXcweExRaF9CSFBDRmx5S0czZDR5dTdaWm9aN1NiSllqMm0xYUlKQko3MVA0dm10NHBhNDVPXzV5Ty1rblN0dkZSMjBaY1U3MmpGMElNZEJHV091ZUh0b2RmTkJ0TmRic1hjcTdYdlJxN1BhQ0tINHBrbV91Y3Y4WmZhdk1qOW5Ib1A5YWU4OHptcVlnSlJJdkR2V2xOa3dseGRiclJiSHNkZURocmxPel96SFZCOEtfVkJPRUNHZ1B2bw?oc=5
+- BMW Cars To Wines, What Gets Cheaper After India-EU Trade Deal - NDTV
+  BMW Cars To Wines, What Gets
+  🔗 https://news.google.com/rss/articles/CBMi2wFBVV95cUxQeWphOGlXNEpFZGoxQ0ZlZlhmN2ZMbFVIaWVXUGp3QUxGaXNWRk1CYlJCdHVFNDFQcGlKNWtyVzNtZkZfaVBuakdoVDJVTXU1eUNaU2lGYXBUbmFsQXRVWThRZDE5R0dpa1gtT1hWVF9UNnZ1Ny1jV2I4am5IdVJiM0VMRVZfeFVla2RweXVhR3ZkdE55bXJDMHRGWDIzWTVNVVFrNDJCMTdTX19iMjROcjh2QU96Q216N2ltYlZTMG90TzRUcm5la1NkanR4RmZEdjE1SzF3dXZzSGvSAeMBQVVfeXFMUHRldHY3VUNqT3J2N2ZVMW12cVFWSTNtc2tpMjFpMUpIbEM4dk1vN3V5MENOZy1pemlGNUNsd2tUa0VnY0U1N2dvUnhBUVBxYXFFMGtJaGNBekFCcW9KTVNMcG9od2pjejZrVDVfbFQ3TDJzR2FJdkF2dm9ZV05hZ1NKTDM0T25DSW80bVNrSGpYMG85eVBrbk1kaVNxTzB6ZlhoNmFEeWR6TUdHbUxrQ1c0YUNXeGxrX3drZlVKUWxpbUxRd1o1YXlFdVdORmlHTFFwbjl6Q09zNHR3bERTVjF0clU?oc=5
 
-- Tribal protesters demanding land and jobs storm India state parliament - Al Jazeera
-  &nbsp;<font color="#6
-  🔗 https://news.google.com/rss/articles/CBMisgFBVV95cUxNWXpQSGNpQ0VJa1hWaWoxeE5RbzR6emJNZ1U4ZkNNRG1lSlZvcDZVRHVvWFZQRkNxTldJN0N3c0hBRFNMY0drbnVfY0xQLVJubS13TDF2TTNvY3k3VG1URkphdmlfb25EVWxoUm1seE13QlB1Y0pnWVNqN2hTN0NkMjl6LUs5ZWhmNmlLZkotU09nMkxDUE1IOGY1UlYxSnBPSTA1ZEdqa2syTldFOTd5SERn0gG3AUFVX3lxTE81QUVSSkVsQUNwcDNGbmRUbk5uUFN1TUNfX2pPMG9lV2hMOGhIMHRVZzFsaE1NMDFCQXEtS0xVYmJSNlh1SzVETElTZnVGT1lhclIweklRX2o1d2ZTaWwxc1dQb0x0RWpCT2xwbjJyNVA5clVYV2tKTzBVQzdzc3JHZVZ5TWRkZVlwenExeDFRakNmN2t0R0Fqay1RQWw2R0g2SG1hNGJCVXdrNUJBckpKZHZ5ZVV6MA?oc=5
+- HM Amit Shah hails India-EU trade agreement, says it reflects global aspirations of New India - News On AIR
+  HM Amit Shah hails India-EU trade agreement, says it reflects global
+  🔗 https://news.google.com/rss/articles/CBMiugFBVV95cUxQUVEyekVyNlV1RE14Z1FrRHkwcXAwMkNlXzh1TFpmTDFwQlZLOXN2Z2gxQ0VhVDRxQmVfUjNEYWJhUENocmRfRUxPV0duOW5lNnpaTVdiTkgtUzlpWEVJekpFUHZOQXl5TG43eDRRNFhORUhVMUhqQTJpeXFzR1RSVVBBVGQydkNhTDB3WlRURG82b3NGOEJpNk9UMGFHLTRCbWJNbzBEUGpzbkJNZmdnT1o1blFEMW5Zb2c?oc=5
 
-- India-EU Trade Deal Live Updates: PM Modi Signs "Mother Of All Deals" In Brussels - NDTV
-  <ol><li><a href="https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTlFoVVF3NVhod3loSk9BR3RLQXVqTk4wU29rbmdOeEF6aFJCNmc1OUNIX2pqX2dRa19FSlRuU0N0R3hqWXBLM2VNMU12cHlQWUFvX3FMWE4wUm1wZjZWczRxREQyQWxUVm
-  🔗 https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTlFoVVF3NVhod3loSk9BR3RLQXVqTk4wU29rbmdOeEF6aFJCNmc1OUNIX2pqX2dRa19FSlRuU0N0R3hqWXBLM2VNMU12cHlQWUFvX3FMWE4wUm1wZjZWczRxREQyQWxUVm5jVGQ0YVgxZWpvd0xtdHFkc1o5U1BYTW1wT1lJcFU4eXU2Qm1Yajl1U3R1Uk02UVpHWHN0aFBfMzZiMnVSWU1LWVk2MDFwc19DMkRhRzNKVm9UY1YwVDhKOUFrQ3d1Y3Vkcm13SGxfcllOMzU1eWQwWmJWNExmQW1jVDlyeXVjTXJid0lYZ2HSAfgBQVVfeXFMTi1fVmVGaUlTbE1YdG1ka0VxMHgtRi0wb1ZlOVh6YlJNMGNYeFVCeElpdmgwVzVDVjZoZWtJa3FGNDBvNHJPc3RSNEluUkxMVndUVkxPZFBUSGw2SG5faWlxdzM1cTJFeldGVnZsV2JGTGc5OVc0Q2xwT1pXZnZRdkxUV1ZqRnhVRVp1SVYtN3VJX09RUkNzM2hMT2NmUVJYVFNRM1VkUXMzUDRqb1JHNlhKMzh1TVhHZGJyT3NLUkhVSlV0NjV5Mm9CeXVGWWdTdFFXMV9qamN5OGh2b1MtSEpTUk8tOGhsX3loaFJCR1JnYjBXMnBBRk4?oc=5
+- India-EU FTA timeline: How the two sides sealed 'mother of all deals' - Business Standard
+  India-EU FTA timeline: How the two sides sealed
+  🔗 https://news.google.com/rss/articles/CBMizgFBVV95cUxOc3M0UnJmdko5ZTY0UF9SNllrUmJQSDNhSC03a0V2NnZhR1NORFV1b0Q3QXgyWWpDbVc2dk8yRmd4aWFDYWp3d1lEcWMzeS1aWmVvQkxDbk9ZdnE2TGJXN09rcmI2aDJpR3BEdDVJQkRSc0xuVFluVllCbXhMWmM3MUdjRk5Yd01iMnZIcDNCYVB6NnRHWFY2S3RCQllTUTUzUGJzM2tkOFR2c3NQdmxXNmVzTDhRYno0Qi1TR3ZlLVZicDc2R0dtNmVEeFRoUdIB0wFBVV95cUxNS2Nwc2lyaTU0RjhSMlI4QjZzNFk1T1c2dlBHRGpWU2NOcWEzVDZtYm1hX2c4QW03cWd5bzhIV1dNbVgwRmt5ZWVoMEtRVTFpQVQ1Um4tSTY3NjYwbW9KdGdibFlQQjVEUnJxYVZxS2ZUSmNjalZIWW9LMVRWN1J2VmU1QWVYeEMzUzVOY2lYVzJ4VVNiZFp4OEU3WVpONndJamR1dHUwMUU3QVBHVGtOek1NZWtQQ3U2czBZcUl1QmUzanNPMVB6MnpjVXgyLW43bmhF?oc=5
+
+- Ather Energy Touches All-Time High As JP Morgan Sees 22% Upside
+  Shares of electric two wheeler (E2W) manufacturer Ather Energy surged almost 6% during intraday trading today on the BSE.
+  🔗 https://inc42.com/buzz/ather-energy-touches-all-time-high-as-jp-morgan-sees-22-upside/
+
+- Atomberg IPO: Investors Mint Big Returns, A91 Partners Pockets ₹442 Cr
+  The IPO of Atomberg Technologies, whose shares are scheduled to list on the stock exchanges tomorrow, has delivered ₹904.6 Cr&#8230.
+  🔗 https://inc42.com/buzz/atomberg-ipo-investors-mint-big-returns-a91-partners-pockets-%e2%82%b9442-cr/
+
+- Artha India Ventures Closes Deeptech Focused Fund At ₹619 Cr
+  Artha India Ventures (AIV) has closed its second early-stage venture fund, Artha Venture&#8230;.
+  🔗 https://inc42.com/buzz/artha-india-ventures-closes-deeptech-focused-fund-at-%e2%82%b9619-cr/
+
+- Amazon Pay India CEO Vikas Bansal Quits
+  Amazon Pay India CEO Vikas Bansal has exited to pursue an opportunity outside the company. Mahendra Nerurkar To Oversee Transition.
+  🔗 https://inc42.com/buzz/amazon-pay-india-ceo-vikas-bansal-quits/
+
+- India Should Hold Off On Legalising Crypto: Parl Panel Chief
+  India should hold off on legalising cryptocurrencies until it strengthens its oversight mechanisms, says parliamentary standing committee on finance.
+  🔗 https://inc42.com/buzz/india-should-hold-off-on-legalising-crypto-parl-panel-chief/
 
 - "World Should Learn From India": Ex-Norwegian Minister Praises Tamil Nadu's Tiger Rescue, Minister Responds - NDTV
   "World Should Learn From India": Ex-Norwegian Minister
   🔗 https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWEQtOHpkWl92VTlPQUJubjBscVEwVU9sNlhTOVNqZ2RjMU11aF92NWRMMm0yVGpCdHpma19xY1c5b1dPVlBNX0tPYllhNGdDdGNtN2lNUlpDd1ZMZjh5N1hlN0RpZHRFOVRENjFPUzBidVIzREd5MVI4QnpBSGhXeG1JbEE0VTdZdkw4Y1pfclMxY09WZmIzQ0FzZEFIVGpHazhVSXRNWGlPNTdsaWRsWGV0WXFqQ2cySkRIMENTeHlKMk5pdjdNUDh2eXRoUy1nS1pnaUt4UnBWLUXSAeMBQVVfeXFMTVVqblVaemQycm9uTFFKcks0cDBuWGxIX1ZGcldRSWRiUWpCNk1kQzNmOXlUNEt4emFoOUhIVkJ0cDgyOE5oc3lVRDFtX0JkaklwaDNxOWdNWkFldVYwVG1oNGZpWGFVUHozUjE5b0Rrd0VDVzQ2OExVY1NvbTZXXzZFc05waUIwMFhKOUZiT0hFOU82Mm1TeHZndW9yRDJSMDhBc3NBYjQzZFp4NnBvNlZvWlhpblZKUWtjb1NJWk5tSDkwYkVkRVNpQlBWMHZOZ2NpeXhLa24wNWVhX2xKQzY4bXM?oc=5
 
-- Hyderabad accounts for 30% of India’s office space absorption, 47% of GCC leasing - The Hindu
-  Hyderabad accounts for 30% of India’s
-  🔗 https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTnRKWDluSklFU0FZWlZCTkFFbE11am9MVlA4eHA3S1R2R25SXzg4a2JWMEdGbHFhNUF3WGxkUWhhbnAxNlhvLTNEWFFNMHY3eHgwQkljV0FEZk82dC0yamlLSFlZZDk0andwajBwUHFmYk9LZ0t3OThUNmhXZXFaazZJeHFRcExTQmI3SzRiN2ZabGVLSkRRUEU2T0VOV202bGVCUy00OEZJaHhNRUk5dlctZWNpLVFLMXM1a0NnRkhfVmpfcEZ2QXpUQXA2RU1jbU9SQ1ZfYVdMcVJu0gHjAUFVX3lxTFBGN1ZjYXRXY1JIb1B2VEpuOEFadW9KQk9yaFlCdXpLQVBsNmY5MFgtaklIOWxlZlFwLWJpWlFWQzBHZWI0T3ppbWw2MHZVVkVuUFg1MkhaWjFpdnBYZWpWclVDVkprUGR3WXBDbVFMLUNrVnQxWnBjYVBVZm5WcU5rZVBjTUt6S0FDbFFRWFhEX0hqQnpoOF9xUGJtUUtnVDgtMXJENXV4U1BNQkYtdUxaMjAtNTlTSFBmckFfcVhwaE9IQ0VRbFQyWC1aY3F2WDFQV3VHT24zNzdySlZTM0w1eU5F?oc=5
+- Pakistan extends airspace ban on Indian aircraft till January 24, 2027 - The Hindu
+  Pakistan extends airspace ban on Indian aircraft till January 24
+  🔗 https://news.google.com/rss/articles/CBMizgFBVV95cUxOYzNQWWxSNDZQeVBLalhlUEg1SFE5Yi1fY2RXenBvdUt4Rzd3VnByS3dLMlZYcGYxSDM2MXFRcDBXOHMxQ09KWGdxaW82NVFfUURSWWV6aGFOdlQyVlhPUDRFRC1uV3p6VVFpZHNOTThuM1pLQ2JqeDhaUkpuX2hFZGN5TWlXcVpvUGxQVGViX0RWRXZMU2VHQnI4eG10dDI0eV8zS1RDZnZXbDdRSThrOThsWnMzRjl0TWZGX2hqcUZpdlQ5VkNvT1VWMEk5Z9IB1AFBVV95cUxOeEpGNkdHZ2hwT2N1aHI1UFhHSkRXZDU1YUFhcVlYR2FpNUhoS3JHbWJEUXZTMVY2bDNjUDJqZlNqSFU4VmtIYm05VEhkT2JPLXFQM0ZsTWZ5ajdUa0U0aWJ3MWdId3VUUzNEemwyRXlpUkNqdzZWQy1DNE1GOE1Lb05pVVJsU08xRnJGNVFUeXpNMVJ2T0dQaE8yUnlrN0xWbTZJYTB1VTczSURaTWRUZmFwN0NzZWlIN0I4bFhtNjFIS1hHVUlkZTdkTjlWZ0VrMTd3aw?oc=5
 
-- First Winter Fog Blankets Delhi-NCR, Weather Body Warns Of More Cold Days - NDTV
-  First Winter Fog Blankets Delhi-NCR,
-  🔗 https://news.google.com/rss/articles/CBMi3wFBVV95cUxNT1NNenhjUzlwMDBWWXlkLU1vQ2pJeTUzR2lDczJLZnVVQWdfV2pPUHRmbzBMRnZpRmtsQUN4RXpvMWJlaEc2Q0tET0tVclh2Z0s4NzNKNFdXd1plUmNkbG5sVDMyenBtNUtIM1BEVmVyVmh2Ul9yYXNCNjY4ZHB2R1kzMi1tay0tbDRIRkhYal9SbzhCT29FTzBhQlZ4WFNDX2p4MkRYUm5PY1NrRV93d0JLa3U3bnBWVTlwOVdpOG5yWDcwMHdNQmxJMy1jSFhBRUJxcDNJN0hxWUVQVDhn0gHnAUFVX3lxTE9hREdmUDBuTTVmQ2FOVUthNWIzLTA0RGg4dDJVckx5aGcyMlZZdXcweExRaF9CSFBDRmx5S0czZDR5dTdaWm9aN1NiSllqMm0xYUlKQko3MVA0dm10NHBhNDVPXzV5Ty1rblN0dkZSMjBaY1U3MmpGMElNZEJHV091ZUh0b2RmTkJ0TmRic1hjcTdYdlJxN1BhQ0tINHBrbV91Y3Y4WmZhdk1qOW5Ib1A5YWU4OHptcVlnSlJJdkR2V2xOa3dseGRiclJiSHNkZURocmxPel96SFZCOEtfVkJPRUNHZ1B2bw?oc=5
+- BMW Cars To Wines, What Gets Cheaper After India-EU Trade Deal - NDTV
+  BMW Cars To Wines, What Gets
+  🔗 https://news.google.com/rss/articles/CBMi2wFBVV95cUxQeWphOGlXNEpFZGoxQ0ZlZlhmN2ZMbFVIaWVXUGp3QUxGaXNWRk1CYlJCdHVFNDFQcGlKNWtyVzNtZkZfaVBuakdoVDJVTXU1eUNaU2lGYXBUbmFsQXRVWThRZDE5R0dpa1gtT1hWVF9UNnZ1Ny1jV2I4am5IdVJiM0VMRVZfeFVla2RweXVhR3ZkdE55bXJDMHRGWDIzWTVNVVFrNDJCMTdTX19iMjROcjh2QU96Q216N2ltYlZTMG90TzRUcm5la1NkanR4RmZEdjE1SzF3dXZzSGvSAeMBQVVfeXFMUHRldHY3VUNqT3J2N2ZVMW12cVFWSTNtc2tpMjFpMUpIbEM4dk1vN3V5MENOZy1pemlGNUNsd2tUa0VnY0U1N2dvUnhBUVBxYXFFMGtJaGNBekFCcW9KTVNMcG9od2pjejZrVDVfbFQ3TDJzR2FJdkF2dm9ZV05hZ1NKTDM0T25DSW80bVNrSGpYMG85eVBrbk1kaVNxTzB6ZlhoNmFEeWR6TUdHbUxrQ1c0YUNXeGxrX3drZlVKUWxpbUxRd1o1YXlFdVdORmlHTFFwbjl6Q09zNHR3bERTVjF0clU?oc=5
 
-- Tribal protesters demanding land and jobs storm India state parliament - Al Jazeera
-  &nbsp;<font color="#6
-  🔗 https://news.google.com/rss/articles/CBMisgFBVV95cUxNWXpQSGNpQ0VJa1hWaWoxeE5RbzR6emJNZ1U4ZkNNRG1lSlZvcDZVRHVvWFZQRkNxTldJN0N3c0hBRFNMY0drbnVfY0xQLVJubS13TDF2TTNvY3k3VG1URkphdmlfb25EVWxoUm1seE13QlB1Y0pnWVNqN2hTN0NkMjl6LUs5ZWhmNmlLZkotU09nMkxDUE1IOGY1UlYxSnBPSTA1ZEdqa2syTldFOTd5SERn0gG3AUFVX3lxTE81QUVSSkVsQUNwcDNGbmRUbk5uUFN1TUNfX2pPMG9lV2hMOGhIMHRVZzFsaE1NMDFCQXEtS0xVYmJSNlh1SzVETElTZnVGT1lhclIweklRX2o1d2ZTaWwxc1dQb0x0RWpCT2xwbjJyNVA5clVYV2tKTzBVQzdzc3JHZVZ5TWRkZVlwenExeDFRakNmN2t0R0Fqay1RQWw2R0g2SG1hNGJCVXdrNUJBckpKZHZ5ZVV6MA?oc=5
+- HM Amit Shah hails India-EU trade agreement, says it reflects global aspirations of New India - News On AIR
+  HM Amit Shah hails India-EU trade agreement, says it reflects global
+  🔗 https://news.google.com/rss/articles/CBMiugFBVV95cUxQUVEyekVyNlV1RE14Z1FrRHkwcXAwMkNlXzh1TFpmTDFwQlZLOXN2Z2gxQ0VhVDRxQmVfUjNEYWJhUENocmRfRUxPV0duOW5lNnpaTVdiTkgtUzlpWEVJekpFUHZOQXl5TG43eDRRNFhORUhVMUhqQTJpeXFzR1RSVVBBVGQydkNhTDB3WlRURG82b3NGOEJpNk9UMGFHLTRCbWJNbzBEUGpzbkJNZmdnT1o1blFEMW5Zb2c?oc=5
 
-- India-EU Trade Deal Live Updates: PM Modi Signs "Mother Of All Deals" In Brussels - NDTV
-  <ol><li><a href="https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTlFoVVF3NVhod3loSk9BR3RLQXVqTk4wU29rbmdOeEF6aFJCNmc1OUNIX2pqX2dRa19FSlRuU0N0R3hqWXBLM2VNMU12cHlQWUFvX3FMWE4wUm1wZjZWczRxREQyQWxUVm
-  🔗 https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTlFoVVF3NVhod3loSk9BR3RLQXVqTk4wU29rbmdOeEF6aFJCNmc1OUNIX2pqX2dRa19FSlRuU0N0R3hqWXBLM2VNMU12cHlQWUFvX3FMWE4wUm1wZjZWczRxREQyQWxUVm5jVGQ0YVgxZWpvd0xtdHFkc1o5U1BYTW1wT1lJcFU4eXU2Qm1Yajl1U3R1Uk02UVpHWHN0aFBfMzZiMnVSWU1LWVk2MDFwc19DMkRhRzNKVm9UY1YwVDhKOUFrQ3d1Y3Vkcm13SGxfcllOMzU1eWQwWmJWNExmQW1jVDlyeXVjTXJid0lYZ2HSAfgBQVVfeXFMTi1fVmVGaUlTbE1YdG1ka0VxMHgtRi0wb1ZlOVh6YlJNMGNYeFVCeElpdmgwVzVDVjZoZWtJa3FGNDBvNHJPc3RSNEluUkxMVndUVkxPZFBUSGw2SG5faWlxdzM1cTJFeldGVnZsV2JGTGc5OVc0Q2xwT1pXZnZRdkxUV1ZqRnhVRVp1SVYtN3VJX09RUkNzM2hMT2NmUVJYVFNRM1VkUXMzUDRqb1JHNlhKMzh1TVhHZGJyT3NLUkhVSlV0NjV5Mm9CeXVGWWdTdFFXMV9qamN5OGh2b1MtSEpTUk8tOGhsX3loaFJCR1JnYjBXMnBBRk4?oc=5
+- India-EU FTA timeline: How the two sides sealed 'mother of all deals' - Business Standard
+  India-EU FTA timeline: How the two sides sealed
+  🔗 https://news.google.com/rss/articles/CBMizgFBVV95cUxOc3M0UnJmdko5ZTY0UF9SNllrUmJQSDNhSC03a0V2NnZhR1NORFV1b0Q3QXgyWWpDbVc2dk8yRmd4aWFDYWp3d1lEcWMzeS1aWmVvQkxDbk9ZdnE2TGJXN09rcmI2aDJpR3BEdDVJQkRSc0xuVFluVllCbXhMWmM3MUdjRk5Yd01iMnZIcDNCYVB6NnRHWFY2S3RCQllTUTUzUGJzM2tkOFR2c3NQdmxXNmVzTDhRYno0Qi1TR3ZlLVZicDc2R0dtNmVEeFRoUdIB0wFBVV95cUxNS2Nwc2lyaTU0RjhSMlI4QjZzNFk1T1c2dlBHRGpWU2NOcWEzVDZtYm1hX2c4QW03cWd5bzhIV1dNbVgwRmt5ZWVoMEtRVTFpQVQ1Um4tSTY3NjYwbW9KdGdibFlQQjVEUnJxYVZxS2ZUSmNjalZIWW9LMVRWN1J2VmU1QWVYeEMzUzVOY2lYVzJ4VVNiZFp4OEU3WVpONndJamR1dHUwMUU3QVBHVGtOek1NZWtQQ3U2czBZcUl1QmUzanNPMVB6MnpjVXgyLW43bmhF?oc=5
+
+- "World Should Learn From India": Ex-Norwegian Minister Praises Tamil Nadu's Tiger Rescue, Minister Responds - NDTV
+  "World Should Learn From India": Ex-Norwegian Minister
+  🔗 https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWEQtOHpkWl92VTlPQUJubjBscVEwVU9sNlhTOVNqZ2RjMU11aF92NWRMMm0yVGpCdHpma19xY1c5b1dPVlBNX0tPYllhNGdDdGNtN2lNUlpDd1ZMZjh5N1hlN0RpZHRFOVRENjFPUzBidVIzREd5MVI4QnpBSGhXeG1JbEE0VTdZdkw4Y1pfclMxY09WZmIzQ0FzZEFIVGpHazhVSXRNWGlPNTdsaWRsWGV0WXFqQ2cySkRIMENTeHlKMk5pdjdNUDh2eXRoUy1nS1pnaUt4UnBWLUXSAeMBQVVfeXFMTVVqblVaemQycm9uTFFKcks0cDBuWGxIX1ZGcldRSWRiUWpCNk1kQzNmOXlUNEt4emFoOUhIVkJ0cDgyOE5oc3lVRDFtX0JkaklwaDNxOWdNWkFldVYwVG1oNGZpWGFVUHozUjE5b0Rrd0VDVzQ2OExVY1NvbTZXXzZFc05waUIwMFhKOUZiT0hFOU82Mm1TeHZndW9yRDJSMDhBc3NBYjQzZFp4NnBvNlZvWlhpblZKUWtjb1NJWk5tSDkwYkVkRVNpQlBWMHZOZ2NpeXhLa24wNWVhX2xKQzY4bXM?oc=5
+
+- Pakistan extends airspace ban on Indian aircraft till January 24, 2027 - The Hindu
+  Pakistan extends airspace ban on Indian aircraft till January 24
+  🔗 https://news.google.com/rss/articles/CBMizgFBVV95cUxOYzNQWWxSNDZQeVBLalhlUEg1SFE5Yi1fY2RXenBvdUt4Rzd3VnByS3dLMlZYcGYxSDM2MXFRcDBXOHMxQ09KWGdxaW82NVFfUURSWWV6aGFOdlQyVlhPUDRFRC1uV3p6VVFpZHNOTThuM1pLQ2JqeDhaUkpuX2hFZGN5TWlXcVpvUGxQVGViX0RWRXZMU2VHQnI4eG10dDI0eV8zS1RDZnZXbDdRSThrOThsWnMzRjl0TWZGX2hqcUZpdlQ5VkNvT1VWMEk5Z9IB1AFBVV95cUxOeEpGNkdHZ2hwT2N1aHI1UFhHSkRXZDU1YUFhcVlYR2FpNUhoS3JHbWJEUXZTMVY2bDNjUDJqZlNqSFU4VmtIYm05VEhkT2JPLXFQM0ZsTWZ5ajdUa0U0aWJ3MWdId3VUUzNEemwyRXlpUkNqdzZWQy1DNE1GOE1Lb05pVVJsU08xRnJGNVFUeXpNMVJ2T0dQaE8yUnlrN0xWbTZJYTB1VTczSURaTWRUZmFwN0NzZWlIN0I4bFhtNjFIS1hHVUlkZTdkTjlWZ0VrMTd3aw?oc=5
+
+- BMW Cars To Wines, What Gets Cheaper After India-EU Trade Deal - NDTV
+  BMW Cars To Wines, What Gets
+  🔗 https://news.google.com/rss/articles/CBMi2wFBVV95cUxQeWphOGlXNEpFZGoxQ0ZlZlhmN2ZMbFVIaWVXUGp3QUxGaXNWRk1CYlJCdHVFNDFQcGlKNWtyVzNtZkZfaVBuakdoVDJVTXU1eUNaU2lGYXBUbmFsQXRVWThRZDE5R0dpa1gtT1hWVF9UNnZ1Ny1jV2I4am5IdVJiM0VMRVZfeFVla2RweXVhR3ZkdE55bXJDMHRGWDIzWTVNVVFrNDJCMTdTX19iMjROcjh2QU96Q216N2ltYlZTMG90TzRUcm5la1NkanR4RmZEdjE1SzF3dXZzSGvSAeMBQVVfeXFMUHRldHY3VUNqT3J2N2ZVMW12cVFWSTNtc2tpMjFpMUpIbEM4dk1vN3V5MENOZy1pemlGNUNsd2tUa0VnY0U1N2dvUnhBUVBxYXFFMGtJaGNBekFCcW9KTVNMcG9od2pjejZrVDVfbFQ3TDJzR2FJdkF2dm9ZV05hZ1NKTDM0T25DSW80bVNrSGpYMG85eVBrbk1kaVNxTzB6ZlhoNmFEeWR6TUdHbUxrQ1c0YUNXeGxrX3drZlVKUWxpbUxRd1o1YXlFdVdORmlHTFFwbjl6Q09zNHR3bERTVjF0clU?oc=5
+
+- HM Amit Shah hails India-EU trade agreement, says it reflects global aspirations of New India - News On AIR
+  HM Amit Shah hails India-EU trade agreement, says it reflects global
+  🔗 https://news.google.com/rss/articles/CBMiugFBVV95cUxQUVEyekVyNlV1RE14Z1FrRHkwcXAwMkNlXzh1TFpmTDFwQlZLOXN2Z2gxQ0VhVDRxQmVfUjNEYWJhUENocmRfRUxPV0duOW5lNnpaTVdiTkgtUzlpWEVJekpFUHZOQXl5TG43eDRRNFhORUhVMUhqQTJpeXFzR1RSVVBBVGQydkNhTDB3WlRURG82b3NGOEJpNk9UMGFHLTRCbWJNbzBEUGpzbkJNZmdnT1o1blFEMW5Zb2c?oc=5
+
+- India-EU FTA timeline: How the two sides sealed 'mother of all deals' - Business Standard
+  India-EU FTA timeline: How the two sides sealed
+  🔗 https://news.google.com/rss/articles/CBMizgFBVV95cUxOc3M0UnJmdko5ZTY0UF9SNllrUmJQSDNhSC03a0V2NnZhR1NORFV1b0Q3QXgyWWpDbVc2dk8yRmd4aWFDYWp3d1lEcWMzeS1aWmVvQkxDbk9ZdnE2TGJXN09rcmI2aDJpR3BEdDVJQkRSc0xuVFluVllCbXhMWmM3MUdjRk5Yd01iMnZIcDNCYVB6NnRHWFY2S3RCQllTUTUzUGJzM2tkOFR2c3NQdmxXNmVzTDhRYno0Qi1TR3ZlLVZicDc2R0dtNmVEeFRoUdIB0wFBVV95cUxNS2Nwc2lyaTU0RjhSMlI4QjZzNFk1T1c2dlBHRGpWU2NOcWEzVDZtYm1hX2c4QW03cWd5bzhIV1dNbVgwRmt5ZWVoMEtRVTFpQVQ1Um4tSTY3NjYwbW9KdGdibFlQQjVEUnJxYVZxS2ZUSmNjalZIWW9LMVRWN1J2VmU1QWVYeEMzUzVOY2lYVzJ4VVNiZFp4OEU3WVpONndJamR1dHUwMUU3QVBHVGtOek1NZWtQQ3U2czBZcUl1QmUzanNPMVB6MnpjVXgyLW43bmhF?oc=5
 
 - Buy HDFC Bank; target of Rs 1,850: ICICI Securities
   ICICI Securities is bullish on HDFC Bank has recommended buy rating on the stock with a target price of Rs 1,850.
@@ -249,4 +249,4 @@
   🔗 https://www.moneycontrol.com/news/technology/india-travel-trends-search-for-spiritual-destinations-surges-97-delhi-scores-highinquiries_17530161.html
 
 
-_Last updated: 2026-12-17 04:21:21 UTC_
+_Last updated: 2026-12-17 12:19:27 UTC_
