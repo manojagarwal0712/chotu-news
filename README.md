@@ -1,204 +1,224 @@
 # 📰 Daily News Summaries
 
-- "World Should Learn From India": Ex-Norwegian Minister Praises Tamil Nadu's Tiger Rescue, Minister Responds - NDTV
-  "World Should Learn From India": Ex-Norwegian Minister
-  🔗 https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWEQtOHpkWl92VTlPQUJubjBscVEwVU9sNlhTOVNqZ2RjMU11aF92NWRMMm0yVGpCdHpma19xY1c5b1dPVlBNX0tPYllhNGdDdGNtN2lNUlpDd1ZMZjh5N1hlN0RpZHRFOVRENjFPUzBidVIzREd5MVI4QnpBSGhXeG1JbEE0VTdZdkw4Y1pfclMxY09WZmIzQ0FzZEFIVGpHazhVSXRNWGlPNTdsaWRsWGV0WXFqQ2cySkRIMENTeHlKMk5pdjdNUDh2eXRoUy1nS1pnaUt4UnBWLUXSAeMBQVVfeXFMTVVqblVaemQycm9uTFFKcks0cDBuWGxIX1ZGcldRSWRiUWpCNk1kQzNmOXlUNEt4emFoOUhIVkJ0cDgyOE5oc3lVRDFtX0JkaklwaDNxOWdNWkFldVYwVG1oNGZpWGFVUHozUjE5b0Rrd0VDVzQ2OExVY1NvbTZXXzZFc05waUIwMFhKOUZiT0hFOU82Mm1TeHZndW9yRDJSMDhBc3NBYjQzZFp4NnBvNlZvWlhpblZKUWtjb1NJWk5tSDkwYkVkRVNpQlBWMHZOZ2NpeXhLa24wNWVhX2xKQzY4bXM?oc=5
+- India’s formal flexi-staffing net employment rises 3% in Q2 FY27: Report - cfo.economictimes.indiatimes.com
+  India’s formal flexi-staff
+  🔗 https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbm5mdXNZSDRDcGVFVVFDZ2pQUTFBTVlRd3RRRmw0V1dsbTduWnp2OXRpQ0hick9tWVpvOV9TWXpLWE1PY0VyTjNoQk9qUUVqVl9OT2ZYVVhWYUFvcmNWUENaSUFZUzA1bEF3MFNWQWpHcTNrb0JUemlJMDZ3Zl9Ndmlud0x1dG9WX2ZTWDNnZ3ZGdUlHWC0yd1A0Tjl3WGhEOHhicm5RQzcxcmhieFh2VkJ4QlVocm5ONGtoaElqVUZEa1MxZk56TkVpNnloOG1fTG5zSVpEQmdXcTQ2bHfSAeMBQVVfeXFMTmxnQmtNN3JKZGl4S3VZV2wxcUdtRk11SUtrbm5nemZvZm1GUGRuNllBRU5xS1JsV2NTNEtubGFfaHdVVnZPVGJJOHhCWWNicmdrb05NODE0VkVROXZBS0ZYb2ljb1k0dFRPV3h3R2t5VHU5dFphb3RGYnhqbUlpdzZIYzdscVVGVERHWVBpOWV2U0lmUFItSmIzWl9UUEhSbVFVTGZUZnpIdzBqVkQ2Q3pvbFliWTE4NzAwVFlKQkdDUE9ZcmRwQVlwQ1YxZUR1R180bHk4d3BfemJSaXNhQ09Bakk?oc=5
 
-- Indian Coast Guard inducts second indigenous pollution control vessel ‘Samudra Prachet’ - The Hindu
-  Indian Coast Guard inducts second indigenous pollution control vessel
-  🔗 https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQ1dMMUdBSDU4eHhSbDJZSHRkTFJpV3ljY2E5cmhDLXd5Y01ld1Q3TEluV3BTckVlTml3VGd3MFZZVTBxOUVwTFpRYW1CTkF5X2g2d01NOE9aTXhJazRJNjNXa2ZWTzk5VzNaOExIRm83N3JBVHRtU3h6RVpuc1dxTFBoNkR3anpIb1I5cFJRTzF2RmZoN3VlMEJEcmVrSldvRTc5Tkh1UjV3aU1jR0d3SHFZS0d1MjUzVndTSjNmcExfTlBhUEVac1FybjlneVdycUhzaVpoWFd5TGFW0gHjAUFVX3lxTE15UzNFZDZMV0hYV0RFRlB6TzNybUs5SlRwQ2ZQak9odU0xUE5DN1FMbVJIaXdWUEpiZUlSNGRKbk1fRktnelVONmJROHZlUUJfV0hxSlU1LUQ2YWl4dmEwUm84TWFyWm1mb3FNUGU2WE95dUwwcDRESXBRbHlDZFNNZmM1dV9KdjJUNnhncXltMlBaZmJfd3dwYWtvNDJnREM2Q3EwNkRuSHZTbjZ1WjQ3QVlfNWdQN2lLUWhVeEFHcGpkUGV3ZkZ4UkgzZGVUbU44UVh2amJHS0c3U0dUM2hXXzdR?oc=5
+- Mercedes-Benz reveals post-India-EU FTA Car Prices - Autocar India
+  Mercedes-Benz reveals
+  🔗 https://news.google.com/rss/articles/CBMimwFBVV95cUxObU9FcnlKVHRQOUcwd2lfRTQ1WjBhY1hudzg5N2h6VjV3U0lsbDdNelB2SjhhbldRaVdhcFVpU1B6YkRlU0ZYSGNXNjUxRC1kZ09nS09fbTliN0JmY0FQV2Zkb29KOGtnckhjbFhFN2tlbjFmdlRqSW9RaTZyYWFEWDVNN3Z5TjNtNUxTSHVrN242b08yQmxRVDRqTdIBoAFBVV95cUxPblBEOUo0c0pMeXdieVNQbnRGcGZHLVNXdmtseUg3LXdTV29zTWpvUlRnUExQMzREdVhfQ2JTcC12UkRYS190dmxQZFl1X1A5VF9mUzZLSkl2MmZpbTdFWDAyQkJhaHZXRkduNmVCM1Y3TnUxWjZsQWEtWFgyWXYxSjlwNTczQTZwdTcwamxXU3RaZG1MNmFKTl9oMXZ1Y3NH?oc=5
 
-- Kroger lays off US staff, asks them to train their replacements in India - People Matters - HR News
-  Kroger lays off US staff, asks them to train their replacements in
-  🔗 https://news.google.com/rss/articles/CBMivAFBVV95cUxOTTB1ZnhidkZnTENqektVc2FkemJoVmxidWRzXzdxc211bE5DRG9HX0c0N201c0ZKRnduQ19jU3F0NFNCRi1HUmxaYWNhc0FXRUFsMVNaNW11MzlUTjVLQlpGQldZa2xueXZCUXd3UGJUWFkxWHh3Q2lKaUtPTVo4QWJjdmtVM1N2WThoVXJXOEhhc2ZFVXdOMTQ5X2VMbmNWM0NSQ3BGV0liczNVU1NwVFV4R1hJVHhkcVp6eg?oc=5
-
-- BMW Cars To Wines, What Gets Cheaper After India-EU Trade Deal - NDTV
-  <ol><li><a href="https://news.google.com/rss/articles/CBMi2wFBVV95cUxQeWphOGlXNEpFZGoxQ0ZlZlhmN2ZMbFVIaWVXUGp3QUxGaXNWRk1CYlJCdHVFNDFQcGlKNWtyVzNtZkZfaVBuakdoVDJVTXU1eUNaU2lGYXBUbmFsQXRVWThRZDE5R0dpa1
-  🔗 https://news.google.com/rss/articles/CBMi2wFBVV95cUxQeWphOGlXNEpFZGoxQ0ZlZlhmN2ZMbFVIaWVXUGp3QUxGaXNWRk1CYlJCdHVFNDFQcGlKNWtyVzNtZkZfaVBuakdoVDJVTXU1eUNaU2lGYXBUbmFsQXRVWThRZDE5R0dpa1gtT1hWVF9UNnZ1Ny1jV2I4am5IdVJiM0VMRVZfeFVla2RweXVhR3ZkdE55bXJDMHRGWDIzWTVNVVFrNDJCMTdTX19iMjROcjh2QU96Q216N2ltYlZTMG90TzRUcm5la1NkanR4RmZEdjE1SzF3dXZzSGvSAeMBQVVfeXFMUHRldHY3VUNqT3J2N2ZVMW12cVFWSTNtc2tpMjFpMUpIbEM4dk1vN3V5MENOZy1pemlGNUNsd2tUa0VnY0U1N2dvUnhBUVBxYXFFMGtJaGNBekFCcW9KTVNMcG9od2pjejZrVDVfbFQ3TDJzR2FJdkF2dm9ZV05hZ1NKTDM0T25DSW80bVNrSGpYMG85eVBrbk1kaVNxTzB6ZlhoNmFEeWR6TUdHbUxrQ1c0YUNXeGxrX3drZlVKUWxpbUxRd1o1YXlFdVdORmlHTFFwbjl6Q09zNHR3bERTVjF0clU?oc=5
+- India Trains fourth batch of Sri Lankan local govt representatives - News On AIR
+  India Trains fourth batch of Sri Lankan local
+  🔗 https://news.google.com/rss/articles/CBMilwFBVV95cUxNR2tLSVZiczExUERNUWtQbWZMcUVaODRrN2VsZEN1LV95dlg3T3hwazBXQ0FIekZCbWIwemlUVDROaVlmaGw2VFMzMElGVzVJb1hmUVpDbFRDNUliaGp4RjgyR0tfYXFqWWxDVTZJMWFoWFB5R0l3dWtpS1FNZllaZENUSGZtVWtyamIyQ1RiMVBaMkM2MGVn?oc=5
 
 - Anger in Kashmir as India appoints 5 unelected members to regional assembly - Al Jazeera
   The Indian government appointed 5 unelected members to regional assembly
   🔗 https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeDM2U1RjVWlMRXV6bFZiZ3BfVkhaQVl6T3lrMDVOZHVoT3IzWTRIc3dtbHptd1lnc1NRLXZFelkxNHJTM1Y1UlB0blBBR2Q2TGhKM1dMd0tGQTJYa2lhMjNmNHFoNmZpMEp6R1hqeG80bnljVHBhTWVOSjZGTHZGWkRUT0MyOHI3YU9WaDJ5ak42LVpnQnFMTzNvaVZOUHNrTVpDU0VseVc2aFBnNXBiWVlNWkNNZUVt0gG-AUFVX3lxTE9FSzdkejh0Qld5bTI2cy1HNm1GdmlpLXpINUZaNHFsTFloSVpJdnJRYm1Cbm1Ka1hYNFlJejBtalhfZDVDYjA1UDdMSklTWlkyNldOMVRKMGNFTU1WNkhHZWFfc192bFhUd2hTcW96NGFfOWRYa3RIeUVkLXBjV215UzAzVWR3R0RPMmIyaGdvdUVIdEJ5dEowX28tOWt4MllzRUV1SjF0UlduaVZZTHZwXzJGMWxFSW9jcEFJR1E?oc=5
 
-- Nvidia propose new revenue-sharing, server-ownership model to cloud providers outside US — here is how it works
-  Nvidia has proposed taking roughly the first $5 per hour, according to the people.
-  🔗 https://www.livemint.com/companies/news/nvidia-propose-new-revenue-sharing-server-ownership-model-to-cloud-providers-outside-us-here-is-how-it-works-11797564162863.html
+- PM Modi Holds Meeting At Delhi Airport On Bengal Mine Tragedy After 4-Nation Tour - NDTV
+  PM Modi Holds Meeting At Delhi Airport On Bengal Mine Tr
+  🔗 https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTk14NF9aQl9NR2lyUWxWclU2SFlZOExDeUNMc3Qzb3gwcW5PaEdyR0ZVMTViYXpjT1ByczlkU0VHeUdRd21TcGlyMFYzaTdKMW1mak9CVzIwZmdaR1R4bmRRYkZLb05YWU1ndUxicUw5ZGYwbXVJZ0xMWnNoTjFmaVkzWVg4V3pUVWJBMXJlTnd1a1B3d0IwSTJDRkNKOU1nTEIzUHk4Z3M3QmFOdFY1V0VzSXFxQjJMTHh2Wi1la2wzQdIBygFBVV95cUxPVUZaTk9VcS1fOVJWZXdVRllWanZQaHMwOW1za2E5dHJXTVJuSmk2b3paampzbFFEclptbFpSdzR4alhGd3Z3R0h2Zng5ZTFEb0I0TFIzUVBtc2JNa3ZWMVd0b2dZanVzNjRsUnhDQUk5ZzgwdldsOUJVd293N0ZEZWd6UFNBWmJuTXFTTUtFUDZEOGVVUi1Xd2k3aGZJeVBNOWwwRjRObEhFZ0ZpdUI2M0tNZi1yUEhQb21QSHVCSmdnbmd3Q1RxWHZ3?oc=5
 
-- 'Grok led him into gambling debt, suicide': Why Elon Musk and SpaceX face 'wrongful death' lawsuit
-  The lawsuit, filed in Texas federal court, joins a growing number filed against the world’s generative AI companies.
-  🔗 https://www.livemint.com/companies/news/grok-led-him-into-gambling-debt-suicide-why-elon-musk-and-spacex-face-wrongful-death-lawsuit-11797559723129.html
+- These 10 charts show what changed in AI in 2026 - MIT Technology Review
+  These 10 charts show what changed in AI in 20
+  🔗 https://news.google.com/rss/articles/CBMidkFVX3lxTE85dzMwSGRqd1BQUWZXQVRicm5RT0M5YXlsNG8wc0RXN1BVV3BuQ0pyRXpFTEdaNUExYUMtejVvZkdkZWREQkkyS1JjdTd5bHdGOXNqeEg4clJFSXZmcGZtSW9WaWNwRXJYV1R3NFRyRjNBbW5QWHfSAXtBVV95cUxObkZ3LXh6QlNoOVRubWdtSDV4UE1jNXYwN08yUWxseXg3TF9oV254LTlIZFNidm9na0xaT3lrTmpJRUFIWHhXRDRxZjFhcEgxSDVNandHc3JaSXk3TXJsakNyV3NqTm5OX2FGd3BIaUo4NzUyaFJNUzk5Slk?oc=5
 
-- No slots, no response: foreign airlines cry foul over Adani's Mumbai airport silence
-  Foreign airlines have again asked Adani-owned Mumbai airport to explain why their historical departure
-  🔗 https://www.livemint.com/companies/news/adani-navi-mumbai-airport-foreign-airlines-flights-slots-11797516449780.html
+- Xplor Technologies to Acquire Golf Genius, Expanding Its Golf & Club Technology Portfolio - PR Newswire
+  Xplor Technologies to Acquire Golf Genius, Expanding
+  🔗 https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRFIzRTlnZ1FpWm93TzBYVFI4NkxmSG5YQUdvRXB2RWwyckhUNVBYZm80aDNsSzNsRkxQQ0NXVUFPUkNfX09LOWw2ZWljLWgxM0JVQ1o2US1Yd0VIdHY0blhydDU0VUxKUGV0YWprZmFTZVF4Rk0xN2txQVVPdVhuazloX180bXFFMGZFdEs4VkZsc1dxTi1ocGQ4NERBbXlPZEloSG9mWjZfVG9jdFNVWkFHY21KNk5OYkk2NjhJU2RNSVZWcG4wRGJaaFhWZVlON2tERDhCWE5LcWc?oc=5
 
-- HDFC AMC joins institutional rush to tap India's private credit market
-  India’s expanding credit needs and the financing requirements of mid-market companies
-  🔗 https://www.livemint.com/companies/news/hdfc-mutual-fund-amc-india-private-credit-11797508241813.html
+- The technology powering WWE's biggest shows - BBC
+  The technology powering WWE
+  🔗 https://news.google.com/rss/articles/CBMiWEFVX3lxTE8tOVU0YkJhTFA1dXA2UUVtQWJodlZsWVUtTDlhYUZUUzdxdWsxU1BzdTc4ajlXeG4yejdPV29iMHZYSmV0U05lQUQyZzJtTDh1ZE5DWEx6Rl8?oc=5
 
-- New York City moves to regulate Amazon deliveries as company threatens new fees
-  New York City moves to regulate Amazon deliveries
-  🔗 https://www.livemint.com/companies/new-york-city-moves-to-regulate-amazon-deliveries-as-company-threatens-new-fees-11797536537565.html
+- Department of Science and Technology (DST) and the DSIR Year-End Review 2026 - Drishti IAS
+  Department of Science and Technology (DST) and the
+  🔗 https://news.google.com/rss/articles/CBMi0AFBVV95cUxQY2NYekdWOHQ5MGpsWHR4QkVBOVJkU2hlZlFRZGFTUzRlWUVtSXpERE4xUmdiQ29MQi1JSWY3SDZsZ214VlQ3LWQ3Z01ZeWlyQlNLYWJQVGpHYl9rWlZMYVlMYllzTmJLNGhIMDlFNi1vM2w4N2xNZURodlRfOWZhSFRBOVhwaFBKZUZxU0tzRUZSWXU4Y3JsbGF6LTVMejZUOVZsdGJrdFRRUUxhZmJQcTdQRXh6QVY2M1hLc1UwYVpsS1hRTDFTeEE0NTljendW?oc=5
 
-- Big Short investor Michael Burry buys Nvidia calls after exiting bearish bets: Why he expects a rebound
-  Michael Burry closed his remaining Nvidia put options and bought long-dated call options. He still warns that deteriorating fundamentals could prolong a broader bear
-  🔗 https://www.livemint.com/market/stock-market-news/big-short-investor-michael-burry-buys-nvidia-calls-after-exiting-bearish-bets-why-he-expects-a-rebound-11797558616395.html
+- 76% of India businesses expect transfer pricing budgets to rise as focus on technology and risk management grows: EY Survey - EY
+  76% of India businesses expect transfer pricing budgets to rise as focus on technology and risk management
+  🔗 https://news.google.com/rss/articles/CBMi8wFBVV95cUxON25vcmpuUTFpdGh2QjFnYWg1dHl6X3VhLWUxR0NTeHppUHJHUGd3aDNNbTI5MnFuZGxPTlRuX0FFSzRpcGlOTklleHRJUTdCZS02UmJIN21PbFRiX0hrNkdxa3RpX2VNRE9nenhkM1dROXhFVkNaZGZiU2tNNkd5c1VVT2pfcXNTU0hlUjdmaHBzZVZsb2lVWFkwM042S2lkZW1Xd095YUpUdkVjekNPUE1QeTNGODNGWERTX2dMRjlIcnVzWDVUM2h1TnF6WlJMSHNRTnJkY1hDQUtkY085RzRGTjk4RnZsZ1lZa1c5RmZlcUE?oc=5
 
-- US markets today: Micron shares tumble 6% after sales outlook disappoints despite AI boom; what investors need to know
-  Micron shares fell more than 6% in extended trading after its second-quarter sales outlook exceeded analyst averages. The company cited risks including weaker consumer demand and export controls.
-  🔗 https://www.livemint.com/market/stock-market-news/us-markets-today-micron-shares-tumble-6-after-sales-outlook-disappoints-despite-ai-boom-what-investors-need-to-know-11797562041556.html
+- Meet Sunny Gupta: Chandigarh-born ex-IBM coder who sold Apptio to his former employer for  ₹40,000 crore
+  Sunny Gupta spent over two years at IBM, moved to Boston for another corporate stint, and left sal
+  🔗 https://www.livemint.com/companies/people/meet-sunny-gupta-chandigarh-born-ex-ibm-coder-who-sold-apptio-to-his-former-employer-for-40-000-crore-11797591381728.html
 
-- Gold vs Silver prices: Which metal will outperform in 2027 as UBS expects two more Fed rate hikes in Q1?
-  UBS expects two more 25 bps Fed rate hike in Q1 of 2027. This could keep the precious metals under pressure in the near term. UBS added that silver
-  🔗 https://www.livemint.com/market/commodities/gold-vs-silver-prices-which-metal-will-outperform-in-2027-as-ubs-expects-two-more-fed-rate-hikes-in-q1-11797562622261.html
+- Who is Sanjay Khanna? Aviation veteran with 30 years of experience appointed Noida International Airport CEO
+  His professional experience also includes working with aviation regulators, government authorities and other industry
+  🔗 https://www.livemint.com/companies/people/who-is-sanjay-khanna-aviation-veteran-with-30-years-of-experience-appointed-noida-international-airport-ceo-11797591075740.html
 
-- Three footwear stocks with competitive advantage
-  Explore three Indian footwear stocks with competitive advantages, strong brand recognition, established distribution networks
-  🔗 https://www.livemint.com/market/stock-market-news/footwear-stocks-bata-india-metro-brands-relaxo-footwears-share-price-11797521673038.html
+- ‘Passengers onboard, but no fuel’: Ex-SpiceJet crew member reveals airline’s financial troubles, salary delays
+  The revelations come as the cash-strapped airline faces mounting financial liabilities, operational disruptions and regulatory setbacks.
+  🔗 https://www.livemint.com/companies/news/passengers-onboard-but-no-fuel-ex-spicejet-crew-member-reveals-airline-s-financial-troubles-salary-delays-11797588443992.html
 
-- Stocks to buy today: Pradip Halder bets on VA Tech Wabag, Kwality Wall's, Bluestone Jewellery, KRN Heat Exchanger
-  Market expert Pradip Halder has recommended buying VA Tech Wabag, Kwality Wall's, Bluestone Jewellery, KRN Heat Exch
-  🔗 https://www.livemint.com/market/stock-market-news/stocks-to-buy-today-pradip-halder-bets-on-va-tech-wabag-kwality-walls-bluestone-jewellery-krn-heat-exchanger-11797561194137.html
+- IBM lays off 230 employees in Costa Rica during 10-minute online call; jobs reportedly moving to India
+  IBM laid off 230 employees at its Costa Rica operations, according to local reports. The jobs are reportedly moving to India, but IBM did not
+  🔗 https://www.livemint.com/companies/news/ibm-layoffs-230-employees-job-cuts-costa-rica-during-10-minute-online-call-roles-reportedly-moving-india-us-green-card-11797578906004.html
 
-- Meta CEO Mark Zuckerberg, wife Priscilla Chan welcome first son Leo; couple now have four children
-  Mark Zuckerberg and his wife, Priscilla Chan, have welcomed their fourth child, a baby boy named Leo. Leo joins the couple's three daughters, Max, August
-  🔗 https://www.livemint.com/technology/tech-news/meta-ceo-mark-zuckerberg-welcomes-first-son-leo-with-wife-priscilla-chan-couple-now-have-four-children-11797563804032.html
+- Oracle layoffs: Mike Sicilia explains which jobs the company will cut and add amid AI push
+  Oracle is cutting jobs while hiring for customer-facing engineering roles
+  🔗 https://www.livemint.com/companies/news/oracle-layoffs-mike-sicilia-explains-which-jobs-the-company-will-cut-and-add-amid-ai-push-11797577053583.html
 
-- Finland says Russian intelligence targeted government workers’ Signal accounts
-   Finland says Russian intelligence
-  🔗 https://www.livemint.com/technology/finland-says-russian-intelligence-targeted-government-workers-signal-accounts-11797510986920.html
+- Why is Waaree Energies share price falling today? Solar stock crashes 8.36%, hits 52-week low after PM Surya Ghar update
+  Waaree Energies fell 8.36% on Friday as solar stocks slid. The government said that it has stopped accepting new applications under the PM Surya Ghar scheme
+  🔗 https://www.livemint.com/market/stock-market-news/why-is-waaree-energies-share-price-falling-today-solar-stock-crashes-8-36-hits-52-week-low-after-pm-surya-ghar-update-11797593514504.html
 
-- Bank of Baroda services down? Customers flag net banking disruptions, app glitches; bank suggests alternative channels
-  Bank of Baroda customers have reported disruptions to net banking and mobile app services. Downdetector recorded a spike in complaints on December 17. In an X post, the bank also acknowledged the issue and promised
-  🔗 https://www.livemint.com/technology/bank-of-baroda-services-down-customers-flag-net-banking-disruptions-app-glitches-bank-suggests-alternative-channels-11797507526062.html
+- Urban Company shares jump 8% to record high, remain above listing peak; what's behind rally? Stock up 54% in 2026
+  Urban Company shares rose 8% on Friday to a record  ₹206.25. Trading volume reached 4.52 times its weekly average. The stock is up 54% in 2026.
+  🔗 https://www.livemint.com/market/stock-market-news/urban-company-shares-jump-8-to-record-high-remain-above-listing-price-whats-behind-rally-stock-up-54-in-2026-11797590910154.html
 
-- Nothing hikes Phone 4a, 4a Pro prices by  ₹2,000 in India from December 23: Check revised rates, variants and details
-  Nothing is raising prices of its Phone 4a and Phone 4 Pro smartphones by  ₹2,000 across all variants from December 23 in India.
-  🔗 https://www.livemint.com/technology/nothing-hikes-phone-4a-4a-pro-prices-by-2-000-in-india-from-december-23-check-revised-rates-variants-and-details-11797504477614.html
+- Sensex prediction: 1,00,000 by 2027? Top stocks to buy; ICICI Direct sees earnings recovery driving next leg of rally
+  ICICI Direct sees earnings growth and easing headwinds driving the rally. The brokerage has also identified its top stock picks for CY27, with potential upside of up to 28
+  🔗 https://www.livemint.com/market/stock-market-news/sensex-prediction-1-00-000-by-2027-top-stocks-to-buy-icici-direct-sees-earnings-recovery-driving-next-leg-of-rally-11797589951031.html
 
-- Sustainable tech funding rebounds as investors make fewer, bigger bets
-  Sustainable tech funding rebounds as
-  🔗 https://www.livemint.com/technology/sustainable-tech-funding-rebounds-as-investors-make-fewer-bigger-bets-11797505626950.html
+- Silver rate today, Dec 18: White metal tanks  ₹2.7 lakh per kg from record high: Buy the dip or brace for more pain?
+  Silver has plunged 64.16% from its January 2026 record, pressured by higher exchange margins, speculative
+  🔗 https://www.livemint.com/market/commodities/silver-rate-today-dec-18-white-metal-tanks-rs-2-7-lakh-per-kg-from-record-high-buy-the-dip-or-brace-for-more-pain-11797587944837.html
 
-- Markets News, Dec. 17, 2026: Nasdaq Jumps 4%, S&P 500 Rises 3%, Dow Climbs More Than 1,000 Points as Nvidia Paces AI Rally - Investopedia
-  The Nasdaq Jumps 4%, S&amp;P 500 Rises 3%, Dow Clim
-  🔗 https://news.google.com/rss/articles/CBMimgFBVV95cUxPMEN5cXB2SFRVeGtjMTdjeWJSVnUzek80cVN4UkFwWU9CVkNTS1NxNGtmVlQtRDdJLTR6T1dZNVpSUHZWVDBSS2xjNWRrYnd6eS1YVG05LVFGTnFVbDdZUUlMS0NvdE56TnJwMUI4X3JadWZqY3JSelhiWHVBWWJRdlMzWXVnYWlydUs4SmF3a0VKSHdkQTFqV3Nn?oc=5
+- Upcoming PSU IPOs in 2027: SECL, NLC India, IIFCL - Tentative timeline, issue size, dividend policy, and other details
+  South Eastern Coalfields, NLC India Renewables and IIFCL are expected in 2027. SECL and NLC Renewables reportedly targeting March.
+  🔗 https://www.livemint.com/market/ipo/upcoming-psu-ipos-in-2027-secl-nlc-renewables-and-iifcl-check-tentative-timeline-issue-size-dividend-policy-other-11797587960968.html
 
-- US Stocks Soar on Exuberance Around AI Trade: Markets Wrap - Bloomberg
-  US Stocks Soar on Exuber
-  🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxQZklXeUI0OXFyNHNsTGVEWUV6MThNbFR0QUIyTHZmaDdtZWJvUUFUaTl0U1BSVUViMUJoWGZCZkg4RW1yZGZCSXpvVDNEbF9iUjBGR3NZdnVnR2RrZURDTThiUzg1VHUta1lmTzFHUDgwZmJLcEdyQ2VMbW9fQ2J3cnl5eFJxUHUxNkN5SEp6ZlJvQUJzNDZPTVFiMHpPSUMwcmhsdnhsdzd1bVM3U2pRWUJnbw?oc=5
+- Google Finance launches iOS app globally with AI-powered stock research and portfolio tracking tools
+  Google has launched its Google Finance app globally for iPhone users. It brings AI-powered stock research
+  🔗 https://www.livemint.com/technology/apps/google-finance-launches-ios-app-globally-with-ai-powered-stock-research-and-portfolio-tracking-tools-11797589162966.html
+
+- Anthropics Claude adds voice support in Tamil, Telugu, Marathi, Kannada and Urdu
+  Anthropic's Claude adds voice
+  🔗 https://www.livemint.com/technology/anthropics-claude-adds-voice-support-in-tamil-telugu-marathi-kannada-and-urdu-11797587307620.html
+
+- India seeks affordable, indigenous cybersecurity solutions for enterprises, MSMEs
+  India is seeking to develop affordable, scalable and indigenous cybersecurity solutions. Emerging technologies, particularly artificial intelligence (AI), increase the complexity and speed of cyber threats
+  🔗 https://www.livemint.com/technology/india-seeks-affordable-indigenous-cybersecurity-solutions-for-enterprises-msmes-11797586503640.html
+
+- Samsung Galaxy S27 Ultra may have bigger camera bump than S27 Pro, leaked CAD renders reveal
+  The Galaxy S27 Ultra's camera bump could measure 4.56mm. This makes it slightly thicker than the rumoured
+  🔗 https://www.livemint.com/technology/gadgets/samsung-galaxy-s27-ultra-may-have-bigger-camera-bump-than-s27-pro-leaked-cad-renders-reveal-11797580579751.html
+
+- South Korea eyes AI exports as foreign interest grows, deputy PM says
+  South Korea eyes AI exports as foreign interest
+  🔗 https://www.livemint.com/technology/south-korea-eyes-ai-exports-as-foreign-interest-grows-deputy-pm-says-11797577428946.html
 
 - Nasdaq-100 futures slide, dragged lower by Micron’s post-earnings slump: Live updates - CNBC
   Nasdaq-100 futures slide, dragged
   🔗 https://news.google.com/rss/articles/CBMid0FVX3lxTFB4SmlPYVdCTWJ5WHN3RWdPcFNlOTdUTVlCNUp4RnQzc3M3eF9LbVJSWEYwYk94Und2SlZnSHdVMFlwVXVMWkVUeDViYmx0LXdTTDgwMjNBOXctOGtOYjl1eWRXUkx2TXltRUNpVDlZT3BsbVpYRzhZ0gF8QVVfeXFMT0U0U0FlRkZWZEtLNHB5REJpdG9fdnpzN1AtTUJ0N0VpY1pRZnV4ajh6NkJJakgxaThLMWdwcE05UFBUSUtYanVRMlBKb2g1bUdvZmRJdlVrb1VUTjNWQmN2TU9hUXYyV0VKZW5BX0hYUUY2ak5BZjd4cDQwNg?oc=5
 
-- Sensex Today | Stock Market LIVE Updates: Sensex, Nifty gain at pre-open; BSE, Paytm, InterGlobe Aviation, Shalimar Paints in focus - Moneycontrol.com
-  The Sensex, Nifty gain at pre-open; BSE, Paytm,
+- US Futures Fall on Micron, Bitcoin Resumes Slide: Markets Wrap - Bloomberg
+  US Futures Fall on Micron,
+  🔗 https://news.google.com/rss/articles/CBMilAFBVV95cUxOTlByQXJJMFA5akZNRFMtdTQ4WGhFRW84anJuYmE4UmowbjZrb0R1bi1xN0RuVG1Na0tYcU5SUHhjRjdVaXRxSUxkZEVjVllnWVRmQnVuczhwM1dXNWtmZUduWTFpVXNWNGpndDB2UlZydGRCWTFPLS11Q196c3RnQ1pJeG1aMVBJdTd1cHY1NFVlREI5?oc=5
+
+- Closing Bell: Nifty above 25,700, Sensex flat; PSU Bank, pharma gains, realty drags - Moneycontrol.com
+  <ol><li><a href="https://news.google.com/rss/articles/CBMirwJBVV95cUxQTEZLRmNDdnkzUVhRcFNnM0NxcG1vd0lkdlVDYm5udGZjX2dUWDI5aXRINjBVQUNSYkZjNThHZ2pHYUE3MkItWVBCT01RNGM0dmRWeEZ3VXJiNTQxOFZLcnRGU0VJTmdfNk
   🔗 https://news.google.com/rss/articles/CBMirwJBVV95cUxQTEZLRmNDdnkzUVhRcFNnM0NxcG1vd0lkdlVDYm5udGZjX2dUWDI5aXRINjBVQUNSYkZjNThHZ2pHYUE3MkItWVBCT01RNGM0dmRWeEZ3VXJiNTQxOFZLcnRGU0VJTmdfNkJBbFZLWnVMTjBkM0F3a3F2NUM0UDYxeHMtQy1kTk1ERlh1QWVlOXAtbGtiZFA4X2NObmpoTldOUXBDZmRCdFFLM25tZnAxT3RoMWlwLWhNVmhWdHN4Q1VWLTVSeUYzUU5qakh0UEw5THJnMTdXZGE5dnhaeXdzYlVjdThBSnJMWURZd0hHTFZLRERZVjNyemNHQVROSXJ2ZVJBZXRncWVoSWpaVFZ6d3pmUUs4WUN2REliWktZUjdZVnR1Y1pfWGY0MFEwdlHSAbQCQVVfeXFMUEU1SzhsdmNqLTRpR3FGT1pXdW9zNnRnRVd1RUVuOWNmM0MtWlZuWDQ0YjlkZTlvMlR3RVFEZThxWWFPLUVFbWFWTUFPS2ZldU8wRVlRTXJzTWx6QVZES25hVnMwWkNLUlYwTXJMZFdfa21QcVdZYnJRZUk0YzVFTksyUl92bTBGRGFTalRmR0E1UEpYbm5HQ0lDSU5GMDNGOEVESUNteDlDQ0N1V084R3V1X0dRbmFYMndEenV3Q2NqazR4Vy1TQ1F0NUFaMFVLcldoZ1hKTWpLbFNJa0VzZzRMY2h2MV9jUG5LYXFaS1BxWnF4MktJc1NEWkI1NkN1aDJJS0hFcW9hRmpuN2tUTjJ1d3VySEtUZEIxME5PWjFYeVVSWHR4MW11MnFOVGl4SUN2NEU?oc=5
 
-- Sensex Today | Stock Market LIVE Updates: Lenskart shares worth ₹901.5 crore change hands in block deal window - CNBC TV18
-  Sensex Today | Stock Market LIVE Updates: Lenskart shares worth ₹
-  🔗 https://news.google.com/rss/articles/CBMi_AFBVV95cUxObkVPUlB4UVd1MFlIeTN2MDdGeDZMOHFFS0Y0T0s0MW5aWm8zN0pvcVBDY05BYmRKNGp1NER0U1hyblhmUmIxMjZfaDZYU2RjZ3ZBdHpaUE1CN3FqNHBCSV9uMzZuMWhtSXVTUUUtVkVoVlQ5ejAtQUZtbElXT0txV2ZBTjhYdW5HUC1PVDJRZmhfMDhtX3l2VjlZOWxJZ1ZFU2E4dEg4Tm1raENrdGVfUUtYWnBCX0pqMURlUnB4Tl9xb3JrcEJzLVpCSW5ocE5QOU81RE1NdjBEY3hUa0RnNjRLbmRCVnhGNzRld0dKaXNvMkhqSGVKUmRTZXbSAYICQVVfeXFMUGt0aGdzZFZUTXZKV3dYekJMVWZtZGF5WEJaaDZVTmEwR3NPUzZMeUF2Ym53YjF4M0tJVktvNWZvMzRZSkdkMk8tNHFmWm83eFNpLXR2X0xFZjNTVGJrWVBBT2gwZUZyWGYzWVdTb3ZaMlNLVlRFQVlIYVRwNUxkLXBTbENkWVJ6Z3FLVnBmUTJ4MTl6Q0hMR1JfX2hVUUEwZkhISm9hNkdSdk5YZzdpMkdTT19lTGpMd01DbTJldDdjVXFGSzFmZmZsMkdXa21yLXd2TXNjdEM1YUk2ZUZ3cUxHbl94akVzbEZSTWdXYklZaElhb2hVdUJwbUN0LV92Ukxn?oc=5
+- Indian appliance maker Atomberg valued at over $1 billion in strong market debut - Reuters
+  Indian appliance maker Atomberg valued at over $1 billion
+  🔗 https://news.google.com/rss/articles/CBMisAFBVV95cUxOWkNMMVdBVlE1a3dIN1RXQkVOVWRZUTNnNlVIa2tOU3AtczlDSC13c3BnbmRGMEpmRC01UkhBM0Vra1NyNGhleXpmeDAwamlxRXNCZnRfNjhZNE5pM2RrRmJfTzNJWmxSTkw4dnVRV1BUTGUtTUZmdUFaTFItZWlNWFVTT3FEaGxndHkwenZHU0dSSlhIOEZtanF3WWRlaDBXTGYxdnhPOXRvd2U2UnFxSQ?oc=5
 
-- Positive Breakout: These 5 stocks closed above their 200-DMAs
-  Five Nifty500 stocks gained over 1% and closed above their 200-day
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/positive-breakout-these-5-stocks-closed-above-their-200-dmas/slideshow/136838234.cms
+- SEBI's GMP clampdown: Will retail IPO participation take a hit? - Business Standard
+  A look at the impact of the
+  🔗 https://news.google.com/rss/articles/CBMixwFBVV95cUxPc2gtQTJiZ1JTUWZYRnZyMXVuRF9hT3F1dUhfdjg0OV9MZ3hkcjRnVGdqRnVveG1PTjBQOGtkdWYtUHYwV1NUekJVMUlPTTRoby1aZFdBOW5RVExzZHF0LUhIUXBha0xHckU0VXplU1I4b3VWOXJxRl9jb0R5RnJHRmc1RlZLRGs5NTdBWGJ6MXBXRmxBbEk2RXFNbk5vZThPaFRESkNNSkdfS1FFQ0t2cC0wSnhhVFRBQXdYRWdIbHNxUWpUV0sw0gHMAUFVX3lxTFA1dmJyeVVRV0l0cnA1VnBvcGY2OHRlZFZZaFV0YW9FWUJPTmhqY0FwMXA1VzlxaE1yV3FnSnhFQk9Sa2pKNzBnUXRRekowSllhT2stNlhJVVc3ZklYcnVHTWtnS3VqcFhRMFpMc2V3VnIxT1d3WjlTeXZZUmhTT0ZaSnJjcjBHRk9UWWxHbEkwZ2UyMDdkdzUyeUl1TFJSSDI2NHJKQ0NJVVpWLXpFQmswVmtrUll5cmpaUjJFX19jSFMxeFdfN05oanBTRw?oc=5
 
-- Oil slips but Middle East tanker attacks reboot risk premium
-  Brent and US crude futures dipped after sharp increases over the prior two sessions. Iran struck at least eight tankers near Iraq’s Basra port Thursday, prompting crew evacuations. Ukrainian drone strikes also kept Russian refinery processing near
-  🔗 https://economictimes.indiatimes.com/markets/commodities/news/oil-slips-but-middle-east-tanker-attacks-reboot-risk-premium/articleshow/136837412.cms
+- Rupee slips to one-week low on dollar rally, debt outflows
+  The rupee touched a low as demand for dollars increased and firms paid down overseas debt. The Reserve Bank lifted rates by 50 basis points.
+  🔗 https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-slips-to-one-week-low-on-dollar-rally-debt-outflows/articleshow/136849926.cms
 
-- Gold poised for second weekly fall as Fed rate concerns loom
-  Spot prices declined as traders put the odds of a January US increase at 84% after jobless claims fell. Claims data suggested payrolls could rebound after November’s surprise drop.
-  🔗 https://economictimes.indiatimes.com/markets/commodities/news/gold-poised-for-second-weekly-fall-as-fed-rate-concerns-loom/articleshow/136837354.cms
+- BSE overhauls transaction and MPS charges from January 2027. All you need to know
+  
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/bse-overhauls-transaction-and-mps-charges-from-january-2027-all-you-need-to-know/slideshow/136846101.cms
 
-- Yen sags as markets brace for BOJ hike, dollar eyes best run since 2023
-  The yen remained close to a four-month low as investors waited for the Bank of Japan’s policy announcement. The dollar index extended its gains to an eighth week amid expectations of tighter Federal Reserve policy.
-  🔗 https://economictimes.indiatimes.com/markets/forex/forex-news/yen-sags-as-markets-brace-for-boj-hike-dollar-eyes-best-run-since-2023/articleshow/136837330.cms
+- Rs 1 crore to over Rs 13 crore: India's 10 biggest wealth creators
+  
+  🔗 https://economictimes.indiatimes.com/markets/stocks/rs-1-crore-to-over-rs-13-crore-indias-10-biggest-wealth-creators/videoshow/136842704.cms
 
-- Bank of England holds rates, says February hike ‘possible’
-  Five policymakers backed the decision as next year’s inflation outlook eased to 4% from around 5%. Markets still forecast a February hike and rates reaching 4.5% by July.
-  🔗 https://economictimes.indiatimes.com/markets/us-stocks/news/bank-of-england-holds-rates-says-february-hike-possible/articleshow/136837233.cms
+- India bonds sink further on oil spike, supply glut
+  November inflation hit 6.17%, above the Reserve Bank of India's target band. One private-bank trader expected the 10-year yield at 7.25%-7.30% near year-end.
+  🔗 https://economictimes.indiatimes.com/markets/bonds/india-bonds-sink-further-on-oil-spike-supply-glut/articleshow/136841491.cms
 
-- "World Should Learn From India": Ex-Norwegian Minister Praises Tamil Nadu's Tiger Rescue, Minister Responds - NDTV
-  "World Should Learn From India": Ex-Norwegian Minister
-  🔗 https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWEQtOHpkWl92VTlPQUJubjBscVEwVU9sNlhTOVNqZ2RjMU11aF92NWRMMm0yVGpCdHpma19xY1c5b1dPVlBNX0tPYllhNGdDdGNtN2lNUlpDd1ZMZjh5N1hlN0RpZHRFOVRENjFPUzBidVIzREd5MVI4QnpBSGhXeG1JbEE0VTdZdkw4Y1pfclMxY09WZmIzQ0FzZEFIVGpHazhVSXRNWGlPNTdsaWRsWGV0WXFqQ2cySkRIMENTeHlKMk5pdjdNUDh2eXRoUy1nS1pnaUt4UnBWLUXSAeMBQVVfeXFMTVVqblVaemQycm9uTFFKcks0cDBuWGxIX1ZGcldRSWRiUWpCNk1kQzNmOXlUNEt4emFoOUhIVkJ0cDgyOE5oc3lVRDFtX0JkaklwaDNxOWdNWkFldVYwVG1oNGZpWGFVUHozUjE5b0Rrd0VDVzQ2OExVY1NvbTZXXzZFc05waUIwMFhKOUZiT0hFOU82Mm1TeHZndW9yRDJSMDhBc3NBYjQzZFp4NnBvNlZvWlhpblZKUWtjb1NJWk5tSDkwYkVkRVNpQlBWMHZOZ2NpeXhLa24wNWVhX2xKQzY4bXM?oc=5
+- Multibagger IPOs: 11 stocks deliver up to 200% gains in 2026; do you own any?
+  Prime Database reported that 11 companies listed in 2026 have gained more than 100% from their IPO prices. Indo-MIM topped the group, climbing 199.16% to an adjusted market price of Rs 1,450.95 from
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/multibagger-ipos-11-stocks-deliver-up-to-200-gains-in-2026-do-you-own-any/slideshow/136841388.cms
 
-- Indian Coast Guard inducts second indigenous pollution control vessel ‘Samudra Prachet’ - The Hindu
-  Indian Coast Guard inducts second indigenous pollution control vessel
-  🔗 https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQ1dMMUdBSDU4eHhSbDJZSHRkTFJpV3ljY2E5cmhDLXd5Y01ld1Q3TEluV3BTckVlTml3VGd3MFZZVTBxOUVwTFpRYW1CTkF5X2g2d01NOE9aTXhJazRJNjNXa2ZWTzk5VzNaOExIRm83N3JBVHRtU3h6RVpuc1dxTFBoNkR3anpIb1I5cFJRTzF2RmZoN3VlMEJEcmVrSldvRTc5Tkh1UjV3aU1jR0d3SHFZS0d1MjUzVndTSjNmcExfTlBhUEVac1FybjlneVdycUhzaVpoWFd5TGFW0gHjAUFVX3lxTE15UzNFZDZMV0hYV0RFRlB6TzNybUs5SlRwQ2ZQak9odU0xUE5DN1FMbVJIaXdWUEpiZUlSNGRKbk1fRktnelVONmJROHZlUUJfV0hxSlU1LUQ2YWl4dmEwUm84TWFyWm1mb3FNUGU2WE95dUwwcDRESXBRbHlDZFNNZmM1dV9KdjJUNnhncXltMlBaZmJfd3dwYWtvNDJnREM2Q3EwNkRuSHZTbjZ1WjQ3QVlfNWdQN2lLUWhVeEFHcGpkUGV3ZkZ4UkgzZGVUbU44UVh2amJHS0c3U0dUM2hXXzdR?oc=5
+- India’s formal flexi-staffing net employment rises 3% in Q2 FY27: Report - cfo.economictimes.indiatimes.com
+  India’s formal flexi-staff
+  🔗 https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbm5mdXNZSDRDcGVFVVFDZ2pQUTFBTVlRd3RRRmw0V1dsbTduWnp2OXRpQ0hick9tWVpvOV9TWXpLWE1PY0VyTjNoQk9qUUVqVl9OT2ZYVVhWYUFvcmNWUENaSUFZUzA1bEF3MFNWQWpHcTNrb0JUemlJMDZ3Zl9Ndmlud0x1dG9WX2ZTWDNnZ3ZGdUlHWC0yd1A0Tjl3WGhEOHhicm5RQzcxcmhieFh2VkJ4QlVocm5ONGtoaElqVUZEa1MxZk56TkVpNnloOG1fTG5zSVpEQmdXcTQ2bHfSAeMBQVVfeXFMTmxnQmtNN3JKZGl4S3VZV2wxcUdtRk11SUtrbm5nemZvZm1GUGRuNllBRU5xS1JsV2NTNEtubGFfaHdVVnZPVGJJOHhCWWNicmdrb05NODE0VkVROXZBS0ZYb2ljb1k0dFRPV3h3R2t5VHU5dFphb3RGYnhqbUlpdzZIYzdscVVGVERHWVBpOWV2U0lmUFItSmIzWl9UUEhSbVFVTGZUZnpIdzBqVkQ2Q3pvbFliWTE4NzAwVFlKQkdDUE9ZcmRwQVlwQ1YxZUR1R180bHk4d3BfemJSaXNhQ09Bakk?oc=5
 
-- Kroger lays off US staff, asks them to train their replacements in India - People Matters - HR News
-  Kroger lays off US staff, asks them to train their replacements in
-  🔗 https://news.google.com/rss/articles/CBMivAFBVV95cUxOTTB1ZnhidkZnTENqektVc2FkemJoVmxidWRzXzdxc211bE5DRG9HX0c0N201c0ZKRnduQ19jU3F0NFNCRi1HUmxaYWNhc0FXRUFsMVNaNW11MzlUTjVLQlpGQldZa2xueXZCUXd3UGJUWFkxWHh3Q2lKaUtPTVo4QWJjdmtVM1N2WThoVXJXOEhhc2ZFVXdOMTQ5X2VMbmNWM0NSQ3BGV0liczNVU1NwVFV4R1hJVHhkcVp6eg?oc=5
+- Mercedes-Benz reveals post-India-EU FTA Car Prices - Autocar India
+  Mercedes-Benz reveals
+  🔗 https://news.google.com/rss/articles/CBMimwFBVV95cUxObU9FcnlKVHRQOUcwd2lfRTQ1WjBhY1hudzg5N2h6VjV3U0lsbDdNelB2SjhhbldRaVdhcFVpU1B6YkRlU0ZYSGNXNjUxRC1kZ09nS09fbTliN0JmY0FQV2Zkb29KOGtnckhjbFhFN2tlbjFmdlRqSW9RaTZyYWFEWDVNN3Z5TjNtNUxTSHVrN242b08yQmxRVDRqTdIBoAFBVV95cUxPblBEOUo0c0pMeXdieVNQbnRGcGZHLVNXdmtseUg3LXdTV29zTWpvUlRnUExQMzREdVhfQ2JTcC12UkRYS190dmxQZFl1X1A5VF9mUzZLSkl2MmZpbTdFWDAyQkJhaHZXRkduNmVCM1Y3TnUxWjZsQWEtWFgyWXYxSjlwNTczQTZwdTcwamxXU3RaZG1MNmFKTl9oMXZ1Y3NH?oc=5
 
-- BMW Cars To Wines, What Gets Cheaper After India-EU Trade Deal - NDTV
-  <ol><li><a href="https://news.google.com/rss/articles/CBMi2wFBVV95cUxQeWphOGlXNEpFZGoxQ0ZlZlhmN2ZMbFVIaWVXUGp3QUxGaXNWRk1CYlJCdHVFNDFQcGlKNWtyVzNtZkZfaVBuakdoVDJVTXU1eUNaU2lGYXBUbmFsQXRVWThRZDE5R0dpa1
-  🔗 https://news.google.com/rss/articles/CBMi2wFBVV95cUxQeWphOGlXNEpFZGoxQ0ZlZlhmN2ZMbFVIaWVXUGp3QUxGaXNWRk1CYlJCdHVFNDFQcGlKNWtyVzNtZkZfaVBuakdoVDJVTXU1eUNaU2lGYXBUbmFsQXRVWThRZDE5R0dpa1gtT1hWVF9UNnZ1Ny1jV2I4am5IdVJiM0VMRVZfeFVla2RweXVhR3ZkdE55bXJDMHRGWDIzWTVNVVFrNDJCMTdTX19iMjROcjh2QU96Q216N2ltYlZTMG90TzRUcm5la1NkanR4RmZEdjE1SzF3dXZzSGvSAeMBQVVfeXFMUHRldHY3VUNqT3J2N2ZVMW12cVFWSTNtc2tpMjFpMUpIbEM4dk1vN3V5MENOZy1pemlGNUNsd2tUa0VnY0U1N2dvUnhBUVBxYXFFMGtJaGNBekFCcW9KTVNMcG9od2pjejZrVDVfbFQ3TDJzR2FJdkF2dm9ZV05hZ1NKTDM0T25DSW80bVNrSGpYMG85eVBrbk1kaVNxTzB6ZlhoNmFEeWR6TUdHbUxrQ1c0YUNXeGxrX3drZlVKUWxpbUxRd1o1YXlFdVdORmlHTFFwbjl6Q09zNHR3bERTVjF0clU?oc=5
-
-- Anger in Kashmir as India appoints 5 unelected members to regional assembly - Al Jazeera
-  The Indian government appointed 5 unelected members to regional assembly
-  🔗 https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeDM2U1RjVWlMRXV6bFZiZ3BfVkhaQVl6T3lrMDVOZHVoT3IzWTRIc3dtbHptd1lnc1NRLXZFelkxNHJTM1Y1UlB0blBBR2Q2TGhKM1dMd0tGQTJYa2lhMjNmNHFoNmZpMEp6R1hqeG80bnljVHBhTWVOSjZGTHZGWkRUT0MyOHI3YU9WaDJ5ak42LVpnQnFMTzNvaVZOUHNrTVpDU0VseVc2aFBnNXBiWVlNWkNNZUVt0gG-AUFVX3lxTE9FSzdkejh0Qld5bTI2cy1HNm1GdmlpLXpINUZaNHFsTFloSVpJdnJRYm1Cbm1Ka1hYNFlJejBtalhfZDVDYjA1UDdMSklTWlkyNldOMVRKMGNFTU1WNkhHZWFfc192bFhUd2hTcW96NGFfOWRYa3RIeUVkLXBjV215UzAzVWR3R0RPMmIyaGdvdUVIdEJ5dEowX28tOWt4MllzRUV1SjF0UlduaVZZTHZwXzJGMWxFSW9jcEFJR1E?oc=5
-
-- Indian Gaming In 2027, ixigo Checks Into Yatra & More
-  The Great Indian Gaming Respawn It was a painful 2026 for the Indian gaming ecosystem.
-  🔗 https://inc42.com/buzz/indian-gaming-in-2027-ixigo-checks-into-yatra-more/
-
-- Apple Partners Servify To Bring Self-Service Repair Option To India
-  Apple has partnered with device management platform Servify to expand its repair and service options in India.
-  🔗 https://inc42.com/buzz/apple-partners-servify-to-bring-self-service-repair-option-to-india/
-
-- Music Labels Challenge OpenAI’s Use Of Copyrighted Material For Training
-  Multiple Indian music labels, including T Series, Warner Music India, Universal Music India and Sony Music Entertainment India, have reportedly appealed to OpenAI.
-  🔗 https://inc42.com/resources/music-labels-challenge-openais-use-of-copyrighted-material-for-training/
-
-- Inside Groww’s AI Plan: CTO Neeraj Singh On Building Within SEBI’s Lines
-  India’s investment tech platforms spent the last decade onboarding crores of first-time investors to open demat accounts. The next
-  🔗 https://inc42.com/features/inside-growws-ai-plan-cto-neeraj-singh-on-building-within-sebis-lines/
-
-- Can Yatra Take ixigo The Extra Mile?
-  ixigo has built its business around helping travellers book trains, buses, and flights. It now wants to sell more hotel rooms.
-  🔗 https://inc42.com/buzz/can-yatra-take-ixigo-the-extra-mile/
-
-- "World Should Learn From India": Ex-Norwegian Minister Praises Tamil Nadu's Tiger Rescue, Minister Responds - NDTV
-  "World Should Learn From India": Ex-Norwegian Minister
-  🔗 https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWEQtOHpkWl92VTlPQUJubjBscVEwVU9sNlhTOVNqZ2RjMU11aF92NWRMMm0yVGpCdHpma19xY1c5b1dPVlBNX0tPYllhNGdDdGNtN2lNUlpDd1ZMZjh5N1hlN0RpZHRFOVRENjFPUzBidVIzREd5MVI4QnpBSGhXeG1JbEE0VTdZdkw4Y1pfclMxY09WZmIzQ0FzZEFIVGpHazhVSXRNWGlPNTdsaWRsWGV0WXFqQ2cySkRIMENTeHlKMk5pdjdNUDh2eXRoUy1nS1pnaUt4UnBWLUXSAeMBQVVfeXFMTVVqblVaemQycm9uTFFKcks0cDBuWGxIX1ZGcldRSWRiUWpCNk1kQzNmOXlUNEt4emFoOUhIVkJ0cDgyOE5oc3lVRDFtX0JkaklwaDNxOWdNWkFldVYwVG1oNGZpWGFVUHozUjE5b0Rrd0VDVzQ2OExVY1NvbTZXXzZFc05waUIwMFhKOUZiT0hFOU82Mm1TeHZndW9yRDJSMDhBc3NBYjQzZFp4NnBvNlZvWlhpblZKUWtjb1NJWk5tSDkwYkVkRVNpQlBWMHZOZ2NpeXhLa24wNWVhX2xKQzY4bXM?oc=5
-
-- Indian Coast Guard inducts second indigenous pollution control vessel ‘Samudra Prachet’ - The Hindu
-  Indian Coast Guard inducts second indigenous pollution control vessel
-  🔗 https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQ1dMMUdBSDU4eHhSbDJZSHRkTFJpV3ljY2E5cmhDLXd5Y01ld1Q3TEluV3BTckVlTml3VGd3MFZZVTBxOUVwTFpRYW1CTkF5X2g2d01NOE9aTXhJazRJNjNXa2ZWTzk5VzNaOExIRm83N3JBVHRtU3h6RVpuc1dxTFBoNkR3anpIb1I5cFJRTzF2RmZoN3VlMEJEcmVrSldvRTc5Tkh1UjV3aU1jR0d3SHFZS0d1MjUzVndTSjNmcExfTlBhUEVac1FybjlneVdycUhzaVpoWFd5TGFW0gHjAUFVX3lxTE15UzNFZDZMV0hYV0RFRlB6TzNybUs5SlRwQ2ZQak9odU0xUE5DN1FMbVJIaXdWUEpiZUlSNGRKbk1fRktnelVONmJROHZlUUJfV0hxSlU1LUQ2YWl4dmEwUm84TWFyWm1mb3FNUGU2WE95dUwwcDRESXBRbHlDZFNNZmM1dV9KdjJUNnhncXltMlBaZmJfd3dwYWtvNDJnREM2Q3EwNkRuSHZTbjZ1WjQ3QVlfNWdQN2lLUWhVeEFHcGpkUGV3ZkZ4UkgzZGVUbU44UVh2amJHS0c3U0dUM2hXXzdR?oc=5
-
-- Kroger lays off US staff, asks them to train their replacements in India - People Matters - HR News
-  Kroger lays off US staff, asks them to train their replacements in
-  🔗 https://news.google.com/rss/articles/CBMivAFBVV95cUxOTTB1ZnhidkZnTENqektVc2FkemJoVmxidWRzXzdxc211bE5DRG9HX0c0N201c0ZKRnduQ19jU3F0NFNCRi1HUmxaYWNhc0FXRUFsMVNaNW11MzlUTjVLQlpGQldZa2xueXZCUXd3UGJUWFkxWHh3Q2lKaUtPTVo4QWJjdmtVM1N2WThoVXJXOEhhc2ZFVXdOMTQ5X2VMbmNWM0NSQ3BGV0liczNVU1NwVFV4R1hJVHhkcVp6eg?oc=5
-
-- BMW Cars To Wines, What Gets Cheaper After India-EU Trade Deal - NDTV
-  <ol><li><a href="https://news.google.com/rss/articles/CBMi2wFBVV95cUxQeWphOGlXNEpFZGoxQ0ZlZlhmN2ZMbFVIaWVXUGp3QUxGaXNWRk1CYlJCdHVFNDFQcGlKNWtyVzNtZkZfaVBuakdoVDJVTXU1eUNaU2lGYXBUbmFsQXRVWThRZDE5R0dpa1
-  🔗 https://news.google.com/rss/articles/CBMi2wFBVV95cUxQeWphOGlXNEpFZGoxQ0ZlZlhmN2ZMbFVIaWVXUGp3QUxGaXNWRk1CYlJCdHVFNDFQcGlKNWtyVzNtZkZfaVBuakdoVDJVTXU1eUNaU2lGYXBUbmFsQXRVWThRZDE5R0dpa1gtT1hWVF9UNnZ1Ny1jV2I4am5IdVJiM0VMRVZfeFVla2RweXVhR3ZkdE55bXJDMHRGWDIzWTVNVVFrNDJCMTdTX19iMjROcjh2QU96Q216N2ltYlZTMG90TzRUcm5la1NkanR4RmZEdjE1SzF3dXZzSGvSAeMBQVVfeXFMUHRldHY3VUNqT3J2N2ZVMW12cVFWSTNtc2tpMjFpMUpIbEM4dk1vN3V5MENOZy1pemlGNUNsd2tUa0VnY0U1N2dvUnhBUVBxYXFFMGtJaGNBekFCcW9KTVNMcG9od2pjejZrVDVfbFQ3TDJzR2FJdkF2dm9ZV05hZ1NKTDM0T25DSW80bVNrSGpYMG85eVBrbk1kaVNxTzB6ZlhoNmFEeWR6TUdHbUxrQ1c0YUNXeGxrX3drZlVKUWxpbUxRd1o1YXlFdVdORmlHTFFwbjl6Q09zNHR3bERTVjF0clU?oc=5
+- India Trains fourth batch of Sri Lankan local govt representatives - News On AIR
+  India Trains fourth batch of Sri Lankan local
+  🔗 https://news.google.com/rss/articles/CBMilwFBVV95cUxNR2tLSVZiczExUERNUWtQbWZMcUVaODRrN2VsZEN1LV95dlg3T3hwazBXQ0FIekZCbWIwemlUVDROaVlmaGw2VFMzMElGVzVJb1hmUVpDbFRDNUliaGp4RjgyR0tfYXFqWWxDVTZJMWFoWFB5R0l3dWtpS1FNZllaZENUSGZtVWtyamIyQ1RiMVBaMkM2MGVn?oc=5
 
 - Anger in Kashmir as India appoints 5 unelected members to regional assembly - Al Jazeera
   The Indian government appointed 5 unelected members to regional assembly
   🔗 https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeDM2U1RjVWlMRXV6bFZiZ3BfVkhaQVl6T3lrMDVOZHVoT3IzWTRIc3dtbHptd1lnc1NRLXZFelkxNHJTM1Y1UlB0blBBR2Q2TGhKM1dMd0tGQTJYa2lhMjNmNHFoNmZpMEp6R1hqeG80bnljVHBhTWVOSjZGTHZGWkRUT0MyOHI3YU9WaDJ5ak42LVpnQnFMTzNvaVZOUHNrTVpDU0VseVc2aFBnNXBiWVlNWkNNZUVt0gG-AUFVX3lxTE9FSzdkejh0Qld5bTI2cy1HNm1GdmlpLXpINUZaNHFsTFloSVpJdnJRYm1Cbm1Ka1hYNFlJejBtalhfZDVDYjA1UDdMSklTWlkyNldOMVRKMGNFTU1WNkhHZWFfc192bFhUd2hTcW96NGFfOWRYa3RIeUVkLXBjV215UzAzVWR3R0RPMmIyaGdvdUVIdEJ5dEowX28tOWt4MllzRUV1SjF0UlduaVZZTHZwXzJGMWxFSW9jcEFJR1E?oc=5
 
-- "World Should Learn From India": Ex-Norwegian Minister Praises Tamil Nadu's Tiger Rescue, Minister Responds - NDTV
-  "World Should Learn From India": Ex-Norwegian Minister
-  🔗 https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWEQtOHpkWl92VTlPQUJubjBscVEwVU9sNlhTOVNqZ2RjMU11aF92NWRMMm0yVGpCdHpma19xY1c5b1dPVlBNX0tPYllhNGdDdGNtN2lNUlpDd1ZMZjh5N1hlN0RpZHRFOVRENjFPUzBidVIzREd5MVI4QnpBSGhXeG1JbEE0VTdZdkw4Y1pfclMxY09WZmIzQ0FzZEFIVGpHazhVSXRNWGlPNTdsaWRsWGV0WXFqQ2cySkRIMENTeHlKMk5pdjdNUDh2eXRoUy1nS1pnaUt4UnBWLUXSAeMBQVVfeXFMTVVqblVaemQycm9uTFFKcks0cDBuWGxIX1ZGcldRSWRiUWpCNk1kQzNmOXlUNEt4emFoOUhIVkJ0cDgyOE5oc3lVRDFtX0JkaklwaDNxOWdNWkFldVYwVG1oNGZpWGFVUHozUjE5b0Rrd0VDVzQ2OExVY1NvbTZXXzZFc05waUIwMFhKOUZiT0hFOU82Mm1TeHZndW9yRDJSMDhBc3NBYjQzZFp4NnBvNlZvWlhpblZKUWtjb1NJWk5tSDkwYkVkRVNpQlBWMHZOZ2NpeXhLa24wNWVhX2xKQzY4bXM?oc=5
+- PM Modi Holds Meeting At Delhi Airport On Bengal Mine Tragedy After 4-Nation Tour - NDTV
+  PM Modi Holds Meeting At Delhi Airport On Bengal Mine Tr
+  🔗 https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTk14NF9aQl9NR2lyUWxWclU2SFlZOExDeUNMc3Qzb3gwcW5PaEdyR0ZVMTViYXpjT1ByczlkU0VHeUdRd21TcGlyMFYzaTdKMW1mak9CVzIwZmdaR1R4bmRRYkZLb05YWU1ndUxicUw5ZGYwbXVJZ0xMWnNoTjFmaVkzWVg4V3pUVWJBMXJlTnd1a1B3d0IwSTJDRkNKOU1nTEIzUHk4Z3M3QmFOdFY1V0VzSXFxQjJMTHh2Wi1la2wzQdIBygFBVV95cUxPVUZaTk9VcS1fOVJWZXdVRllWanZQaHMwOW1za2E5dHJXTVJuSmk2b3paampzbFFEclptbFpSdzR4alhGd3Z3R0h2Zng5ZTFEb0I0TFIzUVBtc2JNa3ZWMVd0b2dZanVzNjRsUnhDQUk5ZzgwdldsOUJVd293N0ZEZWd6UFNBWmJuTXFTTUtFUDZEOGVVUi1Xd2k3aGZJeVBNOWwwRjRObEhFZ0ZpdUI2M0tNZi1yUEhQb21QSHVCSmdnbmd3Q1RxWHZ3?oc=5
 
-- Indian Coast Guard inducts second indigenous pollution control vessel ‘Samudra Prachet’ - The Hindu
-  Indian Coast Guard inducts second indigenous pollution control vessel
-  🔗 https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQ1dMMUdBSDU4eHhSbDJZSHRkTFJpV3ljY2E5cmhDLXd5Y01ld1Q3TEluV3BTckVlTml3VGd3MFZZVTBxOUVwTFpRYW1CTkF5X2g2d01NOE9aTXhJazRJNjNXa2ZWTzk5VzNaOExIRm83N3JBVHRtU3h6RVpuc1dxTFBoNkR3anpIb1I5cFJRTzF2RmZoN3VlMEJEcmVrSldvRTc5Tkh1UjV3aU1jR0d3SHFZS0d1MjUzVndTSjNmcExfTlBhUEVac1FybjlneVdycUhzaVpoWFd5TGFW0gHjAUFVX3lxTE15UzNFZDZMV0hYV0RFRlB6TzNybUs5SlRwQ2ZQak9odU0xUE5DN1FMbVJIaXdWUEpiZUlSNGRKbk1fRktnelVONmJROHZlUUJfV0hxSlU1LUQ2YWl4dmEwUm84TWFyWm1mb3FNUGU2WE95dUwwcDRESXBRbHlDZFNNZmM1dV9KdjJUNnhncXltMlBaZmJfd3dwYWtvNDJnREM2Q3EwNkRuSHZTbjZ1WjQ3QVlfNWdQN2lLUWhVeEFHcGpkUGV3ZkZ4UkgzZGVUbU44UVh2amJHS0c3U0dUM2hXXzdR?oc=5
+- Truecaller To Acquire AI Calling Startup TaskGenie
+  Truecaller is set to completely acquire Bengaluru-based TaskGenie, developer of the AI call assistant hiRobin. The Stockholm-based caller identification company&#8230
+  🔗 https://inc42.com/buzz/truecaller-to-acquire-ai-calling-startup-taskgenie/
 
-- Kroger lays off US staff, asks them to train their replacements in India - People Matters - HR News
-  Kroger lays off US staff, asks them to train their replacements in
-  🔗 https://news.google.com/rss/articles/CBMivAFBVV95cUxOTTB1ZnhidkZnTENqektVc2FkemJoVmxidWRzXzdxc211bE5DRG9HX0c0N201c0ZKRnduQ19jU3F0NFNCRi1HUmxaYWNhc0FXRUFsMVNaNW11MzlUTjVLQlpGQldZa2xueXZCUXd3UGJUWFkxWHh3Q2lKaUtPTVo4QWJjdmtVM1N2WThoVXJXOEhhc2ZFVXdOMTQ5X2VMbmNWM0NSQ3BGV0liczNVU1NwVFV4R1hJVHhkcVp6eg?oc=5
+- PRATHAM: Inside The Indian Army’s First Sovereign AI Model
+  The Indian Army has launched PRATHAM, its first sovereign military artificial intelligence (AI) model.
+  🔗 https://inc42.com/buzz/pratham-inside-the-indian-armys-first-sovereign-ai-model/
 
-- BMW Cars To Wines, What Gets Cheaper After India-EU Trade Deal - NDTV
-  <ol><li><a href="https://news.google.com/rss/articles/CBMi2wFBVV95cUxQeWphOGlXNEpFZGoxQ0ZlZlhmN2ZMbFVIaWVXUGp3QUxGaXNWRk1CYlJCdHVFNDFQcGlKNWtyVzNtZkZfaVBuakdoVDJVTXU1eUNaU2lGYXBUbmFsQXRVWThRZDE5R0dpa1
-  🔗 https://news.google.com/rss/articles/CBMi2wFBVV95cUxQeWphOGlXNEpFZGoxQ0ZlZlhmN2ZMbFVIaWVXUGp3QUxGaXNWRk1CYlJCdHVFNDFQcGlKNWtyVzNtZkZfaVBuakdoVDJVTXU1eUNaU2lGYXBUbmFsQXRVWThRZDE5R0dpa1gtT1hWVF9UNnZ1Ny1jV2I4am5IdVJiM0VMRVZfeFVla2RweXVhR3ZkdE55bXJDMHRGWDIzWTVNVVFrNDJCMTdTX19iMjROcjh2QU96Q216N2ltYlZTMG90TzRUcm5la1NkanR4RmZEdjE1SzF3dXZzSGvSAeMBQVVfeXFMUHRldHY3VUNqT3J2N2ZVMW12cVFWSTNtc2tpMjFpMUpIbEM4dk1vN3V5MENOZy1pemlGNUNsd2tUa0VnY0U1N2dvUnhBUVBxYXFFMGtJaGNBekFCcW9KTVNMcG9od2pjejZrVDVfbFQ3TDJzR2FJdkF2dm9ZV05hZ1NKTDM0T25DSW80bVNrSGpYMG85eVBrbk1kaVNxTzB6ZlhoNmFEeWR6TUdHbUxrQ1c0YUNXeGxrX3drZlVKUWxpbUxRd1o1YXlFdVdORmlHTFFwbjl6Q09zNHR3bERTVjF0clU?oc=5
+- Playbook Partners To Invest Over ₹100 Cr In Royal Challengers Bengaluru
+  VC firm Playbook Partners is investing over ₹100 Cr in Times Cricket LLP.
+  🔗 https://inc42.com/buzz/playbook-partners-to-invest-over-%e2%82%b9100-cr-in-royal-challengers-bengaluru/
+
+- Supply Chain Startup Prozo Raises ₹330 Cr In L Catterton-Led Round
+  Supply chain startup Prozo has raised about $36 million in a Series C funding round.
+  🔗 https://inc42.com/buzz/supply-chain-startup-prozo-raises-%e2%82%b9330-cr-in-l-catterton-led-round/
+
+- CRED Slashes FY26 Operating Loss 46% To ₹159 Cr, Revenue Up 4%
+  Fintech unicorn CRED reported a 4% increase in consolidated operating revenue to ₹2,846 Cr in FY26.
+  🔗 https://inc42.com/buzz/cred-slashes-fy26-operating-loss-46-to-%e2%82%b9159-cr-revenue-up-4/
+
+- India’s formal flexi-staffing net employment rises 3% in Q2 FY27: Report - cfo.economictimes.indiatimes.com
+  India’s formal flexi-staff
+  🔗 https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbm5mdXNZSDRDcGVFVVFDZ2pQUTFBTVlRd3RRRmw0V1dsbTduWnp2OXRpQ0hick9tWVpvOV9TWXpLWE1PY0VyTjNoQk9qUUVqVl9OT2ZYVVhWYUFvcmNWUENaSUFZUzA1bEF3MFNWQWpHcTNrb0JUemlJMDZ3Zl9Ndmlud0x1dG9WX2ZTWDNnZ3ZGdUlHWC0yd1A0Tjl3WGhEOHhicm5RQzcxcmhieFh2VkJ4QlVocm5ONGtoaElqVUZEa1MxZk56TkVpNnloOG1fTG5zSVpEQmdXcTQ2bHfSAeMBQVVfeXFMTmxnQmtNN3JKZGl4S3VZV2wxcUdtRk11SUtrbm5nemZvZm1GUGRuNllBRU5xS1JsV2NTNEtubGFfaHdVVnZPVGJJOHhCWWNicmdrb05NODE0VkVROXZBS0ZYb2ljb1k0dFRPV3h3R2t5VHU5dFphb3RGYnhqbUlpdzZIYzdscVVGVERHWVBpOWV2U0lmUFItSmIzWl9UUEhSbVFVTGZUZnpIdzBqVkQ2Q3pvbFliWTE4NzAwVFlKQkdDUE9ZcmRwQVlwQ1YxZUR1R180bHk4d3BfemJSaXNhQ09Bakk?oc=5
+
+- Mercedes-Benz reveals post-India-EU FTA Car Prices - Autocar India
+  Mercedes-Benz reveals
+  🔗 https://news.google.com/rss/articles/CBMimwFBVV95cUxObU9FcnlKVHRQOUcwd2lfRTQ1WjBhY1hudzg5N2h6VjV3U0lsbDdNelB2SjhhbldRaVdhcFVpU1B6YkRlU0ZYSGNXNjUxRC1kZ09nS09fbTliN0JmY0FQV2Zkb29KOGtnckhjbFhFN2tlbjFmdlRqSW9RaTZyYWFEWDVNN3Z5TjNtNUxTSHVrN242b08yQmxRVDRqTdIBoAFBVV95cUxPblBEOUo0c0pMeXdieVNQbnRGcGZHLVNXdmtseUg3LXdTV29zTWpvUlRnUExQMzREdVhfQ2JTcC12UkRYS190dmxQZFl1X1A5VF9mUzZLSkl2MmZpbTdFWDAyQkJhaHZXRkduNmVCM1Y3TnUxWjZsQWEtWFgyWXYxSjlwNTczQTZwdTcwamxXU3RaZG1MNmFKTl9oMXZ1Y3NH?oc=5
+
+- India Trains fourth batch of Sri Lankan local govt representatives - News On AIR
+  India Trains fourth batch of Sri Lankan local
+  🔗 https://news.google.com/rss/articles/CBMilwFBVV95cUxNR2tLSVZiczExUERNUWtQbWZMcUVaODRrN2VsZEN1LV95dlg3T3hwazBXQ0FIekZCbWIwemlUVDROaVlmaGw2VFMzMElGVzVJb1hmUVpDbFRDNUliaGp4RjgyR0tfYXFqWWxDVTZJMWFoWFB5R0l3dWtpS1FNZllaZENUSGZtVWtyamIyQ1RiMVBaMkM2MGVn?oc=5
 
 - Anger in Kashmir as India appoints 5 unelected members to regional assembly - Al Jazeera
   The Indian government appointed 5 unelected members to regional assembly
   🔗 https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeDM2U1RjVWlMRXV6bFZiZ3BfVkhaQVl6T3lrMDVOZHVoT3IzWTRIc3dtbHptd1lnc1NRLXZFelkxNHJTM1Y1UlB0blBBR2Q2TGhKM1dMd0tGQTJYa2lhMjNmNHFoNmZpMEp6R1hqeG80bnljVHBhTWVOSjZGTHZGWkRUT0MyOHI3YU9WaDJ5ak42LVpnQnFMTzNvaVZOUHNrTVpDU0VseVc2aFBnNXBiWVlNWkNNZUVt0gG-AUFVX3lxTE9FSzdkejh0Qld5bTI2cy1HNm1GdmlpLXpINUZaNHFsTFloSVpJdnJRYm1Cbm1Ka1hYNFlJejBtalhfZDVDYjA1UDdMSklTWlkyNldOMVRKMGNFTU1WNkhHZWFfc192bFhUd2hTcW96NGFfOWRYa3RIeUVkLXBjV215UzAzVWR3R0RPMmIyaGdvdUVIdEJ5dEowX28tOWt4MllzRUV1SjF0UlduaVZZTHZwXzJGMWxFSW9jcEFJR1E?oc=5
+
+- PM Modi Holds Meeting At Delhi Airport On Bengal Mine Tragedy After 4-Nation Tour - NDTV
+  PM Modi Holds Meeting At Delhi Airport On Bengal Mine Tr
+  🔗 https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTk14NF9aQl9NR2lyUWxWclU2SFlZOExDeUNMc3Qzb3gwcW5PaEdyR0ZVMTViYXpjT1ByczlkU0VHeUdRd21TcGlyMFYzaTdKMW1mak9CVzIwZmdaR1R4bmRRYkZLb05YWU1ndUxicUw5ZGYwbXVJZ0xMWnNoTjFmaVkzWVg4V3pUVWJBMXJlTnd1a1B3d0IwSTJDRkNKOU1nTEIzUHk4Z3M3QmFOdFY1V0VzSXFxQjJMTHh2Wi1la2wzQdIBygFBVV95cUxPVUZaTk9VcS1fOVJWZXdVRllWanZQaHMwOW1za2E5dHJXTVJuSmk2b3paampzbFFEclptbFpSdzR4alhGd3Z3R0h2Zng5ZTFEb0I0TFIzUVBtc2JNa3ZWMVd0b2dZanVzNjRsUnhDQUk5ZzgwdldsOUJVd293N0ZEZWd6UFNBWmJuTXFTTUtFUDZEOGVVUi1Xd2k3aGZJeVBNOWwwRjRObEhFZ0ZpdUI2M0tNZi1yUEhQb21QSHVCSmdnbmd3Q1RxWHZ3?oc=5
+
+- India’s formal flexi-staffing net employment rises 3% in Q2 FY27: Report - cfo.economictimes.indiatimes.com
+  India’s formal flexi-staff
+  🔗 https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbm5mdXNZSDRDcGVFVVFDZ2pQUTFBTVlRd3RRRmw0V1dsbTduWnp2OXRpQ0hick9tWVpvOV9TWXpLWE1PY0VyTjNoQk9qUUVqVl9OT2ZYVVhWYUFvcmNWUENaSUFZUzA1bEF3MFNWQWpHcTNrb0JUemlJMDZ3Zl9Ndmlud0x1dG9WX2ZTWDNnZ3ZGdUlHWC0yd1A0Tjl3WGhEOHhicm5RQzcxcmhieFh2VkJ4QlVocm5ONGtoaElqVUZEa1MxZk56TkVpNnloOG1fTG5zSVpEQmdXcTQ2bHfSAeMBQVVfeXFMTmxnQmtNN3JKZGl4S3VZV2wxcUdtRk11SUtrbm5nemZvZm1GUGRuNllBRU5xS1JsV2NTNEtubGFfaHdVVnZPVGJJOHhCWWNicmdrb05NODE0VkVROXZBS0ZYb2ljb1k0dFRPV3h3R2t5VHU5dFphb3RGYnhqbUlpdzZIYzdscVVGVERHWVBpOWV2U0lmUFItSmIzWl9UUEhSbVFVTGZUZnpIdzBqVkQ2Q3pvbFliWTE4NzAwVFlKQkdDUE9ZcmRwQVlwQ1YxZUR1R180bHk4d3BfemJSaXNhQ09Bakk?oc=5
+
+- Mercedes-Benz reveals post-India-EU FTA Car Prices - Autocar India
+  Mercedes-Benz reveals
+  🔗 https://news.google.com/rss/articles/CBMimwFBVV95cUxObU9FcnlKVHRQOUcwd2lfRTQ1WjBhY1hudzg5N2h6VjV3U0lsbDdNelB2SjhhbldRaVdhcFVpU1B6YkRlU0ZYSGNXNjUxRC1kZ09nS09fbTliN0JmY0FQV2Zkb29KOGtnckhjbFhFN2tlbjFmdlRqSW9RaTZyYWFEWDVNN3Z5TjNtNUxTSHVrN242b08yQmxRVDRqTdIBoAFBVV95cUxPblBEOUo0c0pMeXdieVNQbnRGcGZHLVNXdmtseUg3LXdTV29zTWpvUlRnUExQMzREdVhfQ2JTcC12UkRYS190dmxQZFl1X1A5VF9mUzZLSkl2MmZpbTdFWDAyQkJhaHZXRkduNmVCM1Y3TnUxWjZsQWEtWFgyWXYxSjlwNTczQTZwdTcwamxXU3RaZG1MNmFKTl9oMXZ1Y3NH?oc=5
+
+- India Trains fourth batch of Sri Lankan local govt representatives - News On AIR
+  India Trains fourth batch of Sri Lankan local
+  🔗 https://news.google.com/rss/articles/CBMilwFBVV95cUxNR2tLSVZiczExUERNUWtQbWZMcUVaODRrN2VsZEN1LV95dlg3T3hwazBXQ0FIekZCbWIwemlUVDROaVlmaGw2VFMzMElGVzVJb1hmUVpDbFRDNUliaGp4RjgyR0tfYXFqWWxDVTZJMWFoWFB5R0l3dWtpS1FNZllaZENUSGZtVWtyamIyQ1RiMVBaMkM2MGVn?oc=5
+
+- Anger in Kashmir as India appoints 5 unelected members to regional assembly - Al Jazeera
+  The Indian government appointed 5 unelected members to regional assembly
+  🔗 https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeDM2U1RjVWlMRXV6bFZiZ3BfVkhaQVl6T3lrMDVOZHVoT3IzWTRIc3dtbHptd1lnc1NRLXZFelkxNHJTM1Y1UlB0blBBR2Q2TGhKM1dMd0tGQTJYa2lhMjNmNHFoNmZpMEp6R1hqeG80bnljVHBhTWVOSjZGTHZGWkRUT0MyOHI3YU9WaDJ5ak42LVpnQnFMTzNvaVZOUHNrTVpDU0VseVc2aFBnNXBiWVlNWkNNZUVt0gG-AUFVX3lxTE9FSzdkejh0Qld5bTI2cy1HNm1GdmlpLXpINUZaNHFsTFloSVpJdnJRYm1Cbm1Ka1hYNFlJejBtalhfZDVDYjA1UDdMSklTWlkyNldOMVRKMGNFTU1WNkhHZWFfc192bFhUd2hTcW96NGFfOWRYa3RIeUVkLXBjV215UzAzVWR3R0RPMmIyaGdvdUVIdEJ5dEowX28tOWt4MllzRUV1SjF0UlduaVZZTHZwXzJGMWxFSW9jcEFJR1E?oc=5
+
+- PM Modi Holds Meeting At Delhi Airport On Bengal Mine Tragedy After 4-Nation Tour - NDTV
+  PM Modi Holds Meeting At Delhi Airport On Bengal Mine Tr
+  🔗 https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTk14NF9aQl9NR2lyUWxWclU2SFlZOExDeUNMc3Qzb3gwcW5PaEdyR0ZVMTViYXpjT1ByczlkU0VHeUdRd21TcGlyMFYzaTdKMW1mak9CVzIwZmdaR1R4bmRRYkZLb05YWU1ndUxicUw5ZGYwbXVJZ0xMWnNoTjFmaVkzWVg4V3pUVWJBMXJlTnd1a1B3d0IwSTJDRkNKOU1nTEIzUHk4Z3M3QmFOdFY1V0VzSXFxQjJMTHh2Wi1la2wzQdIBygFBVV95cUxPVUZaTk9VcS1fOVJWZXdVRllWanZQaHMwOW1za2E5dHJXTVJuSmk2b3paampzbFFEclptbFpSdzR4alhGd3Z3R0h2Zng5ZTFEb0I0TFIzUVBtc2JNa3ZWMVd0b2dZanVzNjRsUnhDQUk5ZzgwdldsOUJVd293N0ZEZWd6UFNBWmJuTXFTTUtFUDZEOGVVUi1Xd2k3aGZJeVBNOWwwRjRObEhFZ0ZpdUI2M0tNZi1yUEhQb21QSHVCSmdnbmd3Q1RxWHZ3?oc=5
 
 - Buy HDFC Bank; target of Rs 1,850: ICICI Securities
   ICICI Securities is bullish on HDFC Bank has recommended buy rating on the stock with a target price of Rs 1,850.
@@ -229,4 +249,4 @@
   🔗 https://www.moneycontrol.com/news/technology/india-travel-trends-search-for-spiritual-destinations-surges-97-delhi-scores-highinquiries_17530161.html
 
 
-_Last updated: 2026-12-18 03:42:16 UTC_
+_Last updated: 2026-12-18 11:56:09 UTC_
