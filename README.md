@@ -1,32 +1,32 @@
 # 📰 Daily News Summaries
 
-- India’s formal flexi-staffing net employment rises 3% in Q2 FY27: Report - cfo.economictimes.indiatimes.com
-  India’s formal flexi-staff
-  🔗 https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbm5mdXNZSDRDcGVFVVFDZ2pQUTFBTVlRd3RRRmw0V1dsbTduWnp2OXRpQ0hick9tWVpvOV9TWXpLWE1PY0VyTjNoQk9qUUVqVl9OT2ZYVVhWYUFvcmNWUENaSUFZUzA1bEF3MFNWQWpHcTNrb0JUemlJMDZ3Zl9Ndmlud0x1dG9WX2ZTWDNnZ3ZGdUlHWC0yd1A0Tjl3WGhEOHhicm5RQzcxcmhieFh2VkJ4QlVocm5ONGtoaElqVUZEa1MxZk56TkVpNnloOG1fTG5zSVpEQmdXcTQ2bHfSAeMBQVVfeXFMTmxnQmtNN3JKZGl4S3VZV2wxcUdtRk11SUtrbm5nemZvZm1GUGRuNllBRU5xS1JsV2NTNEtubGFfaHdVVnZPVGJJOHhCWWNicmdrb05NODE0VkVROXZBS0ZYb2ljb1k0dFRPV3h3R2t5VHU5dFphb3RGYnhqbUlpdzZIYzdscVVGVERHWVBpOWV2U0lmUFItSmIzWl9UUEhSbVFVTGZUZnpIdzBqVkQ2Q3pvbFliWTE4NzAwVFlKQkdDUE9ZcmRwQVlwQ1YxZUR1R180bHk4d3BfemJSaXNhQ09Bakk?oc=5
+- Amit Shah Equates India With US And Israel On Military Doctrine, Sends "Don't Mess" Message To Pakistan - NDTV
+  Amit Shah Equates India With US And Israel On Military Doctrine, S
+  🔗 https://news.google.com/rss/articles/CBMi0AFBVV95cUxON1Z3a1VybW8xNjlGTzdMY0xtNzVOOE1JazUzZ0hqZDh0cXllYUpZNDRuZ1pZN0ViMWY2TEh5Q1o4elAxenZROFpLQlZ5T2o1QUxNbWJIa09xLVpjeGNKV3paSEhHSHd2WC1hcVFocHYxMHl0Q1hXV1JlMHJMY0JqbFhReWRuVUtmdldORk9PME50Smo4bTkwT1BxMndMX0MyMjJDRE5KOFBTX3ZjZTVTZ3Z1aFJ0UGF2OHdCenhLcnk4ZGgxREswVXZHcHZucS1a0gHYAUFVX3lxTE9la3BIcXdaWkZONy1USU1DQWlkcVZyNS1PajFzV2hQdlhaUTB1ZDg5S19pX2l2Ukp5Y1pHMkV4dkoxRkx0UTNTcllLM2Q1dzBrcEZMR1dDN3k4cDZXZURROGR2WWZuUDZXVEVYLWdpckZyeHRFT2ZTbHByZWU1cjkzZ0hqTmQ0RndGQlE5amU1cUxXd3dEMTlaVXNsb3EzV3BGd3lEbXdpRE5xWTV2ZURheXUtV1hqY2xJeUJiQjJ4TThfMGwzZVl0Yi11VUNDY1I0NEtFcGx5NA?oc=5
+
+- Stand up to Modi, Shah who have ‘hijacked’ India: Rahul - The Hindu
+  The Hindu has published an exclusive interview with Rahul
+  🔗 https://news.google.com/rss/articles/CBMirwFBVV95cUxOc1RLNzJ2djNXcWMydlZnQnFrcE9Ua2RYOEJiakdLYk9hdXNSQmxmcTc2T1U4UXd4VVhtSEp4ck1CWW1qUDhNaFhZQzhHYnhaUVgtaVkwM19td0hxaXFFSXlLVzdtTzVPRXc2S2IxYWR5Y1JLU3F0a2F3dElkbV8xYnVmMy1wZGNkVVF4TDUtaUNtWkROVEI5VlpCOURVR3c1Vl9EdEVsMnNReFg1blhj0gG2AUFVX3lxTE9rSHF2aWZRc1JPUWRoY21TTWtiVTY1aWRzNkI2OTE0WWkwalZ5Y213a0hFVm8zcEpwWkRYalZRdFFqQW9CbHV3dS12NWE5LUV4N0lUTjN2VTVpc3RscGNfYzZEanlCbGZNbFNSQ05FbEg5VXI0MFdIY0FhS3VpbFJOamh6UDVibzc0NDYtYzhScVpGaGV1Q0REV1lZeWJnbDZyellNR3A1T0xJclpDMnBES01QY3dn?oc=5
+
+- NCP(SP) demands unconditional apology from Rahul Gandhi over remarks against Sharad Pawar | India News - Hindustan Times
+  NCP(SP) demands unconditional apology from Rahul Gandhi over remarks against
+  🔗 https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcTJFNDJhSVAzQUktR1ZkbHFuM3dLWDRyMGZxNUFia25hajE4ZUZ2NHU1UFAyUFJxUlBtU0ExVUJnVzJGMWZ6TWhHU0djR0dLS0FmTlRYZzc5UURIVUtkS3lQNUJ1Sjg5clljdTdFbGFYUUpQVGJUYzc3Rm5SdGZxWkJLQUFtZU92TFc2a2pmaUViYTdGeXpJcWFlcVBkX0IxLWRIT19FMngyWTZ3ZnNTU3daZmRMclU1clVLNXd3WUlzRmxzXzgxOWh1NW1BckJPV2o3T0JNQ0RqSW5BR05USjNvaXbSAeoBQVVfeXFMTXZwSnFwX0FjdlkydzJjbU1QelN2S1BHNXZURzdFZnlwUjdpcVdxZTNnUXBFLW92NGcyY2lXTEJEOThNQ1d6SEFVMzhHMkRBY1MwOHBfS3V0OGFSeGlqWmxBS0RoRUZFWlgzVTRsVHpLbEIwYUdXaE1RV3BaV1Z2UmFGWFRBS0xhNDRWbEFVeldnODFhWkQ5aVJjaVJZWXlRVnRHN0pIN0dYVDgtSmJFZXR4N2p0RFJWeHBxYnFLZGpCS2tLU0p1NTBqelA4ZVdwYnB4aEZfSTRSUTRTRENPRUs0a05ubVlWZTJR?oc=5
 
 - Mercedes-Benz reveals post-India-EU FTA Car Prices - Autocar India
   Mercedes-Benz reveals
   🔗 https://news.google.com/rss/articles/CBMimwFBVV95cUxObU9FcnlKVHRQOUcwd2lfRTQ1WjBhY1hudzg5N2h6VjV3U0lsbDdNelB2SjhhbldRaVdhcFVpU1B6YkRlU0ZYSGNXNjUxRC1kZ09nS09fbTliN0JmY0FQV2Zkb29KOGtnckhjbFhFN2tlbjFmdlRqSW9RaTZyYWFEWDVNN3Z5TjNtNUxTSHVrN242b08yQmxRVDRqTdIBoAFBVV95cUxPblBEOUo0c0pMeXdieVNQbnRGcGZHLVNXdmtseUg3LXdTV29zTWpvUlRnUExQMzREdVhfQ2JTcC12UkRYS190dmxQZFl1X1A5VF9mUzZLSkl2MmZpbTdFWDAyQkJhaHZXRkduNmVCM1Y3TnUxWjZsQWEtWFgyWXYxSjlwNTczQTZwdTcwamxXU3RaZG1MNmFKTl9oMXZ1Y3NH?oc=5
 
-- India Trains fourth batch of Sri Lankan local govt representatives - News On AIR
-  India Trains fourth batch of Sri Lankan local
-  🔗 https://news.google.com/rss/articles/CBMilwFBVV95cUxNR2tLSVZiczExUERNUWtQbWZMcUVaODRrN2VsZEN1LV95dlg3T3hwazBXQ0FIekZCbWIwemlUVDROaVlmaGw2VFMzMElGVzVJb1hmUVpDbFRDNUliaGp4RjgyR0tfYXFqWWxDVTZJMWFoWFB5R0l3dWtpS1FNZllaZENUSGZtVWtyamIyQ1RiMVBaMkM2MGVn?oc=5
-
 - Anger in Kashmir as India appoints 5 unelected members to regional assembly - Al Jazeera
   The Indian government appointed 5 unelected members to regional assembly
   🔗 https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeDM2U1RjVWlMRXV6bFZiZ3BfVkhaQVl6T3lrMDVOZHVoT3IzWTRIc3dtbHptd1lnc1NRLXZFelkxNHJTM1Y1UlB0blBBR2Q2TGhKM1dMd0tGQTJYa2lhMjNmNHFoNmZpMEp6R1hqeG80bnljVHBhTWVOSjZGTHZGWkRUT0MyOHI3YU9WaDJ5ak42LVpnQnFMTzNvaVZOUHNrTVpDU0VseVc2aFBnNXBiWVlNWkNNZUVt0gG-AUFVX3lxTE9FSzdkejh0Qld5bTI2cy1HNm1GdmlpLXpINUZaNHFsTFloSVpJdnJRYm1Cbm1Ka1hYNFlJejBtalhfZDVDYjA1UDdMSklTWlkyNldOMVRKMGNFTU1WNkhHZWFfc192bFhUd2hTcW96NGFfOWRYa3RIeUVkLXBjV215UzAzVWR3R0RPMmIyaGdvdUVIdEJ5dEowX28tOWt4MllzRUV1SjF0UlduaVZZTHZwXzJGMWxFSW9jcEFJR1E?oc=5
-
-- PM Modi Holds Meeting At Delhi Airport On Bengal Mine Tragedy After 4-Nation Tour - NDTV
-  PM Modi Holds Meeting At Delhi Airport On Bengal Mine Tr
-  🔗 https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTk14NF9aQl9NR2lyUWxWclU2SFlZOExDeUNMc3Qzb3gwcW5PaEdyR0ZVMTViYXpjT1ByczlkU0VHeUdRd21TcGlyMFYzaTdKMW1mak9CVzIwZmdaR1R4bmRRYkZLb05YWU1ndUxicUw5ZGYwbXVJZ0xMWnNoTjFmaVkzWVg4V3pUVWJBMXJlTnd1a1B3d0IwSTJDRkNKOU1nTEIzUHk4Z3M3QmFOdFY1V0VzSXFxQjJMTHh2Wi1la2wzQdIBygFBVV95cUxPVUZaTk9VcS1fOVJWZXdVRllWanZQaHMwOW1za2E5dHJXTVJuSmk2b3paampzbFFEclptbFpSdzR4alhGd3Z3R0h2Zng5ZTFEb0I0TFIzUVBtc2JNa3ZWMVd0b2dZanVzNjRsUnhDQUk5ZzgwdldsOUJVd293N0ZEZWd6UFNBWmJuTXFTTUtFUDZEOGVVUi1Xd2k3aGZJeVBNOWwwRjRObEhFZ0ZpdUI2M0tNZi1yUEhQb21QSHVCSmdnbmd3Q1RxWHZ3?oc=5
 
 - These 10 charts show what changed in AI in 2026 - MIT Technology Review
   These 10 charts show what changed in AI in 20
   🔗 https://news.google.com/rss/articles/CBMidkFVX3lxTE85dzMwSGRqd1BQUWZXQVRicm5RT0M5YXlsNG8wc0RXN1BVV3BuQ0pyRXpFTEdaNUExYUMtejVvZkdkZWREQkkyS1JjdTd5bHdGOXNqeEg4clJFSXZmcGZtSW9WaWNwRXJYV1R3NFRyRjNBbW5QWHfSAXtBVV95cUxObkZ3LXh6QlNoOVRubWdtSDV4UE1jNXYwN08yUWxseXg3TF9oV254LTlIZFNidm9na0xaT3lrTmpJRUFIWHhXRDRxZjFhcEgxSDVNandHc3JaSXk3TXJsakNyV3NqTm5OX2FGd3BIaUo4NzUyaFJNUzk5Slk?oc=5
 
-- Xplor Technologies to Acquire Golf Genius, Expanding Its Golf & Club Technology Portfolio - PR Newswire
-  Xplor Technologies to Acquire Golf Genius, Expanding
-  🔗 https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRFIzRTlnZ1FpWm93TzBYVFI4NkxmSG5YQUdvRXB2RWwyckhUNVBYZm80aDNsSzNsRkxQQ0NXVUFPUkNfX09LOWw2ZWljLWgxM0JVQ1o2US1Yd0VIdHY0blhydDU0VUxKUGV0YWprZmFTZVF4Rk0xN2txQVVPdVhuazloX180bXFFMGZFdEs4VkZsc1dxTi1ocGQ4NERBbXlPZEloSG9mWjZfVG9jdFNVWkFHY21KNk5OYkk2NjhJU2RNSVZWcG4wRGJaaFhWZVlON2tERDhCWE5LcWc?oc=5
+- What to Watch: The 20 Best Movies About Technology, AI, and Surveillance - WIRED
+  The film is about technology, AI,
+  🔗 https://news.google.com/rss/articles/CBMic0FVX3lxTE91VV9WYUVnc2dGcXBucExjWDZVVTlFcTNkcXRuWUN4NUNwMGVreGV5bFBZNTZrSXhmLXZQT0hDUFpHSGU1SFQwVGdpWmNRa010U0p1MEN4bUdfZ3Y0U2FBWE1sTmZwTXY4UGVzVWEwRGFiYXc?oc=5
 
 - The technology powering WWE's biggest shows - BBC
   The technology powering WWE
@@ -36,49 +36,61 @@
   Department of Science and Technology (DST) and the
   🔗 https://news.google.com/rss/articles/CBMi0AFBVV95cUxQY2NYekdWOHQ5MGpsWHR4QkVBOVJkU2hlZlFRZGFTUzRlWUVtSXpERE4xUmdiQ29MQi1JSWY3SDZsZ214VlQ3LWQ3Z01ZeWlyQlNLYWJQVGpHYl9rWlZMYVlMYllzTmJLNGhIMDlFNi1vM2w4N2xNZURodlRfOWZhSFRBOVhwaFBKZUZxU0tzRUZSWXU4Y3JsbGF6LTVMejZUOVZsdGJrdFRRUUxhZmJQcTdQRXh6QVY2M1hLc1UwYVpsS1hRTDFTeEE0NTljendW?oc=5
 
-- 76% of India businesses expect transfer pricing budgets to rise as focus on technology and risk management grows: EY Survey - EY
-  76% of India businesses expect transfer pricing budgets to rise as focus on technology and risk management
-  🔗 https://news.google.com/rss/articles/CBMi8wFBVV95cUxON25vcmpuUTFpdGh2QjFnYWg1dHl6X3VhLWUxR0NTeHppUHJHUGd3aDNNbTI5MnFuZGxPTlRuX0FFSzRpcGlOTklleHRJUTdCZS02UmJIN21PbFRiX0hrNkdxa3RpX2VNRE9nenhkM1dROXhFVkNaZGZiU2tNNkd5c1VVT2pfcXNTU0hlUjdmaHBzZVZsb2lVWFkwM042S2lkZW1Xd095YUpUdkVjekNPUE1QeTNGODNGWERTX2dMRjlIcnVzWDVUM2h1TnF6WlJMSHNRTnJkY1hDQUtkY085RzRGTjk4RnZsZ1lZa1c5RmZlcUE?oc=5
+- "The future of work lies in technology, human expertise & organisational learning": Praveen Purohit - People Matters - HR News
+  "The future of work lies in technology, human expertise & organisational learning":
+  🔗 https://news.google.com/rss/articles/CBMi6AFBVV95cUxNN3I3N0JZRXJObU5qcEpGaUJjNF9iSnpGNUdmZW5IYUpmODVFUVBLa3VxUDdNSllLNFZCVnJ2b1BPM2szMnVwU0lwSzB5M044enpNUW9yS1g2QjBERHQxd2xETTRaZWEwUFVSS3N0cGxvbXhMcjNOOWJoa05BZTlkUWJmbDBnNzhRbl9WQXJMYVdaN0NaZGprMkc0MlFfeDRka0czR1dFMS1CREVhV3o5dTdpQnFBeUdaR2pLbThyQzg2RllPZ0gtdFpXVlJVclFMSU84eEJKeUlXMnF6ZHRkSkJjeGd4T0Nx?oc=5
 
-- Meet Sunny Gupta: Chandigarh-born ex-IBM coder who sold Apptio to his former employer for  ₹40,000 crore
-  Sunny Gupta spent over two years at IBM, moved to Boston for another corporate stint, and left sal
-  🔗 https://www.livemint.com/companies/people/meet-sunny-gupta-chandigarh-born-ex-ibm-coder-who-sold-apptio-to-his-former-employer-for-40-000-crore-11797591381728.html
+- Meet Daniela Amodei: Anthropic co-founder is now America’s richest self-made woman with $32.8 billion net worth
+  Daniela Amodei, co-founder and president of AI company Anthropic, has become America's richest self-made woman. Her growing wealth is linked to the
+  🔗 https://www.livemint.com/companies/people/meet-daniela-amodei-anthropic-co-founder-is-now-america-s-richest-self-made-woman-with-32-8-billion-net-worth-11797604250427.html
 
-- Who is Sanjay Khanna? Aviation veteran with 30 years of experience appointed Noida International Airport CEO
-  His professional experience also includes working with aviation regulators, government authorities and other industry
-  🔗 https://www.livemint.com/companies/people/who-is-sanjay-khanna-aviation-veteran-with-30-years-of-experience-appointed-noida-international-airport-ceo-11797591075740.html
+- 75,000 units gone in two months: Vijay Deverakonda’s skincare brand Unhype races to restock, eyes quick commerce
+  Deverakonda apologised to
+  🔗 https://www.livemint.com/companies/news/75000-units-gone-in-two-months-vijay-deverakonda-s-skincare-brand-unhype-races-to-restock-eyes-quick-commerce-11797603726146.html
 
-- ‘Passengers onboard, but no fuel’: Ex-SpiceJet crew member reveals airline’s financial troubles, salary delays
-  The revelations come as the cash-strapped airline faces mounting financial liabilities, operational disruptions and regulatory setbacks.
-  🔗 https://www.livemint.com/companies/news/passengers-onboard-but-no-fuel-ex-spicejet-crew-member-reveals-airline-s-financial-troubles-salary-delays-11797588443992.html
+- SaaS company Savitar Enterprises raises $45 million from RMB Capitalworks
+  The investment comes at a time when ageing energy infrastructure and rising electricity demand are putting
+  🔗 https://www.livemint.com/companies/start-ups/saas-company-savitar-enterprises-raises-45-million-from-rmb-capitalworks-11797576724206.html
 
-- IBM lays off 230 employees in Costa Rica during 10-minute online call; jobs reportedly moving to India
-  IBM laid off 230 employees at its Costa Rica operations, according to local reports. The jobs are reportedly moving to India, but IBM did not
-  🔗 https://www.livemint.com/companies/news/ibm-layoffs-230-employees-job-cuts-costa-rica-during-10-minute-online-call-roles-reportedly-moving-india-us-green-card-11797578906004.html
+- ‘Most uncertain December of my career': Microsoft engineer shares concerns over team roles as colleagues accept VEO
+  A Microsoft engineer in India has raised concerns about the loss of institutional knowledge. She questioned how departing employees’ responsibilities will be handled.
+  🔗 https://www.livemint.com/companies/people/most-uncertain-december-of-my-career-microsoft-engineer-shares-concerns-over-team-roles-as-colleagues-accept-veo-11797598206097.html
 
-- Oracle layoffs: Mike Sicilia explains which jobs the company will cut and add amid AI push
-  Oracle is cutting jobs while hiring for customer-facing engineering roles
-  🔗 https://www.livemint.com/companies/news/oracle-layoffs-mike-sicilia-explains-which-jobs-the-company-will-cut-and-add-amid-ai-push-11797577053583.html
+- Kwality Wall’s CEO: Missing India is like missing the Avengers movie
+  Kwality Wall’s Go Zero acquisition will help it gain a foothold in quick commerce, tap the growing demand
+  🔗 https://www.livemint.com/companies/news/kwality-walls-ice-cream-go-zero-acquisition-quick-commerce-india-11797587989460.html
 
-- Why is Waaree Energies share price falling today? Solar stock crashes 8.36%, hits 52-week low after PM Surya Ghar update
-  Waaree Energies fell 8.36% on Friday as solar stocks slid. The government said that it has stopped accepting new applications under the PM Surya Ghar scheme
-  🔗 https://www.livemint.com/market/stock-market-news/why-is-waaree-energies-share-price-falling-today-solar-stock-crashes-8-36-hits-52-week-low-after-pm-surya-ghar-update-11797593514504.html
+- This smallcap cable stock falls 29% in six months - Motilal Oswal sees 41% upside - Do you own it? Check target price
+  R R Kabel shares have fallen 34% in three months amid
+  🔗 https://www.livemint.com/market/stock-market-news/this-smallcap-cable-stock-falls-29-in-six-months-motilal-oswal-sees-41-upside-do-you-own-it-check-target-price-11797613813746.html
 
-- Urban Company shares jump 8% to record high, remain above listing peak; what's behind rally? Stock up 54% in 2026
-  Urban Company shares rose 8% on Friday to a record  ₹206.25. Trading volume reached 4.52 times its weekly average. The stock is up 54% in 2026.
-  🔗 https://www.livemint.com/market/stock-market-news/urban-company-shares-jump-8-to-record-high-remain-above-listing-price-whats-behind-rally-stock-up-54-in-2026-11797590910154.html
+- L&amp;T Finance stock up 247% in 5 yrs: ICICI Securities sees 39% upside in NBFC stock - Should you buy? Target price
+  ICICI Securities maintained its Buy rating and  ₹370 target, implying nearly 39% upside. L&amp;amp;T Finance shares rose 1
+  🔗 https://www.livemint.com/market/stock-market-news/lt-finance-stock-up-247-in-5-yrs-icici-securities-sees-39-upside-in-this-nbfc-stock-should-you-buy-target-pri-11797612694716.html
 
-- Sensex prediction: 1,00,000 by 2027? Top stocks to buy; ICICI Direct sees earnings recovery driving next leg of rally
-  ICICI Direct sees earnings growth and easing headwinds driving the rally. The brokerage has also identified its top stock picks for CY27, with potential upside of up to 28
-  🔗 https://www.livemint.com/market/stock-market-news/sensex-prediction-1-00-000-by-2027-top-stocks-to-buy-icici-direct-sees-earnings-recovery-driving-next-leg-of-rally-11797589951031.html
+- Nifty prediction for Monday, December 21: Experts see pullback towards 26,000; Lupin, L&amp;T top stocks to buy
+  Nifty 50 index may it retest the 26,000 level if it surpasses 25,800. Meanwhile, expert has recommended two stocks to buy on Monday for short-term Lupin and L&
+  🔗 https://www.livemint.com/market/stock-market-news/nifty-prediction-for-monday-december-21-experts-see-pullback-towards-26-000-lupin-l-t-top-stocks-to-buy-11797610327893.html
 
-- Silver rate today, Dec 18: White metal tanks  ₹2.7 lakh per kg from record high: Buy the dip or brace for more pain?
-  Silver has plunged 64.16% from its January 2026 record, pressured by higher exchange margins, speculative
-  🔗 https://www.livemint.com/market/commodities/silver-rate-today-dec-18-white-metal-tanks-rs-2-7-lakh-per-kg-from-record-high-buy-the-dip-or-brace-for-more-pain-11797587944837.html
+- Micron shares crash 11% after sales outlook fails to impress investors; why are Nvidia, AMD and other AI stocks falling?
+  Micron shares fell as much as 10% after its second-quarter outlook disappointed investors seeking stronger growth. The sell-off spread to chip and memory
+  🔗 https://www.livemint.com/market/micron-shares-crash-11-after-sales-outlook-fails-to-impress-investors-why-are-nvidia-amd-and-other-ai-stocks-falling-11797608025612.html
 
-- Upcoming PSU IPOs in 2027: SECL, NLC India, IIFCL - Tentative timeline, issue size, dividend policy, and other details
-  South Eastern Coalfields, NLC India Renewables and IIFCL are expected in 2027. SECL and NLC Renewables reportedly targeting March.
-  🔗 https://www.livemint.com/market/ipo/upcoming-psu-ipos-in-2027-secl-nlc-renewables-and-iifcl-check-tentative-timeline-issue-size-dividend-policy-other-11797587960968.html
+- Indian stock market: Sensex, Nifty snap 2-week winning streak as crude prices rise; can 2026 returns turn positive?
+  Indian equities ended the week lower after two weeks of gains. Global rate hikes, inflation worries, a stronger US dollar and geopolitical risks outweighed support from trade deals and lower crude prices.
+  🔗 https://www.livemint.com/market/stock-market-news/indian-stock-market-sensex-nifty-snap-2-week-winning-streak-as-crude-prices-rise-can-2026-returns-turn-positive-11797601340414.html
+
+- iPhone 17 Pro vs iPhone 18 Pro: Check camera, battery, performance and price to see if Apple's new model is worth buying
+  Apple's iPhone 18 Pro brings a new A20 Pro chip, variable-aperture camera and better battery life. But with a higher starting price, is it worth
+  🔗 https://www.livemint.com/technology/iphone-17-pro-vs-iphone-18-pro-check-camera-battery-performance-and-price-to-see-if-apples-new-model-is-worth-buying-11797611237071.html
+
+- WhatsApp rolls out SIM binding in India, warns users about service deactivation
+   WhatsApp rolls out SIM binding in India
+  🔗 https://www.livemint.com/technology/whatsapp-rolls-out-sim-binding-in-india-warns-users-about-service-deactivation-11797611613857.html
+
+- Only around 5,000 people globally can build frontier AI models, urgent need to bridge skills gap: Hang Ten Systems CEO Vishal Sikka
+  Fewer than two million people out of the world's population of eight billion can build AI applications. Only around 5,000 possess the expertise to develop frontier AI models, Vishal Sikka says.
+  🔗 https://www.livemint.com/technology/only-around-5-000-people-globally-can-build-frontier-ai-models-urgent-need-to-bridge-skills-gap-hang-ten-systems-ceo-vishal-sikka-11797602405583.html
 
 - Google Finance launches iOS app globally with AI-powered stock research and portfolio tracking tools
   Google has launched its Google Finance app globally for iPhone users. It brings AI-powered stock research
@@ -88,137 +100,125 @@
   Anthropic's Claude adds voice
   🔗 https://www.livemint.com/technology/anthropics-claude-adds-voice-support-in-tamil-telugu-marathi-kannada-and-urdu-11797587307620.html
 
-- India seeks affordable, indigenous cybersecurity solutions for enterprises, MSMEs
-  India is seeking to develop affordable, scalable and indigenous cybersecurity solutions. Emerging technologies, particularly artificial intelligence (AI), increase the complexity and speed of cyber threats
-  🔗 https://www.livemint.com/technology/india-seeks-affordable-indigenous-cybersecurity-solutions-for-enterprises-msmes-11797586503640.html
-
-- Samsung Galaxy S27 Ultra may have bigger camera bump than S27 Pro, leaked CAD renders reveal
-  The Galaxy S27 Ultra's camera bump could measure 4.56mm. This makes it slightly thicker than the rumoured
-  🔗 https://www.livemint.com/technology/gadgets/samsung-galaxy-s27-ultra-may-have-bigger-camera-bump-than-s27-pro-leaked-cad-renders-reveal-11797580579751.html
-
-- South Korea eyes AI exports as foreign interest grows, deputy PM says
-  South Korea eyes AI exports as foreign interest
-  🔗 https://www.livemint.com/technology/south-korea-eyes-ai-exports-as-foreign-interest-grows-deputy-pm-says-11797577428946.html
-
-- Nasdaq-100 futures slide, dragged lower by Micron’s post-earnings slump: Live updates - CNBC
-  Nasdaq-100 futures slide, dragged
+- Nasdaq jumps 1% as market comeback continues for a third day: Live updates - CNBC
+  Nasdaq jumps 1% as market comeback continues for
   🔗 https://news.google.com/rss/articles/CBMid0FVX3lxTFB4SmlPYVdCTWJ5WHN3RWdPcFNlOTdUTVlCNUp4RnQzc3M3eF9LbVJSWEYwYk94Und2SlZnSHdVMFlwVXVMWkVUeDViYmx0LXdTTDgwMjNBOXctOGtOYjl1eWRXUkx2TXltRUNpVDlZT3BsbVpYRzhZ0gF8QVVfeXFMT0U0U0FlRkZWZEtLNHB5REJpdG9fdnpzN1AtTUJ0N0VpY1pRZnV4ajh6NkJJakgxaThLMWdwcE05UFBUSUtYanVRMlBKb2g1bUdvZmRJdlVrb1VUTjNWQmN2TU9hUXYyV0VKZW5BX0hYUUY2ak5BZjd4cDQwNg?oc=5
 
-- US Futures Fall on Micron, Bitcoin Resumes Slide: Markets Wrap - Bloomberg
-  US Futures Fall on Micron,
+- US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap - Bloomberg
+  US Stock Rally Fades as Micron Tem
   🔗 https://news.google.com/rss/articles/CBMilAFBVV95cUxOTlByQXJJMFA5akZNRFMtdTQ4WGhFRW84anJuYmE4UmowbjZrb0R1bi1xN0RuVG1Na0tYcU5SUHhjRjdVaXRxSUxkZEVjVllnWVRmQnVuczhwM1dXNWtmZUduWTFpVXNWNGpndDB2UlZydGRCWTFPLS11Q196c3RnQ1pJeG1aMVBJdTd1cHY1NFVlREI5?oc=5
 
-- Closing Bell: Nifty above 25,700, Sensex flat; PSU Bank, pharma gains, realty drags - Moneycontrol.com
-  <ol><li><a href="https://news.google.com/rss/articles/CBMirwJBVV95cUxQTEZLRmNDdnkzUVhRcFNnM0NxcG1vd0lkdlVDYm5udGZjX2dUWDI5aXRINjBVQUNSYkZjNThHZ2pHYUE3MkItWVBCT01RNGM0dmRWeEZ3VXJiNTQxOFZLcnRGU0VJTmdfNk
-  🔗 https://news.google.com/rss/articles/CBMirwJBVV95cUxQTEZLRmNDdnkzUVhRcFNnM0NxcG1vd0lkdlVDYm5udGZjX2dUWDI5aXRINjBVQUNSYkZjNThHZ2pHYUE3MkItWVBCT01RNGM0dmRWeEZ3VXJiNTQxOFZLcnRGU0VJTmdfNkJBbFZLWnVMTjBkM0F3a3F2NUM0UDYxeHMtQy1kTk1ERlh1QWVlOXAtbGtiZFA4X2NObmpoTldOUXBDZmRCdFFLM25tZnAxT3RoMWlwLWhNVmhWdHN4Q1VWLTVSeUYzUU5qakh0UEw5THJnMTdXZGE5dnhaeXdzYlVjdThBSnJMWURZd0hHTFZLRERZVjNyemNHQVROSXJ2ZVJBZXRncWVoSWpaVFZ6d3pmUUs4WUN2REliWktZUjdZVnR1Y1pfWGY0MFEwdlHSAbQCQVVfeXFMUEU1SzhsdmNqLTRpR3FGT1pXdW9zNnRnRVd1RUVuOWNmM0MtWlZuWDQ0YjlkZTlvMlR3RVFEZThxWWFPLUVFbWFWTUFPS2ZldU8wRVlRTXJzTWx6QVZES25hVnMwWkNLUlYwTXJMZFdfa21QcVdZYnJRZUk0YzVFTksyUl92bTBGRGFTalRmR0E1UEpYbm5HQ0lDSU5GMDNGOEVESUNteDlDQ0N1V084R3V1X0dRbmFYMndEenV3Q2NqazR4Vy1TQ1F0NUFaMFVLcldoZ1hKTWpLbFNJa0VzZzRMY2h2MV9jUG5LYXFaS1BxWnF4MktJc1NEWkI1NkN1aDJJS0hFcW9hRmpuN2tUTjJ1d3VySEtUZEIxME5PWjFYeVVSWHR4MW11MnFOVGl4SUN2NEU?oc=5
+- Markets News, Dec. 17, 2026: Nasdaq Jumps 4%, S&P 500 Rises 3%, Dow Climbs More Than 1,000 Points as Nvidia Paces AI Rally - Investopedia
+  The Nasdaq Jumps 4%, S&amp;P 500 Rises 3%, Dow Clim
+  🔗 https://news.google.com/rss/articles/CBMimgFBVV95cUxPMEN5cXB2SFRVeGtjMTdjeWJSVnUzek80cVN4UkFwWU9CVkNTS1NxNGtmVlQtRDdJLTR6T1dZNVpSUHZWVDBSS2xjNWRrYnd6eS1YVG05LVFGTnFVbDdZUUlMS0NvdE56TnJwMUI4X3JadWZqY3JSelhiWHVBWWJRdlMzWXVnYWlydUs4SmF3a0VKSHdkQTFqV3Nn?oc=5
 
-- Indian appliance maker Atomberg valued at over $1 billion in strong market debut - Reuters
-  Indian appliance maker Atomberg valued at over $1 billion
-  🔗 https://news.google.com/rss/articles/CBMisAFBVV95cUxOWkNMMVdBVlE1a3dIN1RXQkVOVWRZUTNnNlVIa2tOU3AtczlDSC13c3BnbmRGMEpmRC01UkhBM0Vra1NyNGhleXpmeDAwamlxRXNCZnRfNjhZNE5pM2RrRmJfTzNJWmxSTkw4dnVRV1BUTGUtTUZmdUFaTFItZWlNWFVTT3FEaGxndHkwenZHU0dSSlhIOEZtanF3WWRlaDBXTGYxdnhPOXRvd2U2UnFxSQ?oc=5
+- Odisha woos Coimbatore industries with access to eastern and central Indian markets - The Hindu
+  Odisha woos Coimbatore industries with
+  🔗 https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZWxGUlNWcHVPV3draHRzMmNieE9fSGR6a0ljQ01RUGh6dzlFSXZFcXpqbFdYdzlobml3UnRMb0NUNzlvNXlnY2psUEhLZXdMbGRUbEhXWWR2VzZNcG55N3Z5ZlpqSTRjeTQ5RTJZbmVrY21oV0ExQ2FOZEhESXU0b0NRUW9PYUxmcm53SGRpaXlLNlF2Z3VhRmpIWUJFU1R2c1BDNDZOLXJybVRQVnVmSXVONF80dmpYREtlekRENFRvVThDeC1EWnREekgwalBSOUZscFRCOURCd1BYYTZlS3JNQUs5Z9IB7AFBVV95cUxNelZnSFVKWkxYMWdSMG5UNVF5Yl9FV3RiVDhVampGQTk1RVFCOC05N195c1R6WEw3bGd5ZFVROXdTOTZOZ3RjM09SckRtYzZIdUczYUJQbENfLUpxamotbWJXT0NabzJTeFVwNFdmOHpELVJoSElrX2VjRm50Z3FWcWV2S0pzdG85TXNmOEJuWG43d0hBRWRja291MEFtcExlMFJ4SHAtSE0zZXhGZGdocjA2WmM2OVdXbi00SzRrbXVMUU1yM3lKNzMxVnVVWTlyeURPU0xQNnFzQzNrTXJzeFl2dXZDWlRwWWdOdA?oc=5
 
-- SEBI's GMP clampdown: Will retail IPO participation take a hit? - Business Standard
-  A look at the impact of the
-  🔗 https://news.google.com/rss/articles/CBMixwFBVV95cUxPc2gtQTJiZ1JTUWZYRnZyMXVuRF9hT3F1dUhfdjg0OV9MZ3hkcjRnVGdqRnVveG1PTjBQOGtkdWYtUHYwV1NUekJVMUlPTTRoby1aZFdBOW5RVExzZHF0LUhIUXBha0xHckU0VXplU1I4b3VWOXJxRl9jb0R5RnJHRmc1RlZLRGs5NTdBWGJ6MXBXRmxBbEk2RXFNbk5vZThPaFRESkNNSkdfS1FFQ0t2cC0wSnhhVFRBQXdYRWdIbHNxUWpUV0sw0gHMAUFVX3lxTFA1dmJyeVVRV0l0cnA1VnBvcGY2OHRlZFZZaFV0YW9FWUJPTmhqY0FwMXA1VzlxaE1yV3FnSnhFQk9Sa2pKNzBnUXRRekowSllhT2stNlhJVVc3ZklYcnVHTWtnS3VqcFhRMFpMc2V3VnIxT1d3WjlTeXZZUmhTT0ZaSnJjcjBHRk9UWWxHbEkwZ2UyMDdkdzUyeUl1TFJSSDI2NHJKQ0NJVVpWLXpFQmswVmtrUll5cmpaUjJFX19jSFMxeFdfN05oanBTRw?oc=5
+- Market Open: December 18, 2026 - CNBC
+  Market Open:
+  🔗 https://news.google.com/rss/articles/CBMie0FVX3lxTFB6RnV5ZE1OYVFCVTV6ekFmN2lxMF80THdTTC0wNTg3S2VucVRVMnVlQjJ4RlJubndUbExIQ21IVHVWeXNYOWV2a20zN1dUSUx2Zi1KSy0xaUhmMGFlZklMZEFDRHdHWGg0a1JrUmdhZVlHejdfQ0pzUmdvdw?oc=5
 
-- Rupee slips to one-week low on dollar rally, debt outflows
-  The rupee touched a low as demand for dollars increased and firms paid down overseas debt. The Reserve Bank lifted rates by 50 basis points.
-  🔗 https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-slips-to-one-week-low-on-dollar-rally-debt-outflows/articleshow/136849926.cms
+- Aditya Birla Real Estate partners with Shipra Group to build Rs 5,300 cr housing project in Noida
+  Birla Estates, an Aditya Birla Real Estate subsidiary, has partnered with Shipra Group to build a housing project in Noida’s Sector 43. Covering 10.17 acres, the development will
+  🔗 https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/aditya-birla-real-estate-partners-with-shipra-group-to-build-rs-5300-cr-housing-project-in-noida/articleshow/136856268.cms
 
-- BSE overhauls transaction and MPS charges from January 2027. All you need to know
+- Celebrity endorsements in financial ads to require prior approval under Sebi's common code
+  Sebi introduced a common advertising code requiring prior approval for celebrity-led promotions. Celebrities must clarify their appearance promotes a brand, not investment advice, recommendations, endorsements, or assurances.
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/celebrity-endorsements-in-financial-ads-to-require-prior-approval-under-sebis-common-code/articleshow/136855407.cms
+
+- Jain Group plans Rs 900cr investment in real estate, hospitality in Bengal over four years
+  Jain Group plans Rs 900 crore in West Bengal property and hospitality investment through 2030. Vision 2030 targets 20 million square feet of housing and 2,080 homes across 11 projects. Hospitality receives Rs 350 crore, aiming for 1,000
+  🔗 https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/jain-group-plans-rs-900cr-investment-in-real-estate-hospitality-in-bengal-over-four-years/articleshow/136855316.cms
+
+- Dow Jones Live Updates: US stocks edge higher after Wall Street's blockbuster rally; S&amp;P 500 eyes weekly gains
   
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/bse-overhauls-transaction-and-mps-charges-from-january-2027-all-you-need-to-know/slideshow/136846101.cms
+  🔗 https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/dow-jones-today-live-updates-us-stock-market-nasdaq-sp-500-nvidia-micron-amd-chip-ai-triple-witching-options-expiry-china-export-brent-crude-oil-prices-december-18-2026/liveblog/136853552.cms
 
-- Rs 1 crore to over Rs 13 crore: India's 10 biggest wealth creators
-  
-  🔗 https://economictimes.indiatimes.com/markets/stocks/rs-1-crore-to-over-rs-13-crore-indias-10-biggest-wealth-creators/videoshow/136842704.cms
+- India bonds end week flat as oil spike spooks bulls
+  November inflation reached 6.17%, above the RBI's band, reviving expectations of another rate hike. Banking liquidity deficit exceeded 3 trillion rupees as RBI continued repo funding.
+  🔗 https://economictimes.indiatimes.com/markets/bonds/india-bonds-end-week-flat-as-oil-spike-spooks-bulls/articleshow/136852851.cms
 
-- India bonds sink further on oil spike, supply glut
-  November inflation hit 6.17%, above the Reserve Bank of India's target band. One private-bank trader expected the 10-year yield at 7.25%-7.30% near year-end.
-  🔗 https://economictimes.indiatimes.com/markets/bonds/india-bonds-sink-further-on-oil-spike-supply-glut/articleshow/136841491.cms
+- Amit Shah Equates India With US And Israel On Military Doctrine, Sends "Don't Mess" Message To Pakistan - NDTV
+  Amit Shah Equates India With US And Israel On Military Doctrine, S
+  🔗 https://news.google.com/rss/articles/CBMi0AFBVV95cUxON1Z3a1VybW8xNjlGTzdMY0xtNzVOOE1JazUzZ0hqZDh0cXllYUpZNDRuZ1pZN0ViMWY2TEh5Q1o4elAxenZROFpLQlZ5T2o1QUxNbWJIa09xLVpjeGNKV3paSEhHSHd2WC1hcVFocHYxMHl0Q1hXV1JlMHJMY0JqbFhReWRuVUtmdldORk9PME50Smo4bTkwT1BxMndMX0MyMjJDRE5KOFBTX3ZjZTVTZ3Z1aFJ0UGF2OHdCenhLcnk4ZGgxREswVXZHcHZucS1a0gHYAUFVX3lxTE9la3BIcXdaWkZONy1USU1DQWlkcVZyNS1PajFzV2hQdlhaUTB1ZDg5S19pX2l2Ukp5Y1pHMkV4dkoxRkx0UTNTcllLM2Q1dzBrcEZMR1dDN3k4cDZXZURROGR2WWZuUDZXVEVYLWdpckZyeHRFT2ZTbHByZWU1cjkzZ0hqTmQ0RndGQlE5amU1cUxXd3dEMTlaVXNsb3EzV3BGd3lEbXdpRE5xWTV2ZURheXUtV1hqY2xJeUJiQjJ4TThfMGwzZVl0Yi11VUNDY1I0NEtFcGx5NA?oc=5
 
-- Multibagger IPOs: 11 stocks deliver up to 200% gains in 2026; do you own any?
-  Prime Database reported that 11 companies listed in 2026 have gained more than 100% from their IPO prices. Indo-MIM topped the group, climbing 199.16% to an adjusted market price of Rs 1,450.95 from
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/multibagger-ipos-11-stocks-deliver-up-to-200-gains-in-2026-do-you-own-any/slideshow/136841388.cms
+- Stand up to Modi, Shah who have ‘hijacked’ India: Rahul - The Hindu
+  The Hindu has published an exclusive interview with Rahul
+  🔗 https://news.google.com/rss/articles/CBMirwFBVV95cUxOc1RLNzJ2djNXcWMydlZnQnFrcE9Ua2RYOEJiakdLYk9hdXNSQmxmcTc2T1U4UXd4VVhtSEp4ck1CWW1qUDhNaFhZQzhHYnhaUVgtaVkwM19td0hxaXFFSXlLVzdtTzVPRXc2S2IxYWR5Y1JLU3F0a2F3dElkbV8xYnVmMy1wZGNkVVF4TDUtaUNtWkROVEI5VlpCOURVR3c1Vl9EdEVsMnNReFg1blhj0gG2AUFVX3lxTE9rSHF2aWZRc1JPUWRoY21TTWtiVTY1aWRzNkI2OTE0WWkwalZ5Y213a0hFVm8zcEpwWkRYalZRdFFqQW9CbHV3dS12NWE5LUV4N0lUTjN2VTVpc3RscGNfYzZEanlCbGZNbFNSQ05FbEg5VXI0MFdIY0FhS3VpbFJOamh6UDVibzc0NDYtYzhScVpGaGV1Q0REV1lZeWJnbDZyellNR3A1T0xJclpDMnBES01QY3dn?oc=5
 
-- India’s formal flexi-staffing net employment rises 3% in Q2 FY27: Report - cfo.economictimes.indiatimes.com
-  India’s formal flexi-staff
-  🔗 https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbm5mdXNZSDRDcGVFVVFDZ2pQUTFBTVlRd3RRRmw0V1dsbTduWnp2OXRpQ0hick9tWVpvOV9TWXpLWE1PY0VyTjNoQk9qUUVqVl9OT2ZYVVhWYUFvcmNWUENaSUFZUzA1bEF3MFNWQWpHcTNrb0JUemlJMDZ3Zl9Ndmlud0x1dG9WX2ZTWDNnZ3ZGdUlHWC0yd1A0Tjl3WGhEOHhicm5RQzcxcmhieFh2VkJ4QlVocm5ONGtoaElqVUZEa1MxZk56TkVpNnloOG1fTG5zSVpEQmdXcTQ2bHfSAeMBQVVfeXFMTmxnQmtNN3JKZGl4S3VZV2wxcUdtRk11SUtrbm5nemZvZm1GUGRuNllBRU5xS1JsV2NTNEtubGFfaHdVVnZPVGJJOHhCWWNicmdrb05NODE0VkVROXZBS0ZYb2ljb1k0dFRPV3h3R2t5VHU5dFphb3RGYnhqbUlpdzZIYzdscVVGVERHWVBpOWV2U0lmUFItSmIzWl9UUEhSbVFVTGZUZnpIdzBqVkQ2Q3pvbFliWTE4NzAwVFlKQkdDUE9ZcmRwQVlwQ1YxZUR1R180bHk4d3BfemJSaXNhQ09Bakk?oc=5
-
-- Mercedes-Benz reveals post-India-EU FTA Car Prices - Autocar India
-  Mercedes-Benz reveals
-  🔗 https://news.google.com/rss/articles/CBMimwFBVV95cUxObU9FcnlKVHRQOUcwd2lfRTQ1WjBhY1hudzg5N2h6VjV3U0lsbDdNelB2SjhhbldRaVdhcFVpU1B6YkRlU0ZYSGNXNjUxRC1kZ09nS09fbTliN0JmY0FQV2Zkb29KOGtnckhjbFhFN2tlbjFmdlRqSW9RaTZyYWFEWDVNN3Z5TjNtNUxTSHVrN242b08yQmxRVDRqTdIBoAFBVV95cUxPblBEOUo0c0pMeXdieVNQbnRGcGZHLVNXdmtseUg3LXdTV29zTWpvUlRnUExQMzREdVhfQ2JTcC12UkRYS190dmxQZFl1X1A5VF9mUzZLSkl2MmZpbTdFWDAyQkJhaHZXRkduNmVCM1Y3TnUxWjZsQWEtWFgyWXYxSjlwNTczQTZwdTcwamxXU3RaZG1MNmFKTl9oMXZ1Y3NH?oc=5
-
-- India Trains fourth batch of Sri Lankan local govt representatives - News On AIR
-  India Trains fourth batch of Sri Lankan local
-  🔗 https://news.google.com/rss/articles/CBMilwFBVV95cUxNR2tLSVZiczExUERNUWtQbWZMcUVaODRrN2VsZEN1LV95dlg3T3hwazBXQ0FIekZCbWIwemlUVDROaVlmaGw2VFMzMElGVzVJb1hmUVpDbFRDNUliaGp4RjgyR0tfYXFqWWxDVTZJMWFoWFB5R0l3dWtpS1FNZllaZENUSGZtVWtyamIyQ1RiMVBaMkM2MGVn?oc=5
-
-- Anger in Kashmir as India appoints 5 unelected members to regional assembly - Al Jazeera
-  The Indian government appointed 5 unelected members to regional assembly
-  🔗 https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeDM2U1RjVWlMRXV6bFZiZ3BfVkhaQVl6T3lrMDVOZHVoT3IzWTRIc3dtbHptd1lnc1NRLXZFelkxNHJTM1Y1UlB0blBBR2Q2TGhKM1dMd0tGQTJYa2lhMjNmNHFoNmZpMEp6R1hqeG80bnljVHBhTWVOSjZGTHZGWkRUT0MyOHI3YU9WaDJ5ak42LVpnQnFMTzNvaVZOUHNrTVpDU0VseVc2aFBnNXBiWVlNWkNNZUVt0gG-AUFVX3lxTE9FSzdkejh0Qld5bTI2cy1HNm1GdmlpLXpINUZaNHFsTFloSVpJdnJRYm1Cbm1Ka1hYNFlJejBtalhfZDVDYjA1UDdMSklTWlkyNldOMVRKMGNFTU1WNkhHZWFfc192bFhUd2hTcW96NGFfOWRYa3RIeUVkLXBjV215UzAzVWR3R0RPMmIyaGdvdUVIdEJ5dEowX28tOWt4MllzRUV1SjF0UlduaVZZTHZwXzJGMWxFSW9jcEFJR1E?oc=5
-
-- PM Modi Holds Meeting At Delhi Airport On Bengal Mine Tragedy After 4-Nation Tour - NDTV
-  PM Modi Holds Meeting At Delhi Airport On Bengal Mine Tr
-  🔗 https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTk14NF9aQl9NR2lyUWxWclU2SFlZOExDeUNMc3Qzb3gwcW5PaEdyR0ZVMTViYXpjT1ByczlkU0VHeUdRd21TcGlyMFYzaTdKMW1mak9CVzIwZmdaR1R4bmRRYkZLb05YWU1ndUxicUw5ZGYwbXVJZ0xMWnNoTjFmaVkzWVg4V3pUVWJBMXJlTnd1a1B3d0IwSTJDRkNKOU1nTEIzUHk4Z3M3QmFOdFY1V0VzSXFxQjJMTHh2Wi1la2wzQdIBygFBVV95cUxPVUZaTk9VcS1fOVJWZXdVRllWanZQaHMwOW1za2E5dHJXTVJuSmk2b3paampzbFFEclptbFpSdzR4alhGd3Z3R0h2Zng5ZTFEb0I0TFIzUVBtc2JNa3ZWMVd0b2dZanVzNjRsUnhDQUk5ZzgwdldsOUJVd293N0ZEZWd6UFNBWmJuTXFTTUtFUDZEOGVVUi1Xd2k3aGZJeVBNOWwwRjRObEhFZ0ZpdUI2M0tNZi1yUEhQb21QSHVCSmdnbmd3Q1RxWHZ3?oc=5
-
-- Truecaller To Acquire AI Calling Startup TaskGenie
-  Truecaller is set to completely acquire Bengaluru-based TaskGenie, developer of the AI call assistant hiRobin. The Stockholm-based caller identification company&#8230
-  🔗 https://inc42.com/buzz/truecaller-to-acquire-ai-calling-startup-taskgenie/
-
-- PRATHAM: Inside The Indian Army’s First Sovereign AI Model
-  The Indian Army has launched PRATHAM, its first sovereign military artificial intelligence (AI) model.
-  🔗 https://inc42.com/buzz/pratham-inside-the-indian-armys-first-sovereign-ai-model/
-
-- Playbook Partners To Invest Over ₹100 Cr In Royal Challengers Bengaluru
-  VC firm Playbook Partners is investing over ₹100 Cr in Times Cricket LLP.
-  🔗 https://inc42.com/buzz/playbook-partners-to-invest-over-%e2%82%b9100-cr-in-royal-challengers-bengaluru/
-
-- Supply Chain Startup Prozo Raises ₹330 Cr In L Catterton-Led Round
-  Supply chain startup Prozo has raised about $36 million in a Series C funding round.
-  🔗 https://inc42.com/buzz/supply-chain-startup-prozo-raises-%e2%82%b9330-cr-in-l-catterton-led-round/
-
-- CRED Slashes FY26 Operating Loss 46% To ₹159 Cr, Revenue Up 4%
-  Fintech unicorn CRED reported a 4% increase in consolidated operating revenue to ₹2,846 Cr in FY26.
-  🔗 https://inc42.com/buzz/cred-slashes-fy26-operating-loss-46-to-%e2%82%b9159-cr-revenue-up-4/
-
-- India’s formal flexi-staffing net employment rises 3% in Q2 FY27: Report - cfo.economictimes.indiatimes.com
-  India’s formal flexi-staff
-  🔗 https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbm5mdXNZSDRDcGVFVVFDZ2pQUTFBTVlRd3RRRmw0V1dsbTduWnp2OXRpQ0hick9tWVpvOV9TWXpLWE1PY0VyTjNoQk9qUUVqVl9OT2ZYVVhWYUFvcmNWUENaSUFZUzA1bEF3MFNWQWpHcTNrb0JUemlJMDZ3Zl9Ndmlud0x1dG9WX2ZTWDNnZ3ZGdUlHWC0yd1A0Tjl3WGhEOHhicm5RQzcxcmhieFh2VkJ4QlVocm5ONGtoaElqVUZEa1MxZk56TkVpNnloOG1fTG5zSVpEQmdXcTQ2bHfSAeMBQVVfeXFMTmxnQmtNN3JKZGl4S3VZV2wxcUdtRk11SUtrbm5nemZvZm1GUGRuNllBRU5xS1JsV2NTNEtubGFfaHdVVnZPVGJJOHhCWWNicmdrb05NODE0VkVROXZBS0ZYb2ljb1k0dFRPV3h3R2t5VHU5dFphb3RGYnhqbUlpdzZIYzdscVVGVERHWVBpOWV2U0lmUFItSmIzWl9UUEhSbVFVTGZUZnpIdzBqVkQ2Q3pvbFliWTE4NzAwVFlKQkdDUE9ZcmRwQVlwQ1YxZUR1R180bHk4d3BfemJSaXNhQ09Bakk?oc=5
+- NCP(SP) demands unconditional apology from Rahul Gandhi over remarks against Sharad Pawar | India News - Hindustan Times
+  NCP(SP) demands unconditional apology from Rahul Gandhi over remarks against
+  🔗 https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcTJFNDJhSVAzQUktR1ZkbHFuM3dLWDRyMGZxNUFia25hajE4ZUZ2NHU1UFAyUFJxUlBtU0ExVUJnVzJGMWZ6TWhHU0djR0dLS0FmTlRYZzc5UURIVUtkS3lQNUJ1Sjg5clljdTdFbGFYUUpQVGJUYzc3Rm5SdGZxWkJLQUFtZU92TFc2a2pmaUViYTdGeXpJcWFlcVBkX0IxLWRIT19FMngyWTZ3ZnNTU3daZmRMclU1clVLNXd3WUlzRmxzXzgxOWh1NW1BckJPV2o3T0JNQ0RqSW5BR05USjNvaXbSAeoBQVVfeXFMTXZwSnFwX0FjdlkydzJjbU1QelN2S1BHNXZURzdFZnlwUjdpcVdxZTNnUXBFLW92NGcyY2lXTEJEOThNQ1d6SEFVMzhHMkRBY1MwOHBfS3V0OGFSeGlqWmxBS0RoRUZFWlgzVTRsVHpLbEIwYUdXaE1RV3BaV1Z2UmFGWFRBS0xhNDRWbEFVeldnODFhWkQ5aVJjaVJZWXlRVnRHN0pIN0dYVDgtSmJFZXR4N2p0RFJWeHBxYnFLZGpCS2tLU0p1NTBqelA4ZVdwYnB4aEZfSTRSUTRTRENPRUs0a05ubVlWZTJR?oc=5
 
 - Mercedes-Benz reveals post-India-EU FTA Car Prices - Autocar India
   Mercedes-Benz reveals
   🔗 https://news.google.com/rss/articles/CBMimwFBVV95cUxObU9FcnlKVHRQOUcwd2lfRTQ1WjBhY1hudzg5N2h6VjV3U0lsbDdNelB2SjhhbldRaVdhcFVpU1B6YkRlU0ZYSGNXNjUxRC1kZ09nS09fbTliN0JmY0FQV2Zkb29KOGtnckhjbFhFN2tlbjFmdlRqSW9RaTZyYWFEWDVNN3Z5TjNtNUxTSHVrN242b08yQmxRVDRqTdIBoAFBVV95cUxPblBEOUo0c0pMeXdieVNQbnRGcGZHLVNXdmtseUg3LXdTV29zTWpvUlRnUExQMzREdVhfQ2JTcC12UkRYS190dmxQZFl1X1A5VF9mUzZLSkl2MmZpbTdFWDAyQkJhaHZXRkduNmVCM1Y3TnUxWjZsQWEtWFgyWXYxSjlwNTczQTZwdTcwamxXU3RaZG1MNmFKTl9oMXZ1Y3NH?oc=5
 
-- India Trains fourth batch of Sri Lankan local govt representatives - News On AIR
-  India Trains fourth batch of Sri Lankan local
-  🔗 https://news.google.com/rss/articles/CBMilwFBVV95cUxNR2tLSVZiczExUERNUWtQbWZMcUVaODRrN2VsZEN1LV95dlg3T3hwazBXQ0FIekZCbWIwemlUVDROaVlmaGw2VFMzMElGVzVJb1hmUVpDbFRDNUliaGp4RjgyR0tfYXFqWWxDVTZJMWFoWFB5R0l3dWtpS1FNZllaZENUSGZtVWtyamIyQ1RiMVBaMkM2MGVn?oc=5
-
 - Anger in Kashmir as India appoints 5 unelected members to regional assembly - Al Jazeera
   The Indian government appointed 5 unelected members to regional assembly
   🔗 https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeDM2U1RjVWlMRXV6bFZiZ3BfVkhaQVl6T3lrMDVOZHVoT3IzWTRIc3dtbHptd1lnc1NRLXZFelkxNHJTM1Y1UlB0blBBR2Q2TGhKM1dMd0tGQTJYa2lhMjNmNHFoNmZpMEp6R1hqeG80bnljVHBhTWVOSjZGTHZGWkRUT0MyOHI3YU9WaDJ5ak42LVpnQnFMTzNvaVZOUHNrTVpDU0VseVc2aFBnNXBiWVlNWkNNZUVt0gG-AUFVX3lxTE9FSzdkejh0Qld5bTI2cy1HNm1GdmlpLXpINUZaNHFsTFloSVpJdnJRYm1Cbm1Ka1hYNFlJejBtalhfZDVDYjA1UDdMSklTWlkyNldOMVRKMGNFTU1WNkhHZWFfc192bFhUd2hTcW96NGFfOWRYa3RIeUVkLXBjV215UzAzVWR3R0RPMmIyaGdvdUVIdEJ5dEowX28tOWt4MllzRUV1SjF0UlduaVZZTHZwXzJGMWxFSW9jcEFJR1E?oc=5
 
-- PM Modi Holds Meeting At Delhi Airport On Bengal Mine Tragedy After 4-Nation Tour - NDTV
-  PM Modi Holds Meeting At Delhi Airport On Bengal Mine Tr
-  🔗 https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTk14NF9aQl9NR2lyUWxWclU2SFlZOExDeUNMc3Qzb3gwcW5PaEdyR0ZVMTViYXpjT1ByczlkU0VHeUdRd21TcGlyMFYzaTdKMW1mak9CVzIwZmdaR1R4bmRRYkZLb05YWU1ndUxicUw5ZGYwbXVJZ0xMWnNoTjFmaVkzWVg4V3pUVWJBMXJlTnd1a1B3d0IwSTJDRkNKOU1nTEIzUHk4Z3M3QmFOdFY1V0VzSXFxQjJMTHh2Wi1la2wzQdIBygFBVV95cUxPVUZaTk9VcS1fOVJWZXdVRllWanZQaHMwOW1za2E5dHJXTVJuSmk2b3paampzbFFEclptbFpSdzR4alhGd3Z3R0h2Zng5ZTFEb0I0TFIzUVBtc2JNa3ZWMVd0b2dZanVzNjRsUnhDQUk5ZzgwdldsOUJVd293N0ZEZWd6UFNBWmJuTXFTTUtFUDZEOGVVUi1Xd2k3aGZJeVBNOWwwRjRObEhFZ0ZpdUI2M0tNZi1yUEhQb21QSHVCSmdnbmd3Q1RxWHZ3?oc=5
+- Can Navi’s UPI Flywheel Keep Its Lending Engine Growing?
+  Sachin Bansal’s Navi filed its draft IPO papers with SEBI last week.
+  🔗 https://inc42.com/buzz/can-navis-upi-flywheel-keep-its-lending-engine-growing/
 
-- India’s formal flexi-staffing net employment rises 3% in Q2 FY27: Report - cfo.economictimes.indiatimes.com
-  India’s formal flexi-staff
-  🔗 https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbm5mdXNZSDRDcGVFVVFDZ2pQUTFBTVlRd3RRRmw0V1dsbTduWnp2OXRpQ0hick9tWVpvOV9TWXpLWE1PY0VyTjNoQk9qUUVqVl9OT2ZYVVhWYUFvcmNWUENaSUFZUzA1bEF3MFNWQWpHcTNrb0JUemlJMDZ3Zl9Ndmlud0x1dG9WX2ZTWDNnZ3ZGdUlHWC0yd1A0Tjl3WGhEOHhicm5RQzcxcmhieFh2VkJ4QlVocm5ONGtoaElqVUZEa1MxZk56TkVpNnloOG1fTG5zSVpEQmdXcTQ2bHfSAeMBQVVfeXFMTmxnQmtNN3JKZGl4S3VZV2wxcUdtRk11SUtrbm5nemZvZm1GUGRuNllBRU5xS1JsV2NTNEtubGFfaHdVVnZPVGJJOHhCWWNicmdrb05NODE0VkVROXZBS0ZYb2ljb1k0dFRPV3h3R2t5VHU5dFphb3RGYnhqbUlpdzZIYzdscVVGVERHWVBpOWV2U0lmUFItSmIzWl9UUEhSbVFVTGZUZnpIdzBqVkQ2Q3pvbFliWTE4NzAwVFlKQkdDUE9ZcmRwQVlwQ1YxZUR1R180bHk4d3BfemJSaXNhQ09Bakk?oc=5
+- Meta Muse: Tech Giant Faces Govt Scrutiny Over WhatsApp AI Restrictions
+  Union IT and Electronics Minister Ashwini Vaishnaw has reportedly said the central government plans to approach Meta to discuss its plans.
+  🔗 https://inc42.com/buzz/meta-muse-meta-faces-govt-scrutiny-over-whatsapp-ai-restrictions/
+
+- How Will Indian Fintechs Make Money In 2027?
+  For much of the past decade, India&#8217;s fintech industry was preoccupied with scale. The race was to
+  🔗 https://inc42.com/features/how-will-indian-fintechs-make-money-in-2027/
+
+- Paytm’s First Games Gets Interim Relief In ₹704 Cr GST Dispute
+  Paytm’s gaming joint venture First Games Technology has secured a stay from the Allahabad High Court.
+  🔗 https://inc42.com/buzz/paytms-first-games-gets-interim-relief-in-%e2%82%b9704-cr-gst-dispute/
+
+- Exclusive: D2C Brand Tuco Kids In Talks To Raise $8 Mn From Sorin Investments, Existing Investors
+  D2C children’s personal care brand Tuco Kids is in talks to raise around $8 Mn (about ₹74 Cr) at a&#8230;.
+  🔗 https://inc42.com/buzz/tuco-kids-in-talks-to-raise-8-mn-at-inr-600-cr-valuation-sorin-investments-joins-round/
+
+- Amit Shah Equates India With US And Israel On Military Doctrine, Sends "Don't Mess" Message To Pakistan - NDTV
+  Amit Shah Equates India With US And Israel On Military Doctrine, S
+  🔗 https://news.google.com/rss/articles/CBMi0AFBVV95cUxON1Z3a1VybW8xNjlGTzdMY0xtNzVOOE1JazUzZ0hqZDh0cXllYUpZNDRuZ1pZN0ViMWY2TEh5Q1o4elAxenZROFpLQlZ5T2o1QUxNbWJIa09xLVpjeGNKV3paSEhHSHd2WC1hcVFocHYxMHl0Q1hXV1JlMHJMY0JqbFhReWRuVUtmdldORk9PME50Smo4bTkwT1BxMndMX0MyMjJDRE5KOFBTX3ZjZTVTZ3Z1aFJ0UGF2OHdCenhLcnk4ZGgxREswVXZHcHZucS1a0gHYAUFVX3lxTE9la3BIcXdaWkZONy1USU1DQWlkcVZyNS1PajFzV2hQdlhaUTB1ZDg5S19pX2l2Ukp5Y1pHMkV4dkoxRkx0UTNTcllLM2Q1dzBrcEZMR1dDN3k4cDZXZURROGR2WWZuUDZXVEVYLWdpckZyeHRFT2ZTbHByZWU1cjkzZ0hqTmQ0RndGQlE5amU1cUxXd3dEMTlaVXNsb3EzV3BGd3lEbXdpRE5xWTV2ZURheXUtV1hqY2xJeUJiQjJ4TThfMGwzZVl0Yi11VUNDY1I0NEtFcGx5NA?oc=5
+
+- Stand up to Modi, Shah who have ‘hijacked’ India: Rahul - The Hindu
+  The Hindu has published an exclusive interview with Rahul
+  🔗 https://news.google.com/rss/articles/CBMirwFBVV95cUxOc1RLNzJ2djNXcWMydlZnQnFrcE9Ua2RYOEJiakdLYk9hdXNSQmxmcTc2T1U4UXd4VVhtSEp4ck1CWW1qUDhNaFhZQzhHYnhaUVgtaVkwM19td0hxaXFFSXlLVzdtTzVPRXc2S2IxYWR5Y1JLU3F0a2F3dElkbV8xYnVmMy1wZGNkVVF4TDUtaUNtWkROVEI5VlpCOURVR3c1Vl9EdEVsMnNReFg1blhj0gG2AUFVX3lxTE9rSHF2aWZRc1JPUWRoY21TTWtiVTY1aWRzNkI2OTE0WWkwalZ5Y213a0hFVm8zcEpwWkRYalZRdFFqQW9CbHV3dS12NWE5LUV4N0lUTjN2VTVpc3RscGNfYzZEanlCbGZNbFNSQ05FbEg5VXI0MFdIY0FhS3VpbFJOamh6UDVibzc0NDYtYzhScVpGaGV1Q0REV1lZeWJnbDZyellNR3A1T0xJclpDMnBES01QY3dn?oc=5
+
+- NCP(SP) demands unconditional apology from Rahul Gandhi over remarks against Sharad Pawar | India News - Hindustan Times
+  NCP(SP) demands unconditional apology from Rahul Gandhi over remarks against
+  🔗 https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcTJFNDJhSVAzQUktR1ZkbHFuM3dLWDRyMGZxNUFia25hajE4ZUZ2NHU1UFAyUFJxUlBtU0ExVUJnVzJGMWZ6TWhHU0djR0dLS0FmTlRYZzc5UURIVUtkS3lQNUJ1Sjg5clljdTdFbGFYUUpQVGJUYzc3Rm5SdGZxWkJLQUFtZU92TFc2a2pmaUViYTdGeXpJcWFlcVBkX0IxLWRIT19FMngyWTZ3ZnNTU3daZmRMclU1clVLNXd3WUlzRmxzXzgxOWh1NW1BckJPV2o3T0JNQ0RqSW5BR05USjNvaXbSAeoBQVVfeXFMTXZwSnFwX0FjdlkydzJjbU1QelN2S1BHNXZURzdFZnlwUjdpcVdxZTNnUXBFLW92NGcyY2lXTEJEOThNQ1d6SEFVMzhHMkRBY1MwOHBfS3V0OGFSeGlqWmxBS0RoRUZFWlgzVTRsVHpLbEIwYUdXaE1RV3BaV1Z2UmFGWFRBS0xhNDRWbEFVeldnODFhWkQ5aVJjaVJZWXlRVnRHN0pIN0dYVDgtSmJFZXR4N2p0RFJWeHBxYnFLZGpCS2tLU0p1NTBqelA4ZVdwYnB4aEZfSTRSUTRTRENPRUs0a05ubVlWZTJR?oc=5
 
 - Mercedes-Benz reveals post-India-EU FTA Car Prices - Autocar India
   Mercedes-Benz reveals
   🔗 https://news.google.com/rss/articles/CBMimwFBVV95cUxObU9FcnlKVHRQOUcwd2lfRTQ1WjBhY1hudzg5N2h6VjV3U0lsbDdNelB2SjhhbldRaVdhcFVpU1B6YkRlU0ZYSGNXNjUxRC1kZ09nS09fbTliN0JmY0FQV2Zkb29KOGtnckhjbFhFN2tlbjFmdlRqSW9RaTZyYWFEWDVNN3Z5TjNtNUxTSHVrN242b08yQmxRVDRqTdIBoAFBVV95cUxPblBEOUo0c0pMeXdieVNQbnRGcGZHLVNXdmtseUg3LXdTV29zTWpvUlRnUExQMzREdVhfQ2JTcC12UkRYS190dmxQZFl1X1A5VF9mUzZLSkl2MmZpbTdFWDAyQkJhaHZXRkduNmVCM1Y3TnUxWjZsQWEtWFgyWXYxSjlwNTczQTZwdTcwamxXU3RaZG1MNmFKTl9oMXZ1Y3NH?oc=5
 
-- India Trains fourth batch of Sri Lankan local govt representatives - News On AIR
-  India Trains fourth batch of Sri Lankan local
-  🔗 https://news.google.com/rss/articles/CBMilwFBVV95cUxNR2tLSVZiczExUERNUWtQbWZMcUVaODRrN2VsZEN1LV95dlg3T3hwazBXQ0FIekZCbWIwemlUVDROaVlmaGw2VFMzMElGVzVJb1hmUVpDbFRDNUliaGp4RjgyR0tfYXFqWWxDVTZJMWFoWFB5R0l3dWtpS1FNZllaZENUSGZtVWtyamIyQ1RiMVBaMkM2MGVn?oc=5
-
 - Anger in Kashmir as India appoints 5 unelected members to regional assembly - Al Jazeera
   The Indian government appointed 5 unelected members to regional assembly
   🔗 https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeDM2U1RjVWlMRXV6bFZiZ3BfVkhaQVl6T3lrMDVOZHVoT3IzWTRIc3dtbHptd1lnc1NRLXZFelkxNHJTM1Y1UlB0blBBR2Q2TGhKM1dMd0tGQTJYa2lhMjNmNHFoNmZpMEp6R1hqeG80bnljVHBhTWVOSjZGTHZGWkRUT0MyOHI3YU9WaDJ5ak42LVpnQnFMTzNvaVZOUHNrTVpDU0VseVc2aFBnNXBiWVlNWkNNZUVt0gG-AUFVX3lxTE9FSzdkejh0Qld5bTI2cy1HNm1GdmlpLXpINUZaNHFsTFloSVpJdnJRYm1Cbm1Ka1hYNFlJejBtalhfZDVDYjA1UDdMSklTWlkyNldOMVRKMGNFTU1WNkhHZWFfc192bFhUd2hTcW96NGFfOWRYa3RIeUVkLXBjV215UzAzVWR3R0RPMmIyaGdvdUVIdEJ5dEowX28tOWt4MllzRUV1SjF0UlduaVZZTHZwXzJGMWxFSW9jcEFJR1E?oc=5
 
-- PM Modi Holds Meeting At Delhi Airport On Bengal Mine Tragedy After 4-Nation Tour - NDTV
-  PM Modi Holds Meeting At Delhi Airport On Bengal Mine Tr
-  🔗 https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTk14NF9aQl9NR2lyUWxWclU2SFlZOExDeUNMc3Qzb3gwcW5PaEdyR0ZVMTViYXpjT1ByczlkU0VHeUdRd21TcGlyMFYzaTdKMW1mak9CVzIwZmdaR1R4bmRRYkZLb05YWU1ndUxicUw5ZGYwbXVJZ0xMWnNoTjFmaVkzWVg4V3pUVWJBMXJlTnd1a1B3d0IwSTJDRkNKOU1nTEIzUHk4Z3M3QmFOdFY1V0VzSXFxQjJMTHh2Wi1la2wzQdIBygFBVV95cUxPVUZaTk9VcS1fOVJWZXdVRllWanZQaHMwOW1za2E5dHJXTVJuSmk2b3paampzbFFEclptbFpSdzR4alhGd3Z3R0h2Zng5ZTFEb0I0TFIzUVBtc2JNa3ZWMVd0b2dZanVzNjRsUnhDQUk5ZzgwdldsOUJVd293N0ZEZWd6UFNBWmJuTXFTTUtFUDZEOGVVUi1Xd2k3aGZJeVBNOWwwRjRObEhFZ0ZpdUI2M0tNZi1yUEhQb21QSHVCSmdnbmd3Q1RxWHZ3?oc=5
+- Amit Shah Equates India With US And Israel On Military Doctrine, Sends "Don't Mess" Message To Pakistan - NDTV
+  Amit Shah Equates India With US And Israel On Military Doctrine, S
+  🔗 https://news.google.com/rss/articles/CBMi0AFBVV95cUxON1Z3a1VybW8xNjlGTzdMY0xtNzVOOE1JazUzZ0hqZDh0cXllYUpZNDRuZ1pZN0ViMWY2TEh5Q1o4elAxenZROFpLQlZ5T2o1QUxNbWJIa09xLVpjeGNKV3paSEhHSHd2WC1hcVFocHYxMHl0Q1hXV1JlMHJMY0JqbFhReWRuVUtmdldORk9PME50Smo4bTkwT1BxMndMX0MyMjJDRE5KOFBTX3ZjZTVTZ3Z1aFJ0UGF2OHdCenhLcnk4ZGgxREswVXZHcHZucS1a0gHYAUFVX3lxTE9la3BIcXdaWkZONy1USU1DQWlkcVZyNS1PajFzV2hQdlhaUTB1ZDg5S19pX2l2Ukp5Y1pHMkV4dkoxRkx0UTNTcllLM2Q1dzBrcEZMR1dDN3k4cDZXZURROGR2WWZuUDZXVEVYLWdpckZyeHRFT2ZTbHByZWU1cjkzZ0hqTmQ0RndGQlE5amU1cUxXd3dEMTlaVXNsb3EzV3BGd3lEbXdpRE5xWTV2ZURheXUtV1hqY2xJeUJiQjJ4TThfMGwzZVl0Yi11VUNDY1I0NEtFcGx5NA?oc=5
+
+- Stand up to Modi, Shah who have ‘hijacked’ India: Rahul - The Hindu
+  The Hindu has published an exclusive interview with Rahul
+  🔗 https://news.google.com/rss/articles/CBMirwFBVV95cUxOc1RLNzJ2djNXcWMydlZnQnFrcE9Ua2RYOEJiakdLYk9hdXNSQmxmcTc2T1U4UXd4VVhtSEp4ck1CWW1qUDhNaFhZQzhHYnhaUVgtaVkwM19td0hxaXFFSXlLVzdtTzVPRXc2S2IxYWR5Y1JLU3F0a2F3dElkbV8xYnVmMy1wZGNkVVF4TDUtaUNtWkROVEI5VlpCOURVR3c1Vl9EdEVsMnNReFg1blhj0gG2AUFVX3lxTE9rSHF2aWZRc1JPUWRoY21TTWtiVTY1aWRzNkI2OTE0WWkwalZ5Y213a0hFVm8zcEpwWkRYalZRdFFqQW9CbHV3dS12NWE5LUV4N0lUTjN2VTVpc3RscGNfYzZEanlCbGZNbFNSQ05FbEg5VXI0MFdIY0FhS3VpbFJOamh6UDVibzc0NDYtYzhScVpGaGV1Q0REV1lZeWJnbDZyellNR3A1T0xJclpDMnBES01QY3dn?oc=5
+
+- NCP(SP) demands unconditional apology from Rahul Gandhi over remarks against Sharad Pawar | India News - Hindustan Times
+  NCP(SP) demands unconditional apology from Rahul Gandhi over remarks against
+  🔗 https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcTJFNDJhSVAzQUktR1ZkbHFuM3dLWDRyMGZxNUFia25hajE4ZUZ2NHU1UFAyUFJxUlBtU0ExVUJnVzJGMWZ6TWhHU0djR0dLS0FmTlRYZzc5UURIVUtkS3lQNUJ1Sjg5clljdTdFbGFYUUpQVGJUYzc3Rm5SdGZxWkJLQUFtZU92TFc2a2pmaUViYTdGeXpJcWFlcVBkX0IxLWRIT19FMngyWTZ3ZnNTU3daZmRMclU1clVLNXd3WUlzRmxzXzgxOWh1NW1BckJPV2o3T0JNQ0RqSW5BR05USjNvaXbSAeoBQVVfeXFMTXZwSnFwX0FjdlkydzJjbU1QelN2S1BHNXZURzdFZnlwUjdpcVdxZTNnUXBFLW92NGcyY2lXTEJEOThNQ1d6SEFVMzhHMkRBY1MwOHBfS3V0OGFSeGlqWmxBS0RoRUZFWlgzVTRsVHpLbEIwYUdXaE1RV3BaV1Z2UmFGWFRBS0xhNDRWbEFVeldnODFhWkQ5aVJjaVJZWXlRVnRHN0pIN0dYVDgtSmJFZXR4N2p0RFJWeHBxYnFLZGpCS2tLU0p1NTBqelA4ZVdwYnB4aEZfSTRSUTRTRENPRUs0a05ubVlWZTJR?oc=5
+
+- Mercedes-Benz reveals post-India-EU FTA Car Prices - Autocar India
+  Mercedes-Benz reveals
+  🔗 https://news.google.com/rss/articles/CBMimwFBVV95cUxObU9FcnlKVHRQOUcwd2lfRTQ1WjBhY1hudzg5N2h6VjV3U0lsbDdNelB2SjhhbldRaVdhcFVpU1B6YkRlU0ZYSGNXNjUxRC1kZ09nS09fbTliN0JmY0FQV2Zkb29KOGtnckhjbFhFN2tlbjFmdlRqSW9RaTZyYWFEWDVNN3Z5TjNtNUxTSHVrN242b08yQmxRVDRqTdIBoAFBVV95cUxPblBEOUo0c0pMeXdieVNQbnRGcGZHLVNXdmtseUg3LXdTV29zTWpvUlRnUExQMzREdVhfQ2JTcC12UkRYS190dmxQZFl1X1A5VF9mUzZLSkl2MmZpbTdFWDAyQkJhaHZXRkduNmVCM1Y3TnUxWjZsQWEtWFgyWXYxSjlwNTczQTZwdTcwamxXU3RaZG1MNmFKTl9oMXZ1Y3NH?oc=5
+
+- Anger in Kashmir as India appoints 5 unelected members to regional assembly - Al Jazeera
+  The Indian government appointed 5 unelected members to regional assembly
+  🔗 https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeDM2U1RjVWlMRXV6bFZiZ3BfVkhaQVl6T3lrMDVOZHVoT3IzWTRIc3dtbHptd1lnc1NRLXZFelkxNHJTM1Y1UlB0blBBR2Q2TGhKM1dMd0tGQTJYa2lhMjNmNHFoNmZpMEp6R1hqeG80bnljVHBhTWVOSjZGTHZGWkRUT0MyOHI3YU9WaDJ5ak42LVpnQnFMTzNvaVZOUHNrTVpDU0VseVc2aFBnNXBiWVlNWkNNZUVt0gG-AUFVX3lxTE9FSzdkejh0Qld5bTI2cy1HNm1GdmlpLXpINUZaNHFsTFloSVpJdnJRYm1Cbm1Ka1hYNFlJejBtalhfZDVDYjA1UDdMSklTWlkyNldOMVRKMGNFTU1WNkhHZWFfc192bFhUd2hTcW96NGFfOWRYa3RIeUVkLXBjV215UzAzVWR3R0RPMmIyaGdvdUVIdEJ5dEowX28tOWt4MllzRUV1SjF0UlduaVZZTHZwXzJGMWxFSW9jcEFJR1E?oc=5
 
 - Buy HDFC Bank; target of Rs 1,850: ICICI Securities
   ICICI Securities is bullish on HDFC Bank has recommended buy rating on the stock with a target price of Rs 1,850.
@@ -249,4 +249,4 @@
   🔗 https://www.moneycontrol.com/news/technology/india-travel-trends-search-for-spiritual-destinations-surges-97-delhi-scores-highinquiries_17530161.html
 
 
-_Last updated: 2026-12-18 11:56:09 UTC_
+_Last updated: 2026-12-18 17:20:51 UTC_
