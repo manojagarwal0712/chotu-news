@@ -1,84 +1,68 @@
 # 📰 Daily News Summaries
 
-- India's selection questions remain in focus ahead of series decider - Cricbuzz
-  India's selection questions remain in focus ahead
-  🔗 https://news.google.com/rss/articles/CBMixAFBVV95cUxNWHlGbWV5WER0ZnhYcXQzLTAzbk83bHhBUkJSQ1Y5ZV91MWx3c0hzR3A2ZjIzMUdxNVpfaE9ZdmNzbzlhUTFieFAwVm1YSzVGY0ZQUUZkREZZb3dNRUFqbDRYbHlPdWZGc3UwcnlRQnZBd1RzMVBsRi1vT3VhUGpGMTd3N0tyRVV2RFF6VDZoc1VzTmxhU1ZlWjZiQjFuVm5JMS1iTXd1TkM3Rk9jNDdpZUxZOUUwTzh6Y1A3ZUFiaVdvQmxv?oc=5
+- Home Minister describes period between 2014 & 2026 as golden chapter in India’s history in term of national security & counter terrorism | Akashvani News - News On AIR
+  Home Minister describes period between 2014 & 2026 as golden chapter in India’s history in term of national security.
+  🔗 https://news.google.com/rss/articles/CBMi7gFBVV95cUxOenR4TzNmdkh5QzdULUdzSmRyZ0FJZnVXWlVydlpSc0RqV20wRzl1Vl9vY2hEWXN5SzRFOUIxby03cXBjOVd3YmJCdElwY1VCcnNPb1JySnlfSHYyaXdBTHAwVmM1R09CQWhUOGYwbmNIT0lsTExtdnkzLUJMdmpKaGxyV2hFeGVVNTd3cnBIZE85QkJCQUdjNzVTT2FJY3pLMElhS0tsbmxNX3RwZVZZc1NkUVNqOG9zRGZmZXN3Z1d6M0RocmZGRVR4aW9WOV9HeFdxZ3lTbE5PVVJUR1dPZEdvd0xYaXQtM2M2cTR3?oc=5
 
-- Mercedes-Benz reveals post-India-EU FTA Car Prices - Autocar India
-  Mercedes-Benz reveals
-  🔗 https://news.google.com/rss/articles/CBMimwFBVV95cUxObU9FcnlKVHRQOUcwd2lfRTQ1WjBhY1hudzg5N2h6VjV3U0lsbDdNelB2SjhhbldRaVdhcFVpU1B6YkRlU0ZYSGNXNjUxRC1kZ09nS09fbTliN0JmY0FQV2Zkb29KOGtnckhjbFhFN2tlbjFmdlRqSW9RaTZyYWFEWDVNN3Z5TjNtNUxTSHVrN242b08yQmxRVDRqTdIBoAFBVV95cUxPblBEOUo0c0pMeXdieVNQbnRGcGZHLVNXdmtseUg3LXdTV29zTWpvUlRnUExQMzREdVhfQ2JTcC12UkRYS190dmxQZFl1X1A5VF9mUzZLSkl2MmZpbTdFWDAyQkJhaHZXRkduNmVCM1Y3TnUxWjZsQWEtWFgyWXYxSjlwNTczQTZwdTcwamxXU3RaZG1MNmFKTl9oMXZ1Y3NH?oc=5
+- India sets new single-day record in rooftop solar adoption with over 32,000 households going solar on Dec 17 - News On AIR
+  India sets new single-day record in rooftop solar adoption with over 32,000 households going
+  🔗 https://news.google.com/rss/articles/CBMizgFBVV95cUxOYjJac1ZhaGVFTXlqYzRsSlpUYllia1A5R1oxV2RBbHZDV2hGOWc2aHlkRXRnT2dXVWx5V29JdXVYaDZwbjZ0T3VtZXptZjdpbWkwRDNKRXlKYU96dF84bzVDLUtNQWtmVUVXVEdfU0I0bUhuWW8zLXp6WU0yRkMxVW5yVHZJSzQ3QTEyTTQ1WXlCVk9qSTJtck0yNjk3ZUVUaVFVaUxhWUVkNXhpclhaaTNBNkN5aXhwLWFLR251YkMwUG5XeEtCYmVUMGdDUQ?oc=5
 
-- India's Big Role In Rs 1,050-Crore Drug Seizure. 4 Pakistanis Were On Boat - NDTV
-  India's Big Role In Rs 1,050-Cro
-  🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxOTzlYbHVFcGdZTkVkZE91a0xPV2JvNUVOWlJQUUY0MHJpQ0NUWVRzXy1kSXF4UHlhWEZJYUd5SVpXMmxPd1AyZk5lZmNUdFpmbzZrTkNkU2pGVGNaSUw1NWxON19mMV9NS3pMdnotQ3BzSExDa3ZqMVlmdEYtdXNpV3pENjkzZldXMm91d2owM1llVmNPcENnNkN0d0VmRjRJVDlGaTJBWnB3VGVnV3h3cUxlaVXSAbwBQVVfeXFMUEdEbFlfRHhVTzlxYjA4dGcyQUlBWDZPX0owRWkwNVVKQmp5bnVpREZSaWEwemE3VlA0TnRRY0tJZmlKNFd1cG9GQnZoV2RfV25qS1A5ZG5mamNOWmJUVkl2azJEWTRTdEZNRWFFSVVJYnNrNk90a0c5WXVkTkVDYzI4Y3J4U1JtOXRPU2EzQ0dNRWFTVFFrUlZhSWZ1cUtmMGlGS1dIZElnYVNTeExzUllqQUh6RXEzUHlzODU?oc=5
+- India & US sign pact on submarine rescue support and cooperation - News On AIR
+  India & US sign pact on submarine rescue support and cooperation
+  🔗 https://news.google.com/rss/articles/CBMikgFBVV95cUxOclhENFhhbFZLdXIwYXg4dUNFOUFtYWYyZExIUXdjWTYxUkNsVkFsbnBCQ3lYS2xCNW81Y01zMDNvWEs1VHV2YlQ1ZUZ0SmkzU2kzLTl6MzljeWRIMUNSUUxmN1dDdllCejA1SWNydWQyTmJXZFUtS1FlNmNuRWFUYnhNakdieHVKLU85NFNkM1pHdw?oc=5
 
-- What’s behind Pakistan’s claim of Indian, Afghan support for Baloch rebels? - Al Jazeera
-  What’s behind Pakistan’
-  🔗 https://news.google.com/rss/articles/CBMivwFBVV95cUxNX3Exb1c3WXJ5Tk9fRDdIb1NVRDdidDdqLUlNQ0hMOTJNWjc2Nm15Z1MtNWlXd2c3MlVTaWxhV0I1WUxHd2tQdnUtSlVWSEFZVzE4NFNwdWRDdkVhejV5M1lQeVl0Uzl6OVhZdjlrc05tdFNVYWNKNkNiNTFrZFVvT0Q5TTN1eW5nNGZrUmJkQkREQnBIQnc0RjRnMll0SUVyXzNnSHg4NkpFZ1lvQzhaTTl1LTBuZXhObUdoejFha9IBxAFBVV95cUxON3daYWpuaUZKRk1mRG92WjcyMjlPcE9vTkViaTUzV1VuZHo4VFBSX3QteW9XVElMdi1EWHBLSU9ob1RtU3lVWjJSOS1HZW1OUnhpaFRsZTdDaDdJU1Vsc1MtZWNreGJPeWNGT2pqdzFvaDc1S1hEZlVDV19wVlZHLVR6R1lMbGhGOUdVcmxKVHdOQ2Nrbkg5cDZGWFBkdzNhUlV1d3ROVVRZV2RXM1hFS1UzV21zRUh1LVlmQkNvUjBSQnpP?oc=5
+- PM Modi Holds Meeting At Delhi Airport On Bengal Mine Tragedy After 4-Nation Tour - NDTV
+  PM Modi Holds Meeting At Delhi Airport On Bengal Mine Tr
+  🔗 https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTk14NF9aQl9NR2lyUWxWclU2SFlZOExDeUNMc3Qzb3gwcW5PaEdyR0ZVMTViYXpjT1ByczlkU0VHeUdRd21TcGlyMFYzaTdKMW1mak9CVzIwZmdaR1R4bmRRYkZLb05YWU1ndUxicUw5ZGYwbXVJZ0xMWnNoTjFmaVkzWVg4V3pUVWJBMXJlTnd1a1B3d0IwSTJDRkNKOU1nTEIzUHk4Z3M3QmFOdFY1V0VzSXFxQjJMTHh2Wi1la2wzQdIBygFBVV95cUxPVUZaTk9VcS1fOVJWZXdVRllWanZQaHMwOW1za2E5dHJXTVJuSmk2b3paampzbFFEclptbFpSdzR4alhGd3Z3R0h2Zng5ZTFEb0I0TFIzUVBtc2JNa3ZWMVd0b2dZanVzNjRsUnhDQUk5ZzgwdldsOUJVd293N0ZEZWd6UFNBWmJuTXFTTUtFUDZEOGVVUi1Xd2k3aGZJeVBNOWwwRjRObEhFZ0ZpdUI2M0tNZi1yUEhQb21QSHVCSmdnbmd3Q1RxWHZ3?oc=5
 
-- Anger in Kashmir as India appoints 5 unelected members to regional assembly - Al Jazeera
-  The Indian government appointed 5 unelected members to regional assembly
-  🔗 https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeDM2U1RjVWlMRXV6bFZiZ3BfVkhaQVl6T3lrMDVOZHVoT3IzWTRIc3dtbHptd1lnc1NRLXZFelkxNHJTM1Y1UlB0blBBR2Q2TGhKM1dMd0tGQTJYa2lhMjNmNHFoNmZpMEp6R1hqeG80bnljVHBhTWVOSjZGTHZGWkRUT0MyOHI3YU9WaDJ5ak42LVpnQnFMTzNvaVZOUHNrTVpDU0VseVc2aFBnNXBiWVlNWkNNZUVt0gG-AUFVX3lxTE9FSzdkejh0Qld5bTI2cy1HNm1GdmlpLXpINUZaNHFsTFloSVpJdnJRYm1Cbm1Ka1hYNFlJejBtalhfZDVDYjA1UDdMSklTWlkyNldOMVRKMGNFTU1WNkhHZWFfc192bFhUd2hTcW96NGFfOWRYa3RIeUVkLXBjV215UzAzVWR3R0RPMmIyaGdvdUVIdEJ5dEowX28tOWt4MllzRUV1SjF0UlduaVZZTHZwXzJGMWxFSW9jcEFJR1E?oc=5
+- India News Updates, 17 December 2026 | 33 confirmed dead, 25 still missing after Bengal mine blast - The Indian Express
+  India News Updates, 17 December 2026 | 33 confirmed dead, 25 still missing after
+  🔗 https://news.google.com/rss/articles/CBMi7AFBVV95cUxQUlJUWWhVeHZQLUR5SGN0ckNKUnFBZFZxUHA1Q0FVbTRpTTc0aHVWSkxyUWFad0FmOGF1RmZWd1loTjl3UzlvWHZXS2IyTmlCbVhhSGk5WHhKTmJ6am9sUUN5QVNtckdRaGFIeGRuVDRFaWFXVmhUSTI4LTkxRTBLYnN1NDBDblEyVGpsVGZRTjF3U3hCenRSYnRZU004em1RaXdHVEN5Q09iQVBVNGIwa0xzZmJmZm9CNnpNQVFWai12T2IwZ3JCSnBJa05PUHhYQ0NISUdQRVpIeHFMR1VVYTFVVWl0cXoxQmhZZdIB8wFBVV95cUxPT2trVDVtZDdtbHpya3JGVklwcTZiemtqRzlqQjVWSG9TQ1dEeHU2dHJNN3NsVTlEZFB2MHhPZm51VUZHTHk2Ri1LUGZ0ZjljbC1vbHMtS3JWMTY4Z2NQMWRpWkJsQmR0a3MtODEwQ3RzV3hoQVd2UGlVaHdZdXJKQVU5WTl2N19uSE5LWUFTaHhrSWdweEF1Njg4N05Bamd2c3c3bzVjdDJ1aDBRUkNpQWN3Y2JBWEZ6WDUtMEdzbnRsTHJ5Um5mNTVvc2xLRlZmWWRDVGdUQS1SQmZhbVZKSmpFZmJsU1E1OUFDS2h2Q2dMcnc?oc=5
 
-- These 10 charts show what changed in AI in 2026 - MIT Technology Review
-  These 10 charts show what changed in AI in 20
-  🔗 https://news.google.com/rss/articles/CBMidkFVX3lxTE85dzMwSGRqd1BQUWZXQVRicm5RT0M5YXlsNG8wc0RXN1BVV3BuQ0pyRXpFTEdaNUExYUMtejVvZkdkZWREQkkyS1JjdTd5bHdGOXNqeEg4clJFSXZmcGZtSW9WaWNwRXJYV1R3NFRyRjNBbW5QWHfSAXtBVV95cUxObkZ3LXh6QlNoOVRubWdtSDV4UE1jNXYwN08yUWxseXg3TF9oV254LTlIZFNidm9na0xaT3lrTmpJRUFIWHhXRDRxZjFhcEgxSDVNandHc3JaSXk3TXJsakNyV3NqTm5OX2FGd3BIaUo4NzUyaFJNUzk5Slk?oc=5
+- Binance hack: How the biggest crypto heist unfolded — the mystery firm, North Korea links behind $6.3 billion theft
+  Binance earlier disclosed that hackers lured a software engineer into downloading malware during a fake job
+  🔗 https://www.livemint.com/companies/news/binance-hack-how-the-biggest-crypto-heist-unfolded-the-mystery-firm-north-korea-links-behind-6-3-billion-theft-11797650110252.html
 
-- Technology Designed to Get Astronauts Home From Mars Is Now Being Used to Make Better Beer - ZME Science
-  Technology Designed to Get Astronauts Home From Mars Is Now Being Used to Make
-  🔗 https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcEFweTJPcUZ4aU9BYU0xOGJZYm9yQk91ck5hSmJYVkZvT2N0YzU4Unp2N0ZYLWJqcm5VRUFYemlMTG5xckVMNElUY0RnLW1aemktUTVtZmkwaVVFMW9leHVJZmtsSXRNTXNyTUMxcUk1aHVDYWFhX3RGSTFBem1NaWFwcHNDSWRvd1M3M2tRa0RpNW4xaVdUM0dHRkt4WmExLWFaX3BfWHJLYlpOVGtRNEQyaHpFMTVqODUyVVdfWDBFTzV1YWJrUGo4WERZdW45MDhJSTFn?oc=5
+- Newly formed Skydance planning to delay salary hikes, bonuses till March; may begin layoffs in February: Report
+  Skydance is delaying employee salary hikes and bonuses until March, while planning to begin layoffs in February. The move comes as CEO David Ellison-led company works to integrate Paramount
+  🔗 https://www.livemint.com/companies/news/newly-formed-skydance-planning-to-delay-salary-hikes-bonuses-till-march-may-begin-layoffs-in-february-report-11797647459256.html
 
-- Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown - The Guardian
-  Leading Google AI researcher resigns, warning of ‘
-  🔗 https://news.google.com/rss/articles/CBMikgFBVV95cUxPUDlLeE5pcXFvZ0NlbzB6NFBVVXhLRGlhTWs4Nl9VS0xKSHktdzgyS0pNRkNCb01ZVjJnT3Y3NTBDejdZemF2MERicy0tRXlUb1RwV1c1MmE2a1RsdXRNNGxBdXppenUwbjlhUWNVLXVpMS1ZaWpkMDJPaVFBekk3ZWF2UGZGNlBZazFhQVJYVlItZw?oc=5
+- Why OpenAI reversed its decision to put research and safety divisions under Mia Glaese — new report reveals
+  The company assigned its head of safety, Saachi Jain, to report to chief research officer Mark Chen. The decision reverses a decision made earlier in the summer to put its research and safety divisions under
+  🔗 https://www.livemint.com/companies/news/why-openai-reversed-its-decision-to-put-research-and-safety-divisions-under-mia-glaese-new-report-reveals-11797646500741.html
 
-- The technology powering WWE's biggest shows - BBC
-  The technology powering WWE
-  🔗 https://news.google.com/rss/articles/CBMiWEFVX3lxTE8tOVU0YkJhTFA1dXA2UUVtQWJodlZsWVUtTDlhYUZUUzdxdWsxU1BzdTc4ajlXeG4yejdPV29iMHZYSmV0U05lQUQyZzJtTDh1ZE5DWEx6Rl8?oc=5
-
-- Department of Science and Technology (DST) and the DSIR Year-End Review 2026 - Drishti IAS
-  Department of Science and Technology (DST) and the
-  🔗 https://news.google.com/rss/articles/CBMi0AFBVV95cUxQY2NYekdWOHQ5MGpsWHR4QkVBOVJkU2hlZlFRZGFTUzRlWUVtSXpERE4xUmdiQ29MQi1JSWY3SDZsZ214VlQ3LWQ3Z01ZeWlyQlNLYWJQVGpHYl9rWlZMYVlMYllzTmJLNGhIMDlFNi1vM2w4N2xNZURodlRfOWZhSFRBOVhwaFBKZUZxU0tzRUZSWXU4Y3JsbGF6LTVMejZUOVZsdGJrdFRRUUxhZmJQcTdQRXh6QVY2M1hLc1UwYVpsS1hRTDFTeEE0NTljendW?oc=5
+- Second Google engineer resigns publicly amid AI concerns
+  Second Google engineer
+  🔗 https://www.livemint.com/companies/second-google-engineer-resigns-publicly-amid-ai-concerns-11797645453062.html
 
 - Takeover target Imperial should seek £52 a share or walk away, investor says
   CNN.
   🔗 https://www.livemint.com/companies/takeover-target-imperial-should-seek-52-a-share-or-walk-away-investor-says-11797620128101.html
 
-- UK Regulator Opens Investigation of Hull City Football Club
-  UK's Independent Football Regulator has opened an investigation into the affairs of Premier League newcomers Hull City. The club took out a loan
-  🔗 https://www.livemint.com/companies/uk-regulator-opens-investigation-of-hull-city-football-club-11797619089514.html
+- Widening Cracks Threaten AI-Driven Fundraising Boom in Taiwan
+  Taiwanese companies face a more challenging outlook as concerns swirl around the buildout in artificial intelligence and retreating markets.
+  🔗 https://www.livemint.com/market/widening-cracks-threaten-ai-driven-fundraising-boom-in-taiwan-11797648796041.html
 
-- Who is Shantanu, why is the Kapiva cofounder exiting the company and what is his next venture?
-  Kapiva cofounder Shantanu is set to leave the Ayurveda-focused wellness startup by March-end 2027 after more than five years. He plans to start a
-  🔗 https://www.livemint.com/companies/people/who-is-shantanu-why-is-the-kapiva-cofounder-exiting-the-company-and-what-is-his-next-venture-11797617605975.html
+- Anthropic shares jump 12%, market cap tops $2 trillion ahead of Nasdaq 100 inclusion: Why analysts see more upside ahead
+  Anthropic shares jumped 12%, lifting the company’s market capitalization
+  🔗 https://www.livemint.com/market/stock-market-news/anthropic-shares-jump-12-market-cap-tops-2-trillion-ahead-of-nasdaq-100-inclusion-why-analysts-see-more-upside-ahead-11797643464565.html
 
-- Lakshmi Venu's  ₹1 lakh crore TVS family inheritance battle hits legal hurdle: What Madras HC said
-  Venu Srinivasan submitted that there was no family stake in TVS Motor Company under the 2020 arrangement. He also argued that he had acquired his personal stake in the company by
-  🔗 https://www.livemint.com/companies/news/lakshmi-venus-rs-1-lakh-crore-tvs-family-inheritance-battle-hits-legal-hurdle-what-madras-hc-said-11797616625410.html
+- InCred Holdings vs Poonawalla Fincorp: which NBFC stock is better?
+  InCred Holdings lists on 16 December, and Poonawalla Fincorp is valued at five times its IPO
+  🔗 https://www.livemint.com/market/stock-market-news/incred-holdings-vs-poonawalla-fincorp-incred-holdings-ipo-nbfc-stock-11797593929380.html
 
-- Inside Tripura job fair: Swiggy, Jio among 50+ firms at Kaushal Mahotsav; 5,000+ jobs expected — check key recruiters
-  Tripura’s Kaushal Mahotsav brought more than 50 companies and jobseekers together in Agartala. Organisers expected over 5,000 job offers
-  🔗 https://www.livemint.com/companies/news/inside-tripura-job-fair-swiggy-jio-among-50-firms-at-kaushal-mahotsav-5-000-jobs-expected-check-key-recruiters-11797609250795.html
+- Wall Street Regulator Scraps Equities Trade-Through Rule
+  The US Securities and Exchange Commission finalized a measure Friday to scrap a decades-old rule. The rule ensured
+  🔗 https://www.livemint.com/market/wall-street-regulator-scraps-equities-trade-through-rule-11797638701533.html
 
 - CLO Mixes Private Credit, Syndicated Debt in First for US Market
   The first US collateralized loan obligation to blend private and broadly syndicated loans was sold to investors Friday.
   🔗 https://www.livemint.com/market/clo-mixes-private-credit-syndicated-debt-in-first-for-us-market-11797624715400.html
 
-- Wall St rises as megacaps, financials offset Micron warning impact
-  Wall St rises as megacaps, financial
-  🔗 https://www.livemint.com/market/wall-st-rises-as-megacaps-financials-offset-micron-warning-impact-11797622250549.html
-
-- Gold set for second weekly fall as hawkish Fed keeps investors wary
-  Gold set for second weekly fall as
-  🔗 https://www.livemint.com/market/gold-set-for-second-weekly-fall-as-hawkish-fed-keeps-investors-wary-11797621747403.html
-
-- Popular Treasuries Trade Targets 10-Year Yields Falling Below 4%
-  A bullish trade targeting the 10-year Treasury yield falling below 4% by January’s Federal Reserve policy meeting
-  🔗 https://www.livemint.com/market/popular-treasuries-trade-targets-10-year-yields-falling-below-4-11797621189583.html
-
-- Russia says trading curbs will limit impact of US banks share sales
-  Russia says trading curbs will limit impact
-  🔗 https://www.livemint.com/market/russia-says-trading-curbs-will-limit-impact-of-us-banks-share-sales-11797619401327.html
+- Who is using Nvidia’s AI chips? How the China diversion row is forcing tougher checks | Explained
+  N Nvidia is expanding export-control checks by requiring AI cloud providers to report suspected
+  🔗 https://www.livemint.com/technology/tech-news/who-is-using-nvidia-s-ai-chips-how-the-china-diversion-row-is-forcing-tougher-checks-explained-11797646008453.html
 
 - iPhone 17 Pro vs iPhone 18 Pro: Check camera, battery, performance and price to see if Apple's new model is worth buying
   Apple's iPhone 18 Pro brings a new A20 Pro chip, variable-aperture camera and better battery life. But with a higher starting price, is it worth
@@ -96,30 +80,6 @@
   Google has launched its Google Finance app globally for iPhone users. It brings AI-powered stock research
   🔗 https://www.livemint.com/technology/apps/google-finance-launches-ios-app-globally-with-ai-powered-stock-research-and-portfolio-tracking-tools-11797589162966.html
 
-- Anthropics Claude adds voice support in Tamil, Telugu, Marathi, Kannada and Urdu
-  Anthropic's Claude adds voice
-  🔗 https://www.livemint.com/technology/anthropics-claude-adds-voice-support-in-tamil-telugu-marathi-kannada-and-urdu-11797587307620.html
-
-- US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap - Bloomberg.com
-  US Stock Rally Fades as Micron Tem
-  🔗 https://news.google.com/rss/articles/CBMilAFBVV95cUxOTlByQXJJMFA5akZNRFMtdTQ4WGhFRW84anJuYmE4UmowbjZrb0R1bi1xN0RuVG1Na0tYcU5SUHhjRjdVaXRxSUxkZEVjVllnWVRmQnVuczhwM1dXNWtmZUduWTFpVXNWNGpndDB2UlZydGRCWTFPLS11Q196c3RnQ1pJeG1aMVBJdTd1cHY1NFVlREI5?oc=5
-
-- Dow gains 600 points, Nasdaq rises almost 2% to cap three-day rebound: Live updates - CNBC
-  Dow gains 600 points, Nasdaq rises almost 2%
-  🔗 https://news.google.com/rss/articles/CBMid0FVX3lxTFB4SmlPYVdCTWJ5WHN3RWdPcFNlOTdUTVlCNUp4RnQzc3M3eF9LbVJSWEYwYk94Und2SlZnSHdVMFlwVXVMWkVUeDViYmx0LXdTTDgwMjNBOXctOGtOYjl1eWRXUkx2TXltRUNpVDlZT3BsbVpYRzhZ?oc=5
-
-- Markets News, Dec. 17, 2026: Nasdaq Jumps 4%, S&P 500 Rises 3%, Dow Climbs More Than 1,000 Points as Nvidia Paces AI Rally - Investopedia
-  The Nasdaq Jumps 4%, S&amp;P 500 Rises 3%, Dow Clim
-  🔗 https://news.google.com/rss/articles/CBMimgFBVV95cUxPMEN5cXB2SFRVeGtjMTdjeWJSVnUzek80cVN4UkFwWU9CVkNTS1NxNGtmVlQtRDdJLTR6T1dZNVpSUHZWVDBSS2xjNWRrYnd6eS1YVG05LVFGTnFVbDdZUUlMS0NvdE56TnJwMUI4X3JadWZqY3JSelhiWHVBWWJRdlMzWXVnYWlydUs4SmF3a0VKSHdkQTFqV3Nn?oc=5
-
-- Stock Market Stages Powerful Rebound; Oracle, Micron, Tesla In Focus: Weekly Review - Investor's Business Daily
-  Stock Market Stages Powerful Rebound; Oracle, Micron
-  🔗 https://news.google.com/rss/articles/CBMifEFVX3lxTE9WRzhHUWs5QV9oZUxjQUc5RHVXQmQ3RDVhVTZsbTNLR0c2VlJVN2NQb3c0eFlwdzdxaXBXY25OcG0tXzVHM0JfOHBNWmdPOTJQWmZpVWRWZjEtbU9vZFhaZHRQc1RKWjVQRUxtdVV4R0p2Y0g1eHRxWE1yQXc?oc=5
-
-- US Stock Market Today: Dow Jones, S&P 500, Nasdaq Composite rise for third straight day - CNBC TV18
-  The Dow Jones, S&amp;P 500, Nasdaq Composite
-  🔗 https://news.google.com/rss/articles/CBMixwFBVV95cUxPZXJMaEN6ZWgyMEZ2UXZBcllyWnlLRjF0Tkk1UzFWSmROYW15Q3BQUTdFSjVRUGtWZ0tJVjhMaXZWRmx6ZG93T0dGLVJSSUpmWEtEQ2ZnVzFGS1JLS3Q2a09UM1RmNGk5RzJrdFpwVUhPSGJ4QV9xNmJpT1hwU28zN0lhSUVTa3dqcU9jZ3Z1ZTBRbHotdW12bVlFcGpjczh5VllxMzIyOUFoQWpaOGpmcVM4cmo1bG1GX2lOTXlHbGdqMU1uTlNN0gHMAUFVX3lxTE53ZElvbzM0a1dPdHZ2bnBIYzItbXZfOTktaVRMei1mdjRQZk45b1RVVkdWVm9VWnF4R2FESlNGY3gxeUdpVW1YcHVlb2dvUENfOTk2VG5LUGNaNzRIT3NiN2x1V2ROVEpwZTNCOVA2ZW43MlR5Wnc5SHd5YW9CZ1pvRFh5aW82VkJheWNhcV9LUF9lekNKcjdUZjdWWjV3R2dENEppcDd3aTJwVy1pVDVHRVNNbjBHa0VrQUFCNG92VVFBcWZrM0stM3hEZw?oc=5
-
 - US stocks rise for third day but Micron stalls chip rally
   Gains in consumer discretionary stocks lifted Wall Street. Micron's demand concerns dragged semiconductor shares lower. Nike also declined after missing revenue estimates and reporting a steep fall in China sales.
   🔗 https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-rise-for-third-day-but-micron-stalls-chip-rally/articleshow/136863364.cms
@@ -136,29 +96,33 @@
   Jain Group plans Rs 900 crore in West Bengal property and hospitality investment through 2030. Vision 2030 targets 20 million square feet of housing and 2,080 homes across 11 projects. Hospitality receives Rs 350 crore, aiming for 1,000
   🔗 https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/jain-group-plans-rs-900cr-investment-in-real-estate-hospitality-in-bengal-over-four-years/articleshow/136855316.cms
 
-- Dow Jones Live Updates: US stocks extend rally for third day as Micron drags on chipmakers
+- Dow Jones Highlights: US stocks extend rally for third day as Micron drags on chipmakers
   
   🔗 https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/dow-jones-today-live-updates-us-stock-market-nasdaq-sp-500-nvidia-micron-amd-chip-ai-triple-witching-options-expiry-china-export-brent-crude-oil-prices-december-18-2026/liveblog/136853552.cms
 
-- India's selection questions remain in focus ahead of series decider - Cricbuzz
-  India's selection questions remain in focus ahead
-  🔗 https://news.google.com/rss/articles/CBMixAFBVV95cUxNWHlGbWV5WER0ZnhYcXQzLTAzbk83bHhBUkJSQ1Y5ZV91MWx3c0hzR3A2ZjIzMUdxNVpfaE9ZdmNzbzlhUTFieFAwVm1YSzVGY0ZQUUZkREZZb3dNRUFqbDRYbHlPdWZGc3UwcnlRQnZBd1RzMVBsRi1vT3VhUGpGMTd3N0tyRVV2RFF6VDZoc1VzTmxhU1ZlWjZiQjFuVm5JMS1iTXd1TkM3Rk9jNDdpZUxZOUUwTzh6Y1A3ZUFiaVdvQmxv?oc=5
+- Home Minister describes period between 2014 & 2026 as golden chapter in India’s history in term of national security & counter terrorism | Akashvani News - News On AIR
+  Home Minister describes period between 2014 & 2026 as golden chapter in India’s history in term of national security.
+  🔗 https://news.google.com/rss/articles/CBMi7gFBVV95cUxOenR4TzNmdkh5QzdULUdzSmRyZ0FJZnVXWlVydlpSc0RqV20wRzl1Vl9vY2hEWXN5SzRFOUIxby03cXBjOVd3YmJCdElwY1VCcnNPb1JySnlfSHYyaXdBTHAwVmM1R09CQWhUOGYwbmNIT0lsTExtdnkzLUJMdmpKaGxyV2hFeGVVNTd3cnBIZE85QkJCQUdjNzVTT2FJY3pLMElhS0tsbmxNX3RwZVZZc1NkUVNqOG9zRGZmZXN3Z1d6M0RocmZGRVR4aW9WOV9HeFdxZ3lTbE5PVVJUR1dPZEdvd0xYaXQtM2M2cTR3?oc=5
 
-- Mercedes-Benz reveals post-India-EU FTA Car Prices - Autocar India
-  Mercedes-Benz reveals
-  🔗 https://news.google.com/rss/articles/CBMimwFBVV95cUxObU9FcnlKVHRQOUcwd2lfRTQ1WjBhY1hudzg5N2h6VjV3U0lsbDdNelB2SjhhbldRaVdhcFVpU1B6YkRlU0ZYSGNXNjUxRC1kZ09nS09fbTliN0JmY0FQV2Zkb29KOGtnckhjbFhFN2tlbjFmdlRqSW9RaTZyYWFEWDVNN3Z5TjNtNUxTSHVrN242b08yQmxRVDRqTdIBoAFBVV95cUxPblBEOUo0c0pMeXdieVNQbnRGcGZHLVNXdmtseUg3LXdTV29zTWpvUlRnUExQMzREdVhfQ2JTcC12UkRYS190dmxQZFl1X1A5VF9mUzZLSkl2MmZpbTdFWDAyQkJhaHZXRkduNmVCM1Y3TnUxWjZsQWEtWFgyWXYxSjlwNTczQTZwdTcwamxXU3RaZG1MNmFKTl9oMXZ1Y3NH?oc=5
+- India sets new single-day record in rooftop solar adoption with over 32,000 households going solar on Dec 17 - News On AIR
+  India sets new single-day record in rooftop solar adoption with over 32,000 households going
+  🔗 https://news.google.com/rss/articles/CBMizgFBVV95cUxOYjJac1ZhaGVFTXlqYzRsSlpUYllia1A5R1oxV2RBbHZDV2hGOWc2aHlkRXRnT2dXVWx5V29JdXVYaDZwbjZ0T3VtZXptZjdpbWkwRDNKRXlKYU96dF84bzVDLUtNQWtmVUVXVEdfU0I0bUhuWW8zLXp6WU0yRkMxVW5yVHZJSzQ3QTEyTTQ1WXlCVk9qSTJtck0yNjk3ZUVUaVFVaUxhWUVkNXhpclhaaTNBNkN5aXhwLWFLR251YkMwUG5XeEtCYmVUMGdDUQ?oc=5
 
-- India's Big Role In Rs 1,050-Crore Drug Seizure. 4 Pakistanis Were On Boat - NDTV
-  India's Big Role In Rs 1,050-Cro
-  🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxOTzlYbHVFcGdZTkVkZE91a0xPV2JvNUVOWlJQUUY0MHJpQ0NUWVRzXy1kSXF4UHlhWEZJYUd5SVpXMmxPd1AyZk5lZmNUdFpmbzZrTkNkU2pGVGNaSUw1NWxON19mMV9NS3pMdnotQ3BzSExDa3ZqMVlmdEYtdXNpV3pENjkzZldXMm91d2owM1llVmNPcENnNkN0d0VmRjRJVDlGaTJBWnB3VGVnV3h3cUxlaVXSAbwBQVVfeXFMUEdEbFlfRHhVTzlxYjA4dGcyQUlBWDZPX0owRWkwNVVKQmp5bnVpREZSaWEwemE3VlA0TnRRY0tJZmlKNFd1cG9GQnZoV2RfV25qS1A5ZG5mamNOWmJUVkl2azJEWTRTdEZNRWFFSVVJYnNrNk90a0c5WXVkTkVDYzI4Y3J4U1JtOXRPU2EzQ0dNRWFTVFFrUlZhSWZ1cUtmMGlGS1dIZElnYVNTeExzUllqQUh6RXEzUHlzODU?oc=5
+- India & US sign pact on submarine rescue support and cooperation - News On AIR
+  India & US sign pact on submarine rescue support and cooperation
+  🔗 https://news.google.com/rss/articles/CBMikgFBVV95cUxOclhENFhhbFZLdXIwYXg4dUNFOUFtYWYyZExIUXdjWTYxUkNsVkFsbnBCQ3lYS2xCNW81Y01zMDNvWEs1VHV2YlQ1ZUZ0SmkzU2kzLTl6MzljeWRIMUNSUUxmN1dDdllCejA1SWNydWQyTmJXZFUtS1FlNmNuRWFUYnhNakdieHVKLU85NFNkM1pHdw?oc=5
 
-- What’s behind Pakistan’s claim of Indian, Afghan support for Baloch rebels? - Al Jazeera
-  What’s behind Pakistan’
-  🔗 https://news.google.com/rss/articles/CBMivwFBVV95cUxNX3Exb1c3WXJ5Tk9fRDdIb1NVRDdidDdqLUlNQ0hMOTJNWjc2Nm15Z1MtNWlXd2c3MlVTaWxhV0I1WUxHd2tQdnUtSlVWSEFZVzE4NFNwdWRDdkVhejV5M1lQeVl0Uzl6OVhZdjlrc05tdFNVYWNKNkNiNTFrZFVvT0Q5TTN1eW5nNGZrUmJkQkREQnBIQnc0RjRnMll0SUVyXzNnSHg4NkpFZ1lvQzhaTTl1LTBuZXhObUdoejFha9IBxAFBVV95cUxON3daYWpuaUZKRk1mRG92WjcyMjlPcE9vTkViaTUzV1VuZHo4VFBSX3QteW9XVElMdi1EWHBLSU9ob1RtU3lVWjJSOS1HZW1OUnhpaFRsZTdDaDdJU1Vsc1MtZWNreGJPeWNGT2pqdzFvaDc1S1hEZlVDV19wVlZHLVR6R1lMbGhGOUdVcmxKVHdOQ2Nrbkg5cDZGWFBkdzNhUlV1d3ROVVRZV2RXM1hFS1UzV21zRUh1LVlmQkNvUjBSQnpP?oc=5
+- PM Modi Holds Meeting At Delhi Airport On Bengal Mine Tragedy After 4-Nation Tour - NDTV
+  PM Modi Holds Meeting At Delhi Airport On Bengal Mine Tr
+  🔗 https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTk14NF9aQl9NR2lyUWxWclU2SFlZOExDeUNMc3Qzb3gwcW5PaEdyR0ZVMTViYXpjT1ByczlkU0VHeUdRd21TcGlyMFYzaTdKMW1mak9CVzIwZmdaR1R4bmRRYkZLb05YWU1ndUxicUw5ZGYwbXVJZ0xMWnNoTjFmaVkzWVg4V3pUVWJBMXJlTnd1a1B3d0IwSTJDRkNKOU1nTEIzUHk4Z3M3QmFOdFY1V0VzSXFxQjJMTHh2Wi1la2wzQdIBygFBVV95cUxPVUZaTk9VcS1fOVJWZXdVRllWanZQaHMwOW1za2E5dHJXTVJuSmk2b3paampzbFFEclptbFpSdzR4alhGd3Z3R0h2Zng5ZTFEb0I0TFIzUVBtc2JNa3ZWMVd0b2dZanVzNjRsUnhDQUk5ZzgwdldsOUJVd293N0ZEZWd6UFNBWmJuTXFTTUtFUDZEOGVVUi1Xd2k3aGZJeVBNOWwwRjRObEhFZ0ZpdUI2M0tNZi1yUEhQb21QSHVCSmdnbmd3Q1RxWHZ3?oc=5
 
-- Anger in Kashmir as India appoints 5 unelected members to regional assembly - Al Jazeera
-  The Indian government appointed 5 unelected members to regional assembly
-  🔗 https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeDM2U1RjVWlMRXV6bFZiZ3BfVkhaQVl6T3lrMDVOZHVoT3IzWTRIc3dtbHptd1lnc1NRLXZFelkxNHJTM1Y1UlB0blBBR2Q2TGhKM1dMd0tGQTJYa2lhMjNmNHFoNmZpMEp6R1hqeG80bnljVHBhTWVOSjZGTHZGWkRUT0MyOHI3YU9WaDJ5ak42LVpnQnFMTzNvaVZOUHNrTVpDU0VseVc2aFBnNXBiWVlNWkNNZUVt0gG-AUFVX3lxTE9FSzdkejh0Qld5bTI2cy1HNm1GdmlpLXpINUZaNHFsTFloSVpJdnJRYm1Cbm1Ka1hYNFlJejBtalhfZDVDYjA1UDdMSklTWlkyNldOMVRKMGNFTU1WNkhHZWFfc192bFhUd2hTcW96NGFfOWRYa3RIeUVkLXBjV215UzAzVWR3R0RPMmIyaGdvdUVIdEJ5dEowX28tOWt4MllzRUV1SjF0UlduaVZZTHZwXzJGMWxFSW9jcEFJR1E?oc=5
+- India News Updates, 17 December 2026 | 33 confirmed dead, 25 still missing after Bengal mine blast - The Indian Express
+  India News Updates, 17 December 2026 | 33 confirmed dead, 25 still missing after
+  🔗 https://news.google.com/rss/articles/CBMi7AFBVV95cUxQUlJUWWhVeHZQLUR5SGN0ckNKUnFBZFZxUHA1Q0FVbTRpTTc0aHVWSkxyUWFad0FmOGF1RmZWd1loTjl3UzlvWHZXS2IyTmlCbVhhSGk5WHhKTmJ6am9sUUN5QVNtckdRaGFIeGRuVDRFaWFXVmhUSTI4LTkxRTBLYnN1NDBDblEyVGpsVGZRTjF3U3hCenRSYnRZU004em1RaXdHVEN5Q09iQVBVNGIwa0xzZmJmZm9CNnpNQVFWai12T2IwZ3JCSnBJa05PUHhYQ0NISUdQRVpIeHFMR1VVYTFVVWl0cXoxQmhZZdIB8wFBVV95cUxPT2trVDVtZDdtbHpya3JGVklwcTZiemtqRzlqQjVWSG9TQ1dEeHU2dHJNN3NsVTlEZFB2MHhPZm51VUZHTHk2Ri1LUGZ0ZjljbC1vbHMtS3JWMTY4Z2NQMWRpWkJsQmR0a3MtODEwQ3RzV3hoQVd2UGlVaHdZdXJKQVU5WTl2N19uSE5LWUFTaHhrSWdweEF1Njg4N05Bamd2c3c3bzVjdDJ1aDBRUkNpQWN3Y2JBWEZ6WDUtMEdzbnRsTHJ5Um5mNTVvc2xLRlZmWWRDVGdUQS1SQmZhbVZKSmpFZmJsU1E1OUFDS2h2Q2dMcnc?oc=5
+
+- Semicon 2.0: MeitY Issues Guidelines For Chip Design Incentives
+  The IT ministry (MeitY) has issued guidelines for the design pillar of the second phase of the India Semiconductor Mission.
+  🔗 https://inc42.com/buzz/semicon-2-0-meity-issues-guidelines-for-chip-design-incentives/
 
 - Keep Sensitive Data Away From Frontier LLMs: Ex-Infosys CEO Vishal Sikka
   Former Infosys CEO and Hang Ten Systems founder Vishal Sikka has urged businesses and startups to opt for on-premise open-
@@ -176,49 +140,45 @@
   For much of the past decade, India&#8217;s fintech industry was preoccupied with scale. The race was to
   🔗 https://inc42.com/features/how-will-indian-fintechs-make-money-in-2027/
 
-- Paytm’s First Games Gets Interim Relief In ₹704 Cr GST Dispute
-  Paytm’s gaming joint venture First Games Technology has secured a stay from the Allahabad High Court.
-  🔗 https://inc42.com/buzz/paytms-first-games-gets-interim-relief-in-%e2%82%b9704-cr-gst-dispute/
+- Home Minister describes period between 2014 & 2026 as golden chapter in India’s history in term of national security & counter terrorism | Akashvani News - News On AIR
+  Home Minister describes period between 2014 & 2026 as golden chapter in India’s history in term of national security.
+  🔗 https://news.google.com/rss/articles/CBMi7gFBVV95cUxOenR4TzNmdkh5QzdULUdzSmRyZ0FJZnVXWlVydlpSc0RqV20wRzl1Vl9vY2hEWXN5SzRFOUIxby03cXBjOVd3YmJCdElwY1VCcnNPb1JySnlfSHYyaXdBTHAwVmM1R09CQWhUOGYwbmNIT0lsTExtdnkzLUJMdmpKaGxyV2hFeGVVNTd3cnBIZE85QkJCQUdjNzVTT2FJY3pLMElhS0tsbmxNX3RwZVZZc1NkUVNqOG9zRGZmZXN3Z1d6M0RocmZGRVR4aW9WOV9HeFdxZ3lTbE5PVVJUR1dPZEdvd0xYaXQtM2M2cTR3?oc=5
 
-- India's selection questions remain in focus ahead of series decider - Cricbuzz
-  India's selection questions remain in focus ahead
-  🔗 https://news.google.com/rss/articles/CBMixAFBVV95cUxNWHlGbWV5WER0ZnhYcXQzLTAzbk83bHhBUkJSQ1Y5ZV91MWx3c0hzR3A2ZjIzMUdxNVpfaE9ZdmNzbzlhUTFieFAwVm1YSzVGY0ZQUUZkREZZb3dNRUFqbDRYbHlPdWZGc3UwcnlRQnZBd1RzMVBsRi1vT3VhUGpGMTd3N0tyRVV2RFF6VDZoc1VzTmxhU1ZlWjZiQjFuVm5JMS1iTXd1TkM3Rk9jNDdpZUxZOUUwTzh6Y1A3ZUFiaVdvQmxv?oc=5
+- India sets new single-day record in rooftop solar adoption with over 32,000 households going solar on Dec 17 - News On AIR
+  India sets new single-day record in rooftop solar adoption with over 32,000 households going
+  🔗 https://news.google.com/rss/articles/CBMizgFBVV95cUxOYjJac1ZhaGVFTXlqYzRsSlpUYllia1A5R1oxV2RBbHZDV2hGOWc2aHlkRXRnT2dXVWx5V29JdXVYaDZwbjZ0T3VtZXptZjdpbWkwRDNKRXlKYU96dF84bzVDLUtNQWtmVUVXVEdfU0I0bUhuWW8zLXp6WU0yRkMxVW5yVHZJSzQ3QTEyTTQ1WXlCVk9qSTJtck0yNjk3ZUVUaVFVaUxhWUVkNXhpclhaaTNBNkN5aXhwLWFLR251YkMwUG5XeEtCYmVUMGdDUQ?oc=5
 
-- Mercedes-Benz reveals post-India-EU FTA Car Prices - Autocar India
-  Mercedes-Benz reveals
-  🔗 https://news.google.com/rss/articles/CBMimwFBVV95cUxObU9FcnlKVHRQOUcwd2lfRTQ1WjBhY1hudzg5N2h6VjV3U0lsbDdNelB2SjhhbldRaVdhcFVpU1B6YkRlU0ZYSGNXNjUxRC1kZ09nS09fbTliN0JmY0FQV2Zkb29KOGtnckhjbFhFN2tlbjFmdlRqSW9RaTZyYWFEWDVNN3Z5TjNtNUxTSHVrN242b08yQmxRVDRqTdIBoAFBVV95cUxPblBEOUo0c0pMeXdieVNQbnRGcGZHLVNXdmtseUg3LXdTV29zTWpvUlRnUExQMzREdVhfQ2JTcC12UkRYS190dmxQZFl1X1A5VF9mUzZLSkl2MmZpbTdFWDAyQkJhaHZXRkduNmVCM1Y3TnUxWjZsQWEtWFgyWXYxSjlwNTczQTZwdTcwamxXU3RaZG1MNmFKTl9oMXZ1Y3NH?oc=5
+- India & US sign pact on submarine rescue support and cooperation - News On AIR
+  India & US sign pact on submarine rescue support and cooperation
+  🔗 https://news.google.com/rss/articles/CBMikgFBVV95cUxOclhENFhhbFZLdXIwYXg4dUNFOUFtYWYyZExIUXdjWTYxUkNsVkFsbnBCQ3lYS2xCNW81Y01zMDNvWEs1VHV2YlQ1ZUZ0SmkzU2kzLTl6MzljeWRIMUNSUUxmN1dDdllCejA1SWNydWQyTmJXZFUtS1FlNmNuRWFUYnhNakdieHVKLU85NFNkM1pHdw?oc=5
 
-- India's Big Role In Rs 1,050-Crore Drug Seizure. 4 Pakistanis Were On Boat - NDTV
-  India's Big Role In Rs 1,050-Cro
-  🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxOTzlYbHVFcGdZTkVkZE91a0xPV2JvNUVOWlJQUUY0MHJpQ0NUWVRzXy1kSXF4UHlhWEZJYUd5SVpXMmxPd1AyZk5lZmNUdFpmbzZrTkNkU2pGVGNaSUw1NWxON19mMV9NS3pMdnotQ3BzSExDa3ZqMVlmdEYtdXNpV3pENjkzZldXMm91d2owM1llVmNPcENnNkN0d0VmRjRJVDlGaTJBWnB3VGVnV3h3cUxlaVXSAbwBQVVfeXFMUEdEbFlfRHhVTzlxYjA4dGcyQUlBWDZPX0owRWkwNVVKQmp5bnVpREZSaWEwemE3VlA0TnRRY0tJZmlKNFd1cG9GQnZoV2RfV25qS1A5ZG5mamNOWmJUVkl2azJEWTRTdEZNRWFFSVVJYnNrNk90a0c5WXVkTkVDYzI4Y3J4U1JtOXRPU2EzQ0dNRWFTVFFrUlZhSWZ1cUtmMGlGS1dIZElnYVNTeExzUllqQUh6RXEzUHlzODU?oc=5
+- PM Modi Holds Meeting At Delhi Airport On Bengal Mine Tragedy After 4-Nation Tour - NDTV
+  PM Modi Holds Meeting At Delhi Airport On Bengal Mine Tr
+  🔗 https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTk14NF9aQl9NR2lyUWxWclU2SFlZOExDeUNMc3Qzb3gwcW5PaEdyR0ZVMTViYXpjT1ByczlkU0VHeUdRd21TcGlyMFYzaTdKMW1mak9CVzIwZmdaR1R4bmRRYkZLb05YWU1ndUxicUw5ZGYwbXVJZ0xMWnNoTjFmaVkzWVg4V3pUVWJBMXJlTnd1a1B3d0IwSTJDRkNKOU1nTEIzUHk4Z3M3QmFOdFY1V0VzSXFxQjJMTHh2Wi1la2wzQdIBygFBVV95cUxPVUZaTk9VcS1fOVJWZXdVRllWanZQaHMwOW1za2E5dHJXTVJuSmk2b3paampzbFFEclptbFpSdzR4alhGd3Z3R0h2Zng5ZTFEb0I0TFIzUVBtc2JNa3ZWMVd0b2dZanVzNjRsUnhDQUk5ZzgwdldsOUJVd293N0ZEZWd6UFNBWmJuTXFTTUtFUDZEOGVVUi1Xd2k3aGZJeVBNOWwwRjRObEhFZ0ZpdUI2M0tNZi1yUEhQb21QSHVCSmdnbmd3Q1RxWHZ3?oc=5
 
-- What’s behind Pakistan’s claim of Indian, Afghan support for Baloch rebels? - Al Jazeera
-  What’s behind Pakistan’
-  🔗 https://news.google.com/rss/articles/CBMivwFBVV95cUxNX3Exb1c3WXJ5Tk9fRDdIb1NVRDdidDdqLUlNQ0hMOTJNWjc2Nm15Z1MtNWlXd2c3MlVTaWxhV0I1WUxHd2tQdnUtSlVWSEFZVzE4NFNwdWRDdkVhejV5M1lQeVl0Uzl6OVhZdjlrc05tdFNVYWNKNkNiNTFrZFVvT0Q5TTN1eW5nNGZrUmJkQkREQnBIQnc0RjRnMll0SUVyXzNnSHg4NkpFZ1lvQzhaTTl1LTBuZXhObUdoejFha9IBxAFBVV95cUxON3daYWpuaUZKRk1mRG92WjcyMjlPcE9vTkViaTUzV1VuZHo4VFBSX3QteW9XVElMdi1EWHBLSU9ob1RtU3lVWjJSOS1HZW1OUnhpaFRsZTdDaDdJU1Vsc1MtZWNreGJPeWNGT2pqdzFvaDc1S1hEZlVDV19wVlZHLVR6R1lMbGhGOUdVcmxKVHdOQ2Nrbkg5cDZGWFBkdzNhUlV1d3ROVVRZV2RXM1hFS1UzV21zRUh1LVlmQkNvUjBSQnpP?oc=5
+- India News Updates, 17 December 2026 | 33 confirmed dead, 25 still missing after Bengal mine blast - The Indian Express
+  India News Updates, 17 December 2026 | 33 confirmed dead, 25 still missing after
+  🔗 https://news.google.com/rss/articles/CBMi7AFBVV95cUxQUlJUWWhVeHZQLUR5SGN0ckNKUnFBZFZxUHA1Q0FVbTRpTTc0aHVWSkxyUWFad0FmOGF1RmZWd1loTjl3UzlvWHZXS2IyTmlCbVhhSGk5WHhKTmJ6am9sUUN5QVNtckdRaGFIeGRuVDRFaWFXVmhUSTI4LTkxRTBLYnN1NDBDblEyVGpsVGZRTjF3U3hCenRSYnRZU004em1RaXdHVEN5Q09iQVBVNGIwa0xzZmJmZm9CNnpNQVFWai12T2IwZ3JCSnBJa05PUHhYQ0NISUdQRVpIeHFMR1VVYTFVVWl0cXoxQmhZZdIB8wFBVV95cUxPT2trVDVtZDdtbHpya3JGVklwcTZiemtqRzlqQjVWSG9TQ1dEeHU2dHJNN3NsVTlEZFB2MHhPZm51VUZHTHk2Ri1LUGZ0ZjljbC1vbHMtS3JWMTY4Z2NQMWRpWkJsQmR0a3MtODEwQ3RzV3hoQVd2UGlVaHdZdXJKQVU5WTl2N19uSE5LWUFTaHhrSWdweEF1Njg4N05Bamd2c3c3bzVjdDJ1aDBRUkNpQWN3Y2JBWEZ6WDUtMEdzbnRsTHJ5Um5mNTVvc2xLRlZmWWRDVGdUQS1SQmZhbVZKSmpFZmJsU1E1OUFDS2h2Q2dMcnc?oc=5
 
-- Anger in Kashmir as India appoints 5 unelected members to regional assembly - Al Jazeera
-  The Indian government appointed 5 unelected members to regional assembly
-  🔗 https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeDM2U1RjVWlMRXV6bFZiZ3BfVkhaQVl6T3lrMDVOZHVoT3IzWTRIc3dtbHptd1lnc1NRLXZFelkxNHJTM1Y1UlB0blBBR2Q2TGhKM1dMd0tGQTJYa2lhMjNmNHFoNmZpMEp6R1hqeG80bnljVHBhTWVOSjZGTHZGWkRUT0MyOHI3YU9WaDJ5ak42LVpnQnFMTzNvaVZOUHNrTVpDU0VseVc2aFBnNXBiWVlNWkNNZUVt0gG-AUFVX3lxTE9FSzdkejh0Qld5bTI2cy1HNm1GdmlpLXpINUZaNHFsTFloSVpJdnJRYm1Cbm1Ka1hYNFlJejBtalhfZDVDYjA1UDdMSklTWlkyNldOMVRKMGNFTU1WNkhHZWFfc192bFhUd2hTcW96NGFfOWRYa3RIeUVkLXBjV215UzAzVWR3R0RPMmIyaGdvdUVIdEJ5dEowX28tOWt4MllzRUV1SjF0UlduaVZZTHZwXzJGMWxFSW9jcEFJR1E?oc=5
+- Home Minister describes period between 2014 & 2026 as golden chapter in India’s history in term of national security & counter terrorism | Akashvani News - News On AIR
+  Home Minister describes period between 2014 & 2026 as golden chapter in India’s history in term of national security.
+  🔗 https://news.google.com/rss/articles/CBMi7gFBVV95cUxOenR4TzNmdkh5QzdULUdzSmRyZ0FJZnVXWlVydlpSc0RqV20wRzl1Vl9vY2hEWXN5SzRFOUIxby03cXBjOVd3YmJCdElwY1VCcnNPb1JySnlfSHYyaXdBTHAwVmM1R09CQWhUOGYwbmNIT0lsTExtdnkzLUJMdmpKaGxyV2hFeGVVNTd3cnBIZE85QkJCQUdjNzVTT2FJY3pLMElhS0tsbmxNX3RwZVZZc1NkUVNqOG9zRGZmZXN3Z1d6M0RocmZGRVR4aW9WOV9HeFdxZ3lTbE5PVVJUR1dPZEdvd0xYaXQtM2M2cTR3?oc=5
 
-- India's selection questions remain in focus ahead of series decider - Cricbuzz
-  India's selection questions remain in focus ahead
-  🔗 https://news.google.com/rss/articles/CBMixAFBVV95cUxNWHlGbWV5WER0ZnhYcXQzLTAzbk83bHhBUkJSQ1Y5ZV91MWx3c0hzR3A2ZjIzMUdxNVpfaE9ZdmNzbzlhUTFieFAwVm1YSzVGY0ZQUUZkREZZb3dNRUFqbDRYbHlPdWZGc3UwcnlRQnZBd1RzMVBsRi1vT3VhUGpGMTd3N0tyRVV2RFF6VDZoc1VzTmxhU1ZlWjZiQjFuVm5JMS1iTXd1TkM3Rk9jNDdpZUxZOUUwTzh6Y1A3ZUFiaVdvQmxv?oc=5
+- India sets new single-day record in rooftop solar adoption with over 32,000 households going solar on Dec 17 - News On AIR
+  India sets new single-day record in rooftop solar adoption with over 32,000 households going
+  🔗 https://news.google.com/rss/articles/CBMizgFBVV95cUxOYjJac1ZhaGVFTXlqYzRsSlpUYllia1A5R1oxV2RBbHZDV2hGOWc2aHlkRXRnT2dXVWx5V29JdXVYaDZwbjZ0T3VtZXptZjdpbWkwRDNKRXlKYU96dF84bzVDLUtNQWtmVUVXVEdfU0I0bUhuWW8zLXp6WU0yRkMxVW5yVHZJSzQ3QTEyTTQ1WXlCVk9qSTJtck0yNjk3ZUVUaVFVaUxhWUVkNXhpclhaaTNBNkN5aXhwLWFLR251YkMwUG5XeEtCYmVUMGdDUQ?oc=5
 
-- Mercedes-Benz reveals post-India-EU FTA Car Prices - Autocar India
-  Mercedes-Benz reveals
-  🔗 https://news.google.com/rss/articles/CBMimwFBVV95cUxObU9FcnlKVHRQOUcwd2lfRTQ1WjBhY1hudzg5N2h6VjV3U0lsbDdNelB2SjhhbldRaVdhcFVpU1B6YkRlU0ZYSGNXNjUxRC1kZ09nS09fbTliN0JmY0FQV2Zkb29KOGtnckhjbFhFN2tlbjFmdlRqSW9RaTZyYWFEWDVNN3Z5TjNtNUxTSHVrN242b08yQmxRVDRqTdIBoAFBVV95cUxPblBEOUo0c0pMeXdieVNQbnRGcGZHLVNXdmtseUg3LXdTV29zTWpvUlRnUExQMzREdVhfQ2JTcC12UkRYS190dmxQZFl1X1A5VF9mUzZLSkl2MmZpbTdFWDAyQkJhaHZXRkduNmVCM1Y3TnUxWjZsQWEtWFgyWXYxSjlwNTczQTZwdTcwamxXU3RaZG1MNmFKTl9oMXZ1Y3NH?oc=5
+- India & US sign pact on submarine rescue support and cooperation - News On AIR
+  India & US sign pact on submarine rescue support and cooperation
+  🔗 https://news.google.com/rss/articles/CBMikgFBVV95cUxOclhENFhhbFZLdXIwYXg4dUNFOUFtYWYyZExIUXdjWTYxUkNsVkFsbnBCQ3lYS2xCNW81Y01zMDNvWEs1VHV2YlQ1ZUZ0SmkzU2kzLTl6MzljeWRIMUNSUUxmN1dDdllCejA1SWNydWQyTmJXZFUtS1FlNmNuRWFUYnhNakdieHVKLU85NFNkM1pHdw?oc=5
 
-- India's Big Role In Rs 1,050-Crore Drug Seizure. 4 Pakistanis Were On Boat - NDTV
-  India's Big Role In Rs 1,050-Cro
-  🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxOTzlYbHVFcGdZTkVkZE91a0xPV2JvNUVOWlJQUUY0MHJpQ0NUWVRzXy1kSXF4UHlhWEZJYUd5SVpXMmxPd1AyZk5lZmNUdFpmbzZrTkNkU2pGVGNaSUw1NWxON19mMV9NS3pMdnotQ3BzSExDa3ZqMVlmdEYtdXNpV3pENjkzZldXMm91d2owM1llVmNPcENnNkN0d0VmRjRJVDlGaTJBWnB3VGVnV3h3cUxlaVXSAbwBQVVfeXFMUEdEbFlfRHhVTzlxYjA4dGcyQUlBWDZPX0owRWkwNVVKQmp5bnVpREZSaWEwemE3VlA0TnRRY0tJZmlKNFd1cG9GQnZoV2RfV25qS1A5ZG5mamNOWmJUVkl2azJEWTRTdEZNRWFFSVVJYnNrNk90a0c5WXVkTkVDYzI4Y3J4U1JtOXRPU2EzQ0dNRWFTVFFrUlZhSWZ1cUtmMGlGS1dIZElnYVNTeExzUllqQUh6RXEzUHlzODU?oc=5
+- PM Modi Holds Meeting At Delhi Airport On Bengal Mine Tragedy After 4-Nation Tour - NDTV
+  PM Modi Holds Meeting At Delhi Airport On Bengal Mine Tr
+  🔗 https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTk14NF9aQl9NR2lyUWxWclU2SFlZOExDeUNMc3Qzb3gwcW5PaEdyR0ZVMTViYXpjT1ByczlkU0VHeUdRd21TcGlyMFYzaTdKMW1mak9CVzIwZmdaR1R4bmRRYkZLb05YWU1ndUxicUw5ZGYwbXVJZ0xMWnNoTjFmaVkzWVg4V3pUVWJBMXJlTnd1a1B3d0IwSTJDRkNKOU1nTEIzUHk4Z3M3QmFOdFY1V0VzSXFxQjJMTHh2Wi1la2wzQdIBygFBVV95cUxPVUZaTk9VcS1fOVJWZXdVRllWanZQaHMwOW1za2E5dHJXTVJuSmk2b3paampzbFFEclptbFpSdzR4alhGd3Z3R0h2Zng5ZTFEb0I0TFIzUVBtc2JNa3ZWMVd0b2dZanVzNjRsUnhDQUk5ZzgwdldsOUJVd293N0ZEZWd6UFNBWmJuTXFTTUtFUDZEOGVVUi1Xd2k3aGZJeVBNOWwwRjRObEhFZ0ZpdUI2M0tNZi1yUEhQb21QSHVCSmdnbmd3Q1RxWHZ3?oc=5
 
-- What’s behind Pakistan’s claim of Indian, Afghan support for Baloch rebels? - Al Jazeera
-  What’s behind Pakistan’
-  🔗 https://news.google.com/rss/articles/CBMivwFBVV95cUxNX3Exb1c3WXJ5Tk9fRDdIb1NVRDdidDdqLUlNQ0hMOTJNWjc2Nm15Z1MtNWlXd2c3MlVTaWxhV0I1WUxHd2tQdnUtSlVWSEFZVzE4NFNwdWRDdkVhejV5M1lQeVl0Uzl6OVhZdjlrc05tdFNVYWNKNkNiNTFrZFVvT0Q5TTN1eW5nNGZrUmJkQkREQnBIQnc0RjRnMll0SUVyXzNnSHg4NkpFZ1lvQzhaTTl1LTBuZXhObUdoejFha9IBxAFBVV95cUxON3daYWpuaUZKRk1mRG92WjcyMjlPcE9vTkViaTUzV1VuZHo4VFBSX3QteW9XVElMdi1EWHBLSU9ob1RtU3lVWjJSOS1HZW1OUnhpaFRsZTdDaDdJU1Vsc1MtZWNreGJPeWNGT2pqdzFvaDc1S1hEZlVDV19wVlZHLVR6R1lMbGhGOUdVcmxKVHdOQ2Nrbkg5cDZGWFBkdzNhUlV1d3ROVVRZV2RXM1hFS1UzV21zRUh1LVlmQkNvUjBSQnpP?oc=5
-
-- Anger in Kashmir as India appoints 5 unelected members to regional assembly - Al Jazeera
-  The Indian government appointed 5 unelected members to regional assembly
-  🔗 https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeDM2U1RjVWlMRXV6bFZiZ3BfVkhaQVl6T3lrMDVOZHVoT3IzWTRIc3dtbHptd1lnc1NRLXZFelkxNHJTM1Y1UlB0blBBR2Q2TGhKM1dMd0tGQTJYa2lhMjNmNHFoNmZpMEp6R1hqeG80bnljVHBhTWVOSjZGTHZGWkRUT0MyOHI3YU9WaDJ5ak42LVpnQnFMTzNvaVZOUHNrTVpDU0VseVc2aFBnNXBiWVlNWkNNZUVt0gG-AUFVX3lxTE9FSzdkejh0Qld5bTI2cy1HNm1GdmlpLXpINUZaNHFsTFloSVpJdnJRYm1Cbm1Ka1hYNFlJejBtalhfZDVDYjA1UDdMSklTWlkyNldOMVRKMGNFTU1WNkhHZWFfc192bFhUd2hTcW96NGFfOWRYa3RIeUVkLXBjV215UzAzVWR3R0RPMmIyaGdvdUVIdEJ5dEowX28tOWt4MllzRUV1SjF0UlduaVZZTHZwXzJGMWxFSW9jcEFJR1E?oc=5
+- India News Updates, 17 December 2026 | 33 confirmed dead, 25 still missing after Bengal mine blast - The Indian Express
+  India News Updates, 17 December 2026 | 33 confirmed dead, 25 still missing after
+  🔗 https://news.google.com/rss/articles/CBMi7AFBVV95cUxQUlJUWWhVeHZQLUR5SGN0ckNKUnFBZFZxUHA1Q0FVbTRpTTc0aHVWSkxyUWFad0FmOGF1RmZWd1loTjl3UzlvWHZXS2IyTmlCbVhhSGk5WHhKTmJ6am9sUUN5QVNtckdRaGFIeGRuVDRFaWFXVmhUSTI4LTkxRTBLYnN1NDBDblEyVGpsVGZRTjF3U3hCenRSYnRZU004em1RaXdHVEN5Q09iQVBVNGIwa0xzZmJmZm9CNnpNQVFWai12T2IwZ3JCSnBJa05PUHhYQ0NISUdQRVpIeHFMR1VVYTFVVWl0cXoxQmhZZdIB8wFBVV95cUxPT2trVDVtZDdtbHpya3JGVklwcTZiemtqRzlqQjVWSG9TQ1dEeHU2dHJNN3NsVTlEZFB2MHhPZm51VUZHTHk2Ri1LUGZ0ZjljbC1vbHMtS3JWMTY4Z2NQMWRpWkJsQmR0a3MtODEwQ3RzV3hoQVd2UGlVaHdZdXJKQVU5WTl2N19uSE5LWUFTaHhrSWdweEF1Njg4N05Bamd2c3c3bzVjdDJ1aDBRUkNpQWN3Y2JBWEZ6WDUtMEdzbnRsTHJ5Um5mNTVvc2xLRlZmWWRDVGdUQS1SQmZhbVZKSmpFZmJsU1E1OUFDS2h2Q2dMcnc?oc=5
 
 - Buy HDFC Bank; target of Rs 1,850: ICICI Securities
   ICICI Securities is bullish on HDFC Bank has recommended buy rating on the stock with a target price of Rs 1,850.
@@ -249,4 +209,4 @@
   🔗 https://www.moneycontrol.com/news/technology/india-travel-trends-search-for-spiritual-destinations-surges-97-delhi-scores-highinquiries_17530161.html
 
 
-_Last updated: 2026-12-18 21:34:51 UTC_
+_Last updated: 2026-12-19 03:37:57 UTC_
