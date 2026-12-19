@@ -1,32 +1,32 @@
 # 📰 Daily News Summaries
 
-- US court widens refund relief on Indian goods - News On AIR
-  US court widens refund relief on Indian
-  🔗 https://news.google.com/rss/articles/CBMie0FVX3lxTE5BZi1HZ3ZDMXZBQzB3ZEJ5RWJqSTFRQjhXeVJLSncwZ3FiVmNYSnNMUnJaM29OQXc5azk1Nm11bVVoWkJqTHN6M2lkWkpuM2I3OFJOdFhZZW0tT19tVC1tZmxtWklvMndWbGFRb0VySTJHczBsUnQ5Mmh2Zw?oc=5
+- The Hidden Link Between India's Naval Strength And Your Monthly Expenses - NDTV
+  The Hidden Link Between India's Naval Strength And
+  🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxPa0diakFFWVZZRG10aWFBejZvUWdNdjZteUlQVllaVUZUZ1JSTTVTX0hZc0dub2JHVDBtS3puQzNxdE9XOWlSVjNRYUE2MVZPaXRBcFdvTWVEamNaZkdxM25MVTNKaVYtcGVISUM2QWtNN3JMT2lyampnanp0VnZmT0laUURhRUxTdExtZnNZMzh5b0p5LUJCZW1rMFFqUnlYTGR5dEhoUC1qRXVwajNRMTlNdURnZ9IBvgFBVV95cUxNckczZVlCRXhsTDhaRmxmS2Z1c3p5bXM1SDAtZEVFaHRyS094d2x5MzZNaGRVN2RFRE5Sem9NN2RySGNmWENYbnVqcHRSd1RVX3ZzOHFVR1QxeHRsMmlNNWpwTVNfV1dYVmVKU2pkTk9FNVpTX2xWNHlXOHV0cE50NVNlbGRNU2pNamx3UE5Pb0ZyNGI2VUxHc1hEaUFWeVlETUdNVkUwSHdqWmZFQWliU2xwZ3BNMnhsOFJMSlJR?oc=5
 
-- BJP fumes over Rahul Gandhi’s ‘Rs 1.65 lakh shoes’ jibe at PM Modi: ‘Wants to be in news’ - The Indian Express
-  The Indian Express reports that Rahul Gandhi has criticised PM Modi's 'Rs 1.65
-  🔗 https://news.google.com/rss/articles/CBMizgFBVV95cUxOcFV3bmFsdlZaZHF2dVpySzY0VmI3d1JIeHV2c0FNQkk3TzFlOGRlTGZiTFRnQ0xsbnRwU3JuUFliOTctLXAtR09MMGRvTXQ4d2xiMXZHazRMdzVJYUJSMzFUcjNZYUotaklBaTdkWXR2SnhkdXotaFFSLTZ0UVVqcVhNWngzWkQ5QVp6RWxGQVhPaWFqenFkV29xbFpPeHFvTUVJYnNwSnVDS3dRdFhKNWl4MGtuMEU4N2FVNGxIQS1rcXFjRkNIUkV2UjVmQdIB1AFBVV95cUxQN0NNbHlsNEdwMl9SWUhxUl9DdmVhNk10UWJ6UTVaV00waWdPdjJ5TG1QUmN6blJ3WmhiMU1Ha2JPVkUzQXdDcHRuQWRuUkthbUFIRWFDWktPUjF1NXlHWFo1cEE4MG9GNkJobXhOdXlfdURJLVpBTUlsODYxT29LcEsxNXlpVmdES2tQb2xaX2VBdGE2V1hnS1E2MWMwMXhNWjRONldYZkhUU21xVUROZUlncHpibXEwOWVZemc2SWRKU09ma1VtbjIySE5haDY0ajVBdw?oc=5
+- Focus on clean energy, sustainable mobility to build a strong India: VTU Vice-Chancellor - The Hindu
+  The VTU Vice-Chancellor has been in India since
+  🔗 https://news.google.com/rss/articles/CBMi6wFBVV95cUxQeHlPcnNQTHFhVXlTb3RpOGNjeHpER3hZM1RoaFdhX2ZIV3lEcnRoa2lsV1hpNFlvN3ZRLUpYZlAzSmk2SmRzRERoN2l2LVJCUmVsU0VrSmlKVm5pUkxRZU9oNmNNUXhpLXdOWlE0X0FYRURBOUt3cVhXUndRZ0N4eVNCY2Rtdmp3ak11cGxLenMyUmZoVDFpa3VDcUZ5bFM3WWlZa1lpUGlsUENFUFdWNWlFZ1J0U3QzSHd2MFRPaFJyVTItQWdUbkVCck1fb19ka2NQdTN0RDdfejRnVzdWWF9xaGFvcjNkbFQw0gHyAUFVX3lxTE1EcXVZV1djNG9KVVVDRXRER1NZeXN4MlpobzRhX1NxOE9VRm1zTGZSSjdKd3lUV2tBQWxYTjFtOXRkYU9QNnFzVGJ4Y1NCMWRoZ3dMSzRTQnZlZHZpVVR5OHJBdTZOX0hYWEhudXNpOVAzWU5PaVNlblRlbmJDa0lzZHF3azdEa2FwWllRS1dxTlJ6N2lXLUR6TkJmV0ZObzU4TUd5LUYzYkwwVFJEbjBLdmpTdEtxcEQtaHBMazlreVczRkxDZ3N0UXExUjlnVE95eURyRWZwQnpBRXZhLUo0UUYxYWdRZkR1dUlFdmplUWpR?oc=5
 
-- What Harish Salve Told US Tech Giant That Tried To Censor PM Modi's Speech - NDTV
-  What Harish Salve Told US Tech Giant That T
-  🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxQaDVKQ0NRSG9XVHdyWkZEQjhBRUMxM1dIQW41M3Rzdm5qZWxiVkV0UlRDWFpnSGZfT0ItamUtZ1VWYWNMa2F2RzM4WmhxYjdEbGdIZE9DOXgxb2V3UEhoSURFaE9TeWU5T0tiQWdFUzk2MXFpMTRYLU5qandHbUdNTW82SE9FcTZQNlZXekZUZDB4ZkFJaWs0Ry0tUlNEWGNlYWNSbHdpNXRRSU5fZVFXbnVDaljSAbwBQVVfeXFMT0hfV0ZHODJCTVBGbkZQVzRFVUI1c1NGeVdseEhadGVzT3lDQWdIOUFNc21PRUxudDg4ZW55cGpjUmhBSVFOd2tZMV9TZm9pMXZsa2dRb2NXVFBvU1NoMXpiOFMtQlNXOEJUdUQxNGV5YlR5c0stTUJoUmYyd04zV1hFVVVMZDFMU01zaXprT1BRQ01oNE9icHh3UjBuc2ZLU0ZtM3Fna0hwMF95Q3Qwc1Nvb2dlODFodENJTFc?oc=5
+- India Beat Sri Lanka by 9 Wickets to Clinch ODI Series 2 | Akashvani News - News On AIR
+  India Beat Sri Lanka by 9 Wickets to Clinch ODI Series 2
+  🔗 https://news.google.com/rss/articles/CBMijAFBVV95cUxOZTdOQVY0Mi0zaGJKZjlOcTg0Y1RPc21BX2wwWjNDbG5MdGRmcEl4WDdyVnlkU2dKaV92b3U2UWlZemNaZXp0Q2t0M3hrbkVmZGh4alpSNkN1dUhZckw4cmFqaWFnRUxGVHlqRlJMQXBzQ0tBZjg0dXMwZ0VIZ0hXaFNxME02bnRQZEd6OA?oc=5
 
-- "Attention-Seeking": BJP Hits Back At Rahul Gandhi Over Attack On PM Modi's Shoes - NDTV
-  "Attention-Seeking": BJP Hits Back At
-  🔗 https://news.google.com/rss/articles/CBMi6gFBVV95cUxQOEcwWEZPZTR0VUdVMnk4a2d4eE1CaklkQTJHaW83R3VYNFNBWlNXRTZVdE5fRXRGZS1QX0MtR3pIYkFFOG9OZWZIaXZTRmlyRVRSWl8wdDdlSVpPLTBiVzBKR19KSVFCY1c0Ql9wZXFHN1Zsb3lTUm5NM1hsbWh3SW1zc2YzbXNFdmZ2eEdabEd6UWxUY2QyaEk0T0pRSzdCOGRFNFFQaHlyMWtxZDJGbUlQX0VmS0t6elBXbkhMbnl0eDJBY19NbGVZMHhLZGZfOGR2eEVMdjA2RjBZQTF1dGEtaTNNUlBLMVHSAfIBQVVfeXFMUDg1UzJSMTdFazBja201Zy1tZ09ObW9YOXAycy1MZnVpZXhpdUZwNi1ySmdEYzcta0t1SkQ1Y0NGTE1nSW0tMlM4TEM3SFkzRVBUdkdYeEduYzlHY0p4eVBlVm1XUUtGeWVKR0t3aHdFeFBLRXV5bnNrRTZldC1zZ3hCU1dLZW5KcVJ3SVVMUEdya2x6ZF9LemVuS2xQRlBwR0FLaDBFelVBUmlzS25fa2djTVNEZ1l3ZkV1Um5Nc25ISXB3Ui1uYlpTN0lnWmdKb0JlNWdEd3dmN2tVMFgzYjVwLVBVQVFDOVhYeUUzVXE2anc?oc=5
+- Company Director, 2 Others Surrender In Asansol Mine Blast Case - NDTV
+  Company Director, 2 Others Surrender In
+  🔗 https://news.google.com/rss/articles/CBMisAFBVV95cUxOdktlU3otbl92RjFaSjBIR1F1b3gzT00tNHdKbm44RkZDUDlhRmtjbnBIeThWM0QwNHpmSkdqUmxWRWgyQTQwNXlWalpyZEJwZG0yX1NpYzJxSDVNanh3VXQ0NTBoVlFfSXlJYTZkTDRJYTFFSWRrM2tqOGZqS0VKYkVuTVRRYW9ZNWpSZWJoZU1GZlJlaWZqOC1kSVBTLWRLdDVuSXdQRE1kbmlKZGcyc9IBuAFBVV95cUxPRXBqWEVvbGowVDByOEs3eEhlSEJvX2Q2UFZHRGlUalRNYWE1ZkhyT0MtRFJfdVlhWmYzOWRGTjFoQXpMVVV2bXZ3b0FhYURRNGdUak11NXltQWlsWTROckZJeDh2R25FOVNsTWVSWEVlT2dCMXNFaWdocTlvTG9nWEdBeWN4X0l1LWFyTFZja2NUZWRidlhZbURBM1lvb3E3ZzhiQmZZaTN4SDBSNjZHUmxQRVFHbmhD?oc=5
 
-- Mercedes-Benz reveals post-India-EU FTA Car Prices - Autocar India
-  Mercedes-Benz reveals
-  🔗 https://news.google.com/rss/articles/CBMimwFBVV95cUxObU9FcnlKVHRQOUcwd2lfRTQ1WjBhY1hudzg5N2h6VjV3U0lsbDdNelB2SjhhbldRaVdhcFVpU1B6YkRlU0ZYSGNXNjUxRC1kZ09nS09fbTliN0JmY0FQV2Zkb29KOGtnckhjbFhFN2tlbjFmdlRqSW9RaTZyYWFEWDVNN3Z5TjNtNUxTSHVrN242b08yQmxRVDRqTdIBoAFBVV95cUxPblBEOUo0c0pMeXdieVNQbnRGcGZHLVNXdmtseUg3LXdTV29zTWpvUlRnUExQMzREdVhfQ2JTcC12UkRYS190dmxQZFl1X1A5VF9mUzZLSkl2MmZpbTdFWDAyQkJhaHZXRkduNmVCM1Y3TnUxWjZsQWEtWFgyWXYxSjlwNTczQTZwdTcwamxXU3RaZG1MNmFKTl9oMXZ1Y3NH?oc=5
+- India News Live Updates, 19 December 2026: Bengal mine blast toll at 42, eight bodies yet to be brought out - The Indian Express
+  The Indian Express reports that 42 people were killed in the mine blast.
+  🔗 https://news.google.com/rss/articles/CBMi-AFBVV95cUxPeFQ5dC1qTWVTZWpZMGVuZ09NcHpKTFhVVG5wOWtsdGZhS2c4NExhLXNoVksxdDQ2TEZicEIzLXFBZl80X2h0YTRUaXFPOVcyVERPVFEwRDZJMl9tYWNHdi04UjBTTmU3WnRHaFAzbjR2cmlyUWZKYmlIanBVMEhleS1yR3ozOFhIUmIybVRNMVhqR1kxWnE4QnRDNEd4Qy1SN1liWDd2SjVEd0RmVml0SnZsaE9EMW1PRlgxYnF1N3F3eHdEMVYtVFZfSHd6M1pnWU1YM0M2YVJnd0NTT3l5QVZMVFFZYUVhSE9IdkhwMFM4Q3lvXzdpNtIB_wFBVV95cUxNOHhUQ0JPUTdkRmxIQk1mVU1MRTVwZkZrSklXTGVfUFhRd21wcXg5Q0JtdWpMZ29obVkxUVZQZ3BQRi1Pd3FfdUg2UFpLSldTRnd2ZVlmSC1aLTlSZW9OYW1fSjZ6QXhoV19WbGFFMEx3S25wQWFaTlVYOWFZaUxPRDJ2ZFJLRmVKU3dvMVF3VVFoWG93b2hMblIySGZJVHpZRm9adDNlVnlnZHFBeE4xOWlIWmpLSnVBdzQza29vb3dYaHJwYnZpbUdpMkROMVMzSmJWemRKU2xGdDdEcDBWZVByeC1pcGt3bVlhcTR2ZTJOamI3RFRCWkNzM3AteWM?oc=5
+
+- The internet failed as a social technology - by Noah Smith - Noahpinion
+  The internet failed as a social technology - by
+  🔗 https://news.google.com/rss/articles/CBMifEFVX3lxTE5hTlkwQjAxN0UwWEpPaDBlSWREZG42cHp3Y3FFczN0Q1RieFdyenlsYl9XU0xvbkxwM2M1cGdzMDl3MXZzQkE4bjFsSVBJSl9TaHNDUWwxLUtBQ2l2Z2xtX2pHWHJrVFhzV0laZW92RlpyZUdkY2FOZGlMb1Q?oc=5
 
 - These 10 charts show what changed in AI in 2026 - MIT Technology Review
   These 10 charts show what changed in AI in 20
   🔗 https://news.google.com/rss/articles/CBMidkFVX3lxTE85dzMwSGRqd1BQUWZXQVRicm5RT0M5YXlsNG8wc0RXN1BVV3BuQ0pyRXpFTEdaNUExYUMtejVvZkdkZWREQkkyS1JjdTd5bHdGOXNqeEg4clJFSXZmcGZtSW9WaWNwRXJYV1R3NFRyRjNBbW5QWHfSAXtBVV95cUxObkZ3LXh6QlNoOVRubWdtSDV4UE1jNXYwN08yUWxseXg3TF9oV254LTlIZFNidm9na0xaT3lrTmpJRUFIWHhXRDRxZjFhcEgxSDVNandHc3JaSXk3TXJsakNyV3NqTm5OX2FGd3BIaUo4NzUyaFJNUzk5Slk?oc=5
-
-- What to Watch: The 20 Best Movies About Technology, AI, and Surveillance - WIRED
-  The film is about technology, AI,
-  🔗 https://news.google.com/rss/articles/CBMic0FVX3lxTE91VV9WYUVnc2dGcXBucExjWDZVVTlFcTNkcXRuWUN4NUNwMGVreGV5bFBZNTZrSXhmLXZQT0hDUFpHSGU1SFQwVGdpWmNRa010U0p1MEN4bUdfZ3Y0U2FBWE1sTmZwTXY4UGVzVWEwRGFiYXc?oc=5
 
 - Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown - The Guardian
   Leading Google AI researcher resigns, warning of ‘
@@ -36,49 +36,61 @@
   Young people fear AI is taking their jobs. Mounting
   🔗 https://news.google.com/rss/articles/CBMizwFBVV95cUxQS3U5U2U0TmN1ZXVMVjNOZHBrbEE3dWY3SDNaSHUwSGlSN2JrQkFPWFBtbURjZ0UtSUp5TVh6QlplZk92SnFGZHNubHJ2eE04WHl6aWRaZm9TeUVsVkhjQ1ptUXJwN2trcDR3QVJSXzljdDltV2xDdmFZSkYzcmkwa1I0TTNMc1FIOFVwZjY5U3U5S0ZkOTFrM1h3aS01N3BqRTB5T182VERqQi1uckNYaXZLU2VMejVXNmNFd1FWOE5sSG90RmM0emEyWW1IQ00?oc=5
 
-- Applied mathematics and computation drive technological innovation, says ISRO scientist - The Hindu
-  The Hindu has published a story on India's
-  🔗 https://news.google.com/rss/articles/CBMi8gFBVV95cUxONmxITmZSV25McHJUaUc0ckNsTk1BNVFpUC0xV08xV2JLb0tlQWR2SlR3OWhsQmdIMGZfQ0QteTNFOFNJYXE0QzFIVzFkZHRIYWFxS1Z5QUFDRFZEN3cwWWZTNmVCZm9xenI5ZUI1c3dPQTVGOThIdm1ONGN0dXNoRzdFM3NHRl9xMjlISEpSZWVqU3B6blg2MmdPVDUwR2prWVdReUFnOG5Jd2RCc3Q0SGZhNUU5VEdsWTRIWXJpM0dDdU1Ed1ppY0s5LWRNZWhCRFZwQjRhM2l2TDR1RGYxMkJhR1JiTU5nTTgtdHZ2ZWNvZ9IB-AFBVV95cUxOQjk5d0ZiYUpueFctSWF2ZWd2eWxHa3phSl9nT3ZONnpBQmxwVGFyNmFLMmZtVF9LUVlxRTZ1OUtBX3lwMkxlVlp1Z3pfZGZRNmxESDNwS1pxRHgyVkRfdkhsVVp3clg4STdsMndRX1VzYUFZT29wNk5IbzZtX3ktRmhENU8yN3U2SmxZUWctdmdrNG92OXZqcFlwSnFVQkhHa3dDUUEzMW1DaWNRQUw2S2NROU1pamRWejFLY1JZV2M5UElTRjJyMXZ6aE9OZnhmbExQcjliZWQzVk9mZ05hakRHcG1zYjlVMXRXYmRxVXI5RzVtd2lDYg?oc=5
+- Why is the world fighting over AI chips? - Al Jazeera
+  The world is fighting over AI chips
+  🔗 https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ0FibFZKdUFkOEc5RU13eUdHR1Awd3dPeENPdUhQWXlOOF9wVXVrMjg0bGkydlRaRjNzQWpsYi1ZcEh1ZVdpaW90aWRDR2ZjaUxVbmVwZUxDb2w3UGRHZnJZcU05cW9DVzU3SW9GSzBVUm9MSjZDd3VTZkhhYlk0bWRZZXdzN2htTWdyR9IBkgFBVV95cUxPR3JLc3dRR1dHNWpoNEhESWdJZllfbURTUUloMVI1Mkk2QXhSYS1LTDdmelV4Nkp3QUs3YWRWRmFCcWFSMzUxM09mMU9nSnVBdXlfZW1WWGp5c2NNZ3BjNkg1eTNCRjZtZm9sRHh3TlF5Zm1HaWVZODQ5V09sZEowOTI5Z3RVanlnS05Oc0gwNll3QQ?oc=5
 
-- Aurobindo Pharma's US arm acquires 70% stake in supplements firm Lightning Intermediate for $115.5 million — All we know
-  Vespyr Brands, a wholly owned subsidiary of Aurobindo Pharma USA, has entered into a definitive agreement for acquisition of
-  🔗 https://www.livemint.com/companies/news/aurobindo-pharma-us-arm-acquires-70-pc-stake-supplements-firm-lightning-intermediate-for-115-5-million-all-we-know-11797669519650.html
+- Essar Ports wins bid to develop  ₹8,000 crore India's largest multi-modal logistics hub in Greater Noida
+  The project will combine cargo handling, warehousing and cold storage, with rail and road links. Essar Ports has won a bid to develop and operate an  769-acre multimodal
+  🔗 https://www.livemint.com/companies/news/essar-ports-wins-bid-to-develop-rs-8-000-crore-indias-largest-multi-modal-logistics-hub-in-greater-noida-11797689914872.html
 
-- RBI approves Kotak Mahindra Bank's proposal to acquire up to 9.99% stake in IndusInd Bank — All about the deal
-  Kotak Mahindra Bank’s proposal to acquire up to 9.99% of the paid-up share capital or voting
-  🔗 https://www.livemint.com/companies/news/rbi-approves-kotak-mahindra-bank-proposal-acquire-up-to-9-99-pc-stake-indusind-bank-paid-up-share-capital-all-about-deal-11797660499777.html
+- Who is Rakesh Gangwal? Meet the IndiGo co-founder reportedly in talks with Adani Group over airline venture
+  Rakesh Gangwal, an IIT Kanpur alumnus
+  🔗 https://www.livemint.com/companies/people/who-is-rakesh-gangwal-meet-the-indigo-co-founder-reportedly-in-talks-with-adani-group-over-airline-venture-11797684786667.html
 
-- Indian Oil refuels Air India’s London-bound flight using sustainable aviation fuel: Here’s how it's different from ATF
-  Air India operated its first international commercial flight using India-made Sustainable Aviation Fuel (SAF) The development comes as India sets SAF blending targets and looks
-  🔗 https://www.livemint.com/companies/news/indian-oil-refuels-air-india-s-london-bound-flight-using-sustainable-aviation-fuel-here-s-how-its-different-from-atf-11797661108951.html
+- Who is Bhavesh Gupta, banking veteran who led Paytm and is now appointed as Rishihood Univ's Innovation Council chief?
+   Gupta is involved in startup investments and advisory roles. He works with early-stage ventures and pre-
+  🔗 https://www.livemint.com/companies/people/who-is-bhavesh-gupta-banking-veteran-who-led-paytm-and-is-now-appointed-as-rishihood-univs-innovation-council-chief-11797683169296.html
 
-- Who is Madison Huang? How Jensen Huang’s daughter became a power player at Nvidia amid succession questions
-  Madison Huang has become an influential figure at Nvidia. She serves as a key aide to her father, CEO Jensen
-  🔗 https://www.livemint.com/companies/news/who-is-madison-huang-how-jensen-huang-s-daughter-became-a-power-player-at-nvidia-amid-succession-questions-11797655846228.html
+- Who is Nitish Mittersain? Nazara Technologies founder quits board after 27 years
+   Nitish said the completion of the transition made it an appropriate time to conclude his responsibilities on
+  🔗 https://www.livemint.com/companies/people/who-is-nitish-mittersain-nazara-technologies-founder-quits-board-after-27-years-11797682016355.html
 
-- AI encryption threat: Microsoft wants to make Windows and Office quantum-safe by 2027
-  Microsoft has moved its target for making products quantum-safe forward to the end of 2027. Microsoft cites growing concerns
-  🔗 https://www.livemint.com/companies/news/ai-encryption-threat-microsoft-wants-to-make-windows-and-office-quantum-safe-by-2027-11797653482425.html
+- What the Madras High Court said about the TVS family inheritance battle
+  Lakshmi's counse argued protecting the shares on paper would not address her concerns if the underlying business and assets had already been
+  🔗 https://www.livemint.com/companies/people/tvs-family-feud-why-lakshmi-venu-says-father-venu-srinivasans-undertaking-over-1-84-lakh-shares-offers-little-relief-11797678410961.html
 
-- Patanjali Foods buyback shock:  ₹965-crore share repurchase put on hold - What went wrong? Stock down 42% in 2026 YTD
-  Patanjali Foods has paused its proposed  ₹965-crore share buyback. The board said market volatility and minimum spending requirements could make the original plan unfavorable to
-  🔗 https://www.livemint.com/market/stock-market-news/patanjali-foods-buyback-shock-rs-965-crore-share-repurchase-put-on-hold-what-went-wrong-stock-down-42-in-2026-ytd-11797676832844.html
+- Ashish Kacholia, Kamath brothers, Radhika Merchant get stakes in paint stock, shares rally 173% in year - Do you own it?
+  Shalimar Paints completed a  ₹4,054.02 crore share swap to acquire control of Infra.Market. Ashish Kach
+  🔗 https://www.livemint.com/market/stock-market-news/ashish-kacholia-kamath-brothers-radhika-merchant-get-stakes-in-paint-stock-shares-rally-173-in-year-do-you-own-it-11797694451079.html
 
-- US stock market: Micron Technology dividend explained - Check amount, record date, payment date, eligibility
-  Micron Technology reported strong Q1FY27 results, with revenue rising to $63.61 billion. But its weaker sales outlook sent shares down 6.22%.
-  🔗 https://www.livemint.com/market/stock-market-news/us-stock-market-micron-technology-dividend-explained-check-amount-record-date-payment-date-eligibility-11797675030407.html
+- Tech Mahindra beats Wipro market capitalisation, but IT stock wins on returns, revenue and profit? Check comparison
+  Tech Mahindra overtook Wipro in market capitalisation, closing at   ₹1.88 lakh crore. Tech Mahind
+  🔗 https://www.livemint.com/market/stock-market-news/tech-mahindra-beats-wipro-market-capitalisation-but-it-stock-wins-on-returns-revenue-and-profit-check-comparison-11797683875380.html
 
-- Greed and Fear: Don't fight the Fed! Jefferies' Chris Wood flags a big Wall Street trap that could hit stocks in 2027
-  Jefferies strategist Christopher Wood warns investors not to count on a Federal Reserve rescue if markets fall in 2027. Fed Chair Kevin Warsh may keep rates higher to tackle persistent inflation.
-  🔗 https://www.livemint.com/market/stock-market-news/greed-and-fear-dont-fight-the-fed-jefferies-chris-wood-flags-a-big-wall-street-trap-that-could-hit-stocks-in-2027-11797670487129.html
+- Stock market holiday next week: Nifty, Sensex to remain closed on Christmas Day, Dec 25 – Check MCX holiday schedule
+  Indian stock exchanges and MCX will be closed on Friday, December 25, 2026, for Christmas. The holiday affects equity,
+  🔗 https://www.livemint.com/market/stock-market-news/stock-market-holiday-next-week-nifty-sensex-to-remain-closed-on-christmas-day-dec-25-check-mcx-holiday-schedule-11797686760609.html
 
-- Indian Oil dividend announcement next week: Check PSU stock dividend yield, past payout-record date trends, stock return
-  Indian Oil’s board is scheduled to consider an interim dividend for FY27. The company paid  ₹3.25 per share over the past
-  🔗 https://www.livemint.com/market/stock-market-news/indian-oil-dividend-announcement-next-week-check-psu-stock-dividend-yield-past-payout-record-date-trends-stock-return-11797669511382.html
+- Nifty stuck in 700-point range for 17 sessions: Breakout or breakdown next? Sudeep Shah decodes chart, levels to watch
+  Since the last 17 trading sessions, the benchmark Nifty index has been oscillating within a broader range of nearly 700 points. Sudeep Shah said that 26,100-26,150 zone remains
+  🔗 https://www.livemint.com/market/stock-market-news/nifty-stuck-in-700-point-range-for-17-sessions-breakout-or-breakdown-next-sudeep-shah-decodes-chart-levels-to-watch-11797684736967.html
 
-- US Market Today: Micron shares crash 6% post Q1 results but Wall St rally extends to 3rd day: How Nvidia, AMD performed?
-  Wall Street extended its recovery for a third session, with the Dow rising more than 600 points and the Nasdaq nearly 2%. Broad sector gains lifted markets, while Micron
-  🔗 https://www.livemint.com/market/stock-market-news/micron-shares-crash-6-after-q1-results-but-us-stock-market-rally-extends-to-3rd-day-how-nvidia-amd-performed-11797668605959.html
+- RIL shareholding: Did you know Mukesh Ambani, Nita Ambani, children own just 0.12% stake each in Reliance Industries?
+  RIL shareholding pattern shows that chairman Mukesh Ambani, his wife Nita Ambani and their three children individually own just 1.61 crore, representing 0.12
+  🔗 https://www.livemint.com/market/stock-market-news/ril-shareholding-did-you-know-mukesh-ambani-nita-ambani-children-own-just-0-12-stake-each-in-reliance-industries-11797682688793.html
+
+- James Bond video game sequel announced: What IO Interactive and Amazon MGM Studios are planning after 007 First Light
+  IO Interactive and Amazon MGM Studios have confirmed that development is underway. The first game sold over 5 million copies worldwide.
+  🔗 https://www.livemint.com/technology/james-bond-video-game-sequel-announced-what-io-interactive-and-amazon-mgm-studios-are-planning-after-007-first-light-11797692450685.html
+
+- Motorola Razr Flex 27 vs iPhone Duo: How the two foldables differ in design, display and specifications
+   Motorola Razr Flex 27 is expected to challenge Apple's iPhone Duo with a more compact design, 165Hz display and 5,000mAh battery
+  🔗 https://www.livemint.com/technology/motorola-razr-flex-27-vs-iphone-duo-how-the-two-foldables-differ-in-design-display-and-specifications-11797675697036.html
+
+- Bank of Maharashtra reports cybersecurity incident, says preliminary findings show no major impact on operations
+  Bank of Maharashtra has reported a cybersecurity incident to BSE and NSE. Preliminary findings suggest no material impact on its operations or business continuity.
+  🔗 https://www.livemint.com/technology/bank-of-maharashtra-reports-cybersecurity-incident-says-preliminary-findings-show-no-major-impact-on-operations-11797681334381.html
 
 - Higher-income households account for 46% of AI spending, while lower- and middle-income users catch up: Report
   Higher-income households account for the largest share of consumer spending on artificial intelligence. Middle- and lower-income groups record faster growth rates from smaller bases.
@@ -88,77 +100,77 @@
   FAA officials push for AI to take some
   🔗 https://www.livemint.com/technology/faa-officials-push-for-ai-to-take-some-air-traffic-control-duties-nyt-reports-11797657547317.html
 
-- Chinese tech company DJI's India arm announces price revision for select products: Here's why
-  DJI India has announced a price revision for selected products. The move comes amid reports of a second round of price increases in China this year.
-  🔗 https://www.livemint.com/technology/tech-news/chinese-tech-company-djis-india-arm-announces-price-revision-for-select-products-heres-why-11797654827528.html
-
-- Who is using Nvidia’s AI chips? How the China diversion row is forcing tougher checks | Explained
-  N Nvidia is expanding export-control checks by requiring AI cloud providers to report suspected
-  🔗 https://www.livemint.com/technology/tech-news/who-is-using-nvidia-s-ai-chips-how-the-china-diversion-row-is-forcing-tougher-checks-explained-11797646008453.html
-
-- iPhone 17 Pro vs iPhone 18 Pro: Check camera, battery, performance and price to see if Apple's new model is worth buying
-  Apple's iPhone 18 Pro brings a new A20 Pro chip, variable-aperture camera and better battery life. But with a higher starting price, is it worth
-  🔗 https://www.livemint.com/technology/iphone-17-pro-vs-iphone-18-pro-check-camera-battery-performance-and-price-to-see-if-apples-new-model-is-worth-buying-11797611237071.html
-
-- US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap - Bloomberg
-  US Stock Rally Fades as Micron Tem
-  🔗 https://news.google.com/rss/articles/CBMilAFBVV95cUxOTlByQXJJMFA5akZNRFMtdTQ4WGhFRW84anJuYmE4UmowbjZrb0R1bi1xN0RuVG1Na0tYcU5SUHhjRjdVaXRxSUxkZEVjVllnWVRmQnVuczhwM1dXNWtmZUduWTFpVXNWNGpndDB2UlZydGRCWTFPLS11Q196c3RnQ1pJeG1aMVBJdTd1cHY1NFVlREI5?oc=5
-
-- Markets News, Dec. 17, 2026: Nasdaq Jumps 4%, S&P 500 Rises 3%, Dow Climbs More Than 1,000 Points as Nvidia Paces AI Rally - Investopedia
-  The Nasdaq Jumps 4%, S&amp;P 500 Rises 3%, Dow Clim
-  🔗 https://news.google.com/rss/articles/CBMimgFBVV95cUxPMEN5cXB2SFRVeGtjMTdjeWJSVnUzek80cVN4UkFwWU9CVkNTS1NxNGtmVlQtRDdJLTR6T1dZNVpSUHZWVDBSS2xjNWRrYnd6eS1YVG05LVFGTnFVbDdZUUlMS0NvdE56TnJwMUI4X3JadWZqY3JSelhiWHVBWWJRdlMzWXVnYWlydUs4SmF3a0VKSHdkQTFqV3Nn?oc=5
-
-- Micron shares crash 6% after Q1 results but US stock market rally extends to 3rd day: How Nvidia, AMD performed? - Livemint
-  Micron shares crash 6% after Q1 results but US stock market rally extends to 3
-  🔗 https://news.google.com/rss/articles/CBMiigJBVV95cUxQQ1pvUjdfLWotdGFUODh6U2dDSW5yLTRWT0VMckNPX2tKVmlIQno0QVI4UWVvZkxmNXpiVzhMenU1ZVg3d0RkMnR2RXp4ZEgyUGRqVExmQm9yLUo2OUc2R185a0VrTW8wbDFoTzd1YldBcHFMQWlLUXh3TFJYN191eUxkcmtsbjNRRmVZZ2xkNWZmNVVnWDlmVUp1ckpjcmhXS2h4Y0lRX0xYQzRqMXJkZmpCSmFFUFhiejl4Zml6eGtXUDNacVZ5SXZad2IxTm8yNEFlNlBtb1hkWEc5SFN2bm9QT3pzRkhmM3VBVmR1UnVmUlV1U3Q0MzB3cE1nVndiQ1NkWThTMTExQdIBjwJBVV95cUxQZFBXTl9oUllsVXNWeUJLZnhMLVkyanJ1QzFYWGUycHhRbGp6dFhmb24yZ2xvbXdjMFpqWG1naWtGanBlWFlOdmhQbnR5alpIa0l4TERJcDhFYmVkd0JFa0pyQWgxMXlqdDg2WlVjZUNHWmVTdWhnZ2xtU2lPMXp4QXIyVGpfYWg5RUlHd0N2Y2xZNFJTdnV3bFEyR3I2anFmdjBNc0tTeWZnZ2JhMmx4dklsMndqUDVTTGYzSUtYbGxzcS1VbHQ2TUEwSzNzbFFNWTFjaklFb3pUVDU3N1pISTdWbE1zNDhjbHZUTHdNSC1fQzEybHNnSmxVdzJzRURmV2gxbzB1YmgwbDNWQTJZ?oc=5
-
 - Something Weird Is Going On in Money Markets - Bloomberg
   Something Weird Is Going On in
   🔗 https://news.google.com/rss/articles/CBMinwFBVV95cUxOOVpfdThtbzBkRUdJTFFkVElDLWpkdW5NLThqeVJ3MjZIRmRmSEJua1U3d3BJNEFjVmw4eUhMbmQ0bXJ3dzBOY1FlWVR4cnJ2WGpzTFJPOGs5cERKSGItSGE1LUJxUXNIQ0E1ajJVOTVqdXZyOFpKZFBNcTVYWV96d3R5VTB4NzBMdEkwblg2QzZZSDhhWlBfQ1VILWNJWWM?oc=5
+
+- Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics - Bloomberg
+  Crypto Stocks Cap Brutal Year of
+  🔗 https://news.google.com/rss/articles/CBMisAFBVV95cUxOaWtWWXlhRGNLNUkzWDREbnpoYWtnQVZBX3dod1BoZ01ZNExWbVk3RERRU01nMnUtMmNkV2M2NktTcFBKZWF1cFh4OHczZ3YwdkFyY1BrbnIxNmIzMEl5NWs2dkFwWVZkMkNYVTJPeHRBV0lwV0FCY013a2FxSVdSYS10TTg0SU1QWGRKN1pxeTM3dUJJa2wyUzJqbkpjUFZuZkNpVjJFVk12MVVoV3J3aA?oc=5
 
 - Market beyond your means - OpenAI
   
   🔗 https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zMWtqbGdpa2tNbmxTdUMyYlhRVHlHYzJDTDNoZ1RtU1BKOF9wS1lNSHdESFRyM0tjN1U4WjROOGJzMGdZUWJFTWdsMnNfSno1ZHFhSXZ1eUZUT3lrTDVJ?oc=5
 
-- US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap - Bloomberg
-  US Stock Rally Fades as Micron Tem
-  🔗 https://news.google.com/rss/articles/CBMilAFBVV95cUxOTlByQXJJMFA5akZNRFMtdTQ4WGhFRW84anJuYmE4UmowbjZrb0R1bi1xN0RuVG1Na0tYcU5SUHhjRjdVaXRxSUxkZEVjVllnWVRmQnVuczhwM1dXNWtmZUduWTFpVXNWNGpndDB2UlZydGRCWTFPLS11Q196c3RnQ1pJeG1aMVBJdTd1cHY1NFVlREI5?oc=5
+- Ranked: Switzerland leads gold investment per person in 2025, while India stands 22nd among 28 markets worldwide today - Livemint
+  Switzerland leads gold investment per person in 2025, while India stands 22nd among
+  🔗 https://news.google.com/rss/articles/CBMi-wFBVV95cUxPWDh5YWdtWXd4UERXR05aQ200Nk5wUEJ1RDVHRS1CWGowLXhUOFNJYXNYRWluQXpqaUtYWTVTRTVsYjZuZV9XMzRuTExEaWVRVTJsTFdETVBZWk5jcFZvQzVXSm5TaExoMGdjVDZTeVNuM1JvUEd6NGFZT19tYlZrMUphRFJtQkQtUmthSEVMQmwxQ0pmOXl6NThzNDlFZl80QkhOdGQtMXdSNzEtd0RlS3E0djlockxTdG5QZ1NERDRMSDQ5UWJMN29URW5FQW1FamtzdS16S0FDVW4tME9pOUd1VHJpSF94c1hWcTNxd0ttUTQyVFZ3OGI0b9IBgAJBVV95cUxPdnljNnduWTZZOGZZaWVlQ181bTdPZW5GZVRobFdWYjc1TTUyc0gtWXBhbDhnRFN5NDJlVm5OTkxjQXBJZ0xOMUZSa3I4QUxTV215d3NtYWlybEpYWk15N3RQSnJtY3JabVBHYUtzU2hJWHRBcnRPZG02bFliaU9OcDc4eDc5VlozbFZhNlVNam0zdjk5VFJmOUhtTG5YcFd5ckRWNURFX3dzVk1hLVVoR2ZsOHlwR2dabm5yaVJSTVFLQ05Ea1NINV8yY0Y3aWJlOFhxRHpxWndQemJwWC16Z1Y2b0pQcUhsa3BlOVFzZUFoNm1PUGFxSlZ6VGd5OXlD?oc=5
 
-- Markets News, Dec. 17, 2026: Nasdaq Jumps 4%, S&P 500 Rises 3%, Dow Climbs More Than 1,000 Points as Nvidia Paces AI Rally - Investopedia
-  The Nasdaq Jumps 4%, S&amp;P 500 Rises 3%, Dow Clim
-  🔗 https://news.google.com/rss/articles/CBMimgFBVV95cUxPMEN5cXB2SFRVeGtjMTdjeWJSVnUzek80cVN4UkFwWU9CVkNTS1NxNGtmVlQtRDdJLTR6T1dZNVpSUHZWVDBSS2xjNWRrYnd6eS1YVG05LVFGTnFVbDdZUUlMS0NvdE56TnJwMUI4X3JadWZqY3JSelhiWHVBWWJRdlMzWXVnYWlydUs4SmF3a0VKSHdkQTFqV3Nn?oc=5
+- Fed may pause in January as AI trade and credit markets wobble, says OnePoint BFG's Boockvar - CNBC
+  The Fed may pause in January as AI trade and credit markets wobble
+  🔗 https://news.google.com/rss/articles/CBMizgFBVV95cUxQMVpJcnNXdDdzd09Db2lQZ1lBTlNqQWJlanlpQVVKcERITUtXUjBDbmExalFrSzRrLWdCdkRNdTRiLTNiYnZhcXZ4c2xaQi1JX1lmQXNMeDJQeThIaXNBNWd1NEFZY2R6anNncHNsWDFZTldFWWw5Y01Ya18wc05nVkZ6bkJrdG52eHZqYmtrUGxrZlVKRENPNU0wT3l4d2NjS0tCMFdtV1VRbnAwZ1U3c1ZTNlhoa1pTdThmeFNTTmUyQTZQdUdDLW43bEFNQQ?oc=5
 
-- Micron shares crash 6% after Q1 results but US stock market rally extends to 3rd day: How Nvidia, AMD performed? - Livemint
-  Micron shares crash 6% after Q1 results but US stock market rally extends to 3
-  🔗 https://news.google.com/rss/articles/CBMiigJBVV95cUxQQ1pvUjdfLWotdGFUODh6U2dDSW5yLTRWT0VMckNPX2tKVmlIQno0QVI4UWVvZkxmNXpiVzhMenU1ZVg3d0RkMnR2RXp4ZEgyUGRqVExmQm9yLUo2OUc2R185a0VrTW8wbDFoTzd1YldBcHFMQWlLUXh3TFJYN191eUxkcmtsbjNRRmVZZ2xkNWZmNVVnWDlmVUp1ckpjcmhXS2h4Y0lRX0xYQzRqMXJkZmpCSmFFUFhiejl4Zml6eGtXUDNacVZ5SXZad2IxTm8yNEFlNlBtb1hkWEc5SFN2bm9QT3pzRkhmM3VBVmR1UnVmUlV1U3Q0MzB3cE1nVndiQ1NkWThTMTExQdIBjwJBVV95cUxQZFBXTl9oUllsVXNWeUJLZnhMLVkyanJ1QzFYWGUycHhRbGp6dFhmb24yZ2xvbXdjMFpqWG1naWtGanBlWFlOdmhQbnR5alpIa0l4TERJcDhFYmVkd0JFa0pyQWgxMXlqdDg2WlVjZUNHWmVTdWhnZ2xtU2lPMXp4QXIyVGpfYWg5RUlHd0N2Y2xZNFJTdnV3bFEyR3I2anFmdjBNc0tTeWZnZ2JhMmx4dklsMndqUDVTTGYzSUtYbGxzcS1VbHQ2TUEwSzNzbFFNWTFjaklFb3pUVDU3N1pISTdWbE1zNDhjbHZUTHdNSC1fQzEybHNnSmxVdzJzRURmV2gxbzB1YmgwbDNWQTJZ?oc=5
+- Nifty stuck in 25,000-26,100 range; consolidation may likely continue
+  Nifty ended the week 0.75% lower, remaining trapped in a 25,000-26,100 consolidation range. Financial services, IT and PSU banks retain relative strength
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/nifty-stuck-in-25000-26100-range-consolidation-may-likely-continue/articleshow/136873341.cms
 
-- Something Weird Is Going On in Money Markets - Bloomberg
-  Something Weird Is Going On in
-  🔗 https://news.google.com/rss/articles/CBMinwFBVV95cUxOOVpfdThtbzBkRUdJTFFkVElDLWpkdW5NLThqeVJ3MjZIRmRmSEJua1U3d3BJNEFjVmw4eUhMbmQ0bXJ3dzBOY1FlWVR4cnJ2WGpzTFJPOGs5cERKSGItSGE1LUJxUXNIQ0E1ajJVOTVqdXZyOFpKZFBNcTVYWV96d3R5VTB4NzBMdEkwblg2QzZZSDhhWlBfQ1VILWNJWWM?oc=5
+- India's future growth hinges on effective mobilisation of savings, investments: NSE CEO
+  Ashishkumar Chauhan told a Mumbai forum that India’s progress relies on turning savings into productive investment. Roads, hospitals, factories and digital networks embody generations of investment.
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/indias-future-growth-hinges-on-effective-mobilisation-of-savings-investments-nse-ceo/articleshow/136873324.cms
 
-- Market beyond your means - OpenAI
-  
-  🔗 https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zMWtqbGdpa2tNbmxTdUMyYlhRVHlHYzJDTDNoZ1RtU1BKOF9wS1lNSHdESFRyM0tjN1U4WjROOGJzMGdZUWJFTWdsMnNfSno1ZHFhSXZ1eUZUT3lrTDVJ?oc=5
+- Bitcoin’s world of peril deepens as safe bonds offer nearly 5%
+  Rising US Treasury yields and a stronger dollar make safer investments increasingly attractive. Bitcoin’s lack of income, declining prices and weakening investor demand are challenging its appeal among institutional investors.
+  🔗 https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/bitcoins-world-of-peril-deepens-as-safe-bonds-offer-nearly-5/articleshow/136873197.cms
 
-- US court widens refund relief on Indian goods - News On AIR
-  US court widens refund relief on Indian
-  🔗 https://news.google.com/rss/articles/CBMie0FVX3lxTE5BZi1HZ3ZDMXZBQzB3ZEJ5RWJqSTFRQjhXeVJLSncwZ3FiVmNYSnNMUnJaM29OQXc5azk1Nm11bVVoWkJqTHN6M2lkWkpuM2I3OFJOdFhZZW0tT19tVC1tZmxtWklvMndWbGFRb0VySTJHczBsUnQ5Mmh2Zw?oc=5
+- Weight loss drug boom sends these 5 pharma stocks surging up to 145% in 2026. What lies ahead for the sector?
+  India's pharma stocks surged in 2026, led by Laurus Labs and Divi’s Laboratories.
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/weight-loss-drug-boom-sends-these-5-pharma-stocks-surging-up-to-145-in-2026-what-lies-ahead-for-the-sector/slideshow/136873033.cms
 
-- BJP fumes over Rahul Gandhi’s ‘Rs 1.65 lakh shoes’ jibe at PM Modi: ‘Wants to be in news’ - The Indian Express
-  The Indian Express reports that Rahul Gandhi has criticised PM Modi's 'Rs 1.65
-  🔗 https://news.google.com/rss/articles/CBMizgFBVV95cUxOcFV3bmFsdlZaZHF2dVpySzY0VmI3d1JIeHV2c0FNQkk3TzFlOGRlTGZiTFRnQ0xsbnRwU3JuUFliOTctLXAtR09MMGRvTXQ4d2xiMXZHazRMdzVJYUJSMzFUcjNZYUotaklBaTdkWXR2SnhkdXotaFFSLTZ0UVVqcVhNWngzWkQ5QVp6RWxGQVhPaWFqenFkV29xbFpPeHFvTUVJYnNwSnVDS3dRdFhKNWl4MGtuMEU4N2FVNGxIQS1rcXFjRkNIUkV2UjVmQdIB1AFBVV95cUxQN0NNbHlsNEdwMl9SWUhxUl9DdmVhNk10UWJ6UTVaV00waWdPdjJ5TG1QUmN6blJ3WmhiMU1Ha2JPVkUzQXdDcHRuQWRuUkthbUFIRWFDWktPUjF1NXlHWFo1cEE4MG9GNkJobXhOdXlfdURJLVpBTUlsODYxT29LcEsxNXlpVmdES2tQb2xaX2VBdGE2V1hnS1E2MWMwMXhNWjRONldYZkhUU21xVUROZUlncHpibXEwOWVZemc2SWRKU09ma1VtbjIySE5haDY0ajVBdw?oc=5
+- Concurrent Gainers: 9 stocks gained for 5 days in a row
+  Nine BSE 500 stocks gained for five consecutive trading sessions between December 11 and 18. Poly Medicure led the rally, followed by Rubicon Research and NSE.
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-9-stocks-gained-for-5-days-in-a-row/slideshow/136871497.cms
 
-- What Harish Salve Told US Tech Giant That Tried To Censor PM Modi's Speech - NDTV
-  What Harish Salve Told US Tech Giant That T
-  🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxQaDVKQ0NRSG9XVHdyWkZEQjhBRUMxM1dIQW41M3Rzdm5qZWxiVkV0UlRDWFpnSGZfT0ItamUtZ1VWYWNMa2F2RzM4WmhxYjdEbGdIZE9DOXgxb2V3UEhoSURFaE9TeWU5T0tiQWdFUzk2MXFpMTRYLU5qandHbUdNTW82SE9FcTZQNlZXekZUZDB4ZkFJaWs0Ry0tUlNEWGNlYWNSbHdpNXRRSU5fZVFXbnVDaljSAbwBQVVfeXFMT0hfV0ZHODJCTVBGbkZQVzRFVUI1c1NGeVdseEhadGVzT3lDQWdIOUFNc21PRUxudDg4ZW55cGpjUmhBSVFOd2tZMV9TZm9pMXZsa2dRb2NXVFBvU1NoMXpiOFMtQlNXOEJUdUQxNGV5YlR5c0stTUJoUmYyd04zV1hFVVVMZDFMU01zaXprT1BRQ01oNE9icHh3UjBuc2ZLU0ZtM3Fna0hwMF95Q3Qwc1Nvb2dlODFodENJTFc?oc=5
+- The Hidden Link Between India's Naval Strength And Your Monthly Expenses - NDTV
+  The Hidden Link Between India's Naval Strength And
+  🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxPa0diakFFWVZZRG10aWFBejZvUWdNdjZteUlQVllaVUZUZ1JSTTVTX0hZc0dub2JHVDBtS3puQzNxdE9XOWlSVjNRYUE2MVZPaXRBcFdvTWVEamNaZkdxM25MVTNKaVYtcGVISUM2QWtNN3JMT2lyampnanp0VnZmT0laUURhRUxTdExtZnNZMzh5b0p5LUJCZW1rMFFqUnlYTGR5dEhoUC1qRXVwajNRMTlNdURnZ9IBvgFBVV95cUxNckczZVlCRXhsTDhaRmxmS2Z1c3p5bXM1SDAtZEVFaHRyS094d2x5MzZNaGRVN2RFRE5Sem9NN2RySGNmWENYbnVqcHRSd1RVX3ZzOHFVR1QxeHRsMmlNNWpwTVNfV1dYVmVKU2pkTk9FNVpTX2xWNHlXOHV0cE50NVNlbGRNU2pNamx3UE5Pb0ZyNGI2VUxHc1hEaUFWeVlETUdNVkUwSHdqWmZFQWliU2xwZ3BNMnhsOFJMSlJR?oc=5
 
-- "Attention-Seeking": BJP Hits Back At Rahul Gandhi Over Attack On PM Modi's Shoes - NDTV
-  "Attention-Seeking": BJP Hits Back At
-  🔗 https://news.google.com/rss/articles/CBMi6gFBVV95cUxQOEcwWEZPZTR0VUdVMnk4a2d4eE1CaklkQTJHaW83R3VYNFNBWlNXRTZVdE5fRXRGZS1QX0MtR3pIYkFFOG9OZWZIaXZTRmlyRVRSWl8wdDdlSVpPLTBiVzBKR19KSVFCY1c0Ql9wZXFHN1Zsb3lTUm5NM1hsbWh3SW1zc2YzbXNFdmZ2eEdabEd6UWxUY2QyaEk0T0pRSzdCOGRFNFFQaHlyMWtxZDJGbUlQX0VmS0t6elBXbkhMbnl0eDJBY19NbGVZMHhLZGZfOGR2eEVMdjA2RjBZQTF1dGEtaTNNUlBLMVHSAfIBQVVfeXFMUDg1UzJSMTdFazBja201Zy1tZ09ObW9YOXAycy1MZnVpZXhpdUZwNi1ySmdEYzcta0t1SkQ1Y0NGTE1nSW0tMlM4TEM3SFkzRVBUdkdYeEduYzlHY0p4eVBlVm1XUUtGeWVKR0t3aHdFeFBLRXV5bnNrRTZldC1zZ3hCU1dLZW5KcVJ3SVVMUEdya2x6ZF9LemVuS2xQRlBwR0FLaDBFelVBUmlzS25fa2djTVNEZ1l3ZkV1Um5Nc25ISXB3Ui1uYlpTN0lnWmdKb0JlNWdEd3dmN2tVMFgzYjVwLVBVQVFDOVhYeUUzVXE2anc?oc=5
+- Focus on clean energy, sustainable mobility to build a strong India: VTU Vice-Chancellor - The Hindu
+  The VTU Vice-Chancellor has been in India since
+  🔗 https://news.google.com/rss/articles/CBMi6wFBVV95cUxQeHlPcnNQTHFhVXlTb3RpOGNjeHpER3hZM1RoaFdhX2ZIV3lEcnRoa2lsV1hpNFlvN3ZRLUpYZlAzSmk2SmRzRERoN2l2LVJCUmVsU0VrSmlKVm5pUkxRZU9oNmNNUXhpLXdOWlE0X0FYRURBOUt3cVhXUndRZ0N4eVNCY2Rtdmp3ak11cGxLenMyUmZoVDFpa3VDcUZ5bFM3WWlZa1lpUGlsUENFUFdWNWlFZ1J0U3QzSHd2MFRPaFJyVTItQWdUbkVCck1fb19ka2NQdTN0RDdfejRnVzdWWF9xaGFvcjNkbFQw0gHyAUFVX3lxTE1EcXVZV1djNG9KVVVDRXRER1NZeXN4MlpobzRhX1NxOE9VRm1zTGZSSjdKd3lUV2tBQWxYTjFtOXRkYU9QNnFzVGJ4Y1NCMWRoZ3dMSzRTQnZlZHZpVVR5OHJBdTZOX0hYWEhudXNpOVAzWU5PaVNlblRlbmJDa0lzZHF3azdEa2FwWllRS1dxTlJ6N2lXLUR6TkJmV0ZObzU4TUd5LUYzYkwwVFJEbjBLdmpTdEtxcEQtaHBMazlreVczRkxDZ3N0UXExUjlnVE95eURyRWZwQnpBRXZhLUo0UUYxYWdRZkR1dUlFdmplUWpR?oc=5
 
-- Mercedes-Benz reveals post-India-EU FTA Car Prices - Autocar India
-  Mercedes-Benz reveals
-  🔗 https://news.google.com/rss/articles/CBMimwFBVV95cUxObU9FcnlKVHRQOUcwd2lfRTQ1WjBhY1hudzg5N2h6VjV3U0lsbDdNelB2SjhhbldRaVdhcFVpU1B6YkRlU0ZYSGNXNjUxRC1kZ09nS09fbTliN0JmY0FQV2Zkb29KOGtnckhjbFhFN2tlbjFmdlRqSW9RaTZyYWFEWDVNN3Z5TjNtNUxTSHVrN242b08yQmxRVDRqTdIBoAFBVV95cUxPblBEOUo0c0pMeXdieVNQbnRGcGZHLVNXdmtseUg3LXdTV29zTWpvUlRnUExQMzREdVhfQ2JTcC12UkRYS190dmxQZFl1X1A5VF9mUzZLSkl2MmZpbTdFWDAyQkJhaHZXRkduNmVCM1Y3TnUxWjZsQWEtWFgyWXYxSjlwNTczQTZwdTcwamxXU3RaZG1MNmFKTl9oMXZ1Y3NH?oc=5
+- India Beat Sri Lanka by 9 Wickets to Clinch ODI Series 2 | Akashvani News - News On AIR
+  India Beat Sri Lanka by 9 Wickets to Clinch ODI Series 2
+  🔗 https://news.google.com/rss/articles/CBMijAFBVV95cUxOZTdOQVY0Mi0zaGJKZjlOcTg0Y1RPc21BX2wwWjNDbG5MdGRmcEl4WDdyVnlkU2dKaV92b3U2UWlZemNaZXp0Q2t0M3hrbkVmZGh4alpSNkN1dUhZckw4cmFqaWFnRUxGVHlqRlJMQXBzQ0tBZjg0dXMwZ0VIZ0hXaFNxME02bnRQZEd6OA?oc=5
+
+- Company Director, 2 Others Surrender In Asansol Mine Blast Case - NDTV
+  Company Director, 2 Others Surrender In
+  🔗 https://news.google.com/rss/articles/CBMisAFBVV95cUxOdktlU3otbl92RjFaSjBIR1F1b3gzT00tNHdKbm44RkZDUDlhRmtjbnBIeThWM0QwNHpmSkdqUmxWRWgyQTQwNXlWalpyZEJwZG0yX1NpYzJxSDVNanh3VXQ0NTBoVlFfSXlJYTZkTDRJYTFFSWRrM2tqOGZqS0VKYkVuTVRRYW9ZNWpSZWJoZU1GZlJlaWZqOC1kSVBTLWRLdDVuSXdQRE1kbmlKZGcyc9IBuAFBVV95cUxPRXBqWEVvbGowVDByOEs3eEhlSEJvX2Q2UFZHRGlUalRNYWE1ZkhyT0MtRFJfdVlhWmYzOWRGTjFoQXpMVVV2bXZ3b0FhYURRNGdUak11NXltQWlsWTROckZJeDh2R25FOVNsTWVSWEVlT2dCMXNFaWdocTlvTG9nWEdBeWN4X0l1LWFyTFZja2NUZWRidlhZbURBM1lvb3E3ZzhiQmZZaTN4SDBSNjZHUmxQRVFHbmhD?oc=5
+
+- India News Live Updates, 19 December 2026: Bengal mine blast toll at 42, eight bodies yet to be brought out - The Indian Express
+  The Indian Express reports that 42 people were killed in the mine blast.
+  🔗 https://news.google.com/rss/articles/CBMi-AFBVV95cUxPeFQ5dC1qTWVTZWpZMGVuZ09NcHpKTFhVVG5wOWtsdGZhS2c4NExhLXNoVksxdDQ2TEZicEIzLXFBZl80X2h0YTRUaXFPOVcyVERPVFEwRDZJMl9tYWNHdi04UjBTTmU3WnRHaFAzbjR2cmlyUWZKYmlIanBVMEhleS1yR3ozOFhIUmIybVRNMVhqR1kxWnE4QnRDNEd4Qy1SN1liWDd2SjVEd0RmVml0SnZsaE9EMW1PRlgxYnF1N3F3eHdEMVYtVFZfSHd6M1pnWU1YM0M2YVJnd0NTT3l5QVZMVFFZYUVhSE9IdkhwMFM4Q3lvXzdpNtIB_wFBVV95cUxNOHhUQ0JPUTdkRmxIQk1mVU1MRTVwZkZrSklXTGVfUFhRd21wcXg5Q0JtdWpMZ29obVkxUVZQZ3BQRi1Pd3FfdUg2UFpLSldTRnd2ZVlmSC1aLTlSZW9OYW1fSjZ6QXhoV19WbGFFMEx3S25wQWFaTlVYOWFZaUxPRDJ2ZFJLRmVKU3dvMVF3VVFoWG93b2hMblIySGZJVHpZRm9adDNlVnlnZHFBeE4xOWlIWmpLSnVBdzQza29vb3dYaHJwYnZpbUdpMkROMVMzSmJWemRKU2xGdDdEcDBWZVByeC1pcGt3bVlhcTR2ZTJOamI3RFRCWkNzM3AteWM?oc=5
+
+- New-Age Tech Stocks Add $3.2 Bn In M-Cap This Week, Ather And Honasa Hit Fresh Highs
+  The startup IPO momentum picked up steam towards the fag end of 2026, with the world’s third largest startup ecosystem.
+  🔗 https://inc42.com/buzz/new-age-tech-stocks-add-3-2-bn-in-m-cap-this-week-ather-and-honasa-hit-fresh-highs/
+
+- Swiggy’s Year Of Fighting On Two Fronts
+  Swiggy entered 2026 with two businesses pulling in different directions. Its food-delivery operation was beginning to demonstrate that growth.
+  🔗 https://inc42.com/features/inside-swiggys-year-of-fighting-on-two-fronts/
+
+- NCPCR Proposes Age-Based Restrictions On Social Media, Gaming Platforms
+  The National Commission for Protection of Child Rights (NCPCR) has proposed a set of guidelines to regulate children's access to social media.
+  🔗 https://inc42.com/buzz/ncpcr-proposes-age-based-restrictions-on-social-media-gaming-platforms/
 
 - Now, Bank Of Maharashtra Hit By A Cybersecurity Breach, Begins Assessment
   State-owned Bank of Maharashtra has reported a cybersecurity incident and has initiated a detailed assessment to assess its extent.
@@ -168,85 +180,65 @@
   In 2026, Astrotalk used its profits to buy back shares from employees, turning the company into a unicorn in the process.
   🔗 https://inc42.com/features/indias-2026-unicorn-story-a-tale-of-unequal-fortunes/
 
-- NCLT Dismisses Paytm’s Insolvency Plea Against WinZO
-  The New Delhi bench of the National Company Law Tribunal (NCLT) has dismissed an insolvency petition filed by Paytm parent Winzo.
-  🔗 https://inc42.com/buzz/nclt-dismisses-paytms-insolvency-plea-against-winzo/
+- The Hidden Link Between India's Naval Strength And Your Monthly Expenses - NDTV
+  The Hidden Link Between India's Naval Strength And
+  🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxPa0diakFFWVZZRG10aWFBejZvUWdNdjZteUlQVllaVUZUZ1JSTTVTX0hZc0dub2JHVDBtS3puQzNxdE9XOWlSVjNRYUE2MVZPaXRBcFdvTWVEamNaZkdxM25MVTNKaVYtcGVISUM2QWtNN3JMT2lyampnanp0VnZmT0laUURhRUxTdExtZnNZMzh5b0p5LUJCZW1rMFFqUnlYTGR5dEhoUC1qRXVwajNRMTlNdURnZ9IBvgFBVV95cUxNckczZVlCRXhsTDhaRmxmS2Z1c3p5bXM1SDAtZEVFaHRyS094d2x5MzZNaGRVN2RFRE5Sem9NN2RySGNmWENYbnVqcHRSd1RVX3ZzOHFVR1QxeHRsMmlNNWpwTVNfV1dYVmVKU2pkTk9FNVpTX2xWNHlXOHV0cE50NVNlbGRNU2pNamx3UE5Pb0ZyNGI2VUxHc1hEaUFWeVlETUdNVkUwSHdqWmZFQWliU2xwZ3BNMnhsOFJMSlJR?oc=5
 
-- ‘Scale Fast And Leverage AI’: IFA Chief On How Indian Consumer Electronics Startups Can Compete With Giants
-  Indian consumer electronics brands are increasingly looking beyond the home turf, driven by a growing conviction to build global businesses.
-  🔗 https://inc42.com/buzz/healthcare-devices-home-appliances-to-lead-ai-disruption-in-2027-ifa-chief/
+- Focus on clean energy, sustainable mobility to build a strong India: VTU Vice-Chancellor - The Hindu
+  The VTU Vice-Chancellor has been in India since
+  🔗 https://news.google.com/rss/articles/CBMi6wFBVV95cUxQeHlPcnNQTHFhVXlTb3RpOGNjeHpER3hZM1RoaFdhX2ZIV3lEcnRoa2lsV1hpNFlvN3ZRLUpYZlAzSmk2SmRzRERoN2l2LVJCUmVsU0VrSmlKVm5pUkxRZU9oNmNNUXhpLXdOWlE0X0FYRURBOUt3cVhXUndRZ0N4eVNCY2Rtdmp3ak11cGxLenMyUmZoVDFpa3VDcUZ5bFM3WWlZa1lpUGlsUENFUFdWNWlFZ1J0U3QzSHd2MFRPaFJyVTItQWdUbkVCck1fb19ka2NQdTN0RDdfejRnVzdWWF9xaGFvcjNkbFQw0gHyAUFVX3lxTE1EcXVZV1djNG9KVVVDRXRER1NZeXN4MlpobzRhX1NxOE9VRm1zTGZSSjdKd3lUV2tBQWxYTjFtOXRkYU9QNnFzVGJ4Y1NCMWRoZ3dMSzRTQnZlZHZpVVR5OHJBdTZOX0hYWEhudXNpOVAzWU5PaVNlblRlbmJDa0lzZHF3azdEa2FwWllRS1dxTlJ6N2lXLUR6TkJmV0ZObzU4TUd5LUYzYkwwVFJEbjBLdmpTdEtxcEQtaHBMazlreVczRkxDZ3N0UXExUjlnVE95eURyRWZwQnpBRXZhLUo0UUYxYWdRZkR1dUlFdmplUWpR?oc=5
 
-- IPO-Bound Battery Smart Reports 50.5% Employee Attrition In FY26
-  Tiger Global-backed battery-swapping startup Battery Smart reported a permanent employee attrition rate of 50.5% in FY26.
-  🔗 https://inc42.com/buzz/ipo-bound-battery-smart-reports-50-5-employee-attrition-in-fy26/
+- India Beat Sri Lanka by 9 Wickets to Clinch ODI Series 2 | Akashvani News - News On AIR
+  India Beat Sri Lanka by 9 Wickets to Clinch ODI Series 2
+  🔗 https://news.google.com/rss/articles/CBMijAFBVV95cUxOZTdOQVY0Mi0zaGJKZjlOcTg0Y1RPc21BX2wwWjNDbG5MdGRmcEl4WDdyVnlkU2dKaV92b3U2UWlZemNaZXp0Q2t0M3hrbkVmZGh4alpSNkN1dUhZckw4cmFqaWFnRUxGVHlqRlJMQXBzQ0tBZjg0dXMwZ0VIZ0hXaFNxME02bnRQZEd6OA?oc=5
 
-- US court widens refund relief on Indian goods - News On AIR
-  US court widens refund relief on Indian
-  🔗 https://news.google.com/rss/articles/CBMie0FVX3lxTE5BZi1HZ3ZDMXZBQzB3ZEJ5RWJqSTFRQjhXeVJLSncwZ3FiVmNYSnNMUnJaM29OQXc5azk1Nm11bVVoWkJqTHN6M2lkWkpuM2I3OFJOdFhZZW0tT19tVC1tZmxtWklvMndWbGFRb0VySTJHczBsUnQ5Mmh2Zw?oc=5
+- Company Director, 2 Others Surrender In Asansol Mine Blast Case - NDTV
+  Company Director, 2 Others Surrender In
+  🔗 https://news.google.com/rss/articles/CBMisAFBVV95cUxOdktlU3otbl92RjFaSjBIR1F1b3gzT00tNHdKbm44RkZDUDlhRmtjbnBIeThWM0QwNHpmSkdqUmxWRWgyQTQwNXlWalpyZEJwZG0yX1NpYzJxSDVNanh3VXQ0NTBoVlFfSXlJYTZkTDRJYTFFSWRrM2tqOGZqS0VKYkVuTVRRYW9ZNWpSZWJoZU1GZlJlaWZqOC1kSVBTLWRLdDVuSXdQRE1kbmlKZGcyc9IBuAFBVV95cUxPRXBqWEVvbGowVDByOEs3eEhlSEJvX2Q2UFZHRGlUalRNYWE1ZkhyT0MtRFJfdVlhWmYzOWRGTjFoQXpMVVV2bXZ3b0FhYURRNGdUak11NXltQWlsWTROckZJeDh2R25FOVNsTWVSWEVlT2dCMXNFaWdocTlvTG9nWEdBeWN4X0l1LWFyTFZja2NUZWRidlhZbURBM1lvb3E3ZzhiQmZZaTN4SDBSNjZHUmxQRVFHbmhD?oc=5
 
-- BJP fumes over Rahul Gandhi’s ‘Rs 1.65 lakh shoes’ jibe at PM Modi: ‘Wants to be in news’ - The Indian Express
-  The Indian Express reports that Rahul Gandhi has criticised PM Modi's 'Rs 1.65
-  🔗 https://news.google.com/rss/articles/CBMizgFBVV95cUxOcFV3bmFsdlZaZHF2dVpySzY0VmI3d1JIeHV2c0FNQkk3TzFlOGRlTGZiTFRnQ0xsbnRwU3JuUFliOTctLXAtR09MMGRvTXQ4d2xiMXZHazRMdzVJYUJSMzFUcjNZYUotaklBaTdkWXR2SnhkdXotaFFSLTZ0UVVqcVhNWngzWkQ5QVp6RWxGQVhPaWFqenFkV29xbFpPeHFvTUVJYnNwSnVDS3dRdFhKNWl4MGtuMEU4N2FVNGxIQS1rcXFjRkNIUkV2UjVmQdIB1AFBVV95cUxQN0NNbHlsNEdwMl9SWUhxUl9DdmVhNk10UWJ6UTVaV00waWdPdjJ5TG1QUmN6blJ3WmhiMU1Ha2JPVkUzQXdDcHRuQWRuUkthbUFIRWFDWktPUjF1NXlHWFo1cEE4MG9GNkJobXhOdXlfdURJLVpBTUlsODYxT29LcEsxNXlpVmdES2tQb2xaX2VBdGE2V1hnS1E2MWMwMXhNWjRONldYZkhUU21xVUROZUlncHpibXEwOWVZemc2SWRKU09ma1VtbjIySE5haDY0ajVBdw?oc=5
+- India News Live Updates, 19 December 2026: Bengal mine blast toll at 42, eight bodies yet to be brought out - The Indian Express
+  The Indian Express reports that 42 people were killed in the mine blast.
+  🔗 https://news.google.com/rss/articles/CBMi-AFBVV95cUxPeFQ5dC1qTWVTZWpZMGVuZ09NcHpKTFhVVG5wOWtsdGZhS2c4NExhLXNoVksxdDQ2TEZicEIzLXFBZl80X2h0YTRUaXFPOVcyVERPVFEwRDZJMl9tYWNHdi04UjBTTmU3WnRHaFAzbjR2cmlyUWZKYmlIanBVMEhleS1yR3ozOFhIUmIybVRNMVhqR1kxWnE4QnRDNEd4Qy1SN1liWDd2SjVEd0RmVml0SnZsaE9EMW1PRlgxYnF1N3F3eHdEMVYtVFZfSHd6M1pnWU1YM0M2YVJnd0NTT3l5QVZMVFFZYUVhSE9IdkhwMFM4Q3lvXzdpNtIB_wFBVV95cUxNOHhUQ0JPUTdkRmxIQk1mVU1MRTVwZkZrSklXTGVfUFhRd21wcXg5Q0JtdWpMZ29obVkxUVZQZ3BQRi1Pd3FfdUg2UFpLSldTRnd2ZVlmSC1aLTlSZW9OYW1fSjZ6QXhoV19WbGFFMEx3S25wQWFaTlVYOWFZaUxPRDJ2ZFJLRmVKU3dvMVF3VVFoWG93b2hMblIySGZJVHpZRm9adDNlVnlnZHFBeE4xOWlIWmpLSnVBdzQza29vb3dYaHJwYnZpbUdpMkROMVMzSmJWemRKU2xGdDdEcDBWZVByeC1pcGt3bVlhcTR2ZTJOamI3RFRCWkNzM3AteWM?oc=5
 
-- What Harish Salve Told US Tech Giant That Tried To Censor PM Modi's Speech - NDTV
-  What Harish Salve Told US Tech Giant That T
-  🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxQaDVKQ0NRSG9XVHdyWkZEQjhBRUMxM1dIQW41M3Rzdm5qZWxiVkV0UlRDWFpnSGZfT0ItamUtZ1VWYWNMa2F2RzM4WmhxYjdEbGdIZE9DOXgxb2V3UEhoSURFaE9TeWU5T0tiQWdFUzk2MXFpMTRYLU5qandHbUdNTW82SE9FcTZQNlZXekZUZDB4ZkFJaWs0Ry0tUlNEWGNlYWNSbHdpNXRRSU5fZVFXbnVDaljSAbwBQVVfeXFMT0hfV0ZHODJCTVBGbkZQVzRFVUI1c1NGeVdseEhadGVzT3lDQWdIOUFNc21PRUxudDg4ZW55cGpjUmhBSVFOd2tZMV9TZm9pMXZsa2dRb2NXVFBvU1NoMXpiOFMtQlNXOEJUdUQxNGV5YlR5c0stTUJoUmYyd04zV1hFVVVMZDFMU01zaXprT1BRQ01oNE9icHh3UjBuc2ZLU0ZtM3Fna0hwMF95Q3Qwc1Nvb2dlODFodENJTFc?oc=5
+- The Hidden Link Between India's Naval Strength And Your Monthly Expenses - NDTV
+  The Hidden Link Between India's Naval Strength And
+  🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxPa0diakFFWVZZRG10aWFBejZvUWdNdjZteUlQVllaVUZUZ1JSTTVTX0hZc0dub2JHVDBtS3puQzNxdE9XOWlSVjNRYUE2MVZPaXRBcFdvTWVEamNaZkdxM25MVTNKaVYtcGVISUM2QWtNN3JMT2lyampnanp0VnZmT0laUURhRUxTdExtZnNZMzh5b0p5LUJCZW1rMFFqUnlYTGR5dEhoUC1qRXVwajNRMTlNdURnZ9IBvgFBVV95cUxNckczZVlCRXhsTDhaRmxmS2Z1c3p5bXM1SDAtZEVFaHRyS094d2x5MzZNaGRVN2RFRE5Sem9NN2RySGNmWENYbnVqcHRSd1RVX3ZzOHFVR1QxeHRsMmlNNWpwTVNfV1dYVmVKU2pkTk9FNVpTX2xWNHlXOHV0cE50NVNlbGRNU2pNamx3UE5Pb0ZyNGI2VUxHc1hEaUFWeVlETUdNVkUwSHdqWmZFQWliU2xwZ3BNMnhsOFJMSlJR?oc=5
 
-- "Attention-Seeking": BJP Hits Back At Rahul Gandhi Over Attack On PM Modi's Shoes - NDTV
-  "Attention-Seeking": BJP Hits Back At
-  🔗 https://news.google.com/rss/articles/CBMi6gFBVV95cUxQOEcwWEZPZTR0VUdVMnk4a2d4eE1CaklkQTJHaW83R3VYNFNBWlNXRTZVdE5fRXRGZS1QX0MtR3pIYkFFOG9OZWZIaXZTRmlyRVRSWl8wdDdlSVpPLTBiVzBKR19KSVFCY1c0Ql9wZXFHN1Zsb3lTUm5NM1hsbWh3SW1zc2YzbXNFdmZ2eEdabEd6UWxUY2QyaEk0T0pRSzdCOGRFNFFQaHlyMWtxZDJGbUlQX0VmS0t6elBXbkhMbnl0eDJBY19NbGVZMHhLZGZfOGR2eEVMdjA2RjBZQTF1dGEtaTNNUlBLMVHSAfIBQVVfeXFMUDg1UzJSMTdFazBja201Zy1tZ09ObW9YOXAycy1MZnVpZXhpdUZwNi1ySmdEYzcta0t1SkQ1Y0NGTE1nSW0tMlM4TEM3SFkzRVBUdkdYeEduYzlHY0p4eVBlVm1XUUtGeWVKR0t3aHdFeFBLRXV5bnNrRTZldC1zZ3hCU1dLZW5KcVJ3SVVMUEdya2x6ZF9LemVuS2xQRlBwR0FLaDBFelVBUmlzS25fa2djTVNEZ1l3ZkV1Um5Nc25ISXB3Ui1uYlpTN0lnWmdKb0JlNWdEd3dmN2tVMFgzYjVwLVBVQVFDOVhYeUUzVXE2anc?oc=5
+- Focus on clean energy, sustainable mobility to build a strong India: VTU Vice-Chancellor - The Hindu
+  The VTU Vice-Chancellor has been in India since
+  🔗 https://news.google.com/rss/articles/CBMi6wFBVV95cUxQeHlPcnNQTHFhVXlTb3RpOGNjeHpER3hZM1RoaFdhX2ZIV3lEcnRoa2lsV1hpNFlvN3ZRLUpYZlAzSmk2SmRzRERoN2l2LVJCUmVsU0VrSmlKVm5pUkxRZU9oNmNNUXhpLXdOWlE0X0FYRURBOUt3cVhXUndRZ0N4eVNCY2Rtdmp3ak11cGxLenMyUmZoVDFpa3VDcUZ5bFM3WWlZa1lpUGlsUENFUFdWNWlFZ1J0U3QzSHd2MFRPaFJyVTItQWdUbkVCck1fb19ka2NQdTN0RDdfejRnVzdWWF9xaGFvcjNkbFQw0gHyAUFVX3lxTE1EcXVZV1djNG9KVVVDRXRER1NZeXN4MlpobzRhX1NxOE9VRm1zTGZSSjdKd3lUV2tBQWxYTjFtOXRkYU9QNnFzVGJ4Y1NCMWRoZ3dMSzRTQnZlZHZpVVR5OHJBdTZOX0hYWEhudXNpOVAzWU5PaVNlblRlbmJDa0lzZHF3azdEa2FwWllRS1dxTlJ6N2lXLUR6TkJmV0ZObzU4TUd5LUYzYkwwVFJEbjBLdmpTdEtxcEQtaHBMazlreVczRkxDZ3N0UXExUjlnVE95eURyRWZwQnpBRXZhLUo0UUYxYWdRZkR1dUlFdmplUWpR?oc=5
 
-- Mercedes-Benz reveals post-India-EU FTA Car Prices - Autocar India
-  Mercedes-Benz reveals
-  🔗 https://news.google.com/rss/articles/CBMimwFBVV95cUxObU9FcnlKVHRQOUcwd2lfRTQ1WjBhY1hudzg5N2h6VjV3U0lsbDdNelB2SjhhbldRaVdhcFVpU1B6YkRlU0ZYSGNXNjUxRC1kZ09nS09fbTliN0JmY0FQV2Zkb29KOGtnckhjbFhFN2tlbjFmdlRqSW9RaTZyYWFEWDVNN3Z5TjNtNUxTSHVrN242b08yQmxRVDRqTdIBoAFBVV95cUxPblBEOUo0c0pMeXdieVNQbnRGcGZHLVNXdmtseUg3LXdTV29zTWpvUlRnUExQMzREdVhfQ2JTcC12UkRYS190dmxQZFl1X1A5VF9mUzZLSkl2MmZpbTdFWDAyQkJhaHZXRkduNmVCM1Y3TnUxWjZsQWEtWFgyWXYxSjlwNTczQTZwdTcwamxXU3RaZG1MNmFKTl9oMXZ1Y3NH?oc=5
+- India Beat Sri Lanka by 9 Wickets to Clinch ODI Series 2 | Akashvani News - News On AIR
+  India Beat Sri Lanka by 9 Wickets to Clinch ODI Series 2
+  🔗 https://news.google.com/rss/articles/CBMijAFBVV95cUxOZTdOQVY0Mi0zaGJKZjlOcTg0Y1RPc21BX2wwWjNDbG5MdGRmcEl4WDdyVnlkU2dKaV92b3U2UWlZemNaZXp0Q2t0M3hrbkVmZGh4alpSNkN1dUhZckw4cmFqaWFnRUxGVHlqRlJMQXBzQ0tBZjg0dXMwZ0VIZ0hXaFNxME02bnRQZEd6OA?oc=5
 
-- US court widens refund relief on Indian goods - News On AIR
-  US court widens refund relief on Indian
-  🔗 https://news.google.com/rss/articles/CBMie0FVX3lxTE5BZi1HZ3ZDMXZBQzB3ZEJ5RWJqSTFRQjhXeVJLSncwZ3FiVmNYSnNMUnJaM29OQXc5azk1Nm11bVVoWkJqTHN6M2lkWkpuM2I3OFJOdFhZZW0tT19tVC1tZmxtWklvMndWbGFRb0VySTJHczBsUnQ5Mmh2Zw?oc=5
+- Company Director, 2 Others Surrender In Asansol Mine Blast Case - NDTV
+  Company Director, 2 Others Surrender In
+  🔗 https://news.google.com/rss/articles/CBMisAFBVV95cUxOdktlU3otbl92RjFaSjBIR1F1b3gzT00tNHdKbm44RkZDUDlhRmtjbnBIeThWM0QwNHpmSkdqUmxWRWgyQTQwNXlWalpyZEJwZG0yX1NpYzJxSDVNanh3VXQ0NTBoVlFfSXlJYTZkTDRJYTFFSWRrM2tqOGZqS0VKYkVuTVRRYW9ZNWpSZWJoZU1GZlJlaWZqOC1kSVBTLWRLdDVuSXdQRE1kbmlKZGcyc9IBuAFBVV95cUxPRXBqWEVvbGowVDByOEs3eEhlSEJvX2Q2UFZHRGlUalRNYWE1ZkhyT0MtRFJfdVlhWmYzOWRGTjFoQXpMVVV2bXZ3b0FhYURRNGdUak11NXltQWlsWTROckZJeDh2R25FOVNsTWVSWEVlT2dCMXNFaWdocTlvTG9nWEdBeWN4X0l1LWFyTFZja2NUZWRidlhZbURBM1lvb3E3ZzhiQmZZaTN4SDBSNjZHUmxQRVFHbmhD?oc=5
 
-- BJP fumes over Rahul Gandhi’s ‘Rs 1.65 lakh shoes’ jibe at PM Modi: ‘Wants to be in news’ - The Indian Express
-  The Indian Express reports that Rahul Gandhi has criticised PM Modi's 'Rs 1.65
-  🔗 https://news.google.com/rss/articles/CBMizgFBVV95cUxOcFV3bmFsdlZaZHF2dVpySzY0VmI3d1JIeHV2c0FNQkk3TzFlOGRlTGZiTFRnQ0xsbnRwU3JuUFliOTctLXAtR09MMGRvTXQ4d2xiMXZHazRMdzVJYUJSMzFUcjNZYUotaklBaTdkWXR2SnhkdXotaFFSLTZ0UVVqcVhNWngzWkQ5QVp6RWxGQVhPaWFqenFkV29xbFpPeHFvTUVJYnNwSnVDS3dRdFhKNWl4MGtuMEU4N2FVNGxIQS1rcXFjRkNIUkV2UjVmQdIB1AFBVV95cUxQN0NNbHlsNEdwMl9SWUhxUl9DdmVhNk10UWJ6UTVaV00waWdPdjJ5TG1QUmN6blJ3WmhiMU1Ha2JPVkUzQXdDcHRuQWRuUkthbUFIRWFDWktPUjF1NXlHWFo1cEE4MG9GNkJobXhOdXlfdURJLVpBTUlsODYxT29LcEsxNXlpVmdES2tQb2xaX2VBdGE2V1hnS1E2MWMwMXhNWjRONldYZkhUU21xVUROZUlncHpibXEwOWVZemc2SWRKU09ma1VtbjIySE5haDY0ajVBdw?oc=5
+- India News Live Updates, 19 December 2026: Bengal mine blast toll at 42, eight bodies yet to be brought out - The Indian Express
+  The Indian Express reports that 42 people were killed in the mine blast.
+  🔗 https://news.google.com/rss/articles/CBMi-AFBVV95cUxPeFQ5dC1qTWVTZWpZMGVuZ09NcHpKTFhVVG5wOWtsdGZhS2c4NExhLXNoVksxdDQ2TEZicEIzLXFBZl80X2h0YTRUaXFPOVcyVERPVFEwRDZJMl9tYWNHdi04UjBTTmU3WnRHaFAzbjR2cmlyUWZKYmlIanBVMEhleS1yR3ozOFhIUmIybVRNMVhqR1kxWnE4QnRDNEd4Qy1SN1liWDd2SjVEd0RmVml0SnZsaE9EMW1PRlgxYnF1N3F3eHdEMVYtVFZfSHd6M1pnWU1YM0M2YVJnd0NTT3l5QVZMVFFZYUVhSE9IdkhwMFM4Q3lvXzdpNtIB_wFBVV95cUxNOHhUQ0JPUTdkRmxIQk1mVU1MRTVwZkZrSklXTGVfUFhRd21wcXg5Q0JtdWpMZ29obVkxUVZQZ3BQRi1Pd3FfdUg2UFpLSldTRnd2ZVlmSC1aLTlSZW9OYW1fSjZ6QXhoV19WbGFFMEx3S25wQWFaTlVYOWFZaUxPRDJ2ZFJLRmVKU3dvMVF3VVFoWG93b2hMblIySGZJVHpZRm9adDNlVnlnZHFBeE4xOWlIWmpLSnVBdzQza29vb3dYaHJwYnZpbUdpMkROMVMzSmJWemRKU2xGdDdEcDBWZVByeC1pcGt3bVlhcTR2ZTJOamI3RFRCWkNzM3AteWM?oc=5
 
-- What Harish Salve Told US Tech Giant That Tried To Censor PM Modi's Speech - NDTV
-  What Harish Salve Told US Tech Giant That T
-  🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxQaDVKQ0NRSG9XVHdyWkZEQjhBRUMxM1dIQW41M3Rzdm5qZWxiVkV0UlRDWFpnSGZfT0ItamUtZ1VWYWNMa2F2RzM4WmhxYjdEbGdIZE9DOXgxb2V3UEhoSURFaE9TeWU5T0tiQWdFUzk2MXFpMTRYLU5qandHbUdNTW82SE9FcTZQNlZXekZUZDB4ZkFJaWs0Ry0tUlNEWGNlYWNSbHdpNXRRSU5fZVFXbnVDaljSAbwBQVVfeXFMT0hfV0ZHODJCTVBGbkZQVzRFVUI1c1NGeVdseEhadGVzT3lDQWdIOUFNc21PRUxudDg4ZW55cGpjUmhBSVFOd2tZMV9TZm9pMXZsa2dRb2NXVFBvU1NoMXpiOFMtQlNXOEJUdUQxNGV5YlR5c0stTUJoUmYyd04zV1hFVVVMZDFMU01zaXprT1BRQ01oNE9icHh3UjBuc2ZLU0ZtM3Fna0hwMF95Q3Qwc1Nvb2dlODFodENJTFc?oc=5
+- The internet failed as a social technology - by Noah Smith - Noahpinion
+  The internet failed as a social technology - by
+  🔗 https://news.google.com/rss/articles/CBMifEFVX3lxTE5hTlkwQjAxN0UwWEpPaDBlSWREZG42cHp3Y3FFczN0Q1RieFdyenlsYl9XU0xvbkxwM2M1cGdzMDl3MXZzQkE4bjFsSVBJSl9TaHNDUWwxLUtBQ2l2Z2xtX2pHWHJrVFhzV0laZW92RlpyZUdkY2FOZGlMb1Q?oc=5
 
-- "Attention-Seeking": BJP Hits Back At Rahul Gandhi Over Attack On PM Modi's Shoes - NDTV
-  "Attention-Seeking": BJP Hits Back At
-  🔗 https://news.google.com/rss/articles/CBMi6gFBVV95cUxQOEcwWEZPZTR0VUdVMnk4a2d4eE1CaklkQTJHaW83R3VYNFNBWlNXRTZVdE5fRXRGZS1QX0MtR3pIYkFFOG9OZWZIaXZTRmlyRVRSWl8wdDdlSVpPLTBiVzBKR19KSVFCY1c0Ql9wZXFHN1Zsb3lTUm5NM1hsbWh3SW1zc2YzbXNFdmZ2eEdabEd6UWxUY2QyaEk0T0pRSzdCOGRFNFFQaHlyMWtxZDJGbUlQX0VmS0t6elBXbkhMbnl0eDJBY19NbGVZMHhLZGZfOGR2eEVMdjA2RjBZQTF1dGEtaTNNUlBLMVHSAfIBQVVfeXFMUDg1UzJSMTdFazBja201Zy1tZ09ObW9YOXAycy1MZnVpZXhpdUZwNi1ySmdEYzcta0t1SkQ1Y0NGTE1nSW0tMlM4TEM3SFkzRVBUdkdYeEduYzlHY0p4eVBlVm1XUUtGeWVKR0t3aHdFeFBLRXV5bnNrRTZldC1zZ3hCU1dLZW5KcVJ3SVVMUEdya2x6ZF9LemVuS2xQRlBwR0FLaDBFelVBUmlzS25fa2djTVNEZ1l3ZkV1Um5Nc25ISXB3Ui1uYlpTN0lnWmdKb0JlNWdEd3dmN2tVMFgzYjVwLVBVQVFDOVhYeUUzVXE2anc?oc=5
+- These 10 charts show what changed in AI in 2026 - MIT Technology Review
+  These 10 charts show what changed in AI in 20
+  🔗 https://news.google.com/rss/articles/CBMidkFVX3lxTE85dzMwSGRqd1BQUWZXQVRicm5RT0M5YXlsNG8wc0RXN1BVV3BuQ0pyRXpFTEdaNUExYUMtejVvZkdkZWREQkkyS1JjdTd5bHdGOXNqeEg4clJFSXZmcGZtSW9WaWNwRXJYV1R3NFRyRjNBbW5QWHfSAXtBVV95cUxObkZ3LXh6QlNoOVRubWdtSDV4UE1jNXYwN08yUWxseXg3TF9oV254LTlIZFNidm9na0xaT3lrTmpJRUFIWHhXRDRxZjFhcEgxSDVNandHc3JaSXk3TXJsakNyV3NqTm5OX2FGd3BIaUo4NzUyaFJNUzk5Slk?oc=5
 
-- Mercedes-Benz reveals post-India-EU FTA Car Prices - Autocar India
-  Mercedes-Benz reveals
-  🔗 https://news.google.com/rss/articles/CBMimwFBVV95cUxObU9FcnlKVHRQOUcwd2lfRTQ1WjBhY1hudzg5N2h6VjV3U0lsbDdNelB2SjhhbldRaVdhcFVpU1B6YkRlU0ZYSGNXNjUxRC1kZ09nS09fbTliN0JmY0FQV2Zkb29KOGtnckhjbFhFN2tlbjFmdlRqSW9RaTZyYWFEWDVNN3Z5TjNtNUxTSHVrN242b08yQmxRVDRqTdIBoAFBVV95cUxPblBEOUo0c0pMeXdieVNQbnRGcGZHLVNXdmtseUg3LXdTV29zTWpvUlRnUExQMzREdVhfQ2JTcC12UkRYS190dmxQZFl1X1A5VF9mUzZLSkl2MmZpbTdFWDAyQkJhaHZXRkduNmVCM1Y3TnUxWjZsQWEtWFgyWXYxSjlwNTczQTZwdTcwamxXU3RaZG1MNmFKTl9oMXZ1Y3NH?oc=5
+- Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown - The Guardian
+  Leading Google AI researcher resigns, warning of ‘
+  🔗 https://news.google.com/rss/articles/CBMikgFBVV95cUxPUDlLeE5pcXFvZ0NlbzB6NFBVVXhLRGlhTWs4Nl9VS0xKSHktdzgyS0pNRkNCb01ZVjJnT3Y3NTBDejdZemF2MERicy0tRXlUb1RwV1c1MmE2a1RsdXRNNGxBdXppenUwbjlhUWNVLXVpMS1ZaWpkMDJPaVFBekk3ZWF2UGZGNlBZazFhQVJYVlItZw?oc=5
 
-- Buy HDFC Bank; target of Rs 1,850: ICICI Securities
-  ICICI Securities is bullish on HDFC Bank has recommended buy rating on the stock with a target price of Rs 1,850.
-  🔗 https://www.moneycontrol.com/news/recommendations/buy-hdfc-bank-targetrs-1850-icici-securities_17531671.html
+- Young people fear AI is taking their jobs. Mounting evidence suggests they're right - Reuters
+  Young people fear AI is taking their jobs. Mounting
+  🔗 https://news.google.com/rss/articles/CBMizwFBVV95cUxQS3U5U2U0TmN1ZXVMVjNOZHBrbEE3dWY3SDNaSHUwSGlSN2JrQkFPWFBtbURjZ0UtSUp5TVh6QlplZk92SnFGZHNubHJ2eE04WHl6aWRaZm9TeUVsVkhjQ1ptUXJwN2trcDR3QVJSXzljdDltV2xDdmFZSkYzcmkwa1I0TTNMc1FIOFVwZjY5U3U5S0ZkOTFrM1h3aS01N3BqRTB5T182VERqQi1uckNYaXZLU2VMejVXNmNFd1FWOE5sSG90RmM0emEyWW1IQ00?oc=5
 
-- Buy Tejas Networks; target of Rs 1100: Emkay Global Financial
-  Emkay Global Financial is bullish on Tejas Networks has recommended buy rating on the stock with a target price of Rs 1100.
-  🔗 https://www.moneycontrol.com/news/recommendations/buy-tejas-networks-targetrs-1100-emkay-global-financial_17531621.html
-
-- Buy Bajaj Finance; target of Rs 9000: Emkay Global Financial
-  Emkay Global Financial is bullish on Bajaj Finance has recommended buy rating on the stock with a target price of Rs 9000.
-  🔗 https://www.moneycontrol.com/news/recommendations/buy-bajaj-finance-targetrs-9000-emkay-global-financial_17531641.html
-
-- Buy Bajaj Finance; target of Rs 9000: Emkay Global Financial
-  Emkay Global Financial is bullish on Bajaj Finance has recommended buy rating on the stock with a target price of Rs 9000.
-  🔗 https://www.moneycontrol.com/news/recommendations/buy-bajaj-finance-targetrs-9000-emkay-global-financial_17531631.html
-
-- Reduce Persistent Systems; target of Rs 3700: Emkay Global Financial
-  Emkay Global Financial recommended reduce rating on Persistent Systems with a target price of Rs 3700.
-  🔗 https://www.moneycontrol.com/news/recommendations/reduce-persistent-systems-targetrs-3700-emkay-global-financial_17531581.html
-
-- Theatres stare at another weak quarter, PVR Inox likely to report loss in Q4 due to dull content
-  PVR Inox#39;s performance in the March quarter will remain muted due to decline in ticket prices because of discounts. Big-budget movies not doing as per expectations including Fighter; and lower ad revenue as well as occupancy levels
-  🔗 https://www.moneycontrol.com/news/technology/theatres-stare-at-another-weak-quarter-pvr-inox-likely-to-report-lossq4-due-to-dull-content_17530321.html
-
-- India travel trends: Search for spiritual destinations surges 97%, Delhi scores high in inquiries
-  People taking more than three trips per year has grown by 25 percent in 2023 as compared to 2019.
-  🔗 https://www.moneycontrol.com/news/technology/india-travel-trends-search-for-spiritual-destinations-surges-97-delhi-scores-highinquiries_17530161.html
+- Why is the world fighting over AI chips? - Al Jazeera
+  The world is fighting over AI chips
+  🔗 https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ0FibFZKdUFkOEc5RU13eUdHR1Awd3dPeENPdUhQWXlOOF9wVXVrMjg0bGkydlRaRjNzQWpsYi1ZcEh1ZVdpaW90aWRDR2ZjaUxVbmVwZUxDb2w3UGRHZnJZcU05cW9DVzU3SW9GSzBVUm9MSjZDd3VTZkhhYlk0bWRZZXdzN2htTWdyR9IBkgFBVV95cUxPR3JLc3dRR1dHNWpoNEhESWdJZllfbURTUUloMVI1Mkk2QXhSYS1LTDdmelV4Nkp3QUs3YWRWRmFCcWFSMzUxM09mMU9nSnVBdXlfZW1WWGp5c2NNZ3BjNkg1eTNCRjZtZm9sRHh3TlF5Zm1HaWVZODQ5V09sZEowOTI5Z3RVanlnS05Oc0gwNll3QQ?oc=5
 
 
-_Last updated: 2026-12-19 11:27:17 UTC_
+_Last updated: 2026-12-19 16:29:40 UTC_
