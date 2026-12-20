@@ -1,24 +1,24 @@
 # 📰 Daily News Summaries
 
-- India, Sri Lanka resume negotiations on proposed ETCA & Bilateral Investment Treaty - News On AIR
-  India, Sri Lanka resume negotiations on proposed ETCA &
-  🔗 https://news.google.com/rss/articles/CBMiqgFBVV95cUxOd0cwbVgwQkJtUGVhN0Nab01KT1RNbGhFejFjblhXcHM1NGdKNVZkRnVVd1BXMm9jZzdSZWU4TjZPd1JCOXhhanR0MTMxZC10blNpLU04dGFYd3pKT2w3SWJDdGF4OXVmcFdzbVEtclJHUVZQaVpOX2lQb1oxcXZMNTZkQ1VxUDVJN0ZSUkRqbnJkNDhMLTM2X2oxajdoX2RLbzFYRU8weU05dw?oc=5
+- India defeat South Africa in 2nd ODI to take unassailable 2-0 lead in 3 | Akashvani News - News On AIR
+  India defeat South Africa in 2nd ODI to take unassailable 2-0
+  🔗 https://news.google.com/rss/articles/CBMirwFBVV95cUxQRGFDNVUzRnFmR0dyajhPOGVDR0hCTEhUTEVTSlN3aS1CMC1hWE1TOV9hSVhfbGNtemNpRHdtQ2E4NmV3amxQSExXZjdZTHhqd1BCNGd1MWt1dHVVUTk3VTVxcU1oRlpvSWNRQTFfODRFdXRaYjg3S0RNa1hmSU5VMXdZV3Y2bGpfel9ZZHM2WjFpeDRCRncxVHViR2hOSmNWMllJRXVibXE5eWNqRVlV?oc=5
 
-- Delhi court directs police to register FIR over Sonia Gandhi’s electoral roll inclusion before acquiring Indian citizenship - The Hindu
-  Delhi court directs police to register FIR over Sonia Gandhi’s electoral roll
-  🔗 https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUXg1UEhQYkFuSDQ3bmR3NDFZVkRoa19QQWRiRlh5c3owTGY3VDhfTndIX3pPeGFxZGUtd1dZTDVtazZXOUVxa1hoZGpUR3c5WktRQjZkcTNfNUhpZUtiN1k3YkhTaEJwWnBaUW9lTkN5RnBmUExYMjRlWG81aXd0XzlxN3V3NTZfZ3lLQWNUWXZlR3h0cmVXSERVck9uYjNBVEpYRzdGaXBtWjJVdFU4TnhnZmx2b3UzRGd6RmpPRVY0a3NhMFNPOGxEb0tfZ3ZfUEVrV0ZETEtCLUFhbXNQbVZmeE_SAesBQVVfeXFMTnJwazdMWHVGM1VfQ3RjNmFmMmE0SFYwZGYxb04xSE5TQzA0ZnFJTUkwRnpLOXVqNmFxRDhjeXYxYUFPdnZ4UkpLNkVBVnNtZ1dPSGZ1WXIwLU82OUtHUDJTY3RXVlc4T1V2eE9CQU5UbkplQ0lCT0dyNzZUd1BtQWNRcUY1R1RkWlV2QnRMZXJTbGtqU1F6cVlnVUJaLTBlVFBWcG5MR2hsODFsSjZ3ZGVxN2pScGtwTEg5azZmMG9pblBjR1JhWktPZ3g1ZkxURXBVZFU0M01SZzFXaXlHMnQyQkRTZWpBekZiSQ?oc=5
+- 'False And Baseless': India Border Force Rebuffs Pak's 'Civilian Killed' Claim - NDTV
+  'False And Baseless': India Border Force
+  🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxPSlBMakoybEZuQ3lSV05kNExDbVRQMTVMeDJRR211eGVPcXpBcGVRWVM2Mk11N2FMUE9fbkxPeFdtd0RVc1JIdU9sVzJrUXpaeEJjazBGVExtdF9pVkxKamprZDJHcVhaRGhhR0ZKcXR1V000Ukx0bEVlREZybFkyeGJvS1JlZ1JtUHFnWTFON0ttYnNsalZzamx6Q1AyTnBJTWJlTmNsWTJ2dWpBOVkxaFdQUdIBuwFBVV95cUxOc1pRZFB4TFRCRndZUEZ3eUVsMGxhZWwzOHJWZlZEc3NhaE1LamdLTGpCU3BmZktOMEVMNFEzTmN4UFhUMjh3RnRBVU52Q2F3dHozZVB0aVFxRmxDSU9kUDdPajZ0RXF1dVptLU9ZT1Y1M1VZMnNVYkphVXZtQk5BcmlKcld6aWlsbEZPLUMxZUpCYmhwVUZHTmRFX3ZQbWFlZUY3U1ZPQVpZNTYxQUw3VkxRdzZ3VFljeERZ?oc=5
 
-- Voter Before Citizen? FIR Against Sonia Gandhi After Delhi Court Order - NDTV
-  The Delhi High Court has ordered a probe into
-  🔗 https://news.google.com/rss/articles/CBMizAFBVV95cUxNZGg4MUZnazZTd05WQS16c3FwNUNHWmxuSzdtYjlJenE4UG5yVFJJTm5ZR2tZLVNBN3ZYbmhkWDNnUTNoNmtqXzV6eE9LSm90QVNldWlXdWhIWUxLeGVjMVEzcE5TM3BxY0QxUjZ2MVJQZGVSUE03REJEejI4b2k3dzJyN194Q0V0Z2xWTVdZczBYWFZNNW9QRU4yWkMtNzRIREZkNzZrM1A2S011YTdGVUQ2MTJ6R05ob2tHc2o0NmNvSmNMWWg0YU9MWk3SAdQBQVVfeXFMT0ZHT0FsMVNRR3poUW50WXM2OUhyMnB4ckdLQWlGLWJmRlFFVGRiZGMyQVJGTTF5dDd0cWk4RkNDbUxwd052MkxVZ1UxTjdnbVI2bWMza21UOW5HSDRrQUZsSTE1SV9WR05xem1qaDdYdE9YZ1hPNVZGZTVteFc5TlQtemFITFNpUUw5M3c3Nk9LdWVKSzZackR1QXd1X2hKaGJyWDVWcVllS29SMjlhZGYtcEM1aGhJWEJmeExPal96UTJ2cXFMaTBDenE3dDAyei1lMHk?oc=5
+- Time to prepare a different kind of military: CDS Gen NS Raja Subramani - The Times of India
+  Time to prepare a different kind of military: CDS Gen NS Raj
+  🔗 https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSVFFdGhYSnJ2c2V5MFo3b21UZUNaWXVTSHJVT2RTQmN3bThYMUY5VU9iN1lJS2hwM055RVJJVjhKVElGUzdtN1hpSmJBOEMwcGhRUlY3bWZjZERMaUN6ZUtyT2laZ1N4N1Z2blpjQXViX20yWF9KY3NNcDdNWG92ZmZtazBod2o2WWdoZks2ZktuMUp4VkZyNlVzSGtHMEpyYmtzeGNza0JYajRDYnZXbGxmamJCemc1Ukl6amJrQk9ZVzJyS2N4dG5WNmNGYmRfYXZwM3dRWVE3TDg5Q2fSAeMBQVVfeXFMTmlrYzljTVM1YVR2a3MxTFlvcERyOUNtb1otc2thbzZuV1Z2eGpEQk9YbWlCSW9ONzAtOXVtRkpQWkFaRDVxMllfbS1uQ0J6UWdGX1Y4QngzdDh4aGtHdWpvUjFiY0twZVJCMXM4aW0yeElQTC02OWdKcWRNdS1lRlFidXpUZGlsbEpOalJxZkUxRWhRUWw3b09SUXdxVy1WS0RFMTVvRW5jb0Frd29WUnB2VzlNX1p0VERvUi1FZDhsbU16NEdJTFBkMnVBdW1LeDFjcTVxdGozN2ZNZ3J1R3NYcTA?oc=5
 
-- What a Delhi court said while ordering FIR against Sonia Gandhi in electoral rolls case - The Indian Express
-  What a Delhi court said while ordering FIR against Sonia Gandhi in electoral rolls case
-  🔗 https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVjdPMWRxOHJYR2xWMlozS2ZzbGNYQkw4WE0tU0VRV05JSm9HckY4RXdXeUpnVE9sRzBfdnlWUURocXVzQWFFSHZua3JjRE0yal9HdE9lMnB3VXRDdWc4bzZvUV81VERmekpFYXQ2aXhwS0lqckZoWXFaMUFkcllvb0lOaTc5T05BLUt2Y3M2WG12c3p1aWJpNFhhdG9tRC1JU2ZQYVlmdGFtM1FFLVBidEgtXzZoR3NwU0wydVpzZ01OTVNEMUU3T0RhQUFyeWFEZVVUNdIB2wFBVV95cUxOY0xJLTZFc3ZDVFZad2o4U1FMc1d2NmpaNzU2NFlWcEVWLVBZdTRISzNSYVVlRGp3dVg4bXhPUklrWVRyaXREbEN1Y3F1eTZQdnFJTUxORVRHUFVGQ2dfM0R1U29OOWh1TEU4VW5NOVhiRnNuV2RDOUZHank5UkZVWDQzV1RqZHhjZGl3R3JaSGRzYlJURHJ4RE1DLUhRNi00U2o0U3VXZTJGdXN5a0NYbUl0ZEFmQWhRbkZBZHdieVJaRkFJdlNZNy1NWHc5c1BMa2RTb2lwZS1pcU0?oc=5
+- India News Live Updates, 19 December 2026: Bengal mine blast toll at 42, eight bodies yet to be brought out - The Indian Express
+  The Indian Express reports that 42 people were killed in the mine blast.
+  🔗 https://news.google.com/rss/articles/CBMi-AFBVV95cUxPeFQ5dC1qTWVTZWpZMGVuZ09NcHpKTFhVVG5wOWtsdGZhS2c4NExhLXNoVksxdDQ2TEZicEIzLXFBZl80X2h0YTRUaXFPOVcyVERPVFEwRDZJMl9tYWNHdi04UjBTTmU3WnRHaFAzbjR2cmlyUWZKYmlIanBVMEhleS1yR3ozOFhIUmIybVRNMVhqR1kxWnE4QnRDNEd4Qy1SN1liWDd2SjVEd0RmVml0SnZsaE9EMW1PRlgxYnF1N3F3eHdEMVYtVFZfSHd6M1pnWU1YM0M2YVJnd0NTT3l5QVZMVFFZYUVhSE9IdkhwMFM4Q3lvXzdpNtIB_wFBVV95cUxNOHhUQ0JPUTdkRmxIQk1mVU1MRTVwZkZrSklXTGVfUFhRd21wcXg5Q0JtdWpMZ29obVkxUVZQZ3BQRi1Pd3FfdUg2UFpLSldTRnd2ZVlmSC1aLTlSZW9OYW1fSjZ6QXhoV19WbGFFMEx3S25wQWFaTlVYOWFZaUxPRDJ2ZFJLRmVKU3dvMVF3VVFoWG93b2hMblIySGZJVHpZRm9adDNlVnlnZHFBeE4xOWlIWmpLSnVBdzQza29vb3dYaHJwYnZpbUdpMkROMVMzSmJWemRKU2xGdDdEcDBWZVByeC1pcGt3bVlhcTR2ZTJOamI3RFRCWkNzM3AteWM?oc=5
 
-- Why monsoon deficit in parts of northwestern India is driving more migratory birds to Keralam this season - The Hindu
-  Why monsoon deficit in parts of northwestern India is driving more migratory birds to
-  🔗 https://news.google.com/rss/articles/CBMigAJBVV95cUxQMnVfT01SSlBhX2FCUW5YRmhZWkNnZ05QUk9UMUlPUWU1VVdaVFBKZXVTeXdjNGtwUFVNSXVQbm5PdVh4cU4wcUNCZnY3SmF4dUkzN1FSb1VkbVN5Q09YbGk0c2pkMkFKeDd5M2NrdV80eXU2dVhFVDFDdHhwUmMzZTF6SFZHOExmWlgwc2ozb3YtQ21TRWFkLTQ1YzVfclBIbjlNaXA2VUxzTXpOVmc5d1diN0lITEFjejFHYTd1RFhFVUFhdHpMaFlLRHo5NnpYcWZwVlk1Z2ZZVnp5cDlsTGUwTWNRZ25DUVBENXowVDFTUUxJODdsOHlFVlJSdzlo0gGHAkFVX3lxTE9yVkM4U0tteVNQWE1fNVZqWmdxcWlkbjJPZkhPM1JGcjJVUHQtUVBOM2g0VkE0MnNWbDFaNlYzWUNCdzF0ckJQcnZ5cGYwNnotdjhYdEhpWVBmZUo4X0J5NTlnQ0ZKYzh5MFg4VmJEWkFmRFRHVkF4QW5DMjU5WWJ0b2NrWVF6LThvVDY5MEhMNnVBMWdFNWswUFlOUktNajN3dVR6MUtSMzQzV0k4WnI1QlF1NEtHVmJwSEllMDFzc1k4cWQ0V2tVYXdCLW9icVJ1ODNqX0tQLTViRUhxbzVPWDNLaE16UDFuWkYxVXBzRmRrMEc3ZHoxWWZfelBwQUlYckhpZzBZ?oc=5
+- Company Director, 2 Others Surrender In Asansol Mine Blast Case - NDTV
+  Company Director, 2 Others Surrender In
+  🔗 https://news.google.com/rss/articles/CBMisAFBVV95cUxOdktlU3otbl92RjFaSjBIR1F1b3gzT00tNHdKbm44RkZDUDlhRmtjbnBIeThWM0QwNHpmSkdqUmxWRWgyQTQwNXlWalpyZEJwZG0yX1NpYzJxSDVNanh3VXQ0NTBoVlFfSXlJYTZkTDRJYTFFSWRrM2tqOGZqS0VKYkVuTVRRYW9ZNWpSZWJoZU1GZlJlaWZqOC1kSVBTLWRLdDVuSXdQRE1kbmlKZGcyc9IBuAFBVV95cUxPRXBqWEVvbGowVDByOEs3eEhlSEJvX2Q2UFZHRGlUalRNYWE1ZkhyT0MtRFJfdVlhWmYzOWRGTjFoQXpMVVV2bXZ3b0FhYURRNGdUak11NXltQWlsWTROckZJeDh2R25FOVNsTWVSWEVlT2dCMXNFaWdocTlvTG9nWEdBeWN4X0l1LWFyTFZja2NUZWRidlhZbURBM1lvb3E3ZzhiQmZZaTN4SDBSNjZHUmxQRVFHbmhD?oc=5
 
 - These 10 charts show what changed in AI in 2026 - MIT Technology Review
   These 10 charts show what changed in AI in 20
@@ -40,45 +40,45 @@
   Modelling agencies urge fashion brands to disclose use of
   🔗 https://news.google.com/rss/articles/CBMirwFBVV95cUxQaVEybm1RS2xDR2hqYUJIRHo4UFlWeE9kWDU5UXhBckYtRHhSQUt5LTMwS0RxR1ZCS2E4YzdydnRiaWVHejFEYzY1dDB5eUFDOWhYSHJLOVNWTUJ1cTJWXzRHV1U5Tm5tSExJc2FHUUpnZUNIczllX0FSdkM1MHFzd2VSQmVTN0hERmpiZE1ONDlLRTlmdDRnQnpBcUNrT29YWkVaSnY1Z2lZTld4Y3Zv?oc=5
 
-- Anglo Ordered to Shut Chile Mine for 10 Days After New Spill
-   Anglo American Plc’s Los Bronces copper mine in Chile was ordered to shut down for 10 days following a string of
-  🔗 https://www.livemint.com/companies/anglo-ordered-to-shut-chile-mine-for-10-days-after-new-spill-11797705486048.html
+- PVR INOX partners with M3M India to open 11 screens in Noida’s The Cullinan, Gurugram’s 65th Avenue | What we know
+  PVR INOX has partnered with real estate developer M3M India Group to set up 11 premium cinema screens across Noida and Gurugram. The multiplexes will come up at
+  🔗 https://www.livemint.com/companies/news/pvr-inox-partners-with-m3m-india-to-open-11-screens-in-noida-s-the-cullinan-gurugram-s-65th-avenue-what-we-know-11797733064352.html
 
-- PC Jeweller plans  ₹750 crore investment to launch lightweight gold, lab-grown diamond products and expand its stores
-  The investment was funded from the proceeds of the first tranche of its
-  🔗 https://www.livemint.com/companies/news/pc-jeweller-plans-750-crore-investment-to-launch-lightweight-gold-lab-grown-diamond-products-and-expand-its-stores-11797699985866.html
+- Ashok Leyland sets up Indonesia subsidiary to expand commercial vehicle business in Southeast Asia
+  Ashok Leyland has incorporated a wholly owned Indonesian subsidiary to trade
+  🔗 https://www.livemint.com/companies/news/ashok-leyland-sets-up-indonesia-subsidiary-to-expand-commercial-vehicle-business-in-southeast-asia-11797729361419.html
 
-- Essar Ports wins bid to develop  ₹8,000 crore India's largest multi-modal logistics hub in Greater Noida
-  The project will combine cargo handling, warehousing and cold storage, with rail and road links. Essar Ports has won a bid to develop and operate an  769-acre multimodal
-  🔗 https://www.livemint.com/companies/news/essar-ports-wins-bid-to-develop-rs-8-000-crore-indias-largest-multi-modal-logistics-hub-in-greater-noida-11797689914872.html
+- OYO-parent PRISM plans to revive large-scale shareholders' gathering with first meeting on May 21, 2027 | Details
+  PRISM founder Ritesh Agarwal has announced the company's first Shareholders' Day on May 21, 2027. The event will bring together investors for
+  🔗 https://www.livemint.com/companies/news/oyoparent-prism-plans-to-revive-large-scale-shareholders-gathering-with-first-meeting-on-may-21-2027-details-11797729987094.html
 
-- Who is Rakesh Gangwal? Meet the IndiGo co-founder reportedly in talks with Adani Group over airline venture
-  Rakesh Gangwal, an IIT Kanpur alumnus
-  🔗 https://www.livemint.com/companies/people/who-is-rakesh-gangwal-meet-the-indigo-co-founder-reportedly-in-talks-with-adani-group-over-airline-venture-11797684786667.html
+- Cow Group: All you need to know about the US-based firm eyeing $3 billion acquisition of troubled SpiceJet
+  Cow Group reportedly sought an equity investment of  ₹3,000 crore from the Union government. This is over and above its proposed €3
+  🔗 https://www.livemint.com/companies/news/cow-group-all-you-need-to-know-about-the-us-based-firm-eyeing-3-billion-acquisition-of-troubled-spicejet-11797728809351.html
 
-- Who is Bhavesh Gupta, banking veteran who led Paytm and is now appointed as Rishihood Univ's Innovation Council chief?
-   Gupta is involved in startup investments and advisory roles. He works with early-stage ventures and pre-
-  🔗 https://www.livemint.com/companies/people/who-is-bhavesh-gupta-banking-veteran-who-led-paytm-and-is-now-appointed-as-rishihood-univs-innovation-council-chief-11797683169296.html
+- US biosimilars law could boost Indian drugmakers, but access remains a challenge
+  Biocon, Dr. Reddy's, Cipla and peers are expanding
+  🔗 https://www.livemint.com/companies/news/us-biosimilars-law-indian-pharma-market-access-challenge-11797588766486.html
 
-- In an AI Debt Deluge, Hedge Funds Gain More Sway
-  Hedge funds are taking a bigger role in purchasing high-grade corporate bonds. Wall Street increasingly leans on fast-
-  🔗 https://www.livemint.com/market/in-an-ai-debt-deluge-hedge-funds-gain-more-sway-11797711918179.html
+- Nvidia stock down 24% in 2026: Why Wells Fargo, BOA, others are turning cautious despite seeing 42% upside
+  Nvidia shares have fallen 24.28% year to date, underperforming the S&
+  🔗 https://www.livemint.com/market/stock-market-news/nvidia-stock-down-24-in-2026-why-wells-fargo-boa-others-are-turning-cautious-despite-seeing-42-upside-11797731661540.html
 
-- Ashish Kacholia, Kamath brothers, Radhika Merchant get stakes in paint stock, shares rally 173% in year - Do you own it?
-  Shalimar Paints completed a  ₹4,054.02 crore share swap to acquire control of Infra.Market. Ashish Kach
-  🔗 https://www.livemint.com/market/stock-market-news/ashish-kacholia-kamath-brothers-radhika-merchant-get-stakes-in-paint-stock-shares-rally-173-in-year-do-you-own-it-11797694451079.html
+- Hong Kong’s IPO Boom Loses Steam With 600 Deals in Waiting
+  Hong Kong’s biggest fundraising boom in years is losing steam. Questions over whether the city can sustain its revival as a global listing hub.
+  🔗 https://www.livemint.com/market/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting-11797733301597.html
 
-- Tech Mahindra beats Wipro market capitalisation, but IT stock wins on returns, revenue and profit? Check comparison
-  Tech Mahindra overtook Wipro in market capitalisation, closing at   ₹1.88 lakh crore. Tech Mahind
-  🔗 https://www.livemint.com/market/stock-market-news/tech-mahindra-beats-wipro-market-capitalisation-but-it-stock-wins-on-returns-revenue-and-profit-check-comparison-11797683875380.html
+- Stocks to buy under  ₹100: Central Bank of India, Bajaj Housing Finance, GMR Airports by Sumeet Bagadia | Target price
+  Sumeet Bagadia of Choice Broking believes that
+  🔗 https://www.livemint.com/market/stock-market-news/stocks-to-buy-under-rs-100-central-bank-of-india-bajaj-housing-finance-gmr-airports-by-sumeet-bagadia-target-price-11797680380444.html
 
-- Stock market holiday next week: Nifty, Sensex to remain closed on Christmas Day, Dec 25 – Check MCX holiday schedule
-  Indian stock exchanges and MCX will be closed on Friday, December 25, 2026, for Christmas. The holiday affects equity,
-  🔗 https://www.livemint.com/market/stock-market-news/stock-market-holiday-next-week-nifty-sensex-to-remain-closed-on-christmas-day-dec-25-check-mcx-holiday-schedule-11797686760609.html
+- Japan Lays Groundwork for Revival of Its Tiny Options Market
+  Japan's tiny listed options market could finally
+  🔗 https://www.livemint.com/market/japan-lays-groundwork-for-revival-of-its-tiny-options-market-11797726398620.html
 
-- Nifty stuck in 700-point range for 17 sessions: Breakout or breakdown next? Sudeep Shah decodes chart, levels to watch
-  Since the last 17 trading sessions, the benchmark Nifty index has been oscillating within a broader range of nearly 700 points. Sudeep Shah said that 26,100-26,150 zone remains
-  🔗 https://www.livemint.com/market/stock-market-news/nifty-stuck-in-700-point-range-for-17-sessions-breakout-or-breakdown-next-sudeep-shah-decodes-chart-levels-to-watch-11797684736967.html
+- China National Team Changes Stock-Buying Strategy, Citic Says
+  China's so-called national team has changed the way it supports the equity market in recent weeks. China’s so
+  🔗 https://www.livemint.com/market/china-national-team-changes-stock-buying-strategy-citic-says-11797716105552.html
 
 - iPhone 18, 18e and Air 2 dummy units leak: Dynamic Island, dual cameras and other design changes tipped for 2027
   Leaked dummy units suggest the iPhone 18 could get a redesigned camera. iPhone 18e may feature Dynamic Island and a larger display. iPhone Air 2 could add a
@@ -100,9 +100,13 @@
   Higher-income households account for the largest share of consumer spending on artificial intelligence. Middle- and lower-income groups record faster growth rates from smaller bases.
   🔗 https://www.livemint.com/technology/higherincome-households-account-for-46-of-ai-spending-while-lower-and-middle-income-users-catch-up-report-11797664682574.html
 
-- US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap - Bloomberg.com
+- US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap - Bloomberg
   US Stock Rally Fades as Micron Tem
   🔗 https://news.google.com/rss/articles/CBMilAFBVV95cUxOTlByQXJJMFA5akZNRFMtdTQ4WGhFRW84anJuYmE4UmowbjZrb0R1bi1xN0RuVG1Na0tYcU5SUHhjRjdVaXRxSUxkZEVjVllnWVRmQnVuczhwM1dXNWtmZUduWTFpVXNWNGpndDB2UlZydGRCWTFPLS11Q196c3RnQ1pJeG1aMVBJdTd1cHY1NFVlREI5?oc=5
+
+- Agricultural commodities to outperform broader markets in 2027, led by sugar, rice and cocoa - ChiniMandi
+  Agricultural commodities to outperform broader markets in 2027
+  🔗 https://news.google.com/rss/articles/CBMiugFBVV95cUxQOGxIeWlGOENpX2tJcUpEeS1aVHEzNlF4a0NwdkNyVEFqYU9La21FUzNOdzIyQ25PeXlUY2cydGQtc09CY3h6cGxuRGdFX0hmRWstbU9yMk9ENXNnVGU2TnM1eUh1MWp4N2VLQ2VFVzc3bks1TTZRLVIwelBnOV9jejhqSXQzcUlBcUNtRDFiWExIU1pqVGRjb09rWkt2SW9zLTdMTGctV1pMdlRzX1A2R3NHVU4yRHpIVkE?oc=5
 
 - Ranked: Switzerland leads gold investment per person in 2025, while India stands 22nd among 28 markets worldwide today - Livemint
   Switzerland leads gold investment per person in 2025, while India stands 22nd among
@@ -112,13 +116,9 @@
   The Fed may pause in January as AI trade and credit markets wobble
   🔗 https://news.google.com/rss/articles/CBMizgFBVV95cUxQMVpJcnNXdDdzd09Db2lQZ1lBTlNqQWJlanlpQVVKcERITUtXUjBDbmExalFrSzRrLWdCdkRNdTRiLTNiYnZhcXZ4c2xaQi1JX1lmQXNMeDJQeThIaXNBNWd1NEFZY2R6anNncHNsWDFZTldFWWw5Y01Ya18wc05nVkZ6bkJrdG52eHZqYmtrUGxrZlVKRENPNU0wT3l4d2NjS0tCMFdtV1VRbnAwZ1U3c1ZTNlhoa1pTdThmeFNTTmUyQTZQdUdDLW43bEFNQQ?oc=5
 
-- 'It Scared Me A Bit’: Trader Points Claude At 10 TB Of Indian Market Data, Reddit Isn’t Convinced - NDTV Profit
-  'It Scared Me A Bit’: Trader Points Claude At 10 TB Of
-  🔗 https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWXBVWGpfTkROUWpUTk5zYWg4bHp1TlNsNThfUU1tSGx1WDd5cHJheFlTYTIxTFdkd3BhMjJ4Z2lkeDJ0Y2lpenEycmZ5WVRHSWZmOXhvT2tGVkQ0LUR0LV9TRzdmeHdxNnlBVWVOeVpfamRkQ1hJWk56VjNncUxkd2hZZVpaN0JwbEZ5TVBhLVhmQXdLSllVMHJWb21xQWVTVjlfU21BS2ZBeGtDWVhHWjNfNzhNdzlTTVc4TWZXcm1KekxjbzFwbm1ocU01Qm52X2hR0gHbAUFVX3lxTE5VN3VoOWN3WDB2eHB6NVlxc2YwVTVXRVFxOURxTFdzQVp0azRQcXVKNl85S2lwRF8tbk5mM09rTVNVRFRXemZKOGdWRlFLd1pwU2ZPN1ZsaXl4Wk5ZRXFVcGNONUg3YXVXMndwT1NLeXI5SXdRUFFRajZhOEwzd2dBeUJLYU5fRndYbkJPNlRUS00xQy1BTGNaOW5la1I3UU9KYzhkb041b1hNVzJ6N1FsNERISTlKeGVvcnRhQWE2X1RaV3h1RHNQTl9NMEdrU2M5TF9sMkNrQzd0Yw?oc=5
-
-- NSE investor base crosses 14 crore after adding 1 crore in eight months - BusinessLine
-  NSE investor base crosses 14 crore after adding 1 crore
-  🔗 https://news.google.com/rss/articles/CBMizgFBVV95cUxPT2RPMVpQUTRQb3QtVzNpcWhwVmwwS2J1S3QtRk55V3lKam5KMnBJTldGLUx6ZTZ3ZUhuWEZWUFdwWHRMUzMwUHU1a1U0MXZWNXM1Mkk5eTJqMlM5WGJCeEJKUE8zXzFuODZKX0ZJUmJ6U1NOajlfRzh0SlpFTFZKZDNaWVNtZmNUZGFfdWtLbUNWNlZ5WVEzYkNJOFA0UEE1b3FJSEtuLVBnSm5tY3hHMmd1QUJWWkRXaFdCSkd4MGdsbHVQdnZkcnNITFJLd9IB1AFBVV95cUxPZ0NjU1I4bmlCaV9ON2h2SmJMck5pN09PQlVqTzhPYmd4cEY0UWVGT196d3lpQm9xQklCNy03V1lIZGRLYUoxbjJIVEY3akRTeU1uMHphWUptX0g1bTNGZGxiSEg1SDFYcHJBSjc0VEU0THF2N3RLczNTcW5kODE3RFpKdlIwcnNzVW9qU1JjTTJ2Smd5RGpkZzdzMHdCc2g4bFBtMlBUUS1SeEs3UFFYb2kxV1otM0c3UzYxWnB3NlFFYndmRmhaMjd3b3pyN0pKZzVsTg?oc=5
+- Sun Pharma eyes revenue growth, cost synergies after Organon acquisition - Business Standard
+  Sun Pharma eyes revenue growth, cost synergies
+  🔗 https://news.google.com/rss/articles/CBMi-gFBVV95cUxQdGVKTlpqUk85dkFVdjhQUTZhdlRXdTk3Wkw4YmxveTNNc0ZuRkdMbVpyazJCcTVGVEZJMUs5Q3EwaHBYY3IxRzZrVlBBbURhdlhkYnE5cG5UU1JfeFAtNjg4ODdQRDFTdExpTVpmdERXSUtJQzdiZDhZWDFjQ3dpSkVIRm5CaS05ZkhrOG90bktPUngzNlZ4ZVZPLVA2U3B2dnJVRnFxanh6ME4zeTExRjg1enZkRGNPZ19FX2Jtb213ek9xZTd4dDdqbHc5UzVHWkdndUlPMmhWbzNfSjRDeFlvUDNHRmYzTjc4cTdQc0FuS0pIUjNJYnNn0gH_AUFVX3lxTFBXZDBsRlpHLV8xRGhWZDE1d1FPYW1TOGljbFh2T2E2WFZmb1IzazF6aU1CX2t5N09vbjFGQktwV1prR0JhUkY3SjhWSmhVTEdkMlhKcUxLNVNqUXR4aXdoQkdPemNVME4tcVRYaTljLUNpU256cGhWVEFQTnUtWHU5VWE5eW9WMi1nZXVSU3BMN3NwaVFqMXNCWk9URkd1QUE2SEZPOGJEakhfQzBIMktiMUMyb3RIVlpNT09FWlczTzhiS1ljZDBMTWNUbWJYcHV0WDVDOGliWkYydVpTakdIMG5sNktFT1JkOTg3dmVrTFo4VklTMk1SY3JYUVRXRQ?oc=5
 
 - Nifty stuck in 25,000-26,100 range; consolidation may likely continue
   Nifty ended the week 0.75% lower, remaining trapped in a 25,000-26,100 consolidation range. Financial services, IT and PSU banks retain relative strength
@@ -140,25 +140,33 @@
   Nine BSE 500 stocks gained for five consecutive trading sessions between December 11 and 18. Poly Medicure led the rally, followed by Rubicon Research and NSE.
   🔗 https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-9-stocks-gained-for-5-days-in-a-row/slideshow/136871497.cms
 
-- India, Sri Lanka resume negotiations on proposed ETCA & Bilateral Investment Treaty - News On AIR
-  India, Sri Lanka resume negotiations on proposed ETCA &
-  🔗 https://news.google.com/rss/articles/CBMiqgFBVV95cUxOd0cwbVgwQkJtUGVhN0Nab01KT1RNbGhFejFjblhXcHM1NGdKNVZkRnVVd1BXMm9jZzdSZWU4TjZPd1JCOXhhanR0MTMxZC10blNpLU04dGFYd3pKT2w3SWJDdGF4OXVmcFdzbVEtclJHUVZQaVpOX2lQb1oxcXZMNTZkQ1VxUDVJN0ZSUkRqbnJkNDhMLTM2X2oxajdoX2RLbzFYRU8weU05dw?oc=5
+- India defeat South Africa in 2nd ODI to take unassailable 2-0 lead in 3 | Akashvani News - News On AIR
+  India defeat South Africa in 2nd ODI to take unassailable 2-0
+  🔗 https://news.google.com/rss/articles/CBMirwFBVV95cUxQRGFDNVUzRnFmR0dyajhPOGVDR0hCTEhUTEVTSlN3aS1CMC1hWE1TOV9hSVhfbGNtemNpRHdtQ2E4NmV3amxQSExXZjdZTHhqd1BCNGd1MWt1dHVVUTk3VTVxcU1oRlpvSWNRQTFfODRFdXRaYjg3S0RNa1hmSU5VMXdZV3Y2bGpfel9ZZHM2WjFpeDRCRncxVHViR2hOSmNWMllJRXVibXE5eWNqRVlV?oc=5
 
-- Delhi court directs police to register FIR over Sonia Gandhi’s electoral roll inclusion before acquiring Indian citizenship - The Hindu
-  Delhi court directs police to register FIR over Sonia Gandhi’s electoral roll
-  🔗 https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUXg1UEhQYkFuSDQ3bmR3NDFZVkRoa19QQWRiRlh5c3owTGY3VDhfTndIX3pPeGFxZGUtd1dZTDVtazZXOUVxa1hoZGpUR3c5WktRQjZkcTNfNUhpZUtiN1k3YkhTaEJwWnBaUW9lTkN5RnBmUExYMjRlWG81aXd0XzlxN3V3NTZfZ3lLQWNUWXZlR3h0cmVXSERVck9uYjNBVEpYRzdGaXBtWjJVdFU4TnhnZmx2b3UzRGd6RmpPRVY0a3NhMFNPOGxEb0tfZ3ZfUEVrV0ZETEtCLUFhbXNQbVZmeE_SAesBQVVfeXFMTnJwazdMWHVGM1VfQ3RjNmFmMmE0SFYwZGYxb04xSE5TQzA0ZnFJTUkwRnpLOXVqNmFxRDhjeXYxYUFPdnZ4UkpLNkVBVnNtZ1dPSGZ1WXIwLU82OUtHUDJTY3RXVlc4T1V2eE9CQU5UbkplQ0lCT0dyNzZUd1BtQWNRcUY1R1RkWlV2QnRMZXJTbGtqU1F6cVlnVUJaLTBlVFBWcG5MR2hsODFsSjZ3ZGVxN2pScGtwTEg5azZmMG9pblBjR1JhWktPZ3g1ZkxURXBVZFU0M01SZzFXaXlHMnQyQkRTZWpBekZiSQ?oc=5
+- 'False And Baseless': India Border Force Rebuffs Pak's 'Civilian Killed' Claim - NDTV
+  'False And Baseless': India Border Force
+  🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxPSlBMakoybEZuQ3lSV05kNExDbVRQMTVMeDJRR211eGVPcXpBcGVRWVM2Mk11N2FMUE9fbkxPeFdtd0RVc1JIdU9sVzJrUXpaeEJjazBGVExtdF9pVkxKamprZDJHcVhaRGhhR0ZKcXR1V000Ukx0bEVlREZybFkyeGJvS1JlZ1JtUHFnWTFON0ttYnNsalZzamx6Q1AyTnBJTWJlTmNsWTJ2dWpBOVkxaFdQUdIBuwFBVV95cUxOc1pRZFB4TFRCRndZUEZ3eUVsMGxhZWwzOHJWZlZEc3NhaE1LamdLTGpCU3BmZktOMEVMNFEzTmN4UFhUMjh3RnRBVU52Q2F3dHozZVB0aVFxRmxDSU9kUDdPajZ0RXF1dVptLU9ZT1Y1M1VZMnNVYkphVXZtQk5BcmlKcld6aWlsbEZPLUMxZUpCYmhwVUZHTmRFX3ZQbWFlZUY3U1ZPQVpZNTYxQUw3VkxRdzZ3VFljeERZ?oc=5
 
-- Voter Before Citizen? FIR Against Sonia Gandhi After Delhi Court Order - NDTV
-  The Delhi High Court has ordered a probe into
-  🔗 https://news.google.com/rss/articles/CBMizAFBVV95cUxNZGg4MUZnazZTd05WQS16c3FwNUNHWmxuSzdtYjlJenE4UG5yVFJJTm5ZR2tZLVNBN3ZYbmhkWDNnUTNoNmtqXzV6eE9LSm90QVNldWlXdWhIWUxLeGVjMVEzcE5TM3BxY0QxUjZ2MVJQZGVSUE03REJEejI4b2k3dzJyN194Q0V0Z2xWTVdZczBYWFZNNW9QRU4yWkMtNzRIREZkNzZrM1A2S011YTdGVUQ2MTJ6R05ob2tHc2o0NmNvSmNMWWg0YU9MWk3SAdQBQVVfeXFMT0ZHT0FsMVNRR3poUW50WXM2OUhyMnB4ckdLQWlGLWJmRlFFVGRiZGMyQVJGTTF5dDd0cWk4RkNDbUxwd052MkxVZ1UxTjdnbVI2bWMza21UOW5HSDRrQUZsSTE1SV9WR05xem1qaDdYdE9YZ1hPNVZGZTVteFc5TlQtemFITFNpUUw5M3c3Nk9LdWVKSzZackR1QXd1X2hKaGJyWDVWcVllS29SMjlhZGYtcEM1aGhJWEJmeExPal96UTJ2cXFMaTBDenE3dDAyei1lMHk?oc=5
+- Time to prepare a different kind of military: CDS Gen NS Raja Subramani - The Times of India
+  Time to prepare a different kind of military: CDS Gen NS Raj
+  🔗 https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSVFFdGhYSnJ2c2V5MFo3b21UZUNaWXVTSHJVT2RTQmN3bThYMUY5VU9iN1lJS2hwM055RVJJVjhKVElGUzdtN1hpSmJBOEMwcGhRUlY3bWZjZERMaUN6ZUtyT2laZ1N4N1Z2blpjQXViX20yWF9KY3NNcDdNWG92ZmZtazBod2o2WWdoZks2ZktuMUp4VkZyNlVzSGtHMEpyYmtzeGNza0JYajRDYnZXbGxmamJCemc1Ukl6amJrQk9ZVzJyS2N4dG5WNmNGYmRfYXZwM3dRWVE3TDg5Q2fSAeMBQVVfeXFMTmlrYzljTVM1YVR2a3MxTFlvcERyOUNtb1otc2thbzZuV1Z2eGpEQk9YbWlCSW9ONzAtOXVtRkpQWkFaRDVxMllfbS1uQ0J6UWdGX1Y4QngzdDh4aGtHdWpvUjFiY0twZVJCMXM4aW0yeElQTC02OWdKcWRNdS1lRlFidXpUZGlsbEpOalJxZkUxRWhRUWw3b09SUXdxVy1WS0RFMTVvRW5jb0Frd29WUnB2VzlNX1p0VERvUi1FZDhsbU16NEdJTFBkMnVBdW1LeDFjcTVxdGozN2ZNZ3J1R3NYcTA?oc=5
 
-- What a Delhi court said while ordering FIR against Sonia Gandhi in electoral rolls case - The Indian Express
-  What a Delhi court said while ordering FIR against Sonia Gandhi in electoral rolls case
-  🔗 https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVjdPMWRxOHJYR2xWMlozS2ZzbGNYQkw4WE0tU0VRV05JSm9HckY4RXdXeUpnVE9sRzBfdnlWUURocXVzQWFFSHZua3JjRE0yal9HdE9lMnB3VXRDdWc4bzZvUV81VERmekpFYXQ2aXhwS0lqckZoWXFaMUFkcllvb0lOaTc5T05BLUt2Y3M2WG12c3p1aWJpNFhhdG9tRC1JU2ZQYVlmdGFtM1FFLVBidEgtXzZoR3NwU0wydVpzZ01OTVNEMUU3T0RhQUFyeWFEZVVUNdIB2wFBVV95cUxOY0xJLTZFc3ZDVFZad2o4U1FMc1d2NmpaNzU2NFlWcEVWLVBZdTRISzNSYVVlRGp3dVg4bXhPUklrWVRyaXREbEN1Y3F1eTZQdnFJTUxORVRHUFVGQ2dfM0R1U29OOWh1TEU4VW5NOVhiRnNuV2RDOUZHank5UkZVWDQzV1RqZHhjZGl3R3JaSGRzYlJURHJ4RE1DLUhRNi00U2o0U3VXZTJGdXN5a0NYbUl0ZEFmQWhRbkZBZHdieVJaRkFJdlNZNy1NWHc5c1BMa2RTb2lwZS1pcU0?oc=5
+- India News Live Updates, 19 December 2026: Bengal mine blast toll at 42, eight bodies yet to be brought out - The Indian Express
+  The Indian Express reports that 42 people were killed in the mine blast.
+  🔗 https://news.google.com/rss/articles/CBMi-AFBVV95cUxPeFQ5dC1qTWVTZWpZMGVuZ09NcHpKTFhVVG5wOWtsdGZhS2c4NExhLXNoVksxdDQ2TEZicEIzLXFBZl80X2h0YTRUaXFPOVcyVERPVFEwRDZJMl9tYWNHdi04UjBTTmU3WnRHaFAzbjR2cmlyUWZKYmlIanBVMEhleS1yR3ozOFhIUmIybVRNMVhqR1kxWnE4QnRDNEd4Qy1SN1liWDd2SjVEd0RmVml0SnZsaE9EMW1PRlgxYnF1N3F3eHdEMVYtVFZfSHd6M1pnWU1YM0M2YVJnd0NTT3l5QVZMVFFZYUVhSE9IdkhwMFM4Q3lvXzdpNtIB_wFBVV95cUxNOHhUQ0JPUTdkRmxIQk1mVU1MRTVwZkZrSklXTGVfUFhRd21wcXg5Q0JtdWpMZ29obVkxUVZQZ3BQRi1Pd3FfdUg2UFpLSldTRnd2ZVlmSC1aLTlSZW9OYW1fSjZ6QXhoV19WbGFFMEx3S25wQWFaTlVYOWFZaUxPRDJ2ZFJLRmVKU3dvMVF3VVFoWG93b2hMblIySGZJVHpZRm9adDNlVnlnZHFBeE4xOWlIWmpLSnVBdzQza29vb3dYaHJwYnZpbUdpMkROMVMzSmJWemRKU2xGdDdEcDBWZVByeC1pcGt3bVlhcTR2ZTJOamI3RFRCWkNzM3AteWM?oc=5
 
-- Why monsoon deficit in parts of northwestern India is driving more migratory birds to Keralam this season - The Hindu
-  Why monsoon deficit in parts of northwestern India is driving more migratory birds to
-  🔗 https://news.google.com/rss/articles/CBMigAJBVV95cUxQMnVfT01SSlBhX2FCUW5YRmhZWkNnZ05QUk9UMUlPUWU1VVdaVFBKZXVTeXdjNGtwUFVNSXVQbm5PdVh4cU4wcUNCZnY3SmF4dUkzN1FSb1VkbVN5Q09YbGk0c2pkMkFKeDd5M2NrdV80eXU2dVhFVDFDdHhwUmMzZTF6SFZHOExmWlgwc2ozb3YtQ21TRWFkLTQ1YzVfclBIbjlNaXA2VUxzTXpOVmc5d1diN0lITEFjejFHYTd1RFhFVUFhdHpMaFlLRHo5NnpYcWZwVlk1Z2ZZVnp5cDlsTGUwTWNRZ25DUVBENXowVDFTUUxJODdsOHlFVlJSdzlo0gGHAkFVX3lxTE9yVkM4U0tteVNQWE1fNVZqWmdxcWlkbjJPZkhPM1JGcjJVUHQtUVBOM2g0VkE0MnNWbDFaNlYzWUNCdzF0ckJQcnZ5cGYwNnotdjhYdEhpWVBmZUo4X0J5NTlnQ0ZKYzh5MFg4VmJEWkFmRFRHVkF4QW5DMjU5WWJ0b2NrWVF6LThvVDY5MEhMNnVBMWdFNWswUFlOUktNajN3dVR6MUtSMzQzV0k4WnI1QlF1NEtHVmJwSEllMDFzc1k4cWQ0V2tVYXdCLW9icVJ1ODNqX0tQLTViRUhxbzVPWDNLaE16UDFuWkYxVXBzRmRrMEc3ZHoxWWZfelBwQUlYckhpZzBZ?oc=5
+- Company Director, 2 Others Surrender In Asansol Mine Blast Case - NDTV
+  Company Director, 2 Others Surrender In
+  🔗 https://news.google.com/rss/articles/CBMisAFBVV95cUxOdktlU3otbl92RjFaSjBIR1F1b3gzT00tNHdKbm44RkZDUDlhRmtjbnBIeThWM0QwNHpmSkdqUmxWRWgyQTQwNXlWalpyZEJwZG0yX1NpYzJxSDVNanh3VXQ0NTBoVlFfSXlJYTZkTDRJYTFFSWRrM2tqOGZqS0VKYkVuTVRRYW9ZNWpSZWJoZU1GZlJlaWZqOC1kSVBTLWRLdDVuSXdQRE1kbmlKZGcyc9IBuAFBVV95cUxPRXBqWEVvbGowVDByOEs3eEhlSEJvX2Q2UFZHRGlUalRNYWE1ZkhyT0MtRFJfdVlhWmYzOWRGTjFoQXpMVVV2bXZ3b0FhYURRNGdUak11NXltQWlsWTROckZJeDh2R25FOVNsTWVSWEVlT2dCMXNFaWdocTlvTG9nWEdBeWN4X0l1LWFyTFZja2NUZWRidlhZbURBM1lvb3E3ZzhiQmZZaTN4SDBSNjZHUmxQRVFHbmhD?oc=5
+
+- Indian Startup IPO Tracker 2026
+  Dalal Street emerged as a founder’s paradise in 2025. 18 Indian startups listing on the bourses.
+  🔗 https://inc42.com/features/indian-startup-ipo-tracker-2026/
+
+- [Update] PhysicsWallah Picks Up 30% Stake In College Vidya For ₹60 Cr
+  PhysicsWallah To Buy Stakes In College Vidya, TeamLease EdTech For ₹134 Cr.
+  🔗 https://inc42.com/buzz/physicswallah-to-buy-stakes-in-college-vidya-teamlease-edtech-for-%e2%82%b9134-cr/
 
 - New-Age Tech Stocks Add $3.2 Bn In M-Cap This Week, Ather And Honasa Hit Fresh Highs
   The startup IPO momentum picked up steam towards the fag end of 2026, with the world’s third largest startup ecosystem.
@@ -172,81 +180,45 @@
   The National Commission for Protection of Child Rights (NCPCR) has proposed a set of guidelines to regulate children's access to social media.
   🔗 https://inc42.com/buzz/ncpcr-proposes-age-based-restrictions-on-social-media-gaming-platforms/
 
-- Now, Bank Of Maharashtra Hit By A Cybersecurity Breach, Begins Assessment
-  State-owned Bank of Maharashtra has reported a cybersecurity incident and has initiated a detailed assessment to assess its extent.
-  🔗 https://inc42.com/buzz/now-bank-of-maharashtra-hit-by-a-cybersecurity-breach-begins-assessment/
+- India defeat South Africa in 2nd ODI to take unassailable 2-0 lead in 3 | Akashvani News - News On AIR
+  India defeat South Africa in 2nd ODI to take unassailable 2-0
+  🔗 https://news.google.com/rss/articles/CBMirwFBVV95cUxQRGFDNVUzRnFmR0dyajhPOGVDR0hCTEhUTEVTSlN3aS1CMC1hWE1TOV9hSVhfbGNtemNpRHdtQ2E4NmV3amxQSExXZjdZTHhqd1BCNGd1MWt1dHVVUTk3VTVxcU1oRlpvSWNRQTFfODRFdXRaYjg3S0RNa1hmSU5VMXdZV3Y2bGpfel9ZZHM2WjFpeDRCRncxVHViR2hOSmNWMllJRXVibXE5eWNqRVlV?oc=5
 
-- India’s 2026 Unicorn Story: A Tale Of Unequal Fortunes
-  In 2026, Astrotalk used its profits to buy back shares from employees, turning the company into a unicorn in the process.
-  🔗 https://inc42.com/features/indias-2026-unicorn-story-a-tale-of-unequal-fortunes/
+- 'False And Baseless': India Border Force Rebuffs Pak's 'Civilian Killed' Claim - NDTV
+  'False And Baseless': India Border Force
+  🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxPSlBMakoybEZuQ3lSV05kNExDbVRQMTVMeDJRR211eGVPcXpBcGVRWVM2Mk11N2FMUE9fbkxPeFdtd0RVc1JIdU9sVzJrUXpaeEJjazBGVExtdF9pVkxKamprZDJHcVhaRGhhR0ZKcXR1V000Ukx0bEVlREZybFkyeGJvS1JlZ1JtUHFnWTFON0ttYnNsalZzamx6Q1AyTnBJTWJlTmNsWTJ2dWpBOVkxaFdQUdIBuwFBVV95cUxOc1pRZFB4TFRCRndZUEZ3eUVsMGxhZWwzOHJWZlZEc3NhaE1LamdLTGpCU3BmZktOMEVMNFEzTmN4UFhUMjh3RnRBVU52Q2F3dHozZVB0aVFxRmxDSU9kUDdPajZ0RXF1dVptLU9ZT1Y1M1VZMnNVYkphVXZtQk5BcmlKcld6aWlsbEZPLUMxZUpCYmhwVUZHTmRFX3ZQbWFlZUY3U1ZPQVpZNTYxQUw3VkxRdzZ3VFljeERZ?oc=5
 
-- India, Sri Lanka resume negotiations on proposed ETCA & Bilateral Investment Treaty - News On AIR
-  India, Sri Lanka resume negotiations on proposed ETCA &
-  🔗 https://news.google.com/rss/articles/CBMiqgFBVV95cUxOd0cwbVgwQkJtUGVhN0Nab01KT1RNbGhFejFjblhXcHM1NGdKNVZkRnVVd1BXMm9jZzdSZWU4TjZPd1JCOXhhanR0MTMxZC10blNpLU04dGFYd3pKT2w3SWJDdGF4OXVmcFdzbVEtclJHUVZQaVpOX2lQb1oxcXZMNTZkQ1VxUDVJN0ZSUkRqbnJkNDhMLTM2X2oxajdoX2RLbzFYRU8weU05dw?oc=5
+- Time to prepare a different kind of military: CDS Gen NS Raja Subramani - The Times of India
+  Time to prepare a different kind of military: CDS Gen NS Raj
+  🔗 https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSVFFdGhYSnJ2c2V5MFo3b21UZUNaWXVTSHJVT2RTQmN3bThYMUY5VU9iN1lJS2hwM055RVJJVjhKVElGUzdtN1hpSmJBOEMwcGhRUlY3bWZjZERMaUN6ZUtyT2laZ1N4N1Z2blpjQXViX20yWF9KY3NNcDdNWG92ZmZtazBod2o2WWdoZks2ZktuMUp4VkZyNlVzSGtHMEpyYmtzeGNza0JYajRDYnZXbGxmamJCemc1Ukl6amJrQk9ZVzJyS2N4dG5WNmNGYmRfYXZwM3dRWVE3TDg5Q2fSAeMBQVVfeXFMTmlrYzljTVM1YVR2a3MxTFlvcERyOUNtb1otc2thbzZuV1Z2eGpEQk9YbWlCSW9ONzAtOXVtRkpQWkFaRDVxMllfbS1uQ0J6UWdGX1Y4QngzdDh4aGtHdWpvUjFiY0twZVJCMXM4aW0yeElQTC02OWdKcWRNdS1lRlFidXpUZGlsbEpOalJxZkUxRWhRUWw3b09SUXdxVy1WS0RFMTVvRW5jb0Frd29WUnB2VzlNX1p0VERvUi1FZDhsbU16NEdJTFBkMnVBdW1LeDFjcTVxdGozN2ZNZ3J1R3NYcTA?oc=5
 
-- Delhi court directs police to register FIR over Sonia Gandhi’s electoral roll inclusion before acquiring Indian citizenship - The Hindu
-  Delhi court directs police to register FIR over Sonia Gandhi’s electoral roll
-  🔗 https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUXg1UEhQYkFuSDQ3bmR3NDFZVkRoa19QQWRiRlh5c3owTGY3VDhfTndIX3pPeGFxZGUtd1dZTDVtazZXOUVxa1hoZGpUR3c5WktRQjZkcTNfNUhpZUtiN1k3YkhTaEJwWnBaUW9lTkN5RnBmUExYMjRlWG81aXd0XzlxN3V3NTZfZ3lLQWNUWXZlR3h0cmVXSERVck9uYjNBVEpYRzdGaXBtWjJVdFU4TnhnZmx2b3UzRGd6RmpPRVY0a3NhMFNPOGxEb0tfZ3ZfUEVrV0ZETEtCLUFhbXNQbVZmeE_SAesBQVVfeXFMTnJwazdMWHVGM1VfQ3RjNmFmMmE0SFYwZGYxb04xSE5TQzA0ZnFJTUkwRnpLOXVqNmFxRDhjeXYxYUFPdnZ4UkpLNkVBVnNtZ1dPSGZ1WXIwLU82OUtHUDJTY3RXVlc4T1V2eE9CQU5UbkplQ0lCT0dyNzZUd1BtQWNRcUY1R1RkWlV2QnRMZXJTbGtqU1F6cVlnVUJaLTBlVFBWcG5MR2hsODFsSjZ3ZGVxN2pScGtwTEg5azZmMG9pblBjR1JhWktPZ3g1ZkxURXBVZFU0M01SZzFXaXlHMnQyQkRTZWpBekZiSQ?oc=5
+- India News Live Updates, 19 December 2026: Bengal mine blast toll at 42, eight bodies yet to be brought out - The Indian Express
+  The Indian Express reports that 42 people were killed in the mine blast.
+  🔗 https://news.google.com/rss/articles/CBMi-AFBVV95cUxPeFQ5dC1qTWVTZWpZMGVuZ09NcHpKTFhVVG5wOWtsdGZhS2c4NExhLXNoVksxdDQ2TEZicEIzLXFBZl80X2h0YTRUaXFPOVcyVERPVFEwRDZJMl9tYWNHdi04UjBTTmU3WnRHaFAzbjR2cmlyUWZKYmlIanBVMEhleS1yR3ozOFhIUmIybVRNMVhqR1kxWnE4QnRDNEd4Qy1SN1liWDd2SjVEd0RmVml0SnZsaE9EMW1PRlgxYnF1N3F3eHdEMVYtVFZfSHd6M1pnWU1YM0M2YVJnd0NTT3l5QVZMVFFZYUVhSE9IdkhwMFM4Q3lvXzdpNtIB_wFBVV95cUxNOHhUQ0JPUTdkRmxIQk1mVU1MRTVwZkZrSklXTGVfUFhRd21wcXg5Q0JtdWpMZ29obVkxUVZQZ3BQRi1Pd3FfdUg2UFpLSldTRnd2ZVlmSC1aLTlSZW9OYW1fSjZ6QXhoV19WbGFFMEx3S25wQWFaTlVYOWFZaUxPRDJ2ZFJLRmVKU3dvMVF3VVFoWG93b2hMblIySGZJVHpZRm9adDNlVnlnZHFBeE4xOWlIWmpLSnVBdzQza29vb3dYaHJwYnZpbUdpMkROMVMzSmJWemRKU2xGdDdEcDBWZVByeC1pcGt3bVlhcTR2ZTJOamI3RFRCWkNzM3AteWM?oc=5
 
-- Voter Before Citizen? FIR Against Sonia Gandhi After Delhi Court Order - NDTV
-  The Delhi High Court has ordered a probe into
-  🔗 https://news.google.com/rss/articles/CBMizAFBVV95cUxNZGg4MUZnazZTd05WQS16c3FwNUNHWmxuSzdtYjlJenE4UG5yVFJJTm5ZR2tZLVNBN3ZYbmhkWDNnUTNoNmtqXzV6eE9LSm90QVNldWlXdWhIWUxLeGVjMVEzcE5TM3BxY0QxUjZ2MVJQZGVSUE03REJEejI4b2k3dzJyN194Q0V0Z2xWTVdZczBYWFZNNW9QRU4yWkMtNzRIREZkNzZrM1A2S011YTdGVUQ2MTJ6R05ob2tHc2o0NmNvSmNMWWg0YU9MWk3SAdQBQVVfeXFMT0ZHT0FsMVNRR3poUW50WXM2OUhyMnB4ckdLQWlGLWJmRlFFVGRiZGMyQVJGTTF5dDd0cWk4RkNDbUxwd052MkxVZ1UxTjdnbVI2bWMza21UOW5HSDRrQUZsSTE1SV9WR05xem1qaDdYdE9YZ1hPNVZGZTVteFc5TlQtemFITFNpUUw5M3c3Nk9LdWVKSzZackR1QXd1X2hKaGJyWDVWcVllS29SMjlhZGYtcEM1aGhJWEJmeExPal96UTJ2cXFMaTBDenE3dDAyei1lMHk?oc=5
+- Company Director, 2 Others Surrender In Asansol Mine Blast Case - NDTV
+  Company Director, 2 Others Surrender In
+  🔗 https://news.google.com/rss/articles/CBMisAFBVV95cUxOdktlU3otbl92RjFaSjBIR1F1b3gzT00tNHdKbm44RkZDUDlhRmtjbnBIeThWM0QwNHpmSkdqUmxWRWgyQTQwNXlWalpyZEJwZG0yX1NpYzJxSDVNanh3VXQ0NTBoVlFfSXlJYTZkTDRJYTFFSWRrM2tqOGZqS0VKYkVuTVRRYW9ZNWpSZWJoZU1GZlJlaWZqOC1kSVBTLWRLdDVuSXdQRE1kbmlKZGcyc9IBuAFBVV95cUxPRXBqWEVvbGowVDByOEs3eEhlSEJvX2Q2UFZHRGlUalRNYWE1ZkhyT0MtRFJfdVlhWmYzOWRGTjFoQXpMVVV2bXZ3b0FhYURRNGdUak11NXltQWlsWTROckZJeDh2R25FOVNsTWVSWEVlT2dCMXNFaWdocTlvTG9nWEdBeWN4X0l1LWFyTFZja2NUZWRidlhZbURBM1lvb3E3ZzhiQmZZaTN4SDBSNjZHUmxQRVFHbmhD?oc=5
 
-- What a Delhi court said while ordering FIR against Sonia Gandhi in electoral rolls case - The Indian Express
-  What a Delhi court said while ordering FIR against Sonia Gandhi in electoral rolls case
-  🔗 https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVjdPMWRxOHJYR2xWMlozS2ZzbGNYQkw4WE0tU0VRV05JSm9HckY4RXdXeUpnVE9sRzBfdnlWUURocXVzQWFFSHZua3JjRE0yal9HdE9lMnB3VXRDdWc4bzZvUV81VERmekpFYXQ2aXhwS0lqckZoWXFaMUFkcllvb0lOaTc5T05BLUt2Y3M2WG12c3p1aWJpNFhhdG9tRC1JU2ZQYVlmdGFtM1FFLVBidEgtXzZoR3NwU0wydVpzZ01OTVNEMUU3T0RhQUFyeWFEZVVUNdIB2wFBVV95cUxOY0xJLTZFc3ZDVFZad2o4U1FMc1d2NmpaNzU2NFlWcEVWLVBZdTRISzNSYVVlRGp3dVg4bXhPUklrWVRyaXREbEN1Y3F1eTZQdnFJTUxORVRHUFVGQ2dfM0R1U29OOWh1TEU4VW5NOVhiRnNuV2RDOUZHank5UkZVWDQzV1RqZHhjZGl3R3JaSGRzYlJURHJ4RE1DLUhRNi00U2o0U3VXZTJGdXN5a0NYbUl0ZEFmQWhRbkZBZHdieVJaRkFJdlNZNy1NWHc5c1BMa2RTb2lwZS1pcU0?oc=5
+- India defeat South Africa in 2nd ODI to take unassailable 2-0 lead in 3 | Akashvani News - News On AIR
+  India defeat South Africa in 2nd ODI to take unassailable 2-0
+  🔗 https://news.google.com/rss/articles/CBMirwFBVV95cUxQRGFDNVUzRnFmR0dyajhPOGVDR0hCTEhUTEVTSlN3aS1CMC1hWE1TOV9hSVhfbGNtemNpRHdtQ2E4NmV3amxQSExXZjdZTHhqd1BCNGd1MWt1dHVVUTk3VTVxcU1oRlpvSWNRQTFfODRFdXRaYjg3S0RNa1hmSU5VMXdZV3Y2bGpfel9ZZHM2WjFpeDRCRncxVHViR2hOSmNWMllJRXVibXE5eWNqRVlV?oc=5
 
-- Why monsoon deficit in parts of northwestern India is driving more migratory birds to Keralam this season - The Hindu
-  Why monsoon deficit in parts of northwestern India is driving more migratory birds to
-  🔗 https://news.google.com/rss/articles/CBMigAJBVV95cUxQMnVfT01SSlBhX2FCUW5YRmhZWkNnZ05QUk9UMUlPUWU1VVdaVFBKZXVTeXdjNGtwUFVNSXVQbm5PdVh4cU4wcUNCZnY3SmF4dUkzN1FSb1VkbVN5Q09YbGk0c2pkMkFKeDd5M2NrdV80eXU2dVhFVDFDdHhwUmMzZTF6SFZHOExmWlgwc2ozb3YtQ21TRWFkLTQ1YzVfclBIbjlNaXA2VUxzTXpOVmc5d1diN0lITEFjejFHYTd1RFhFVUFhdHpMaFlLRHo5NnpYcWZwVlk1Z2ZZVnp5cDlsTGUwTWNRZ25DUVBENXowVDFTUUxJODdsOHlFVlJSdzlo0gGHAkFVX3lxTE9yVkM4U0tteVNQWE1fNVZqWmdxcWlkbjJPZkhPM1JGcjJVUHQtUVBOM2g0VkE0MnNWbDFaNlYzWUNCdzF0ckJQcnZ5cGYwNnotdjhYdEhpWVBmZUo4X0J5NTlnQ0ZKYzh5MFg4VmJEWkFmRFRHVkF4QW5DMjU5WWJ0b2NrWVF6LThvVDY5MEhMNnVBMWdFNWswUFlOUktNajN3dVR6MUtSMzQzV0k4WnI1QlF1NEtHVmJwSEllMDFzc1k4cWQ0V2tVYXdCLW9icVJ1ODNqX0tQLTViRUhxbzVPWDNLaE16UDFuWkYxVXBzRmRrMEc3ZHoxWWZfelBwQUlYckhpZzBZ?oc=5
+- 'False And Baseless': India Border Force Rebuffs Pak's 'Civilian Killed' Claim - NDTV
+  'False And Baseless': India Border Force
+  🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxPSlBMakoybEZuQ3lSV05kNExDbVRQMTVMeDJRR211eGVPcXpBcGVRWVM2Mk11N2FMUE9fbkxPeFdtd0RVc1JIdU9sVzJrUXpaeEJjazBGVExtdF9pVkxKamprZDJHcVhaRGhhR0ZKcXR1V000Ukx0bEVlREZybFkyeGJvS1JlZ1JtUHFnWTFON0ttYnNsalZzamx6Q1AyTnBJTWJlTmNsWTJ2dWpBOVkxaFdQUdIBuwFBVV95cUxOc1pRZFB4TFRCRndZUEZ3eUVsMGxhZWwzOHJWZlZEc3NhaE1LamdLTGpCU3BmZktOMEVMNFEzTmN4UFhUMjh3RnRBVU52Q2F3dHozZVB0aVFxRmxDSU9kUDdPajZ0RXF1dVptLU9ZT1Y1M1VZMnNVYkphVXZtQk5BcmlKcld6aWlsbEZPLUMxZUpCYmhwVUZHTmRFX3ZQbWFlZUY3U1ZPQVpZNTYxQUw3VkxRdzZ3VFljeERZ?oc=5
 
-- India, Sri Lanka resume negotiations on proposed ETCA & Bilateral Investment Treaty - News On AIR
-  India, Sri Lanka resume negotiations on proposed ETCA &
-  🔗 https://news.google.com/rss/articles/CBMiqgFBVV95cUxOd0cwbVgwQkJtUGVhN0Nab01KT1RNbGhFejFjblhXcHM1NGdKNVZkRnVVd1BXMm9jZzdSZWU4TjZPd1JCOXhhanR0MTMxZC10blNpLU04dGFYd3pKT2w3SWJDdGF4OXVmcFdzbVEtclJHUVZQaVpOX2lQb1oxcXZMNTZkQ1VxUDVJN0ZSUkRqbnJkNDhMLTM2X2oxajdoX2RLbzFYRU8weU05dw?oc=5
+- Time to prepare a different kind of military: CDS Gen NS Raja Subramani - The Times of India
+  Time to prepare a different kind of military: CDS Gen NS Raj
+  🔗 https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSVFFdGhYSnJ2c2V5MFo3b21UZUNaWXVTSHJVT2RTQmN3bThYMUY5VU9iN1lJS2hwM055RVJJVjhKVElGUzdtN1hpSmJBOEMwcGhRUlY3bWZjZERMaUN6ZUtyT2laZ1N4N1Z2blpjQXViX20yWF9KY3NNcDdNWG92ZmZtazBod2o2WWdoZks2ZktuMUp4VkZyNlVzSGtHMEpyYmtzeGNza0JYajRDYnZXbGxmamJCemc1Ukl6amJrQk9ZVzJyS2N4dG5WNmNGYmRfYXZwM3dRWVE3TDg5Q2fSAeMBQVVfeXFMTmlrYzljTVM1YVR2a3MxTFlvcERyOUNtb1otc2thbzZuV1Z2eGpEQk9YbWlCSW9ONzAtOXVtRkpQWkFaRDVxMllfbS1uQ0J6UWdGX1Y4QngzdDh4aGtHdWpvUjFiY0twZVJCMXM4aW0yeElQTC02OWdKcWRNdS1lRlFidXpUZGlsbEpOalJxZkUxRWhRUWw3b09SUXdxVy1WS0RFMTVvRW5jb0Frd29WUnB2VzlNX1p0VERvUi1FZDhsbU16NEdJTFBkMnVBdW1LeDFjcTVxdGozN2ZNZ3J1R3NYcTA?oc=5
 
-- Delhi court directs police to register FIR over Sonia Gandhi’s electoral roll inclusion before acquiring Indian citizenship - The Hindu
-  Delhi court directs police to register FIR over Sonia Gandhi’s electoral roll
-  🔗 https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUXg1UEhQYkFuSDQ3bmR3NDFZVkRoa19QQWRiRlh5c3owTGY3VDhfTndIX3pPeGFxZGUtd1dZTDVtazZXOUVxa1hoZGpUR3c5WktRQjZkcTNfNUhpZUtiN1k3YkhTaEJwWnBaUW9lTkN5RnBmUExYMjRlWG81aXd0XzlxN3V3NTZfZ3lLQWNUWXZlR3h0cmVXSERVck9uYjNBVEpYRzdGaXBtWjJVdFU4TnhnZmx2b3UzRGd6RmpPRVY0a3NhMFNPOGxEb0tfZ3ZfUEVrV0ZETEtCLUFhbXNQbVZmeE_SAesBQVVfeXFMTnJwazdMWHVGM1VfQ3RjNmFmMmE0SFYwZGYxb04xSE5TQzA0ZnFJTUkwRnpLOXVqNmFxRDhjeXYxYUFPdnZ4UkpLNkVBVnNtZ1dPSGZ1WXIwLU82OUtHUDJTY3RXVlc4T1V2eE9CQU5UbkplQ0lCT0dyNzZUd1BtQWNRcUY1R1RkWlV2QnRMZXJTbGtqU1F6cVlnVUJaLTBlVFBWcG5MR2hsODFsSjZ3ZGVxN2pScGtwTEg5azZmMG9pblBjR1JhWktPZ3g1ZkxURXBVZFU0M01SZzFXaXlHMnQyQkRTZWpBekZiSQ?oc=5
+- India News Live Updates, 19 December 2026: Bengal mine blast toll at 42, eight bodies yet to be brought out - The Indian Express
+  The Indian Express reports that 42 people were killed in the mine blast.
+  🔗 https://news.google.com/rss/articles/CBMi-AFBVV95cUxPeFQ5dC1qTWVTZWpZMGVuZ09NcHpKTFhVVG5wOWtsdGZhS2c4NExhLXNoVksxdDQ2TEZicEIzLXFBZl80X2h0YTRUaXFPOVcyVERPVFEwRDZJMl9tYWNHdi04UjBTTmU3WnRHaFAzbjR2cmlyUWZKYmlIanBVMEhleS1yR3ozOFhIUmIybVRNMVhqR1kxWnE4QnRDNEd4Qy1SN1liWDd2SjVEd0RmVml0SnZsaE9EMW1PRlgxYnF1N3F3eHdEMVYtVFZfSHd6M1pnWU1YM0M2YVJnd0NTT3l5QVZMVFFZYUVhSE9IdkhwMFM4Q3lvXzdpNtIB_wFBVV95cUxNOHhUQ0JPUTdkRmxIQk1mVU1MRTVwZkZrSklXTGVfUFhRd21wcXg5Q0JtdWpMZ29obVkxUVZQZ3BQRi1Pd3FfdUg2UFpLSldTRnd2ZVlmSC1aLTlSZW9OYW1fSjZ6QXhoV19WbGFFMEx3S25wQWFaTlVYOWFZaUxPRDJ2ZFJLRmVKU3dvMVF3VVFoWG93b2hMblIySGZJVHpZRm9adDNlVnlnZHFBeE4xOWlIWmpLSnVBdzQza29vb3dYaHJwYnZpbUdpMkROMVMzSmJWemRKU2xGdDdEcDBWZVByeC1pcGt3bVlhcTR2ZTJOamI3RFRCWkNzM3AteWM?oc=5
 
-- Voter Before Citizen? FIR Against Sonia Gandhi After Delhi Court Order - NDTV
-  The Delhi High Court has ordered a probe into
-  🔗 https://news.google.com/rss/articles/CBMizAFBVV95cUxNZGg4MUZnazZTd05WQS16c3FwNUNHWmxuSzdtYjlJenE4UG5yVFJJTm5ZR2tZLVNBN3ZYbmhkWDNnUTNoNmtqXzV6eE9LSm90QVNldWlXdWhIWUxLeGVjMVEzcE5TM3BxY0QxUjZ2MVJQZGVSUE03REJEejI4b2k3dzJyN194Q0V0Z2xWTVdZczBYWFZNNW9QRU4yWkMtNzRIREZkNzZrM1A2S011YTdGVUQ2MTJ6R05ob2tHc2o0NmNvSmNMWWg0YU9MWk3SAdQBQVVfeXFMT0ZHT0FsMVNRR3poUW50WXM2OUhyMnB4ckdLQWlGLWJmRlFFVGRiZGMyQVJGTTF5dDd0cWk4RkNDbUxwd052MkxVZ1UxTjdnbVI2bWMza21UOW5HSDRrQUZsSTE1SV9WR05xem1qaDdYdE9YZ1hPNVZGZTVteFc5TlQtemFITFNpUUw5M3c3Nk9LdWVKSzZackR1QXd1X2hKaGJyWDVWcVllS29SMjlhZGYtcEM1aGhJWEJmeExPal96UTJ2cXFMaTBDenE3dDAyei1lMHk?oc=5
-
-- What a Delhi court said while ordering FIR against Sonia Gandhi in electoral rolls case - The Indian Express
-  What a Delhi court said while ordering FIR against Sonia Gandhi in electoral rolls case
-  🔗 https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVjdPMWRxOHJYR2xWMlozS2ZzbGNYQkw4WE0tU0VRV05JSm9HckY4RXdXeUpnVE9sRzBfdnlWUURocXVzQWFFSHZua3JjRE0yal9HdE9lMnB3VXRDdWc4bzZvUV81VERmekpFYXQ2aXhwS0lqckZoWXFaMUFkcllvb0lOaTc5T05BLUt2Y3M2WG12c3p1aWJpNFhhdG9tRC1JU2ZQYVlmdGFtM1FFLVBidEgtXzZoR3NwU0wydVpzZ01OTVNEMUU3T0RhQUFyeWFEZVVUNdIB2wFBVV95cUxOY0xJLTZFc3ZDVFZad2o4U1FMc1d2NmpaNzU2NFlWcEVWLVBZdTRISzNSYVVlRGp3dVg4bXhPUklrWVRyaXREbEN1Y3F1eTZQdnFJTUxORVRHUFVGQ2dfM0R1U29OOWh1TEU4VW5NOVhiRnNuV2RDOUZHank5UkZVWDQzV1RqZHhjZGl3R3JaSGRzYlJURHJ4RE1DLUhRNi00U2o0U3VXZTJGdXN5a0NYbUl0ZEFmQWhRbkZBZHdieVJaRkFJdlNZNy1NWHc5c1BMa2RTb2lwZS1pcU0?oc=5
-
-- Why monsoon deficit in parts of northwestern India is driving more migratory birds to Keralam this season - The Hindu
-  Why monsoon deficit in parts of northwestern India is driving more migratory birds to
-  🔗 https://news.google.com/rss/articles/CBMigAJBVV95cUxQMnVfT01SSlBhX2FCUW5YRmhZWkNnZ05QUk9UMUlPUWU1VVdaVFBKZXVTeXdjNGtwUFVNSXVQbm5PdVh4cU4wcUNCZnY3SmF4dUkzN1FSb1VkbVN5Q09YbGk0c2pkMkFKeDd5M2NrdV80eXU2dVhFVDFDdHhwUmMzZTF6SFZHOExmWlgwc2ozb3YtQ21TRWFkLTQ1YzVfclBIbjlNaXA2VUxzTXpOVmc5d1diN0lITEFjejFHYTd1RFhFVUFhdHpMaFlLRHo5NnpYcWZwVlk1Z2ZZVnp5cDlsTGUwTWNRZ25DUVBENXowVDFTUUxJODdsOHlFVlJSdzlo0gGHAkFVX3lxTE9yVkM4U0tteVNQWE1fNVZqWmdxcWlkbjJPZkhPM1JGcjJVUHQtUVBOM2g0VkE0MnNWbDFaNlYzWUNCdzF0ckJQcnZ5cGYwNnotdjhYdEhpWVBmZUo4X0J5NTlnQ0ZKYzh5MFg4VmJEWkFmRFRHVkF4QW5DMjU5WWJ0b2NrWVF6LThvVDY5MEhMNnVBMWdFNWswUFlOUktNajN3dVR6MUtSMzQzV0k4WnI1QlF1NEtHVmJwSEllMDFzc1k4cWQ0V2tVYXdCLW9icVJ1ODNqX0tQLTViRUhxbzVPWDNLaE16UDFuWkYxVXBzRmRrMEc3ZHoxWWZfelBwQUlYckhpZzBZ?oc=5
-
-- Buy HDFC Bank; target of Rs 1,850: ICICI Securities
-  ICICI Securities is bullish on HDFC Bank has recommended buy rating on the stock with a target price of Rs 1,850.
-  🔗 https://www.moneycontrol.com/news/recommendations/buy-hdfc-bank-targetrs-1850-icici-securities_17531671.html
-
-- Buy Tejas Networks; target of Rs 1100: Emkay Global Financial
-  Emkay Global Financial is bullish on Tejas Networks has recommended buy rating on the stock with a target price of Rs 1100.
-  🔗 https://www.moneycontrol.com/news/recommendations/buy-tejas-networks-targetrs-1100-emkay-global-financial_17531621.html
-
-- Buy Bajaj Finance; target of Rs 9000: Emkay Global Financial
-  Emkay Global Financial is bullish on Bajaj Finance has recommended buy rating on the stock with a target price of Rs 9000.
-  🔗 https://www.moneycontrol.com/news/recommendations/buy-bajaj-finance-targetrs-9000-emkay-global-financial_17531641.html
-
-- Buy Bajaj Finance; target of Rs 9000: Emkay Global Financial
-  Emkay Global Financial is bullish on Bajaj Finance has recommended buy rating on the stock with a target price of Rs 9000.
-  🔗 https://www.moneycontrol.com/news/recommendations/buy-bajaj-finance-targetrs-9000-emkay-global-financial_17531631.html
-
-- Reduce Persistent Systems; target of Rs 3700: Emkay Global Financial
-  Emkay Global Financial recommended reduce rating on Persistent Systems with a target price of Rs 3700.
-  🔗 https://www.moneycontrol.com/news/recommendations/reduce-persistent-systems-targetrs-3700-emkay-global-financial_17531581.html
-
-- Theatres stare at another weak quarter, PVR Inox likely to report loss in Q4 due to dull content
-  PVR Inox#39;s performance in the March quarter will remain muted due to decline in ticket prices because of discounts. Big-budget movies not doing as per expectations including Fighter; and lower ad revenue as well as occupancy levels
-  🔗 https://www.moneycontrol.com/news/technology/theatres-stare-at-another-weak-quarter-pvr-inox-likely-to-report-lossq4-due-to-dull-content_17530321.html
-
-- India travel trends: Search for spiritual destinations surges 97%, Delhi scores high in inquiries
-  People taking more than three trips per year has grown by 25 percent in 2023 as compared to 2019.
-  🔗 https://www.moneycontrol.com/news/technology/india-travel-trends-search-for-spiritual-destinations-surges-97-delhi-scores-highinquiries_17530161.html
+- Company Director, 2 Others Surrender In Asansol Mine Blast Case - NDTV
+  Company Director, 2 Others Surrender In
+  🔗 https://news.google.com/rss/articles/CBMisAFBVV95cUxOdktlU3otbl92RjFaSjBIR1F1b3gzT00tNHdKbm44RkZDUDlhRmtjbnBIeThWM0QwNHpmSkdqUmxWRWgyQTQwNXlWalpyZEJwZG0yX1NpYzJxSDVNanh3VXQ0NTBoVlFfSXlJYTZkTDRJYTFFSWRrM2tqOGZqS0VKYkVuTVRRYW9ZNWpSZWJoZU1GZlJlaWZqOC1kSVBTLWRLdDVuSXdQRE1kbmlKZGcyc9IBuAFBVV95cUxPRXBqWEVvbGowVDByOEs3eEhlSEJvX2Q2UFZHRGlUalRNYWE1ZkhyT0MtRFJfdVlhWmYzOWRGTjFoQXpMVVV2bXZ3b0FhYURRNGdUak11NXltQWlsWTROckZJeDh2R25FOVNsTWVSWEVlT2dCMXNFaWdocTlvTG9nWEdBeWN4X0l1LWFyTFZja2NUZWRidlhZbURBM1lvb3E3ZzhiQmZZaTN4SDBSNjZHUmxQRVFHbmhD?oc=5
 
 
-_Last updated: 2026-12-19 20:52:14 UTC_
+_Last updated: 2026-12-20 03:19:48 UTC_
