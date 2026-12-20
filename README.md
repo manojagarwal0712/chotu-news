@@ -1,24 +1,24 @@
 # 📰 Daily News Summaries
 
-- India defeat South Africa in 2nd ODI to take unassailable 2-0 lead in 3 | Akashvani News - News On AIR
-  India defeat South Africa in 2nd ODI to take unassailable 2-0
-  🔗 https://news.google.com/rss/articles/CBMirwFBVV95cUxQRGFDNVUzRnFmR0dyajhPOGVDR0hCTEhUTEVTSlN3aS1CMC1hWE1TOV9hSVhfbGNtemNpRHdtQ2E4NmV3amxQSExXZjdZTHhqd1BCNGd1MWt1dHVVUTk3VTVxcU1oRlpvSWNRQTFfODRFdXRaYjg3S0RNa1hmSU5VMXdZV3Y2bGpfel9ZZHM2WjFpeDRCRncxVHViR2hOSmNWMllJRXVibXE5eWNqRVlV?oc=5
+- Danish court refuses to extradite man accused of plotting war against India despite safeguards - Bar and Bench
+  Danish court refuses to extradite man accused of plotting war against India
+  🔗 https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNXJmdUtpeHlJUkd6MDkwcXoxMHVwcHhKYjQxLVlNcmJWVFVkMzZEdE55RXJSTjFYUzFsdHg4bGRDZUltVno5dDQ2SmwyM0k0S1I5cmhJOEVVVjR6NkIxdFVnaXpJNDUzV25jdjFRMldpWk1HTm9KUnVkWEw0MmVneXBvRTY3WXFqbzNLQXAteVJBZzRpRmtOTFJoNDktWEtBM05zOFpUbGtuS1d1Nk1CNlp4cGpGei01NU1td2VpaUI5eDk2dkZkUTlod3R1M1N5bUROMNIB4gFBVV95cUxQMGI3Q2NDZFVpa1dwQUFYTWFKX1VBa0R0dW1LQ2ViMUZOVTVmY3UwX0hCY2huNWtWSkUzQmpCamw1OFFGUUp5YURfQ0NfTEVSeXhQeVpyZ1BvTW9oVFpvd3VBNzBtY0RYekNkbHQxQzJLVTZ2VFFCWDJpdlQwN3k4ZVlRU0FjWGdYcWJCeVlGdzU3elRBbjhvV0lrUHRURGhyVE5fWWQ1TGkxcUVkUk05aVRZTUY1UlFNZVJ6OV9fRHEwTkdRWHd4bGpRODV5OVFLcE4waHdZY2Y5aFZnRlB4ZkVn?oc=5
+
+- Opposition Wants Debate On SIR, Tribal Rights As Parliament Meets For 7 Days - NDTV
+  &nbsp;&ngt;<font color
+  🔗 https://news.google.com/rss/articles/CBMitwFBVV95cUxPajM1dWVIbVQtWmc1cWd3eEcxWVdYMHV1RDJndTFTUEtMVGhVQkw5TXBlaXFXZl9RSlNSZElIbVI3SDJOUk0wWUxqYUZwdXptUHM0YjU5MnFkeS1uZDlzQzBpeEo0dFpJaVV1VGNtRm4ycjBPZ2hyU2ROTDUyWFA5cnFDZkVROS1XbTM3bTZoRE9Zc2ZMeVE3andxR1oxNndqdVd5NFRCc01qelJidGJsU3RGaE1yODTSAb8BQVVfeXFMTWJFY1pVa0VpQ0R2WVpGRDlEcDBWbTVMR3MtT3NIN0tJNzl4aVhWOHJoUzRiLUU1ZjljU3d4VjJ5YnBkc0kzRTloS2o1RHIxSHM1aDhXdnkxdTJYVmIwdkxDcFlPOWJzR185X0NMT0dnZ2NTUDU1ejlFR01FbkhxaVBtOWVzM3ZmRVl1NFJteUREOEpPOHlHT0ExajBPblJjbUZjdlBucDRVVjFXNzRuWXpvXzJqMDdvcW11T1pKQWM?oc=5
+
+- Cyber attack on Bank of Maharashtra, Rs 92.5 crores siphoned-off, OTP system hacked - The Indian Express
+  The Indian Express reported that the bank's OTP system was hacked
+  🔗 https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcndINnNfY25zTm5ld0x1THZzUG16eExWck95bkczVmttcjFNTW51X2Fwc1AybFhUd1lPMkZ1eVlIRlN1by1FTE1HUW83a0YyZFlraU5qLUI3T3d0VWw2NHpfaE43dmtEckZzMm1UbWpMZ1JFTWcwaW50NzEweXg0eFRPQ2pXdDYyRjVmVDdXMW1uZklYSGtyNng3dDdjYnE0emFGVGJ1bmktb0xlZXhNYUxQSzhxUld3M054RnBfbklJV1NhODR0RFBOR2gzaW1yM1ZZWW9BUWltWFXSAeIBQVVfeXFMUFRmZ3VsYTVqZ2tpVks5V1htbUw5NUVoc2dJUU5icVJYV0dzTV9qNWc3ZEtqLXU0WjZEZEVncnBKX091Z0xtazZoNnBtV2VvSVVPYjJyS3hOYUEzNndid0w4SjFOd2dRZTVKS1B4VlFTSVp4cm80Qm5LeGRtRTJ0cndBckYxYk4wRDlOWW5DelA2TWZvdF9MV1VoRldCTDA1cmVkdFYtSlpOZkx3WXhPaW9CR0dnSHMxVjNSVDZZSk5Nc0VVQzRJRklGemM2TUQ2Q3Y4c1JoRF9VelhRd3JzbDhiQQ?oc=5
+
+- India Summons Diplomat After Pak Refuses To Take Body Of Armed Intruder - NDTV
+  India Summons Diplomat After Pak Refuses To
+  🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxQTFE1ai1wbzRyX0ZZcldzTk5KcExkWkJBSl81UDdzUEFBcm1IR0FsYXQwN1h3dnVYcmlvRVFYQUhqcDBQX1FHTFJmZllFZDNkQjFGR25XOFZ0NDluc3ZXSXo2QVNFQjVGdEtueHlVNmp3M3NEWU43M050dGU5Q21HRlFnME8zZmRJU3BRZ1dJVDlQTFFjUm1iRzB5aUZFMlY5bHQxYnNKdDdMcGJvc2R3cl9OOA?oc=5
 
 - 'False And Baseless': India Border Force Rebuffs Pak's 'Civilian Killed' Claim - NDTV
   'False And Baseless': India Border Force
   🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxPSlBMakoybEZuQ3lSV05kNExDbVRQMTVMeDJRR211eGVPcXpBcGVRWVM2Mk11N2FMUE9fbkxPeFdtd0RVc1JIdU9sVzJrUXpaeEJjazBGVExtdF9pVkxKamprZDJHcVhaRGhhR0ZKcXR1V000Ukx0bEVlREZybFkyeGJvS1JlZ1JtUHFnWTFON0ttYnNsalZzamx6Q1AyTnBJTWJlTmNsWTJ2dWpBOVkxaFdQUdIBuwFBVV95cUxOc1pRZFB4TFRCRndZUEZ3eUVsMGxhZWwzOHJWZlZEc3NhaE1LamdLTGpCU3BmZktOMEVMNFEzTmN4UFhUMjh3RnRBVU52Q2F3dHozZVB0aVFxRmxDSU9kUDdPajZ0RXF1dVptLU9ZT1Y1M1VZMnNVYkphVXZtQk5BcmlKcld6aWlsbEZPLUMxZUpCYmhwVUZHTmRFX3ZQbWFlZUY3U1ZPQVpZNTYxQUw3VkxRdzZ3VFljeERZ?oc=5
-
-- Time to prepare a different kind of military: CDS Gen NS Raja Subramani - The Times of India
-  Time to prepare a different kind of military: CDS Gen NS Raj
-  🔗 https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSVFFdGhYSnJ2c2V5MFo3b21UZUNaWXVTSHJVT2RTQmN3bThYMUY5VU9iN1lJS2hwM055RVJJVjhKVElGUzdtN1hpSmJBOEMwcGhRUlY3bWZjZERMaUN6ZUtyT2laZ1N4N1Z2blpjQXViX20yWF9KY3NNcDdNWG92ZmZtazBod2o2WWdoZks2ZktuMUp4VkZyNlVzSGtHMEpyYmtzeGNza0JYajRDYnZXbGxmamJCemc1Ukl6amJrQk9ZVzJyS2N4dG5WNmNGYmRfYXZwM3dRWVE3TDg5Q2fSAeMBQVVfeXFMTmlrYzljTVM1YVR2a3MxTFlvcERyOUNtb1otc2thbzZuV1Z2eGpEQk9YbWlCSW9ONzAtOXVtRkpQWkFaRDVxMllfbS1uQ0J6UWdGX1Y4QngzdDh4aGtHdWpvUjFiY0twZVJCMXM4aW0yeElQTC02OWdKcWRNdS1lRlFidXpUZGlsbEpOalJxZkUxRWhRUWw3b09SUXdxVy1WS0RFMTVvRW5jb0Frd29WUnB2VzlNX1p0VERvUi1FZDhsbU16NEdJTFBkMnVBdW1LeDFjcTVxdGozN2ZNZ3J1R3NYcTA?oc=5
-
-- India News Live Updates, 19 December 2026: Bengal mine blast toll at 42, eight bodies yet to be brought out - The Indian Express
-  The Indian Express reports that 42 people were killed in the mine blast.
-  🔗 https://news.google.com/rss/articles/CBMi-AFBVV95cUxPeFQ5dC1qTWVTZWpZMGVuZ09NcHpKTFhVVG5wOWtsdGZhS2c4NExhLXNoVksxdDQ2TEZicEIzLXFBZl80X2h0YTRUaXFPOVcyVERPVFEwRDZJMl9tYWNHdi04UjBTTmU3WnRHaFAzbjR2cmlyUWZKYmlIanBVMEhleS1yR3ozOFhIUmIybVRNMVhqR1kxWnE4QnRDNEd4Qy1SN1liWDd2SjVEd0RmVml0SnZsaE9EMW1PRlgxYnF1N3F3eHdEMVYtVFZfSHd6M1pnWU1YM0M2YVJnd0NTT3l5QVZMVFFZYUVhSE9IdkhwMFM4Q3lvXzdpNtIB_wFBVV95cUxNOHhUQ0JPUTdkRmxIQk1mVU1MRTVwZkZrSklXTGVfUFhRd21wcXg5Q0JtdWpMZ29obVkxUVZQZ3BQRi1Pd3FfdUg2UFpLSldTRnd2ZVlmSC1aLTlSZW9OYW1fSjZ6QXhoV19WbGFFMEx3S25wQWFaTlVYOWFZaUxPRDJ2ZFJLRmVKU3dvMVF3VVFoWG93b2hMblIySGZJVHpZRm9adDNlVnlnZHFBeE4xOWlIWmpLSnVBdzQza29vb3dYaHJwYnZpbUdpMkROMVMzSmJWemRKU2xGdDdEcDBWZVByeC1pcGt3bVlhcTR2ZTJOamI3RFRCWkNzM3AteWM?oc=5
-
-- Company Director, 2 Others Surrender In Asansol Mine Blast Case - NDTV
-  Company Director, 2 Others Surrender In
-  🔗 https://news.google.com/rss/articles/CBMisAFBVV95cUxOdktlU3otbl92RjFaSjBIR1F1b3gzT00tNHdKbm44RkZDUDlhRmtjbnBIeThWM0QwNHpmSkdqUmxWRWgyQTQwNXlWalpyZEJwZG0yX1NpYzJxSDVNanh3VXQ0NTBoVlFfSXlJYTZkTDRJYTFFSWRrM2tqOGZqS0VKYkVuTVRRYW9ZNWpSZWJoZU1GZlJlaWZqOC1kSVBTLWRLdDVuSXdQRE1kbmlKZGcyc9IBuAFBVV95cUxPRXBqWEVvbGowVDByOEs3eEhlSEJvX2Q2UFZHRGlUalRNYWE1ZkhyT0MtRFJfdVlhWmYzOWRGTjFoQXpMVVV2bXZ3b0FhYURRNGdUak11NXltQWlsWTROckZJeDh2R25FOVNsTWVSWEVlT2dCMXNFaWdocTlvTG9nWEdBeWN4X0l1LWFyTFZja2NUZWRidlhZbURBM1lvb3E3ZzhiQmZZaTN4SDBSNjZHUmxQRVFHbmhD?oc=5
 
 - These 10 charts show what changed in AI in 2026 - MIT Technology Review
   These 10 charts show what changed in AI in 20
@@ -28,197 +28,237 @@
   The internet failed as a social technology - by
   🔗 https://news.google.com/rss/articles/CBMifEFVX3lxTE5hTlkwQjAxN0UwWEpPaDBlSWREZG42cHp3Y3FFczN0Q1RieFdyenlsYl9XU0xvbkxwM2M1cGdzMDl3MXZzQkE4bjFsSVBJSl9TaHNDUWwxLUtBQ2l2Z2xtX2pHWHJrVFhzV0laZW92RlpyZUdkY2FOZGlMb1Q?oc=5
 
-- Young people fear AI is taking their jobs. Mounting evidence suggests they're right - Reuters
-  Young people fear AI is taking their jobs. Mounting
-  🔗 https://news.google.com/rss/articles/CBMizwFBVV95cUxQS3U5U2U0TmN1ZXVMVjNOZHBrbEE3dWY3SDNaSHUwSGlSN2JrQkFPWFBtbURjZ0UtSUp5TVh6QlplZk92SnFGZHNubHJ2eE04WHl6aWRaZm9TeUVsVkhjQ1ptUXJwN2trcDR3QVJSXzljdDltV2xDdmFZSkYzcmkwa1I0TTNMc1FIOFVwZjY5U3U5S0ZkOTFrM1h3aS01N3BqRTB5T182VERqQi1uckNYaXZLU2VMejVXNmNFd1FWOE5sSG90RmM0emEyWW1IQ00?oc=5
+- Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown - The Guardian
+  Leading Google AI researcher resigns, warning of ‘
+  🔗 https://news.google.com/rss/articles/CBMikgFBVV95cUxPUDlLeE5pcXFvZ0NlbzB6NFBVVXhLRGlhTWs4Nl9VS0xKSHktdzgyS0pNRkNCb01ZVjJnT3Y3NTBDejdZemF2MERicy0tRXlUb1RwV1c1MmE2a1RsdXRNNGxBdXppenUwbjlhUWNVLXVpMS1ZaWpkMDJPaVFBekk3ZWF2UGZGNlBZazFhQVJYVlItZw?oc=5
 
 - Why is the world fighting over AI chips? - Al Jazeera
   The world is fighting over AI chips
   🔗 https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ0FibFZKdUFkOEc5RU13eUdHR1Awd3dPeENPdUhQWXlOOF9wVXVrMjg0bGkydlRaRjNzQWpsYi1ZcEh1ZVdpaW90aWRDR2ZjaUxVbmVwZUxDb2w3UGRHZnJZcU05cW9DVzU3SW9GSzBVUm9MSjZDd3VTZkhhYlk0bWRZZXdzN2htTWdyR9IBkgFBVV95cUxPR3JLc3dRR1dHNWpoNEhESWdJZllfbURTUUloMVI1Mkk2QXhSYS1LTDdmelV4Nkp3QUs3YWRWRmFCcWFSMzUxM09mMU9nSnVBdXlfZW1WWGp5c2NNZ3BjNkg1eTNCRjZtZm9sRHh3TlF5Zm1HaWVZODQ5V09sZEowOTI5Z3RVanlnS05Oc0gwNll3QQ?oc=5
 
-- Modelling agencies urge fashion brands to disclose use of AI-generated models - The Guardian
-  Modelling agencies urge fashion brands to disclose use of
-  🔗 https://news.google.com/rss/articles/CBMirwFBVV95cUxQaVEybm1RS2xDR2hqYUJIRHo4UFlWeE9kWDU5UXhBckYtRHhSQUt5LTMwS0RxR1ZCS2E4YzdydnRiaWVHejFEYzY1dDB5eUFDOWhYSHJLOVNWTUJ1cTJWXzRHV1U5Tm5tSExJc2FHUUpnZUNIczllX0FSdkM1MHFzd2VSQmVTN0hERmpiZE1ONDlLRTlmdDRnQnpBcUNrT29YWkVaSnY1Z2lZTld4Y3Zv?oc=5
+- The technology powering WWE's biggest shows - BBC
+  The technology powering WWE
+  🔗 https://news.google.com/rss/articles/CBMiWEFVX3lxTE8tOVU0YkJhTFA1dXA2UUVtQWJodlZsWVUtTDlhYUZUUzdxdWsxU1BzdTc4ajlXeG4yejdPV29iMHZYSmV0U05lQUQyZzJtTDh1ZE5DWEx6Rl8?oc=5
 
-- PVR INOX partners with M3M India to open 11 screens in Noida’s The Cullinan, Gurugram’s 65th Avenue | What we know
-  PVR INOX has partnered with real estate developer M3M India Group to set up 11 premium cinema screens across Noida and Gurugram. The multiplexes will come up at
-  🔗 https://www.livemint.com/companies/news/pvr-inox-partners-with-m3m-india-to-open-11-screens-in-noida-s-the-cullinan-gurugram-s-65th-avenue-what-we-know-11797733064352.html
+- Danish court refuses to extradite man accused of plotting war against India despite safeguards - Bar and Bench
+  Danish court refuses to extradite man accused of plotting war against India
+  🔗 https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNXJmdUtpeHlJUkd6MDkwcXoxMHVwcHhKYjQxLVlNcmJWVFVkMzZEdE55RXJSTjFYUzFsdHg4bGRDZUltVno5dDQ2SmwyM0k0S1I5cmhJOEVVVjR6NkIxdFVnaXpJNDUzV25jdjFRMldpWk1HTm9KUnVkWEw0MmVneXBvRTY3WXFqbzNLQXAteVJBZzRpRmtOTFJoNDktWEtBM05zOFpUbGtuS1d1Nk1CNlp4cGpGei01NU1td2VpaUI5eDk2dkZkUTlod3R1M1N5bUROMNIB4gFBVV95cUxQMGI3Q2NDZFVpa1dwQUFYTWFKX1VBa0R0dW1LQ2ViMUZOVTVmY3UwX0hCY2huNWtWSkUzQmpCamw1OFFGUUp5YURfQ0NfTEVSeXhQeVpyZ1BvTW9oVFpvd3VBNzBtY0RYekNkbHQxQzJLVTZ2VFFCWDJpdlQwN3k4ZVlRU0FjWGdYcWJCeVlGdzU3elRBbjhvV0lrUHRURGhyVE5fWWQ1TGkxcUVkUk05aVRZTUY1UlFNZVJ6OV9fRHEwTkdRWHd4bGpRODV5OVFLcE4waHdZY2Y5aFZnRlB4ZkVn?oc=5
 
-- Ashok Leyland sets up Indonesia subsidiary to expand commercial vehicle business in Southeast Asia
-  Ashok Leyland has incorporated a wholly owned Indonesian subsidiary to trade
-  🔗 https://www.livemint.com/companies/news/ashok-leyland-sets-up-indonesia-subsidiary-to-expand-commercial-vehicle-business-in-southeast-asia-11797729361419.html
+- Opposition Wants Debate On SIR, Tribal Rights As Parliament Meets For 7 Days - NDTV
+  &nbsp;&ngt;<font color
+  🔗 https://news.google.com/rss/articles/CBMitwFBVV95cUxPajM1dWVIbVQtWmc1cWd3eEcxWVdYMHV1RDJndTFTUEtMVGhVQkw5TXBlaXFXZl9RSlNSZElIbVI3SDJOUk0wWUxqYUZwdXptUHM0YjU5MnFkeS1uZDlzQzBpeEo0dFpJaVV1VGNtRm4ycjBPZ2hyU2ROTDUyWFA5cnFDZkVROS1XbTM3bTZoRE9Zc2ZMeVE3andxR1oxNndqdVd5NFRCc01qelJidGJsU3RGaE1yODTSAb8BQVVfeXFMTWJFY1pVa0VpQ0R2WVpGRDlEcDBWbTVMR3MtT3NIN0tJNzl4aVhWOHJoUzRiLUU1ZjljU3d4VjJ5YnBkc0kzRTloS2o1RHIxSHM1aDhXdnkxdTJYVmIwdkxDcFlPOWJzR185X0NMT0dnZ2NTUDU1ejlFR01FbkhxaVBtOWVzM3ZmRVl1NFJteUREOEpPOHlHT0ExajBPblJjbUZjdlBucDRVVjFXNzRuWXpvXzJqMDdvcW11T1pKQWM?oc=5
 
-- OYO-parent PRISM plans to revive large-scale shareholders' gathering with first meeting on May 21, 2027 | Details
-  PRISM founder Ritesh Agarwal has announced the company's first Shareholders' Day on May 21, 2027. The event will bring together investors for
-  🔗 https://www.livemint.com/companies/news/oyoparent-prism-plans-to-revive-large-scale-shareholders-gathering-with-first-meeting-on-may-21-2027-details-11797729987094.html
+- Cyber attack on Bank of Maharashtra, Rs 92.5 crores siphoned-off, OTP system hacked - The Indian Express
+  The Indian Express reported that the bank's OTP system was hacked
+  🔗 https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcndINnNfY25zTm5ld0x1THZzUG16eExWck95bkczVmttcjFNTW51X2Fwc1AybFhUd1lPMkZ1eVlIRlN1by1FTE1HUW83a0YyZFlraU5qLUI3T3d0VWw2NHpfaE43dmtEckZzMm1UbWpMZ1JFTWcwaW50NzEweXg0eFRPQ2pXdDYyRjVmVDdXMW1uZklYSGtyNng3dDdjYnE0emFGVGJ1bmktb0xlZXhNYUxQSzhxUld3M054RnBfbklJV1NhODR0RFBOR2gzaW1yM1ZZWW9BUWltWFXSAeIBQVVfeXFMUFRmZ3VsYTVqZ2tpVks5V1htbUw5NUVoc2dJUU5icVJYV0dzTV9qNWc3ZEtqLXU0WjZEZEVncnBKX091Z0xtazZoNnBtV2VvSVVPYjJyS3hOYUEzNndid0w4SjFOd2dRZTVKS1B4VlFTSVp4cm80Qm5LeGRtRTJ0cndBckYxYk4wRDlOWW5DelA2TWZvdF9MV1VoRldCTDA1cmVkdFYtSlpOZkx3WXhPaW9CR0dnSHMxVjNSVDZZSk5Nc0VVQzRJRklGemM2TUQ2Q3Y4c1JoRF9VelhRd3JzbDhiQQ?oc=5
 
-- Cow Group: All you need to know about the US-based firm eyeing $3 billion acquisition of troubled SpiceJet
-  Cow Group reportedly sought an equity investment of  ₹3,000 crore from the Union government. This is over and above its proposed €3
-  🔗 https://www.livemint.com/companies/news/cow-group-all-you-need-to-know-about-the-us-based-firm-eyeing-3-billion-acquisition-of-troubled-spicejet-11797728809351.html
+- India Summons Diplomat After Pak Refuses To Take Body Of Armed Intruder - NDTV
+  India Summons Diplomat After Pak Refuses To
+  🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxQTFE1ai1wbzRyX0ZZcldzTk5KcExkWkJBSl81UDdzUEFBcm1IR0FsYXQwN1h3dnVYcmlvRVFYQUhqcDBQX1FHTFJmZllFZDNkQjFGR25XOFZ0NDluc3ZXSXo2QVNFQjVGdEtueHlVNmp3M3NEWU43M050dGU5Q21HRlFnME8zZmRJU3BRZ1dJVDlQTFFjUm1iRzB5aUZFMlY5bHQxYnNKdDdMcGJvc2R3cl9OOA?oc=5
 
-- US biosimilars law could boost Indian drugmakers, but access remains a challenge
-  Biocon, Dr. Reddy's, Cipla and peers are expanding
-  🔗 https://www.livemint.com/companies/news/us-biosimilars-law-indian-pharma-market-access-challenge-11797588766486.html
+- 'False And Baseless': India Border Force Rebuffs Pak's 'Civilian Killed' Claim - NDTV
+  'False And Baseless': India Border Force
+  🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxPSlBMakoybEZuQ3lSV05kNExDbVRQMTVMeDJRR211eGVPcXpBcGVRWVM2Mk11N2FMUE9fbkxPeFdtd0RVc1JIdU9sVzJrUXpaeEJjazBGVExtdF9pVkxKamprZDJHcVhaRGhhR0ZKcXR1V000Ukx0bEVlREZybFkyeGJvS1JlZ1JtUHFnWTFON0ttYnNsalZzamx6Q1AyTnBJTWJlTmNsWTJ2dWpBOVkxaFdQUdIBuwFBVV95cUxOc1pRZFB4TFRCRndZUEZ3eUVsMGxhZWwzOHJWZlZEc3NhaE1LamdLTGpCU3BmZktOMEVMNFEzTmN4UFhUMjh3RnRBVU52Q2F3dHozZVB0aVFxRmxDSU9kUDdPajZ0RXF1dVptLU9ZT1Y1M1VZMnNVYkphVXZtQk5BcmlKcld6aWlsbEZPLUMxZUpCYmhwVUZHTmRFX3ZQbWFlZUY3U1ZPQVpZNTYxQUw3VkxRdzZ3VFljeERZ?oc=5
 
-- Nvidia stock down 24% in 2026: Why Wells Fargo, BOA, others are turning cautious despite seeing 42% upside
-  Nvidia shares have fallen 24.28% year to date, underperforming the S&
-  🔗 https://www.livemint.com/market/stock-market-news/nvidia-stock-down-24-in-2026-why-wells-fargo-boa-others-are-turning-cautious-despite-seeing-42-upside-11797731661540.html
+- Not India! These countries are the world's biggest gold buyers per person: Singapore, Iran, Switzerland top the list
+  Switzerland led the 2025 ranking of per-capita investment in physical gold bars and coins at 2.75 grams. Singapore
+  🔗 https://www.livemint.com/market/commodities/not-india-these-countries-are-the-worlds-biggest-gold-buyers-per-person-singapore-iran-switzerland-top-the-list-11797759713393.html
 
-- Hong Kong’s IPO Boom Loses Steam With 600 Deals in Waiting
-  Hong Kong’s biggest fundraising boom in years is losing steam. Questions over whether the city can sustain its revival as a global listing hub.
-  🔗 https://www.livemint.com/market/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting-11797733301597.html
+- Vedanta Aluminium shares in focus on Mon, Dec 21 ahead of board meet for share buyback, FTSE inclusion; Buy or sell?
+  On Friday, Vedanta Aluminium shares opened at  ₹372.80 on the NSE. The stock touched an intraday high of
+  🔗 https://www.livemint.com/market/stock-market-news/vedanta-aluminium-shares-in-focus-on-mon-dec-21-ahead-of-board-meet-for-share-buyback-ftse-inclusion-buy-or-sell-11797760775218.html
 
-- Stocks to buy under  ₹100: Central Bank of India, Bajaj Housing Finance, GMR Airports by Sumeet Bagadia | Target price
-  Sumeet Bagadia of Choice Broking believes that
-  🔗 https://www.livemint.com/market/stock-market-news/stocks-to-buy-under-rs-100-central-bank-of-india-bajaj-housing-finance-gmr-airports-by-sumeet-bagadia-target-price-11797680380444.html
+- Top AI stocks of 2026: Up to 111% returns; Micron to Intel - 5 chip stocks that outperformed in 2026 | List
+  Artificial intelligence (AI) stocks have remained volatile in 2026. Some chipmakers emerged as major wealth creators.
+  🔗 https://www.livemint.com/market/stock-market-news/top-ai-stocks-of-2026-micron-to-intel-five-ai-stocks-that-outperformed-this-year-delivering-returns-of-up-to-111-11797756501701.html
 
-- Japan Lays Groundwork for Revival of Its Tiny Options Market
-  Japan's tiny listed options market could finally
-  🔗 https://www.livemint.com/market/japan-lays-groundwork-for-revival-of-its-tiny-options-market-11797726398620.html
+- Silver price forecast, 2027: Crash or comeback? Experts see neither as prediction but hint at consolidation - here’s why
+  After surging to  ₹4.26 lakh per kg in January 2026, silver plunged nearly 64.5%. Experts expect prices to consolidate in the first half of 2027.
+  🔗 https://www.livemint.com/market/stock-market-news/silver-price-forecast-2027-crash-or-comeback-experts-see-neither-hint-at-consolidation-as-solar-demand-weakens-11797754917244.html
 
-- China National Team Changes Stock-Buying Strategy, Citic Says
-  China's so-called national team has changed the way it supports the equity market in recent weeks. China’s so
-  🔗 https://www.livemint.com/market/china-national-team-changes-stock-buying-strategy-citic-says-11797716105552.html
+- Best 3 stocks to buy: Ganesh Dongre of Anand Rathi recommends Grasim, Dr Reddy's Lab, SBI shares | Targets, market view
+  Ganesh Dongre of Anand Rathi believes Dalal
+  🔗 https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-ganesh-dongre-of-anand-rathi-recommends-grasim-dr-reddys-lab-sbi-shares-targets-market-view-11797756272112.html
+
+- AI disruption could turn Indian IT firms into global AI deployment partners: Report
+  Artificial intelligence (AI) could transform India's information technology (IT) services firms from businesses facing the threat of automation to partners.
+  🔗 https://www.livemint.com/technology/ai-disruption-could-turn-indian-it-firms-into-global-ai-deployment-partners-report-11797761755331.html
+
+- Vivo V80 FE, Oppo Reno 16c or Nothing 4a Pro: What do you get for your money? Price, camera and battery compared
+  Vivo V80 FE, Oppo Reno 16c and Nothing Phone 4a Pro compete around  ₹50,
+  🔗 https://www.livemint.com/technology/gadgets/vivo-v80-fe-oppo-reno-16c-or-nothing-4a-pro-what-do-you-get-for-your-money-price-camera-and-battery-compared-11797744033479.html
+
+- Vivo V80 FE vs Vivo V80 vs Vivo V70 FE: Which is better? Check price, camera, display, battery, other specifications
+  The V80 FE brings several upgrades over its predecessor, including a more powerful chipset and ZEISS-backed cameras. So, how does
+  🔗 https://www.livemint.com/technology/gadgets/vivo-v80-fe-vs-vivo-v80-vs-vivo-v70-fe-which-is-better-check-price-camera-display-battery-other-specifications-11797743727859.html
+
+- Higher taxes, redistribution only viable answer to AI job displacement: Microsoft AI CEO Mustafa Suleyman
+  Microsoft AI CEO Mustafa Suleyman argues for higher taxes to fund universal basic income. He says AI will cause a "massive displacement" of jobs in coming years.
+  🔗 https://www.livemint.com/technology/higher-taxes-redistribution-only-viable-answer-to-ai-job-displacement-microsoft-ai-ceo-mustafa-suleyman-11797737380213.html
 
 - iPhone 18, 18e and Air 2 dummy units leak: Dynamic Island, dual cameras and other design changes tipped for 2027
   Leaked dummy units suggest the iPhone 18 could get a redesigned camera. iPhone 18e may feature Dynamic Island and a larger display. iPhone Air 2 could add a
   🔗 https://www.livemint.com/technology/iphone-18-18e-and-air-2-dummy-units-leak-dynamic-island-dual-cameras-and-other-design-changes-tipped-for-2027-11797699368684.html
 
-- James Bond video game sequel announced: What IO Interactive and Amazon MGM Studios are planning after 007 First Light
-  IO Interactive and Amazon MGM Studios have confirmed that development is underway. The first game sold over 5 million copies worldwide.
-  🔗 https://www.livemint.com/technology/james-bond-video-game-sequel-announced-what-io-interactive-and-amazon-mgm-studios-are-planning-after-007-first-light-11797692450685.html
+- Stock market outlook: Crude oil, FII activity and US data to drive trade this week - The Times of India
+  The Times of India is published by The Times Group, a division of The Times
+  🔗 https://news.google.com/rss/articles/CBMi-gFBVV95cUxPcjBweXB1RkhYM1lrUHVWb2lvNmJyQmFQdnpseEdyOFZ0WUZVczNMYmJ3MVRpelMxcmJkSlVZbDNLdDdSeC0zcUtMdmVFZEdWUlQ2eV81RTBFb0JDeEd1c1IyTFN6XzgyMmZvNmZtSzFsd3Y2T0xZZnFfeW01MUhaYTluaExDMWZ4WW8xVGpLYUpLUlhCZ1VjQUV4Rks3YktBaElFa3F1Z0VnS0gxZTJFVVF4VURnUmFDakJJMUVMWmtJcFl3MV8xQ1FDSFhUUVVVRVo1S0lYQXd4cWxId0JHaWp0YWhRY0N0OWw1ZUJ6SmNNQVdNVnRQVVln0gH_AUFVX3lxTE40Q0RJR0FaZEJ5ejJFVU5CSGxyMm04STFUal85SE9PNnQtenhISVBXbzd6SFFOazg1ZnEwWUJhcVRRRUNHRUZkMXBoRFNzelQ0YVdnQ01qVkx4RlY0R0ZQc3BaZ3JabWg5UEtSTngwWHRGc1laTmxVVU5QMlZiUHpvcVluRnduOUFPUUlKMnJUUnFpdzNiclNPcWxIclQ5Zmx0NGtTYy1qajRJdWVLRlFKNXRUdVluWHpRME9QNVduRExuc2NCVWpRUjVhTG44ZWRfd2Z1X2xGUThVVjJfa2oxbFRYWFNkMHgyQzBxN3hsQWVxT1JIREhKSkxzZkxzOA?oc=5
 
-- Motorola Razr Flex 27 vs iPhone Duo: How the two foldables differ in design, display and specifications
-   Motorola Razr Flex 27 is expected to challenge Apple's iPhone Duo with a more compact design, 165Hz display and 5,000mAh battery
-  🔗 https://www.livemint.com/technology/motorola-razr-flex-27-vs-iphone-duo-how-the-two-foldables-differ-in-design-display-and-specifications-11797675697036.html
-
-- Bank of Maharashtra reports cybersecurity incident, says preliminary findings show no major impact on operations
-  Bank of Maharashtra has reported a cybersecurity incident to BSE and NSE. Preliminary findings suggest no material impact on its operations or business continuity.
-  🔗 https://www.livemint.com/technology/bank-of-maharashtra-reports-cybersecurity-incident-says-preliminary-findings-show-no-major-impact-on-operations-11797681334381.html
-
-- Higher-income households account for 46% of AI spending, while lower- and middle-income users catch up: Report
-  Higher-income households account for the largest share of consumer spending on artificial intelligence. Middle- and lower-income groups record faster growth rates from smaller bases.
-  🔗 https://www.livemint.com/technology/higherincome-households-account-for-46-of-ai-spending-while-lower-and-middle-income-users-catch-up-report-11797664682574.html
-
-- US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap - Bloomberg
+- US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap - Bloomberg.com
   US Stock Rally Fades as Micron Tem
   🔗 https://news.google.com/rss/articles/CBMilAFBVV95cUxOTlByQXJJMFA5akZNRFMtdTQ4WGhFRW84anJuYmE4UmowbjZrb0R1bi1xN0RuVG1Na0tYcU5SUHhjRjdVaXRxSUxkZEVjVllnWVRmQnVuczhwM1dXNWtmZUduWTFpVXNWNGpndDB2UlZydGRCWTFPLS11Q196c3RnQ1pJeG1aMVBJdTd1cHY1NFVlREI5?oc=5
+
+- FPIs favour financial stocks, pull ₹18,414 crore from power in Dec - Business Standard
+  FPIs favour financial stocks, pull ₹
+  🔗 https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZFVwS1VKNEVfTWdTc19KandrRXpFc0QxSFg0OXlxUTJaXzVZVXpscERPWUEzbmZJQTc4VjRvaUlTalVuSWp3TGo4WllHWERkV0R2OEpEVFBYNkJ2Tm9QQnA2dzQtUmJpbEUzZlR6Tjh3bzV1ajdSSWZtV3ZLSmFvU3pRT0ZjejlOUW0wa0tGLXpuaFNnVGtPd2puTzhDZmJVeWpuTkNEMVRSbk9PM2FZZnJmUVN0YTFBY3NramFCVlFiRTFLVnlTVFQ2cEpSSTc4T2ctbmFUdXFnZ9IB3wFBVV95cUxQM3FPTlFlcTF3Mmdmcl9iVUNXVGJ0ckpJOTRyUTlEMEd5ZjNqR2wzUU5UNC1OeU5RaTBCVzVHX2REdkZIamNtN3I5WmJ0ZnVsMnp4cGdxS3hCOC04QXRWeEd2QVctMmdDb2JuQWpEamRGYm14N2dQNEl0TXB4cEFqQ2FvX204aVQ4eHpQLTNfVWRtc25EdExzZTNHWUtQNkFILTZxTGRMZWtzc2JOMjNmLWJzcG0tbS1VZF9yNTdQR0pjLVhKNDIycjFXeVY4bFZOYkc5b1l0TFNLZFIxb2tF?oc=5
 
 - Agricultural commodities to outperform broader markets in 2027, led by sugar, rice and cocoa - ChiniMandi
   Agricultural commodities to outperform broader markets in 2027
   🔗 https://news.google.com/rss/articles/CBMiugFBVV95cUxQOGxIeWlGOENpX2tJcUpEeS1aVHEzNlF4a0NwdkNyVEFqYU9La21FUzNOdzIyQ25PeXlUY2cydGQtc09CY3h6cGxuRGdFX0hmRWstbU9yMk9ENXNnVGU2TnM1eUh1MWp4N2VLQ2VFVzc3bks1TTZRLVIwelBnOV9jejhqSXQzcUlBcUNtRDFiWExIU1pqVGRjb09rWkt2SW9zLTdMTGctV1pMdlRzX1A2R3NHVU4yRHpIVkE?oc=5
 
-- Ranked: Switzerland leads gold investment per person in 2025, while India stands 22nd among 28 markets worldwide today - Livemint
-  Switzerland leads gold investment per person in 2025, while India stands 22nd among
-  🔗 https://news.google.com/rss/articles/CBMi-wFBVV95cUxPWDh5YWdtWXd4UERXR05aQ200Nk5wUEJ1RDVHRS1CWGowLXhUOFNJYXNYRWluQXpqaUtYWTVTRTVsYjZuZV9XMzRuTExEaWVRVTJsTFdETVBZWk5jcFZvQzVXSm5TaExoMGdjVDZTeVNuM1JvUEd6NGFZT19tYlZrMUphRFJtQkQtUmthSEVMQmwxQ0pmOXl6NThzNDlFZl80QkhOdGQtMXdSNzEtd0RlS3E0djlockxTdG5QZ1NERDRMSDQ5UWJMN29URW5FQW1FamtzdS16S0FDVW4tME9pOUd1VHJpSF94c1hWcTNxd0ttUTQyVFZ3OGI0b9IBgAJBVV95cUxPdnljNnduWTZZOGZZaWVlQ181bTdPZW5GZVRobFdWYjc1TTUyc0gtWXBhbDhnRFN5NDJlVm5OTkxjQXBJZ0xOMUZSa3I4QUxTV215d3NtYWlybEpYWk15N3RQSnJtY3JabVBHYUtzU2hJWHRBcnRPZG02bFliaU9OcDc4eDc5VlozbFZhNlVNam0zdjk5VFJmOUhtTG5YcFd5ckRWNURFX3dzVk1hLVVoR2ZsOHlwR2dabm5yaVJSTVFLQ05Ea1NINV8yY0Y3aWJlOFhxRHpxWndQemJwWC16Z1Y2b0pQcUhsa3BlOVFzZUFoNm1PUGFxSlZ6VGd5OXlD?oc=5
+- India's digital lending, insurance markets set for 27-28% growth through FY31: Razorpay - BusinessLine
+  India's digital lending, insurance markets set for 27
+  🔗 https://news.google.com/rss/articles/CBMi7wFBVV95cUxPcm5INHYwRlRFTzBEQ1FiT3lHVE5Memt5UEpZX1gxbFlNN3VvMXJMS2JfNHgtaTI3NDNNQkI5eTJVRElWNEhJeHJQTHlCc0xCT1BFWWFnR0tpamMzMWhyVHpBemowb0ZVQUZhNjhnWGxTdnRuUkNhVHo1LWF2NFVwa09NNWh0ZFhETFNQVEZOR1RxMHNUWF9NVnd4d1o1cXg3b2pHcG95Vm5DTEZ1NmtvVUhOUUZmVzg1UXpMOTFMMFdJbk9wb2R1Z3BUTjVtZTlWVEJnM3ZiSldjeHdZaTNweUV4U2RWT2hhZFRCM0NLRdIB9gFBVV95cUxNR1Ywd0ZtbVoyOXBxQWVxM2lYdDVfdld3OGVwWFdTTjl3b01fMTc5X1ZVeThqaDRBWG9DZkc4M1g4aEQ4MVVHam5tdFV5MkRHa3BDQnNYSkZ5RVlWN1dhTFpFUjMwMUZXSEQzNHJyTTFVUjdpQ3htaFR4b2FoVVp4YXluWGNzblpsc3NJQXNOOWZ1SkpzcDNacWh4anc5LVQ3dVVxNFZLXzM0bHRJdVlnOXRrajIyTW9tUmVQWW9pWlpWV2pnd0h5LV9nSFFGem9zMVFoWXd2Z2lBUlpaSG5MT1R2RWF4VFpXNl9uQWR2c2FZclpGOVE?oc=5
 
-- Fed may pause in January as AI trade and credit markets wobble, says OnePoint BFG's Boockvar - CNBC
-  The Fed may pause in January as AI trade and credit markets wobble
-  🔗 https://news.google.com/rss/articles/CBMizgFBVV95cUxQMVpJcnNXdDdzd09Db2lQZ1lBTlNqQWJlanlpQVVKcERITUtXUjBDbmExalFrSzRrLWdCdkRNdTRiLTNiYnZhcXZ4c2xaQi1JX1lmQXNMeDJQeThIaXNBNWd1NEFZY2R6anNncHNsWDFZTldFWWw5Y01Ya18wc05nVkZ6bkJrdG52eHZqYmtrUGxrZlVKRENPNU0wT3l4d2NjS0tCMFdtV1VRbnAwZ1U3c1ZTNlhoa1pTdThmeFNTTmUyQTZQdUdDLW43bEFNQQ?oc=5
+- Stock market outlook: Crude oil, FII activity and US data to drive trade this week - The Times of India
+  The Times of India is published by The Times Group, a division of The Times
+  🔗 https://news.google.com/rss/articles/CBMi-gFBVV95cUxPcjBweXB1RkhYM1lrUHVWb2lvNmJyQmFQdnpseEdyOFZ0WUZVczNMYmJ3MVRpelMxcmJkSlVZbDNLdDdSeC0zcUtMdmVFZEdWUlQ2eV81RTBFb0JDeEd1c1IyTFN6XzgyMmZvNmZtSzFsd3Y2T0xZZnFfeW01MUhaYTluaExDMWZ4WW8xVGpLYUpLUlhCZ1VjQUV4Rks3YktBaElFa3F1Z0VnS0gxZTJFVVF4VURnUmFDakJJMUVMWmtJcFl3MV8xQ1FDSFhUUVVVRVo1S0lYQXd4cWxId0JHaWp0YWhRY0N0OWw1ZUJ6SmNNQVdNVnRQVVln0gH_AUFVX3lxTE40Q0RJR0FaZEJ5ejJFVU5CSGxyMm04STFUal85SE9PNnQtenhISVBXbzd6SFFOazg1ZnEwWUJhcVRRRUNHRUZkMXBoRFNzelQ0YVdnQ01qVkx4RlY0R0ZQc3BaZ3JabWg5UEtSTngwWHRGc1laTmxVVU5QMlZiUHpvcVluRnduOUFPUUlKMnJUUnFpdzNiclNPcWxIclQ5Zmx0NGtTYy1qajRJdWVLRlFKNXRUdVluWHpRME9QNVduRExuc2NCVWpRUjVhTG44ZWRfd2Z1X2xGUThVVjJfa2oxbFRYWFNkMHgyQzBxN3hsQWVxT1JIREhKSkxzZkxzOA?oc=5
 
-- Sun Pharma eyes revenue growth, cost synergies after Organon acquisition - Business Standard
-  Sun Pharma eyes revenue growth, cost synergies
-  🔗 https://news.google.com/rss/articles/CBMi-gFBVV95cUxQdGVKTlpqUk85dkFVdjhQUTZhdlRXdTk3Wkw4YmxveTNNc0ZuRkdMbVpyazJCcTVGVEZJMUs5Q3EwaHBYY3IxRzZrVlBBbURhdlhkYnE5cG5UU1JfeFAtNjg4ODdQRDFTdExpTVpmdERXSUtJQzdiZDhZWDFjQ3dpSkVIRm5CaS05ZkhrOG90bktPUngzNlZ4ZVZPLVA2U3B2dnJVRnFxanh6ME4zeTExRjg1enZkRGNPZ19FX2Jtb213ek9xZTd4dDdqbHc5UzVHWkdndUlPMmhWbzNfSjRDeFlvUDNHRmYzTjc4cTdQc0FuS0pIUjNJYnNn0gH_AUFVX3lxTFBXZDBsRlpHLV8xRGhWZDE1d1FPYW1TOGljbFh2T2E2WFZmb1IzazF6aU1CX2t5N09vbjFGQktwV1prR0JhUkY3SjhWSmhVTEdkMlhKcUxLNVNqUXR4aXdoQkdPemNVME4tcVRYaTljLUNpU256cGhWVEFQTnUtWHU5VWE5eW9WMi1nZXVSU3BMN3NwaVFqMXNCWk9URkd1QUE2SEZPOGJEakhfQzBIMktiMUMyb3RIVlpNT09FWlczTzhiS1ljZDBMTWNUbWJYcHV0WDVDOGliWkYydVpTakdIMG5sNktFT1JkOTg3dmVrTFo4VklTMk1SY3JYUVRXRQ?oc=5
+- US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap - Bloomberg.com
+  US Stock Rally Fades as Micron Tem
+  🔗 https://news.google.com/rss/articles/CBMilAFBVV95cUxOTlByQXJJMFA5akZNRFMtdTQ4WGhFRW84anJuYmE4UmowbjZrb0R1bi1xN0RuVG1Na0tYcU5SUHhjRjdVaXRxSUxkZEVjVllnWVRmQnVuczhwM1dXNWtmZUduWTFpVXNWNGpndDB2UlZydGRCWTFPLS11Q196c3RnQ1pJeG1aMVBJdTd1cHY1NFVlREI5?oc=5
 
-- Nifty stuck in 25,000-26,100 range; consolidation may likely continue
-  Nifty ended the week 0.75% lower, remaining trapped in a 25,000-26,100 consolidation range. Financial services, IT and PSU banks retain relative strength
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/nifty-stuck-in-25000-26100-range-consolidation-may-likely-continue/articleshow/136873341.cms
+- FPIs favour financial stocks, pull ₹18,414 crore from power in Dec - Business Standard
+  FPIs favour financial stocks, pull ₹
+  🔗 https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZFVwS1VKNEVfTWdTc19KandrRXpFc0QxSFg0OXlxUTJaXzVZVXpscERPWUEzbmZJQTc4VjRvaUlTalVuSWp3TGo4WllHWERkV0R2OEpEVFBYNkJ2Tm9QQnA2dzQtUmJpbEUzZlR6Tjh3bzV1ajdSSWZtV3ZLSmFvU3pRT0ZjejlOUW0wa0tGLXpuaFNnVGtPd2puTzhDZmJVeWpuTkNEMVRSbk9PM2FZZnJmUVN0YTFBY3NramFCVlFiRTFLVnlTVFQ2cEpSSTc4T2ctbmFUdXFnZ9IB3wFBVV95cUxQM3FPTlFlcTF3Mmdmcl9iVUNXVGJ0ckpJOTRyUTlEMEd5ZjNqR2wzUU5UNC1OeU5RaTBCVzVHX2REdkZIamNtN3I5WmJ0ZnVsMnp4cGdxS3hCOC04QXRWeEd2QVctMmdDb2JuQWpEamRGYm14N2dQNEl0TXB4cEFqQ2FvX204aVQ4eHpQLTNfVWRtc25EdExzZTNHWUtQNkFILTZxTGRMZWtzc2JOMjNmLWJzcG0tbS1VZF9yNTdQR0pjLVhKNDIycjFXeVY4bFZOYkc5b1l0TFNLZFIxb2tF?oc=5
 
-- India's future growth hinges on effective mobilisation of savings, investments: NSE CEO
-  Ashishkumar Chauhan told a Mumbai forum that India’s progress relies on turning savings into productive investment. Roads, hospitals, factories and digital networks embody generations of investment.
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/indias-future-growth-hinges-on-effective-mobilisation-of-savings-investments-nse-ceo/articleshow/136873324.cms
+- Agricultural commodities to outperform broader markets in 2027, led by sugar, rice and cocoa - ChiniMandi
+  Agricultural commodities to outperform broader markets in 2027
+  🔗 https://news.google.com/rss/articles/CBMiugFBVV95cUxQOGxIeWlGOENpX2tJcUpEeS1aVHEzNlF4a0NwdkNyVEFqYU9La21FUzNOdzIyQ25PeXlUY2cydGQtc09CY3h6cGxuRGdFX0hmRWstbU9yMk9ENXNnVGU2TnM1eUh1MWp4N2VLQ2VFVzc3bks1TTZRLVIwelBnOV9jejhqSXQzcUlBcUNtRDFiWExIU1pqVGRjb09rWkt2SW9zLTdMTGctV1pMdlRzX1A2R3NHVU4yRHpIVkE?oc=5
 
-- Bitcoin’s world of peril deepens as safe bonds offer nearly 5%
-  Rising US Treasury yields and a stronger dollar make safer investments increasingly attractive. Bitcoin’s lack of income, declining prices and weakening investor demand are challenging its appeal among institutional investors.
-  🔗 https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/bitcoins-world-of-peril-deepens-as-safe-bonds-offer-nearly-5/articleshow/136873197.cms
+- India's digital lending, insurance markets set for 27-28% growth through FY31: Razorpay - BusinessLine
+  India's digital lending, insurance markets set for 27
+  🔗 https://news.google.com/rss/articles/CBMi7wFBVV95cUxPcm5INHYwRlRFTzBEQ1FiT3lHVE5Memt5UEpZX1gxbFlNN3VvMXJMS2JfNHgtaTI3NDNNQkI5eTJVRElWNEhJeHJQTHlCc0xCT1BFWWFnR0tpamMzMWhyVHpBemowb0ZVQUZhNjhnWGxTdnRuUkNhVHo1LWF2NFVwa09NNWh0ZFhETFNQVEZOR1RxMHNUWF9NVnd4d1o1cXg3b2pHcG95Vm5DTEZ1NmtvVUhOUUZmVzg1UXpMOTFMMFdJbk9wb2R1Z3BUTjVtZTlWVEJnM3ZiSldjeHdZaTNweUV4U2RWT2hhZFRCM0NLRdIB9gFBVV95cUxNR1Ywd0ZtbVoyOXBxQWVxM2lYdDVfdld3OGVwWFdTTjl3b01fMTc5X1ZVeThqaDRBWG9DZkc4M1g4aEQ4MVVHam5tdFV5MkRHa3BDQnNYSkZ5RVlWN1dhTFpFUjMwMUZXSEQzNHJyTTFVUjdpQ3htaFR4b2FoVVp4YXluWGNzblpsc3NJQXNOOWZ1SkpzcDNacWh4anc5LVQ3dVVxNFZLXzM0bHRJdVlnOXRrajIyTW9tUmVQWW9pWlpWV2pnd0h5LV9nSFFGem9zMVFoWXd2Z2lBUlpaSG5MT1R2RWF4VFpXNl9uQWR2c2FZclpGOVE?oc=5
 
-- Weight loss drug boom sends these 5 pharma stocks surging up to 145% in 2026. What lies ahead for the sector?
-  India's pharma stocks surged in 2026, led by Laurus Labs and Divi’s Laboratories.
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/weight-loss-drug-boom-sends-these-5-pharma-stocks-surging-up-to-145-in-2026-what-lies-ahead-for-the-sector/slideshow/136873033.cms
+- Danish court refuses to extradite man accused of plotting war against India despite safeguards - Bar and Bench
+  Danish court refuses to extradite man accused of plotting war against India
+  🔗 https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNXJmdUtpeHlJUkd6MDkwcXoxMHVwcHhKYjQxLVlNcmJWVFVkMzZEdE55RXJSTjFYUzFsdHg4bGRDZUltVno5dDQ2SmwyM0k0S1I5cmhJOEVVVjR6NkIxdFVnaXpJNDUzV25jdjFRMldpWk1HTm9KUnVkWEw0MmVneXBvRTY3WXFqbzNLQXAteVJBZzRpRmtOTFJoNDktWEtBM05zOFpUbGtuS1d1Nk1CNlp4cGpGei01NU1td2VpaUI5eDk2dkZkUTlod3R1M1N5bUROMNIB4gFBVV95cUxQMGI3Q2NDZFVpa1dwQUFYTWFKX1VBa0R0dW1LQ2ViMUZOVTVmY3UwX0hCY2huNWtWSkUzQmpCamw1OFFGUUp5YURfQ0NfTEVSeXhQeVpyZ1BvTW9oVFpvd3VBNzBtY0RYekNkbHQxQzJLVTZ2VFFCWDJpdlQwN3k4ZVlRU0FjWGdYcWJCeVlGdzU3elRBbjhvV0lrUHRURGhyVE5fWWQ1TGkxcUVkUk05aVRZTUY1UlFNZVJ6OV9fRHEwTkdRWHd4bGpRODV5OVFLcE4waHdZY2Y5aFZnRlB4ZkVn?oc=5
 
-- Concurrent Gainers: 9 stocks gained for 5 days in a row
-  Nine BSE 500 stocks gained for five consecutive trading sessions between December 11 and 18. Poly Medicure led the rally, followed by Rubicon Research and NSE.
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-9-stocks-gained-for-5-days-in-a-row/slideshow/136871497.cms
+- Opposition Wants Debate On SIR, Tribal Rights As Parliament Meets For 7 Days - NDTV
+  &nbsp;&ngt;<font color
+  🔗 https://news.google.com/rss/articles/CBMitwFBVV95cUxPajM1dWVIbVQtWmc1cWd3eEcxWVdYMHV1RDJndTFTUEtMVGhVQkw5TXBlaXFXZl9RSlNSZElIbVI3SDJOUk0wWUxqYUZwdXptUHM0YjU5MnFkeS1uZDlzQzBpeEo0dFpJaVV1VGNtRm4ycjBPZ2hyU2ROTDUyWFA5cnFDZkVROS1XbTM3bTZoRE9Zc2ZMeVE3andxR1oxNndqdVd5NFRCc01qelJidGJsU3RGaE1yODTSAb8BQVVfeXFMTWJFY1pVa0VpQ0R2WVpGRDlEcDBWbTVMR3MtT3NIN0tJNzl4aVhWOHJoUzRiLUU1ZjljU3d4VjJ5YnBkc0kzRTloS2o1RHIxSHM1aDhXdnkxdTJYVmIwdkxDcFlPOWJzR185X0NMT0dnZ2NTUDU1ejlFR01FbkhxaVBtOWVzM3ZmRVl1NFJteUREOEpPOHlHT0ExajBPblJjbUZjdlBucDRVVjFXNzRuWXpvXzJqMDdvcW11T1pKQWM?oc=5
 
-- India defeat South Africa in 2nd ODI to take unassailable 2-0 lead in 3 | Akashvani News - News On AIR
-  India defeat South Africa in 2nd ODI to take unassailable 2-0
-  🔗 https://news.google.com/rss/articles/CBMirwFBVV95cUxQRGFDNVUzRnFmR0dyajhPOGVDR0hCTEhUTEVTSlN3aS1CMC1hWE1TOV9hSVhfbGNtemNpRHdtQ2E4NmV3amxQSExXZjdZTHhqd1BCNGd1MWt1dHVVUTk3VTVxcU1oRlpvSWNRQTFfODRFdXRaYjg3S0RNa1hmSU5VMXdZV3Y2bGpfel9ZZHM2WjFpeDRCRncxVHViR2hOSmNWMllJRXVibXE5eWNqRVlV?oc=5
+- Cyber attack on Bank of Maharashtra, Rs 92.5 crores siphoned-off, OTP system hacked - The Indian Express
+  The Indian Express reported that the bank's OTP system was hacked
+  🔗 https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcndINnNfY25zTm5ld0x1THZzUG16eExWck95bkczVmttcjFNTW51X2Fwc1AybFhUd1lPMkZ1eVlIRlN1by1FTE1HUW83a0YyZFlraU5qLUI3T3d0VWw2NHpfaE43dmtEckZzMm1UbWpMZ1JFTWcwaW50NzEweXg0eFRPQ2pXdDYyRjVmVDdXMW1uZklYSGtyNng3dDdjYnE0emFGVGJ1bmktb0xlZXhNYUxQSzhxUld3M054RnBfbklJV1NhODR0RFBOR2gzaW1yM1ZZWW9BUWltWFXSAeIBQVVfeXFMUFRmZ3VsYTVqZ2tpVks5V1htbUw5NUVoc2dJUU5icVJYV0dzTV9qNWc3ZEtqLXU0WjZEZEVncnBKX091Z0xtazZoNnBtV2VvSVVPYjJyS3hOYUEzNndid0w4SjFOd2dRZTVKS1B4VlFTSVp4cm80Qm5LeGRtRTJ0cndBckYxYk4wRDlOWW5DelA2TWZvdF9MV1VoRldCTDA1cmVkdFYtSlpOZkx3WXhPaW9CR0dnSHMxVjNSVDZZSk5Nc0VVQzRJRklGemM2TUQ2Q3Y4c1JoRF9VelhRd3JzbDhiQQ?oc=5
 
-- 'False And Baseless': India Border Force Rebuffs Pak's 'Civilian Killed' Claim - NDTV
-  'False And Baseless': India Border Force
-  🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxPSlBMakoybEZuQ3lSV05kNExDbVRQMTVMeDJRR211eGVPcXpBcGVRWVM2Mk11N2FMUE9fbkxPeFdtd0RVc1JIdU9sVzJrUXpaeEJjazBGVExtdF9pVkxKamprZDJHcVhaRGhhR0ZKcXR1V000Ukx0bEVlREZybFkyeGJvS1JlZ1JtUHFnWTFON0ttYnNsalZzamx6Q1AyTnBJTWJlTmNsWTJ2dWpBOVkxaFdQUdIBuwFBVV95cUxOc1pRZFB4TFRCRndZUEZ3eUVsMGxhZWwzOHJWZlZEc3NhaE1LamdLTGpCU3BmZktOMEVMNFEzTmN4UFhUMjh3RnRBVU52Q2F3dHozZVB0aVFxRmxDSU9kUDdPajZ0RXF1dVptLU9ZT1Y1M1VZMnNVYkphVXZtQk5BcmlKcld6aWlsbEZPLUMxZUpCYmhwVUZHTmRFX3ZQbWFlZUY3U1ZPQVpZNTYxQUw3VkxRdzZ3VFljeERZ?oc=5
-
-- Time to prepare a different kind of military: CDS Gen NS Raja Subramani - The Times of India
-  Time to prepare a different kind of military: CDS Gen NS Raj
-  🔗 https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSVFFdGhYSnJ2c2V5MFo3b21UZUNaWXVTSHJVT2RTQmN3bThYMUY5VU9iN1lJS2hwM055RVJJVjhKVElGUzdtN1hpSmJBOEMwcGhRUlY3bWZjZERMaUN6ZUtyT2laZ1N4N1Z2blpjQXViX20yWF9KY3NNcDdNWG92ZmZtazBod2o2WWdoZks2ZktuMUp4VkZyNlVzSGtHMEpyYmtzeGNza0JYajRDYnZXbGxmamJCemc1Ukl6amJrQk9ZVzJyS2N4dG5WNmNGYmRfYXZwM3dRWVE3TDg5Q2fSAeMBQVVfeXFMTmlrYzljTVM1YVR2a3MxTFlvcERyOUNtb1otc2thbzZuV1Z2eGpEQk9YbWlCSW9ONzAtOXVtRkpQWkFaRDVxMllfbS1uQ0J6UWdGX1Y4QngzdDh4aGtHdWpvUjFiY0twZVJCMXM4aW0yeElQTC02OWdKcWRNdS1lRlFidXpUZGlsbEpOalJxZkUxRWhRUWw3b09SUXdxVy1WS0RFMTVvRW5jb0Frd29WUnB2VzlNX1p0VERvUi1FZDhsbU16NEdJTFBkMnVBdW1LeDFjcTVxdGozN2ZNZ3J1R3NYcTA?oc=5
-
-- India News Live Updates, 19 December 2026: Bengal mine blast toll at 42, eight bodies yet to be brought out - The Indian Express
-  The Indian Express reports that 42 people were killed in the mine blast.
-  🔗 https://news.google.com/rss/articles/CBMi-AFBVV95cUxPeFQ5dC1qTWVTZWpZMGVuZ09NcHpKTFhVVG5wOWtsdGZhS2c4NExhLXNoVksxdDQ2TEZicEIzLXFBZl80X2h0YTRUaXFPOVcyVERPVFEwRDZJMl9tYWNHdi04UjBTTmU3WnRHaFAzbjR2cmlyUWZKYmlIanBVMEhleS1yR3ozOFhIUmIybVRNMVhqR1kxWnE4QnRDNEd4Qy1SN1liWDd2SjVEd0RmVml0SnZsaE9EMW1PRlgxYnF1N3F3eHdEMVYtVFZfSHd6M1pnWU1YM0M2YVJnd0NTT3l5QVZMVFFZYUVhSE9IdkhwMFM4Q3lvXzdpNtIB_wFBVV95cUxNOHhUQ0JPUTdkRmxIQk1mVU1MRTVwZkZrSklXTGVfUFhRd21wcXg5Q0JtdWpMZ29obVkxUVZQZ3BQRi1Pd3FfdUg2UFpLSldTRnd2ZVlmSC1aLTlSZW9OYW1fSjZ6QXhoV19WbGFFMEx3S25wQWFaTlVYOWFZaUxPRDJ2ZFJLRmVKU3dvMVF3VVFoWG93b2hMblIySGZJVHpZRm9adDNlVnlnZHFBeE4xOWlIWmpLSnVBdzQza29vb3dYaHJwYnZpbUdpMkROMVMzSmJWemRKU2xGdDdEcDBWZVByeC1pcGt3bVlhcTR2ZTJOamI3RFRCWkNzM3AteWM?oc=5
-
-- Company Director, 2 Others Surrender In Asansol Mine Blast Case - NDTV
-  Company Director, 2 Others Surrender In
-  🔗 https://news.google.com/rss/articles/CBMisAFBVV95cUxOdktlU3otbl92RjFaSjBIR1F1b3gzT00tNHdKbm44RkZDUDlhRmtjbnBIeThWM0QwNHpmSkdqUmxWRWgyQTQwNXlWalpyZEJwZG0yX1NpYzJxSDVNanh3VXQ0NTBoVlFfSXlJYTZkTDRJYTFFSWRrM2tqOGZqS0VKYkVuTVRRYW9ZNWpSZWJoZU1GZlJlaWZqOC1kSVBTLWRLdDVuSXdQRE1kbmlKZGcyc9IBuAFBVV95cUxPRXBqWEVvbGowVDByOEs3eEhlSEJvX2Q2UFZHRGlUalRNYWE1ZkhyT0MtRFJfdVlhWmYzOWRGTjFoQXpMVVV2bXZ3b0FhYURRNGdUak11NXltQWlsWTROckZJeDh2R25FOVNsTWVSWEVlT2dCMXNFaWdocTlvTG9nWEdBeWN4X0l1LWFyTFZja2NUZWRidlhZbURBM1lvb3E3ZzhiQmZZaTN4SDBSNjZHUmxQRVFHbmhD?oc=5
-
-- Indian Startup IPO Tracker 2026
-  Dalal Street emerged as a founder’s paradise in 2025. 18 Indian startups listing on the bourses.
-  🔗 https://inc42.com/features/indian-startup-ipo-tracker-2026/
-
-- [Update] PhysicsWallah Picks Up 30% Stake In College Vidya For ₹60 Cr
-  PhysicsWallah To Buy Stakes In College Vidya, TeamLease EdTech For ₹134 Cr.
-  🔗 https://inc42.com/buzz/physicswallah-to-buy-stakes-in-college-vidya-teamlease-edtech-for-%e2%82%b9134-cr/
-
-- New-Age Tech Stocks Add $3.2 Bn In M-Cap This Week, Ather And Honasa Hit Fresh Highs
-  The startup IPO momentum picked up steam towards the fag end of 2026, with the world’s third largest startup ecosystem.
-  🔗 https://inc42.com/buzz/new-age-tech-stocks-add-3-2-bn-in-m-cap-this-week-ather-and-honasa-hit-fresh-highs/
-
-- Swiggy’s Year Of Fighting On Two Fronts
-  Swiggy entered 2026 with two businesses pulling in different directions. Its food-delivery operation was beginning to demonstrate that growth.
-  🔗 https://inc42.com/features/inside-swiggys-year-of-fighting-on-two-fronts/
-
-- NCPCR Proposes Age-Based Restrictions On Social Media, Gaming Platforms
-  The National Commission for Protection of Child Rights (NCPCR) has proposed a set of guidelines to regulate children's access to social media.
-  🔗 https://inc42.com/buzz/ncpcr-proposes-age-based-restrictions-on-social-media-gaming-platforms/
-
-- India defeat South Africa in 2nd ODI to take unassailable 2-0 lead in 3 | Akashvani News - News On AIR
-  India defeat South Africa in 2nd ODI to take unassailable 2-0
-  🔗 https://news.google.com/rss/articles/CBMirwFBVV95cUxQRGFDNVUzRnFmR0dyajhPOGVDR0hCTEhUTEVTSlN3aS1CMC1hWE1TOV9hSVhfbGNtemNpRHdtQ2E4NmV3amxQSExXZjdZTHhqd1BCNGd1MWt1dHVVUTk3VTVxcU1oRlpvSWNRQTFfODRFdXRaYjg3S0RNa1hmSU5VMXdZV3Y2bGpfel9ZZHM2WjFpeDRCRncxVHViR2hOSmNWMllJRXVibXE5eWNqRVlV?oc=5
+- India Summons Diplomat After Pak Refuses To Take Body Of Armed Intruder - NDTV
+  India Summons Diplomat After Pak Refuses To
+  🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxQTFE1ai1wbzRyX0ZZcldzTk5KcExkWkJBSl81UDdzUEFBcm1IR0FsYXQwN1h3dnVYcmlvRVFYQUhqcDBQX1FHTFJmZllFZDNkQjFGR25XOFZ0NDluc3ZXSXo2QVNFQjVGdEtueHlVNmp3M3NEWU43M050dGU5Q21HRlFnME8zZmRJU3BRZ1dJVDlQTFFjUm1iRzB5aUZFMlY5bHQxYnNKdDdMcGJvc2R3cl9OOA?oc=5
 
 - 'False And Baseless': India Border Force Rebuffs Pak's 'Civilian Killed' Claim - NDTV
   'False And Baseless': India Border Force
   🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxPSlBMakoybEZuQ3lSV05kNExDbVRQMTVMeDJRR211eGVPcXpBcGVRWVM2Mk11N2FMUE9fbkxPeFdtd0RVc1JIdU9sVzJrUXpaeEJjazBGVExtdF9pVkxKamprZDJHcVhaRGhhR0ZKcXR1V000Ukx0bEVlREZybFkyeGJvS1JlZ1JtUHFnWTFON0ttYnNsalZzamx6Q1AyTnBJTWJlTmNsWTJ2dWpBOVkxaFdQUdIBuwFBVV95cUxOc1pRZFB4TFRCRndZUEZ3eUVsMGxhZWwzOHJWZlZEc3NhaE1LamdLTGpCU3BmZktOMEVMNFEzTmN4UFhUMjh3RnRBVU52Q2F3dHozZVB0aVFxRmxDSU9kUDdPajZ0RXF1dVptLU9ZT1Y1M1VZMnNVYkphVXZtQk5BcmlKcld6aWlsbEZPLUMxZUpCYmhwVUZHTmRFX3ZQbWFlZUY3U1ZPQVpZNTYxQUw3VkxRdzZ3VFljeERZ?oc=5
 
-- Time to prepare a different kind of military: CDS Gen NS Raja Subramani - The Times of India
-  Time to prepare a different kind of military: CDS Gen NS Raj
-  🔗 https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSVFFdGhYSnJ2c2V5MFo3b21UZUNaWXVTSHJVT2RTQmN3bThYMUY5VU9iN1lJS2hwM055RVJJVjhKVElGUzdtN1hpSmJBOEMwcGhRUlY3bWZjZERMaUN6ZUtyT2laZ1N4N1Z2blpjQXViX20yWF9KY3NNcDdNWG92ZmZtazBod2o2WWdoZks2ZktuMUp4VkZyNlVzSGtHMEpyYmtzeGNza0JYajRDYnZXbGxmamJCemc1Ukl6amJrQk9ZVzJyS2N4dG5WNmNGYmRfYXZwM3dRWVE3TDg5Q2fSAeMBQVVfeXFMTmlrYzljTVM1YVR2a3MxTFlvcERyOUNtb1otc2thbzZuV1Z2eGpEQk9YbWlCSW9ONzAtOXVtRkpQWkFaRDVxMllfbS1uQ0J6UWdGX1Y4QngzdDh4aGtHdWpvUjFiY0twZVJCMXM4aW0yeElQTC02OWdKcWRNdS1lRlFidXpUZGlsbEpOalJxZkUxRWhRUWw3b09SUXdxVy1WS0RFMTVvRW5jb0Frd29WUnB2VzlNX1p0VERvUi1FZDhsbU16NEdJTFBkMnVBdW1LeDFjcTVxdGozN2ZNZ3J1R3NYcTA?oc=5
+- Danish court refuses to extradite man accused of plotting war against India despite safeguards - Bar and Bench
+  Danish court refuses to extradite man accused of plotting war against India
+  🔗 https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNXJmdUtpeHlJUkd6MDkwcXoxMHVwcHhKYjQxLVlNcmJWVFVkMzZEdE55RXJSTjFYUzFsdHg4bGRDZUltVno5dDQ2SmwyM0k0S1I5cmhJOEVVVjR6NkIxdFVnaXpJNDUzV25jdjFRMldpWk1HTm9KUnVkWEw0MmVneXBvRTY3WXFqbzNLQXAteVJBZzRpRmtOTFJoNDktWEtBM05zOFpUbGtuS1d1Nk1CNlp4cGpGei01NU1td2VpaUI5eDk2dkZkUTlod3R1M1N5bUROMNIB4gFBVV95cUxQMGI3Q2NDZFVpa1dwQUFYTWFKX1VBa0R0dW1LQ2ViMUZOVTVmY3UwX0hCY2huNWtWSkUzQmpCamw1OFFGUUp5YURfQ0NfTEVSeXhQeVpyZ1BvTW9oVFpvd3VBNzBtY0RYekNkbHQxQzJLVTZ2VFFCWDJpdlQwN3k4ZVlRU0FjWGdYcWJCeVlGdzU3elRBbjhvV0lrUHRURGhyVE5fWWQ1TGkxcUVkUk05aVRZTUY1UlFNZVJ6OV9fRHEwTkdRWHd4bGpRODV5OVFLcE4waHdZY2Y5aFZnRlB4ZkVn?oc=5
 
-- India News Live Updates, 19 December 2026: Bengal mine blast toll at 42, eight bodies yet to be brought out - The Indian Express
-  The Indian Express reports that 42 people were killed in the mine blast.
-  🔗 https://news.google.com/rss/articles/CBMi-AFBVV95cUxPeFQ5dC1qTWVTZWpZMGVuZ09NcHpKTFhVVG5wOWtsdGZhS2c4NExhLXNoVksxdDQ2TEZicEIzLXFBZl80X2h0YTRUaXFPOVcyVERPVFEwRDZJMl9tYWNHdi04UjBTTmU3WnRHaFAzbjR2cmlyUWZKYmlIanBVMEhleS1yR3ozOFhIUmIybVRNMVhqR1kxWnE4QnRDNEd4Qy1SN1liWDd2SjVEd0RmVml0SnZsaE9EMW1PRlgxYnF1N3F3eHdEMVYtVFZfSHd6M1pnWU1YM0M2YVJnd0NTT3l5QVZMVFFZYUVhSE9IdkhwMFM4Q3lvXzdpNtIB_wFBVV95cUxNOHhUQ0JPUTdkRmxIQk1mVU1MRTVwZkZrSklXTGVfUFhRd21wcXg5Q0JtdWpMZ29obVkxUVZQZ3BQRi1Pd3FfdUg2UFpLSldTRnd2ZVlmSC1aLTlSZW9OYW1fSjZ6QXhoV19WbGFFMEx3S25wQWFaTlVYOWFZaUxPRDJ2ZFJLRmVKU3dvMVF3VVFoWG93b2hMblIySGZJVHpZRm9adDNlVnlnZHFBeE4xOWlIWmpLSnVBdzQza29vb3dYaHJwYnZpbUdpMkROMVMzSmJWemRKU2xGdDdEcDBWZVByeC1pcGt3bVlhcTR2ZTJOamI3RFRCWkNzM3AteWM?oc=5
+- Opposition Wants Debate On SIR, Tribal Rights As Parliament Meets For 7 Days - NDTV
+  &nbsp;&ngt;<font color
+  🔗 https://news.google.com/rss/articles/CBMitwFBVV95cUxPajM1dWVIbVQtWmc1cWd3eEcxWVdYMHV1RDJndTFTUEtMVGhVQkw5TXBlaXFXZl9RSlNSZElIbVI3SDJOUk0wWUxqYUZwdXptUHM0YjU5MnFkeS1uZDlzQzBpeEo0dFpJaVV1VGNtRm4ycjBPZ2hyU2ROTDUyWFA5cnFDZkVROS1XbTM3bTZoRE9Zc2ZMeVE3andxR1oxNndqdVd5NFRCc01qelJidGJsU3RGaE1yODTSAb8BQVVfeXFMTWJFY1pVa0VpQ0R2WVpGRDlEcDBWbTVMR3MtT3NIN0tJNzl4aVhWOHJoUzRiLUU1ZjljU3d4VjJ5YnBkc0kzRTloS2o1RHIxSHM1aDhXdnkxdTJYVmIwdkxDcFlPOWJzR185X0NMT0dnZ2NTUDU1ejlFR01FbkhxaVBtOWVzM3ZmRVl1NFJteUREOEpPOHlHT0ExajBPblJjbUZjdlBucDRVVjFXNzRuWXpvXzJqMDdvcW11T1pKQWM?oc=5
 
-- Company Director, 2 Others Surrender In Asansol Mine Blast Case - NDTV
-  Company Director, 2 Others Surrender In
-  🔗 https://news.google.com/rss/articles/CBMisAFBVV95cUxOdktlU3otbl92RjFaSjBIR1F1b3gzT00tNHdKbm44RkZDUDlhRmtjbnBIeThWM0QwNHpmSkdqUmxWRWgyQTQwNXlWalpyZEJwZG0yX1NpYzJxSDVNanh3VXQ0NTBoVlFfSXlJYTZkTDRJYTFFSWRrM2tqOGZqS0VKYkVuTVRRYW9ZNWpSZWJoZU1GZlJlaWZqOC1kSVBTLWRLdDVuSXdQRE1kbmlKZGcyc9IBuAFBVV95cUxPRXBqWEVvbGowVDByOEs3eEhlSEJvX2Q2UFZHRGlUalRNYWE1ZkhyT0MtRFJfdVlhWmYzOWRGTjFoQXpMVVV2bXZ3b0FhYURRNGdUak11NXltQWlsWTROckZJeDh2R25FOVNsTWVSWEVlT2dCMXNFaWdocTlvTG9nWEdBeWN4X0l1LWFyTFZja2NUZWRidlhZbURBM1lvb3E3ZzhiQmZZaTN4SDBSNjZHUmxQRVFHbmhD?oc=5
+- Cyber attack on Bank of Maharashtra, Rs 92.5 crores siphoned-off, OTP system hacked - The Indian Express
+  The Indian Express reported that the bank's OTP system was hacked
+  🔗 https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcndINnNfY25zTm5ld0x1THZzUG16eExWck95bkczVmttcjFNTW51X2Fwc1AybFhUd1lPMkZ1eVlIRlN1by1FTE1HUW83a0YyZFlraU5qLUI3T3d0VWw2NHpfaE43dmtEckZzMm1UbWpMZ1JFTWcwaW50NzEweXg0eFRPQ2pXdDYyRjVmVDdXMW1uZklYSGtyNng3dDdjYnE0emFGVGJ1bmktb0xlZXhNYUxQSzhxUld3M054RnBfbklJV1NhODR0RFBOR2gzaW1yM1ZZWW9BUWltWFXSAeIBQVVfeXFMUFRmZ3VsYTVqZ2tpVks5V1htbUw5NUVoc2dJUU5icVJYV0dzTV9qNWc3ZEtqLXU0WjZEZEVncnBKX091Z0xtazZoNnBtV2VvSVVPYjJyS3hOYUEzNndid0w4SjFOd2dRZTVKS1B4VlFTSVp4cm80Qm5LeGRtRTJ0cndBckYxYk4wRDlOWW5DelA2TWZvdF9MV1VoRldCTDA1cmVkdFYtSlpOZkx3WXhPaW9CR0dnSHMxVjNSVDZZSk5Nc0VVQzRJRklGemM2TUQ2Q3Y4c1JoRF9VelhRd3JzbDhiQQ?oc=5
 
-- India defeat South Africa in 2nd ODI to take unassailable 2-0 lead in 3 | Akashvani News - News On AIR
-  India defeat South Africa in 2nd ODI to take unassailable 2-0
-  🔗 https://news.google.com/rss/articles/CBMirwFBVV95cUxQRGFDNVUzRnFmR0dyajhPOGVDR0hCTEhUTEVTSlN3aS1CMC1hWE1TOV9hSVhfbGNtemNpRHdtQ2E4NmV3amxQSExXZjdZTHhqd1BCNGd1MWt1dHVVUTk3VTVxcU1oRlpvSWNRQTFfODRFdXRaYjg3S0RNa1hmSU5VMXdZV3Y2bGpfel9ZZHM2WjFpeDRCRncxVHViR2hOSmNWMllJRXVibXE5eWNqRVlV?oc=5
+- India Summons Diplomat After Pak Refuses To Take Body Of Armed Intruder - NDTV
+  India Summons Diplomat After Pak Refuses To
+  🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxQTFE1ai1wbzRyX0ZZcldzTk5KcExkWkJBSl81UDdzUEFBcm1IR0FsYXQwN1h3dnVYcmlvRVFYQUhqcDBQX1FHTFJmZllFZDNkQjFGR25XOFZ0NDluc3ZXSXo2QVNFQjVGdEtueHlVNmp3M3NEWU43M050dGU5Q21HRlFnME8zZmRJU3BRZ1dJVDlQTFFjUm1iRzB5aUZFMlY5bHQxYnNKdDdMcGJvc2R3cl9OOA?oc=5
 
 - 'False And Baseless': India Border Force Rebuffs Pak's 'Civilian Killed' Claim - NDTV
   'False And Baseless': India Border Force
   🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxPSlBMakoybEZuQ3lSV05kNExDbVRQMTVMeDJRR211eGVPcXpBcGVRWVM2Mk11N2FMUE9fbkxPeFdtd0RVc1JIdU9sVzJrUXpaeEJjazBGVExtdF9pVkxKamprZDJHcVhaRGhhR0ZKcXR1V000Ukx0bEVlREZybFkyeGJvS1JlZ1JtUHFnWTFON0ttYnNsalZzamx6Q1AyTnBJTWJlTmNsWTJ2dWpBOVkxaFdQUdIBuwFBVV95cUxOc1pRZFB4TFRCRndZUEZ3eUVsMGxhZWwzOHJWZlZEc3NhaE1LamdLTGpCU3BmZktOMEVMNFEzTmN4UFhUMjh3RnRBVU52Q2F3dHozZVB0aVFxRmxDSU9kUDdPajZ0RXF1dVptLU9ZT1Y1M1VZMnNVYkphVXZtQk5BcmlKcld6aWlsbEZPLUMxZUpCYmhwVUZHTmRFX3ZQbWFlZUY3U1ZPQVpZNTYxQUw3VkxRdzZ3VFljeERZ?oc=5
 
-- Time to prepare a different kind of military: CDS Gen NS Raja Subramani - The Times of India
-  Time to prepare a different kind of military: CDS Gen NS Raj
-  🔗 https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSVFFdGhYSnJ2c2V5MFo3b21UZUNaWXVTSHJVT2RTQmN3bThYMUY5VU9iN1lJS2hwM055RVJJVjhKVElGUzdtN1hpSmJBOEMwcGhRUlY3bWZjZERMaUN6ZUtyT2laZ1N4N1Z2blpjQXViX20yWF9KY3NNcDdNWG92ZmZtazBod2o2WWdoZks2ZktuMUp4VkZyNlVzSGtHMEpyYmtzeGNza0JYajRDYnZXbGxmamJCemc1Ukl6amJrQk9ZVzJyS2N4dG5WNmNGYmRfYXZwM3dRWVE3TDg5Q2fSAeMBQVVfeXFMTmlrYzljTVM1YVR2a3MxTFlvcERyOUNtb1otc2thbzZuV1Z2eGpEQk9YbWlCSW9ONzAtOXVtRkpQWkFaRDVxMllfbS1uQ0J6UWdGX1Y4QngzdDh4aGtHdWpvUjFiY0twZVJCMXM4aW0yeElQTC02OWdKcWRNdS1lRlFidXpUZGlsbEpOalJxZkUxRWhRUWw3b09SUXdxVy1WS0RFMTVvRW5jb0Frd29WUnB2VzlNX1p0VERvUi1FZDhsbU16NEdJTFBkMnVBdW1LeDFjcTVxdGozN2ZNZ3J1R3NYcTA?oc=5
+- Danish court refuses to extradite man accused of plotting war against India despite safeguards - Bar and Bench
+  Danish court refuses to extradite man accused of plotting war against India
+  🔗 https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNXJmdUtpeHlJUkd6MDkwcXoxMHVwcHhKYjQxLVlNcmJWVFVkMzZEdE55RXJSTjFYUzFsdHg4bGRDZUltVno5dDQ2SmwyM0k0S1I5cmhJOEVVVjR6NkIxdFVnaXpJNDUzV25jdjFRMldpWk1HTm9KUnVkWEw0MmVneXBvRTY3WXFqbzNLQXAteVJBZzRpRmtOTFJoNDktWEtBM05zOFpUbGtuS1d1Nk1CNlp4cGpGei01NU1td2VpaUI5eDk2dkZkUTlod3R1M1N5bUROMNIB4gFBVV95cUxQMGI3Q2NDZFVpa1dwQUFYTWFKX1VBa0R0dW1LQ2ViMUZOVTVmY3UwX0hCY2huNWtWSkUzQmpCamw1OFFGUUp5YURfQ0NfTEVSeXhQeVpyZ1BvTW9oVFpvd3VBNzBtY0RYekNkbHQxQzJLVTZ2VFFCWDJpdlQwN3k4ZVlRU0FjWGdYcWJCeVlGdzU3elRBbjhvV0lrUHRURGhyVE5fWWQ1TGkxcUVkUk05aVRZTUY1UlFNZVJ6OV9fRHEwTkdRWHd4bGpRODV5OVFLcE4waHdZY2Y5aFZnRlB4ZkVn?oc=5
 
-- India News Live Updates, 19 December 2026: Bengal mine blast toll at 42, eight bodies yet to be brought out - The Indian Express
-  The Indian Express reports that 42 people were killed in the mine blast.
-  🔗 https://news.google.com/rss/articles/CBMi-AFBVV95cUxPeFQ5dC1qTWVTZWpZMGVuZ09NcHpKTFhVVG5wOWtsdGZhS2c4NExhLXNoVksxdDQ2TEZicEIzLXFBZl80X2h0YTRUaXFPOVcyVERPVFEwRDZJMl9tYWNHdi04UjBTTmU3WnRHaFAzbjR2cmlyUWZKYmlIanBVMEhleS1yR3ozOFhIUmIybVRNMVhqR1kxWnE4QnRDNEd4Qy1SN1liWDd2SjVEd0RmVml0SnZsaE9EMW1PRlgxYnF1N3F3eHdEMVYtVFZfSHd6M1pnWU1YM0M2YVJnd0NTT3l5QVZMVFFZYUVhSE9IdkhwMFM4Q3lvXzdpNtIB_wFBVV95cUxNOHhUQ0JPUTdkRmxIQk1mVU1MRTVwZkZrSklXTGVfUFhRd21wcXg5Q0JtdWpMZ29obVkxUVZQZ3BQRi1Pd3FfdUg2UFpLSldTRnd2ZVlmSC1aLTlSZW9OYW1fSjZ6QXhoV19WbGFFMEx3S25wQWFaTlVYOWFZaUxPRDJ2ZFJLRmVKU3dvMVF3VVFoWG93b2hMblIySGZJVHpZRm9adDNlVnlnZHFBeE4xOWlIWmpLSnVBdzQza29vb3dYaHJwYnZpbUdpMkROMVMzSmJWemRKU2xGdDdEcDBWZVByeC1pcGt3bVlhcTR2ZTJOamI3RFRCWkNzM3AteWM?oc=5
+- Opposition Wants Debate On SIR, Tribal Rights As Parliament Meets For 7 Days - NDTV
+  &nbsp;&ngt;<font color
+  🔗 https://news.google.com/rss/articles/CBMitwFBVV95cUxPajM1dWVIbVQtWmc1cWd3eEcxWVdYMHV1RDJndTFTUEtMVGhVQkw5TXBlaXFXZl9RSlNSZElIbVI3SDJOUk0wWUxqYUZwdXptUHM0YjU5MnFkeS1uZDlzQzBpeEo0dFpJaVV1VGNtRm4ycjBPZ2hyU2ROTDUyWFA5cnFDZkVROS1XbTM3bTZoRE9Zc2ZMeVE3andxR1oxNndqdVd5NFRCc01qelJidGJsU3RGaE1yODTSAb8BQVVfeXFMTWJFY1pVa0VpQ0R2WVpGRDlEcDBWbTVMR3MtT3NIN0tJNzl4aVhWOHJoUzRiLUU1ZjljU3d4VjJ5YnBkc0kzRTloS2o1RHIxSHM1aDhXdnkxdTJYVmIwdkxDcFlPOWJzR185X0NMT0dnZ2NTUDU1ejlFR01FbkhxaVBtOWVzM3ZmRVl1NFJteUREOEpPOHlHT0ExajBPblJjbUZjdlBucDRVVjFXNzRuWXpvXzJqMDdvcW11T1pKQWM?oc=5
 
-- Company Director, 2 Others Surrender In Asansol Mine Blast Case - NDTV
-  Company Director, 2 Others Surrender In
-  🔗 https://news.google.com/rss/articles/CBMisAFBVV95cUxOdktlU3otbl92RjFaSjBIR1F1b3gzT00tNHdKbm44RkZDUDlhRmtjbnBIeThWM0QwNHpmSkdqUmxWRWgyQTQwNXlWalpyZEJwZG0yX1NpYzJxSDVNanh3VXQ0NTBoVlFfSXlJYTZkTDRJYTFFSWRrM2tqOGZqS0VKYkVuTVRRYW9ZNWpSZWJoZU1GZlJlaWZqOC1kSVBTLWRLdDVuSXdQRE1kbmlKZGcyc9IBuAFBVV95cUxPRXBqWEVvbGowVDByOEs3eEhlSEJvX2Q2UFZHRGlUalRNYWE1ZkhyT0MtRFJfdVlhWmYzOWRGTjFoQXpMVVV2bXZ3b0FhYURRNGdUak11NXltQWlsWTROckZJeDh2R25FOVNsTWVSWEVlT2dCMXNFaWdocTlvTG9nWEdBeWN4X0l1LWFyTFZja2NUZWRidlhZbURBM1lvb3E3ZzhiQmZZaTN4SDBSNjZHUmxQRVFHbmhD?oc=5
+- Cyber attack on Bank of Maharashtra, Rs 92.5 crores siphoned-off, OTP system hacked - The Indian Express
+  The Indian Express reported that the bank's OTP system was hacked
+  🔗 https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcndINnNfY25zTm5ld0x1THZzUG16eExWck95bkczVmttcjFNTW51X2Fwc1AybFhUd1lPMkZ1eVlIRlN1by1FTE1HUW83a0YyZFlraU5qLUI3T3d0VWw2NHpfaE43dmtEckZzMm1UbWpMZ1JFTWcwaW50NzEweXg0eFRPQ2pXdDYyRjVmVDdXMW1uZklYSGtyNng3dDdjYnE0emFGVGJ1bmktb0xlZXhNYUxQSzhxUld3M054RnBfbklJV1NhODR0RFBOR2gzaW1yM1ZZWW9BUWltWFXSAeIBQVVfeXFMUFRmZ3VsYTVqZ2tpVks5V1htbUw5NUVoc2dJUU5icVJYV0dzTV9qNWc3ZEtqLXU0WjZEZEVncnBKX091Z0xtazZoNnBtV2VvSVVPYjJyS3hOYUEzNndid0w4SjFOd2dRZTVKS1B4VlFTSVp4cm80Qm5LeGRtRTJ0cndBckYxYk4wRDlOWW5DelA2TWZvdF9MV1VoRldCTDA1cmVkdFYtSlpOZkx3WXhPaW9CR0dnSHMxVjNSVDZZSk5Nc0VVQzRJRklGemM2TUQ2Q3Y4c1JoRF9VelhRd3JzbDhiQQ?oc=5
+
+- India Summons Diplomat After Pak Refuses To Take Body Of Armed Intruder - NDTV
+  India Summons Diplomat After Pak Refuses To
+  🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxQTFE1ai1wbzRyX0ZZcldzTk5KcExkWkJBSl81UDdzUEFBcm1IR0FsYXQwN1h3dnVYcmlvRVFYQUhqcDBQX1FHTFJmZllFZDNkQjFGR25XOFZ0NDluc3ZXSXo2QVNFQjVGdEtueHlVNmp3M3NEWU43M050dGU5Q21HRlFnME8zZmRJU3BRZ1dJVDlQTFFjUm1iRzB5aUZFMlY5bHQxYnNKdDdMcGJvc2R3cl9OOA?oc=5
+
+- 'False And Baseless': India Border Force Rebuffs Pak's 'Civilian Killed' Claim - NDTV
+  'False And Baseless': India Border Force
+  🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxPSlBMakoybEZuQ3lSV05kNExDbVRQMTVMeDJRR211eGVPcXpBcGVRWVM2Mk11N2FMUE9fbkxPeFdtd0RVc1JIdU9sVzJrUXpaeEJjazBGVExtdF9pVkxKamprZDJHcVhaRGhhR0ZKcXR1V000Ukx0bEVlREZybFkyeGJvS1JlZ1JtUHFnWTFON0ttYnNsalZzamx6Q1AyTnBJTWJlTmNsWTJ2dWpBOVkxaFdQUdIBuwFBVV95cUxOc1pRZFB4TFRCRndZUEZ3eUVsMGxhZWwzOHJWZlZEc3NhaE1LamdLTGpCU3BmZktOMEVMNFEzTmN4UFhUMjh3RnRBVU52Q2F3dHozZVB0aVFxRmxDSU9kUDdPajZ0RXF1dVptLU9ZT1Y1M1VZMnNVYkphVXZtQk5BcmlKcld6aWlsbEZPLUMxZUpCYmhwVUZHTmRFX3ZQbWFlZUY3U1ZPQVpZNTYxQUw3VkxRdzZ3VFljeERZ?oc=5
+
+- Danish court refuses to extradite man accused of plotting war against India despite safeguards - Bar and Bench
+  Danish court refuses to extradite man accused of plotting war against India
+  🔗 https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNXJmdUtpeHlJUkd6MDkwcXoxMHVwcHhKYjQxLVlNcmJWVFVkMzZEdE55RXJSTjFYUzFsdHg4bGRDZUltVno5dDQ2SmwyM0k0S1I5cmhJOEVVVjR6NkIxdFVnaXpJNDUzV25jdjFRMldpWk1HTm9KUnVkWEw0MmVneXBvRTY3WXFqbzNLQXAteVJBZzRpRmtOTFJoNDktWEtBM05zOFpUbGtuS1d1Nk1CNlp4cGpGei01NU1td2VpaUI5eDk2dkZkUTlod3R1M1N5bUROMNIB4gFBVV95cUxQMGI3Q2NDZFVpa1dwQUFYTWFKX1VBa0R0dW1LQ2ViMUZOVTVmY3UwX0hCY2huNWtWSkUzQmpCamw1OFFGUUp5YURfQ0NfTEVSeXhQeVpyZ1BvTW9oVFpvd3VBNzBtY0RYekNkbHQxQzJLVTZ2VFFCWDJpdlQwN3k4ZVlRU0FjWGdYcWJCeVlGdzU3elRBbjhvV0lrUHRURGhyVE5fWWQ1TGkxcUVkUk05aVRZTUY1UlFNZVJ6OV9fRHEwTkdRWHd4bGpRODV5OVFLcE4waHdZY2Y5aFZnRlB4ZkVn?oc=5
+
+- Opposition Wants Debate On SIR, Tribal Rights As Parliament Meets For 7 Days - NDTV
+  &nbsp;&ngt;<font color
+  🔗 https://news.google.com/rss/articles/CBMitwFBVV95cUxPajM1dWVIbVQtWmc1cWd3eEcxWVdYMHV1RDJndTFTUEtMVGhVQkw5TXBlaXFXZl9RSlNSZElIbVI3SDJOUk0wWUxqYUZwdXptUHM0YjU5MnFkeS1uZDlzQzBpeEo0dFpJaVV1VGNtRm4ycjBPZ2hyU2ROTDUyWFA5cnFDZkVROS1XbTM3bTZoRE9Zc2ZMeVE3andxR1oxNndqdVd5NFRCc01qelJidGJsU3RGaE1yODTSAb8BQVVfeXFMTWJFY1pVa0VpQ0R2WVpGRDlEcDBWbTVMR3MtT3NIN0tJNzl4aVhWOHJoUzRiLUU1ZjljU3d4VjJ5YnBkc0kzRTloS2o1RHIxSHM1aDhXdnkxdTJYVmIwdkxDcFlPOWJzR185X0NMT0dnZ2NTUDU1ejlFR01FbkhxaVBtOWVzM3ZmRVl1NFJteUREOEpPOHlHT0ExajBPblJjbUZjdlBucDRVVjFXNzRuWXpvXzJqMDdvcW11T1pKQWM?oc=5
+
+- Cyber attack on Bank of Maharashtra, Rs 92.5 crores siphoned-off, OTP system hacked - The Indian Express
+  The Indian Express reported that the bank's OTP system was hacked
+  🔗 https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcndINnNfY25zTm5ld0x1THZzUG16eExWck95bkczVmttcjFNTW51X2Fwc1AybFhUd1lPMkZ1eVlIRlN1by1FTE1HUW83a0YyZFlraU5qLUI3T3d0VWw2NHpfaE43dmtEckZzMm1UbWpMZ1JFTWcwaW50NzEweXg0eFRPQ2pXdDYyRjVmVDdXMW1uZklYSGtyNng3dDdjYnE0emFGVGJ1bmktb0xlZXhNYUxQSzhxUld3M054RnBfbklJV1NhODR0RFBOR2gzaW1yM1ZZWW9BUWltWFXSAeIBQVVfeXFMUFRmZ3VsYTVqZ2tpVks5V1htbUw5NUVoc2dJUU5icVJYV0dzTV9qNWc3ZEtqLXU0WjZEZEVncnBKX091Z0xtazZoNnBtV2VvSVVPYjJyS3hOYUEzNndid0w4SjFOd2dRZTVKS1B4VlFTSVp4cm80Qm5LeGRtRTJ0cndBckYxYk4wRDlOWW5DelA2TWZvdF9MV1VoRldCTDA1cmVkdFYtSlpOZkx3WXhPaW9CR0dnSHMxVjNSVDZZSk5Nc0VVQzRJRklGemM2TUQ2Q3Y4c1JoRF9VelhRd3JzbDhiQQ?oc=5
+
+- India Summons Diplomat After Pak Refuses To Take Body Of Armed Intruder - NDTV
+  India Summons Diplomat After Pak Refuses To
+  🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxQTFE1ai1wbzRyX0ZZcldzTk5KcExkWkJBSl81UDdzUEFBcm1IR0FsYXQwN1h3dnVYcmlvRVFYQUhqcDBQX1FHTFJmZllFZDNkQjFGR25XOFZ0NDluc3ZXSXo2QVNFQjVGdEtueHlVNmp3M3NEWU43M050dGU5Q21HRlFnME8zZmRJU3BRZ1dJVDlQTFFjUm1iRzB5aUZFMlY5bHQxYnNKdDdMcGJvc2R3cl9OOA?oc=5
+
+- 'False And Baseless': India Border Force Rebuffs Pak's 'Civilian Killed' Claim - NDTV
+  'False And Baseless': India Border Force
+  🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxPSlBMakoybEZuQ3lSV05kNExDbVRQMTVMeDJRR211eGVPcXpBcGVRWVM2Mk11N2FMUE9fbkxPeFdtd0RVc1JIdU9sVzJrUXpaeEJjazBGVExtdF9pVkxKamprZDJHcVhaRGhhR0ZKcXR1V000Ukx0bEVlREZybFkyeGJvS1JlZ1JtUHFnWTFON0ttYnNsalZzamx6Q1AyTnBJTWJlTmNsWTJ2dWpBOVkxaFdQUdIBuwFBVV95cUxOc1pRZFB4TFRCRndZUEZ3eUVsMGxhZWwzOHJWZlZEc3NhaE1LamdLTGpCU3BmZktOMEVMNFEzTmN4UFhUMjh3RnRBVU52Q2F3dHozZVB0aVFxRmxDSU9kUDdPajZ0RXF1dVptLU9ZT1Y1M1VZMnNVYkphVXZtQk5BcmlKcld6aWlsbEZPLUMxZUpCYmhwVUZHTmRFX3ZQbWFlZUY3U1ZPQVpZNTYxQUw3VkxRdzZ3VFljeERZ?oc=5
+
+- Buy HDFC Bank; target of Rs 1,850: ICICI Securities
+  ICICI Securities is bullish on HDFC Bank has recommended buy rating on the stock with a target price of Rs 1,850.
+  🔗 https://www.moneycontrol.com/news/recommendations/buy-hdfc-bank-targetrs-1850-icici-securities_17531671.html
+
+- Buy Tejas Networks; target of Rs 1100: Emkay Global Financial
+  Emkay Global Financial is bullish on Tejas Networks has recommended buy rating on the stock with a target price of Rs 1100.
+  🔗 https://www.moneycontrol.com/news/recommendations/buy-tejas-networks-targetrs-1100-emkay-global-financial_17531621.html
+
+- Buy Bajaj Finance; target of Rs 9000: Emkay Global Financial
+  Emkay Global Financial is bullish on Bajaj Finance has recommended buy rating on the stock with a target price of Rs 9000.
+  🔗 https://www.moneycontrol.com/news/recommendations/buy-bajaj-finance-targetrs-9000-emkay-global-financial_17531641.html
+
+- Buy Bajaj Finance; target of Rs 9000: Emkay Global Financial
+  Emkay Global Financial is bullish on Bajaj Finance has recommended buy rating on the stock with a target price of Rs 9000.
+  🔗 https://www.moneycontrol.com/news/recommendations/buy-bajaj-finance-targetrs-9000-emkay-global-financial_17531631.html
+
+- Reduce Persistent Systems; target of Rs 3700: Emkay Global Financial
+  Emkay Global Financial recommended reduce rating on Persistent Systems with a target price of Rs 3700.
+  🔗 https://www.moneycontrol.com/news/recommendations/reduce-persistent-systems-targetrs-3700-emkay-global-financial_17531581.html
+
+- These 10 charts show what changed in AI in 2026 - MIT Technology Review
+  These 10 charts show what changed in AI in 20
+  🔗 https://news.google.com/rss/articles/CBMidkFVX3lxTE85dzMwSGRqd1BQUWZXQVRicm5RT0M5YXlsNG8wc0RXN1BVV3BuQ0pyRXpFTEdaNUExYUMtejVvZkdkZWREQkkyS1JjdTd5bHdGOXNqeEg4clJFSXZmcGZtSW9WaWNwRXJYV1R3NFRyRjNBbW5QWHfSAXtBVV95cUxObkZ3LXh6QlNoOVRubWdtSDV4UE1jNXYwN08yUWxseXg3TF9oV254LTlIZFNidm9na0xaT3lrTmpJRUFIWHhXRDRxZjFhcEgxSDVNandHc3JaSXk3TXJsakNyV3NqTm5OX2FGd3BIaUo4NzUyaFJNUzk5Slk?oc=5
+
+- The internet failed as a social technology - by Noah Smith - Noahpinion
+  The internet failed as a social technology - by
+  🔗 https://news.google.com/rss/articles/CBMifEFVX3lxTE5hTlkwQjAxN0UwWEpPaDBlSWREZG42cHp3Y3FFczN0Q1RieFdyenlsYl9XU0xvbkxwM2M1cGdzMDl3MXZzQkE4bjFsSVBJSl9TaHNDUWwxLUtBQ2l2Z2xtX2pHWHJrVFhzV0laZW92RlpyZUdkY2FOZGlMb1Q?oc=5
+
+- Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown - The Guardian
+  Leading Google AI researcher resigns, warning of ‘
+  🔗 https://news.google.com/rss/articles/CBMikgFBVV95cUxPUDlLeE5pcXFvZ0NlbzB6NFBVVXhLRGlhTWs4Nl9VS0xKSHktdzgyS0pNRkNCb01ZVjJnT3Y3NTBDejdZemF2MERicy0tRXlUb1RwV1c1MmE2a1RsdXRNNGxBdXppenUwbjlhUWNVLXVpMS1ZaWpkMDJPaVFBekk3ZWF2UGZGNlBZazFhQVJYVlItZw?oc=5
+
+- Why is the world fighting over AI chips? - Al Jazeera
+  The world is fighting over AI chips
+  🔗 https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ0FibFZKdUFkOEc5RU13eUdHR1Awd3dPeENPdUhQWXlOOF9wVXVrMjg0bGkydlRaRjNzQWpsYi1ZcEh1ZVdpaW90aWRDR2ZjaUxVbmVwZUxDb2w3UGRHZnJZcU05cW9DVzU3SW9GSzBVUm9MSjZDd3VTZkhhYlk0bWRZZXdzN2htTWdyR9IBkgFBVV95cUxPR3JLc3dRR1dHNWpoNEhESWdJZllfbURTUUloMVI1Mkk2QXhSYS1LTDdmelV4Nkp3QUs3YWRWRmFCcWFSMzUxM09mMU9nSnVBdXlfZW1WWGp5c2NNZ3BjNkg1eTNCRjZtZm9sRHh3TlF5Zm1HaWVZODQ5V09sZEowOTI5Z3RVanlnS05Oc0gwNll3QQ?oc=5
+
+- The technology powering WWE's biggest shows - BBC
+  The technology powering WWE
+  🔗 https://news.google.com/rss/articles/CBMiWEFVX3lxTE8tOVU0YkJhTFA1dXA2UUVtQWJodlZsWVUtTDlhYUZUUzdxdWsxU1BzdTc4ajlXeG4yejdPV29iMHZYSmV0U05lQUQyZzJtTDh1ZE5DWEx6Rl8?oc=5
 
 
-_Last updated: 2026-12-20 03:19:48 UTC_
+_Last updated: 2026-12-20 11:34:29 UTC_
