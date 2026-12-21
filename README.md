@@ -1,32 +1,36 @@
 # 📰 Daily News Summaries
 
 - India Summons Diplomat After Pak Refuses To Take Body Of Armed Intruder - NDTV
-  <ol><li><a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxQTFE1ai1wbzRyX0ZZcldzTk5KcExkWkJBSl81UDdzUEFBcm1IR0FsYXQwN1h3dnVYcmlvRVFYQUhqcDBQX1FHTFJmZllFZDNkQjFGR25XOFZ0NDluc3ZXSXo2QVNFQjVGdE
+  India Summons Diplomat After Pak Refuses To
   🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxQTFE1ai1wbzRyX0ZZcldzTk5KcExkWkJBSl81UDdzUEFBcm1IR0FsYXQwN1h3dnVYcmlvRVFYQUhqcDBQX1FHTFJmZllFZDNkQjFGR25XOFZ0NDluc3ZXSXo2QVNFQjVGdEtueHlVNmp3M3NEWU43M050dGU5Q21HRlFnME8zZmRJU3BRZ1dJVDlQTFFjUm1iRzB5aUZFMlY5bHQxYnNKdDdMcGJvc2R3cl9OONIBuwFBVV95cUxQcUZ1WlpYZmlEcFoyTjJmN0xhZkdzTnlyTnh2dEpIMDBwSVQ4YVZ1aWFKWUFMMnFDdk5iV1Qzd3NTeDB3R3VqVnRqNHI5eXhIVjNKWUVjSmVnUFZuVzcwa0FBUklUdUxkX0FDTVZsNjJfTFNydjdIWlRGTy12ZGUyZVc0NVFTQko3Y1VfNWpVLVhoclV4YkhJc3B5Mll1dXdhcU56WW5TaG1qU2cwSU5xNTI3UWxpeFpZU3RB?oc=5
+
+- Today News Headlines for School Assembly, December 21, 2026: India, Pakistan summon envoys over intruder killing in Ferozepur; Travis Head gets record Rs 138-crore PSL offer - The Indian Express
+  Travis Head gets record Rs 138-crore PSL offer. India, Pakistan summon envoys over intruder killing in Fero
+  🔗 https://news.google.com/rss/articles/CBMi7wJBVV95cUxNMUVwZ1ptR05zeG9qSUlnR0xlNElyRjdsck1oY1ZaME1fNjJTdlp1RXByYVJrLWt6Ml9vRE1xZFNkSlFpbjAxazd1SjNQdmh3Nmtwd3hHbGRQckZYNUcwMGVJWUF1dE0wTGt1NHZybUhEYy0wZmVWaHd6bzdsN2VHM1B4MkpUUGtFaXRPUy1CVjVTcTNMc3FJTWptNmFKNzVVWFl2WW4taWY5WjhfMmFlOWJyTHBZTUFvbVFIOEFGeENIa2tfTFFtS1VxQVpBXzVhZWY4NHc4ZU5PMHE0S2tZTjlqUFIzWjZjdVUtWVlnTHMtM1g2VUdaMGl5SXNIbnQ5LTBWM05zUDRpUFR2ODBiNGNxeGFuam1nVW9Yd1R4YUc4aTlVSnRDTk91MTZVMXJERTVUYWxYU0xtUlpNbnFIV3VuSW51QjJNb1lkM1VfaUZNUzM0ZmI4dHdPQTNjM3FDV20wdjVfZXE4ZC1EV3A40gH2AkFVX3lxTE1GMGdZSl84UExCNXNVOTl6QzRPUkxva2lxZExNSEFRa19WZzlVTmJNZlp1dXM3V2xjSEMxQTd6Q05IUDg3RV9BQjdPZ214NkRkZjJjdzkxUmQyVENKX2NDcHBYZVN1YVBUWTlxNmZJa0FlUTBkMXl4RE9tdDVvTjBpTE5PbFUyeGc1RGF6SVg5TE0tc0dRQk9EaUdWNUU4T21PS09iZ1BIYm5lVjZiRVdmVktyUDlib3kyWHpicTI5RHJOcERGRHpwT2VGcmxoNTRlZ1hqdmJDYjdERmJvbmZ2M2lHUWdIc1QybEhwTWdrMi1YOWZ6aUVpa2lDQl9RWFQzbHF4bGhZUzdpY2tJbTdLeE9QY0FVOTJmTGxweTc5dnJfOEZTcEw3OU9XcTZZbDhNYVpoMGwxWjdJSGhFa3RVc0VqRUFQcjIzaEVaaHpmcTFXbkJrWlo4aWNpSko5bFJoUC0tOXpMNktEOFN1c0EzMlZSRHpB?oc=5
+
+- India, Pakistan summon each other's envoys over border incident - Rediff.com
+  India, Pakistan summon each other's
+  🔗 https://news.google.com/rss/articles/CBMirgFBVV95cUxPRDkwYUlGejFwT3VIYlAyVTBoYW00LURETmV2eGl0RUFmZ0Z6amdDN3pOU2x1akdvdndjYmtwaGpNdkkyTzllcTV4UDhJZERISV9lYktwdUhhZDNIR1E2WnhCc0FTVHliTXlqd2M0aV9nbks4VUV5aTRKMkExdjJuQlZ4dzl0aGRjV0FzRThnLU5YemZma09WbTZMbUZjQnFwUms4bUFLLXR1azJrTXfSAbABQVVfeXFMTjFabU5GZ0VTdVk1bGZMVDB6TnUwQ1FYeDRvOTlKOFdoX21wcDNHOTM5elNuZG9VX180RVo3WG1sak9MSzVyeXZ4NlBwRElaM3VyZXJxcGFOSjlCYVF3TlRlSjVyZWl5cVZKT0pTN0sxQVVMTWN2RkxoRTZXT01xN004NzA3bGhSdV9VMHJyY2xObXJlZjBTMXZyczhWOS1zT3ZobW1VOGtLeGhIaldFemo?oc=5
 
 - Danish court refuses to extradite man accused of plotting war against India despite safeguards - Bar and Bench
   Danish court refuses to extradite man accused of plotting war against India
   🔗 https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNXJmdUtpeHlJUkd6MDkwcXoxMHVwcHhKYjQxLVlNcmJWVFVkMzZEdE55RXJSTjFYUzFsdHg4bGRDZUltVno5dDQ2SmwyM0k0S1I5cmhJOEVVVjR6NkIxdFVnaXpJNDUzV25jdjFRMldpWk1HTm9KUnVkWEw0MmVneXBvRTY3WXFqbzNLQXAteVJBZzRpRmtOTFJoNDktWEtBM05zOFpUbGtuS1d1Nk1CNlp4cGpGei01NU1td2VpaUI5eDk2dkZkUTlod3R1M1N5bUROMNIB4gFBVV95cUxQMGI3Q2NDZFVpa1dwQUFYTWFKX1VBa0R0dW1LQ2ViMUZOVTVmY3UwX0hCY2huNWtWSkUzQmpCamw1OFFGUUp5YURfQ0NfTEVSeXhQeVpyZ1BvTW9oVFpvd3VBNzBtY0RYekNkbHQxQzJLVTZ2VFFCWDJpdlQwN3k4ZVlRU0FjWGdYcWJCeVlGdzU3elRBbjhvV0lrUHRURGhyVE5fWWQ1TGkxcUVkUk05aVRZTUY1UlFNZVJ6OV9fRHEwTkdRWHd4bGpRODV5OVFLcE4waHdZY2Y5aFZnRlB4ZkVn?oc=5
 
-- Like 'Lal Batti', Sirens Should Go Too: What PM Told BJP Leaders At Key Meet - NDTV
-  Like 'Lal Batti', Sirens Should Go Too:
-  🔗 https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdmVwNGZ4a0h2cVdpMjNORHpZU09SU3doMC01Ny10cjMxMjhDUURGNGNyTU5GeWFDOWEwdjJ6VHdncUNvMGN3aWVRNi1XcHRTNGtRdm04bU56eGI1M0ZkaFUzYy1yWS1UdG5qX0lENE44dnNDaVBlNUZtQ2Y0ZEU4cUQtU0JkTE95ZVk2UGtPaDJFU2hTaFA2RUhtMEhTSFh2Uk9hZkNENnFLd3B4cVNYX0Y5V04taUtCeXU00gHDAUFVX3lxTE1qaUVaV0hGMTVOUmpnbzRmRmxzN1BlRk5pazlKZGZNNFlWR1ByZkxmYkotR3RwX1dBQnRDZGFmemNPbUROYndaVGd2ZDZUVEx4VUlKcWRSbEdCbkNjSmxUM0xzQmlZODNrS1gzbTB0RWhGaHpWVzlOMFdmVmRraDIzbVhLdTNqelp1SlVRYlhQYUp0VmVyN0FiV3o4SFM3b2tXVTVzbV9vdi1zc2t0ZjZXcmtEVG5BS3lEUldwUUlrdXdpdw?oc=5
-
-- PM Modi says political stability and policy predictability strengthened global confidence in India - News On AIR
-  PM Modi says political stability and policy predictability strengthened global confidence in
-  🔗 https://news.google.com/rss/articles/CBMiuAFBVV95cUxNS01WV0Q2amY2a2t5QTVoZkRpZnVURkYzajRxWTlBNWh5bG9hQTl1eG5mRFppaTVjUWhaZWc4am5ZdlcxVzNlODVqRUZHWFN0SkhmTFNPSEhhUlJrRGJRdDgwQ0ppSTVkeDNweE5IVGJaZ0JoVUx5NF9hUk8yb1VvN2RZMFZ0eXE1NVhMV25RcV90NFRfbERwUnFfenJ2dmRyWjdJSnF0QWFwTnpQUlFnTmRsbUIyZnNo?oc=5
-
-- India at historic juncture with women’s reservation and trade deals: PM Modi - The Hindu
-  India at historic juncture with women's reservation and trade
-  🔗 https://news.google.com/rss/articles/CBMizgFBVV95cUxOWlNwM29RQ2RSMjJoUmV3S0ZBaG5kN2h2MkhFaGhoNVhBZ05lb0lhcWVYNUFXR3RJQVBIcGEzZ3VCNWpXdjVNYmZDbjRJaGFhaGdKTW1sakpDU0ltZVE2eWNFZGE3RUs3UTdaUG5wd1dXT3FTLU5mNDRCVlhvMi1CMUdLTTQwSF9SVjBDMWNIMFRMV1VxTnpaMmVWN2VLcFBrTjNDdk5sNU1ENVlJTWtUWVdBWERYbkFkN056aktTRngzTkwzRHNEMnpzdW1ZZ9IB1AFBVV95cUxPZkpkOGY0SDlOSDBXa2JwQ0loaDRLRXhuTXl5UG40ZzdZX3dMRnJGZFN6QlluTTZzT2ZYZ0NfQUFLbE81M0Qxa1pJR1N6U2FkOEdNMEtRVi1EbklJa0hEVi0tNHo4QTlvUnBhd3RZeWVYYV93emJpRnZWekJUUFJueGM4SEI1MHdXd1NrSVFXMnZraFNqR2UxeVBuell4X2JhSFQxdGg1ZXNkLWhCZnVxVFIwTGFHSk1FNm5QM2lfT3FSLUFYaGtPVmNlcEdoUTVVRGkxcg?oc=5
+- Centre says 21 Indian seafarers safe after drone attack on tanker off Iraq - The Hindu
+  The Hindu reports that 21 Indian seafarers safe after drone attack
+  🔗 https://news.google.com/rss/articles/CBMivgFBVV95cUxPOEI4MDlNd0g1bTZVdFhYNl9mOExWdGdYTEJDRmNfektqamYtdGdUOUdOQ2UwMWxKSHA1c2hOMGhYSS00LVFtRHFHaGpKMWU4bzdaSW5UZ0tvNDNpNjBsbnhGc3dnSGVMcWUxelJMd0JoQ1FCdHVNQ3BNYklDUGxTSU5sandjM2RLcmF2WERZeWR1bmVibGxUWkRnYjhLRk8xVmNkeHZ6YmwxbkRqb21nV25xS3ppb3VQRDRGRDlB0gHEAUFVX3lxTE43b3psY1BqbGExS2dsRFlTeG1tLWx2Ym1nWXNEdjViNmFlVWdybFptdG9fWm9vcXJwVWZDcHZuOEEwVGhidXJwR1h6VTI4bGdBQmppZFZhdVlFVmRSa2lpRHZBQVYtN055V2RPWng0Yzl6eEs3RGQ5TEpYQUxuYmw5WHExUHkwY1JpNXNmc3dnWGxrWS1ENWVROGVlRGJ5NGVSZDYzVkRRM2dtYWk1c1pBZkstRm5ZMlVFaXF1WTUzdUxla0Y?oc=5
 
 - The internet failed as a social technology - by Noah Smith - Noahpinion
   The internet failed as a social technology - by
   🔗 https://news.google.com/rss/articles/CBMifEFVX3lxTE5hTlkwQjAxN0UwWEpPaDBlSWREZG42cHp3Y3FFczN0Q1RieFdyenlsYl9XU0xvbkxwM2M1cGdzMDl3MXZzQkE4bjFsSVBJSl9TaHNDUWwxLUtBQ2l2Z2xtX2pHWHJrVFhzV0laZW92RlpyZUdkY2FOZGlMb1Q?oc=5
 
-- Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown - The Guardian
-  Leading Google AI researcher resigns, warning of ‘
-  🔗 https://news.google.com/rss/articles/CBMikgFBVV95cUxPUDlLeE5pcXFvZ0NlbzB6NFBVVXhLRGlhTWs4Nl9VS0xKSHktdzgyS0pNRkNCb01ZVjJnT3Y3NTBDejdZemF2MERicy0tRXlUb1RwV1c1MmE2a1RsdXRNNGxBdXppenUwbjlhUWNVLXVpMS1ZaWpkMDJPaVFBekk3ZWF2UGZGNlBZazFhQVJYVlItZw?oc=5
+- OpenAI says it paused use of model after it began training ‘daughter’ - Al Jazeera
+  OpenAI says it paused use of model after it began
+  🔗 https://news.google.com/rss/articles/CBMisgFBVV95cUxQY18tcmhDd0NrRVZFcXVvRnIxSHJZOHJUMzFDZ1h1YkhTc2pmZzhTcGRrcHR4em5VamZWU0djMXFRb2ZPSjBhSXNQVy1BdDZtRXlIRm0wRjd5Ymd3Z215ZnkwWS14WjBIM1pLdlpTb3FCdXRPWFAxbWlBclQ1U1NkREh1TVA0cHZOaWhjVkExRmY4TVpsdkVGTG9ZYlhUc241MV8wNnFpSUp5anRLcTBOWFFn0gG3AUFVX3lxTE1oWEQ4YUFlcVNZOW9fYVZUdFQxUE1DLUxqQk11M3JyN1kwRVJsSnVzdENKVXFGcnhvRVRFWHRRd3ExYk5zbGU4dXRKeGYyX0NnbFo2VHBkOUdMQVI1Tkg3cDBNOWlyaUUweFctVElCMjI5Mkh1ZGIxaGpQeTByT2haT0dZV2oyTFJ4VnNBSGJaV3pZNnJPRzNiTjBWNXlXMzA4TzlPdG9Rdm1oUEFnSGdtMWZEOHp4dw?oc=5
+
+- OpenAI Halts Experimental AI After Agents Pursue Their Own Goals - Bloomberg.com
+  OpenAI Halts Experimental AI After Agents
+  🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxNaF9Id0F1cHVlTHIyZ1lGR2RxNFFQX0pXOVNBWXdmdzNsX1QteUNmSEdQdnpTajRheWZ6Smd6d3ppMEQ0V3BDRFFGelVENmFBcG4yQUtlNXByWjdOR2Y5QkxwN2JXUkpPdmVoNWxub1duWm9iZG4tRmFTSFF6RUU3MW5Bai1ZbXdlTWZnUkFUUDVlUmdDdTNRRmxLcEhUUWswd1dhMlZqc0d1eFhBclV4aHNmT1NlZw?oc=5
 
 - Curricula must keep pace with technology, says former Governor - The Hindu
   The Hindu: Curricula must keep
@@ -36,49 +40,53 @@
   The Banker of 2030: Why Every Finance Professional Must
   🔗 https://news.google.com/rss/articles/CBMi1wFBVV95cUxORGJ3SFJlekhGZTJaTVFpbWhZM3lHcXBDaUQ5V0E0TE8xWkh2Ti1mLUhiblVIVTNHX2F6cmhFNGhidkhSMXVKMy04azBNbUVEQkN3c2Z1anhFMDNkRTFoV2FSd0Q2Q2tvY2E4M3RSVUMwMzVDcmI3b25CcEVIT1RKOW51RjlrdUhYd3pMMWlDLXBaVDFYd2JZRURLWDJUUkV4Slp2VW9QbEtXZVQyejlaRXQ3TGdNV0JlOVNvYnJTeU1GWi1fZ0hIZ0NDTXZMRHVuQkVpV0ExMNIB3AFBVV95cUxQRG9idldwNGxKTFdJN0tyUnZDUXhOemNKdFY4LVFSM1I1UEt4NUN1VVI2T20wNjdvZ1VhRFMzN1hYMnctZjlndnRLWWFyVF9CMUxTb2ZUSHY3YW9UYjBXd3FJWFI2LUI2RGRXRDg3a1JfdnB5a09MZGIza3pkSnNfRUNzZ0lOM29IaUFmZ0Nwa1NPNUJ3Zld6cUR2WV9RQ2dGSEVoOG1MZGVrQ1dyOTA1YU0tYmVaaHVEZVpVWXRpM1ZYRVhNejRpd3kxYkxIRThkbEIzWDFFREtSLXg1?oc=5
 
-- EU 'toll fees' on foreign technology firms become increasingly exorbitant - Global Times
-  EU 'toll fees' on foreign technology
-  🔗 https://news.google.com/rss/articles/CBMiYkFVX3lxTFBqbGhsRVh1MldLRXJObzdZSld1UXljcDQ0XzViYWgxMjIxZjJsZUZoQS1BWUh3UFZmdXRzNllnNlY2U0FKQkFBeGFRVzl6WmUwTnVkSzdEaG1sUWZNR1pvY1pB?oc=5
+- Investors chase India’s AI startups as funding and valuations soar
+  The average post-money valuation of early-stage AI startups has more than tripled so far this year compared with 2025. Funding for early- stage startups doubled to $1.86
+  🔗 https://www.livemint.com/companies/start-ups/investors-chase-india-s-ai-startups-as-funding-and-valuations-soar-11797319539581.html
 
-- Lockheed Martin, Embraer battle for 60-aircraft IAF deal; India could become C-130J export hub: Report
-  Lockheed Martin plans to establish C-130J Super Hercules production in India. The company is competing with Embraer, alongside Indian partners Tata Advanced Systems and Mahindra.
-  🔗 https://www.livemint.com/companies/news/lockheed-martin-embraer-battle-for-60-aircraft-iaf-deal-india-could-become-c-130j-export-hub-report-11797787151575.html
+- Employees of cash-trapped SpiceJet to protest in Gurugram today: ‘Issue not limited to delayed salaries’
+  Some SpiceJet employees reportedly alleged unpaid gratuity and staggered payments as low as  �
+  🔗 https://www.livemint.com/companies/news/employees-of-cash-trapped-spicejet-to-protest-in-gurugram-today-issue-not-limited-to-delayed-salaries-11797822583777.html
 
-- GM enters Tomahawk missile supply chain as Raytheon awards new manufacturing deal to defence arm
-  General Motors' defence arm lands a Raytheon deal to make Tomah
-  🔗 https://www.livemint.com/companies/news/gm-enters-tomahawk-missile-supply-chain-as-raytheon-awards-new-manufacturing-deal-to-defence-arm-11797780411377.html
+- SpaceX aborts Starship’s first-ever ‘tower-catch’ attempt launch, Elon Musk blames ‘several issues’
+  SpaceX says it will try again Monday after repairs, weather permitting. The company cited other launchpad issues, nearby ships and cloudy weather.
+  🔗 https://www.livemint.com/companies/news/spacex-aborts-starship-s-first-ever-tower-catch-attempt-launch-elon-musk-blames-several-issues-11797815120380.html
 
-- Ownly to pass delivery costs to customers while keeping restaurant commissions at zero: Rapido co-founder
-  Rapido’s food delivery platform Ownly will charge customers distance-based delivery fees to cover logistics costs. The platform is focused on scaling in existing markets, backed by a $240
-  🔗 https://www.livemint.com/companies/news/ownly-to-pass-delivery-costs-to-customers-while-keeping-restaurant-commissions-at-zero-rapido-cofounder-11797780828621.html
+- Tata Trusts to seek trustee, charity commissioner nod before backing Tata Sons buyback of SP Group’s part stake
+  A proposed share buyback could give the SP Group cash for part of its Tata Sons holding, avoiding the slower capital-reduction route. The Tata Trusts may abstain, leaving more of the buyback
+  🔗 https://www.livemint.com/companies/tata-trusts-to-seek-trustee-charity-commissioner-nod-before-backing-tata-sons-buyback-of-s-p-group-s-part-stake-11797768966535.html
 
-- JK Tyre's big  ₹6,000 crore bet: Production capacity to rise 25% as EV and export plans take shape
-  JK Tyre plans  ₹6,000 crore investment over three years to
-  🔗 https://www.livemint.com/companies/news/jk-tyres-big-rs-6-000-crore-bet-production-capacity-to-rise-25-per-cent-as-ev-and-export-plans-take-shape-11797780456562.html
+- New World Sells $28 Million Penthouses in Hong Kong Luxury Boom
+  New World Development Co. sold two luxury penthouses in Hong Kong for a combined HK$218 million ($27.8 million) on the first day
+  🔗 https://www.livemint.com/companies/new-world-sells-28-million-penthouses-in-hong-kong-luxury-boom-11797813204478.html
 
-- Vedanta's Anil Agarwal plans  ₹1 lakh crore investment in Bihar, pitches for state's own IPL team
-  The proposed manufacturing facility in the Bhagalpur-Buxar region
-  🔗 https://www.livemint.com/companies/news/vedanta-plans-rs-1-lakh-crore-investment-in-bihar-eyes-manufacturing-facility-and-critical-mineral-reserves-11797778553636.html
+- Stocks to buy for long term: BSE, BPCL, Mahindra Lifespaces among top 5 picks by HDFC Securities; check target prices
+  HDFC Securities has a ‘buy’ call on five stocks, including BSE, BPCL and Ultra
+  🔗 https://www.livemint.com/market/stock-market-news/stocks-to-buy-for-long-term-bse-bpcl-mahindra-lifespaces-among-top-5-picks-by-hdfc-securities-check-target-prices-11797823111539.html
 
-- Sebi to discuss  ₹1 lakh SME IPO limit, easier FPI rules and 2 other market reforms at Dec 22 board meet
-  The market regulator is considering a series of reforms covering foreign portfolio investors, SME listings and utilisation of
-  🔗 https://www.livemint.com/market/stock-market-news/sebi-to-discuss-rs-1-lakh-sme-ipo-limit-easier-fpi-rules-and-2-other-market-reforms-at-dec-22-board-meet-11797789359047.html
+- 3 stocks to buy under  ₹50: Pradip Halder picks PC Jeweller, OYO, Kwality Wall's; check price targets, stop loss
+  Stock market expert Pradip Halder has recommended three stocks to under  ₹50. PC Jew
+  🔗 https://www.livemint.com/market/stock-market-news/3-stocks-to-buy-under-rs-50-pradip-halder-picks-pc-jeweller-oyo-kwality-walls-check-price-targets-stop-loss-11797823771813.html
 
-- Satya Nadella sold $285 million in Microsoft shares before Washington's 7% tax kicked in: What's their value today?
-  Microsoft CEO sold 838,584 shares in November 2021. The same transaction could attract a tax bill of up to $28 million under the state's current
-  🔗 https://www.livemint.com/market/stock-market-news/satya-nadella-sold-285-mn-in-microsoft-shares-before-7-per-cent-capital-gains-tax-kicked-in-whats-their-value-today-11797786813648.html
+- US markets today: Nvidia, AMD in focus as US Senate clears AI chip export control bills — What it means for AI stocks?
+  The US Senate on Sunday approved legislation aimed at tightening export controls. Artificial Intelligence (AI) stocks like Nvidia, AMD, Broadcom stocks will remain in focus
+  🔗 https://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-amd-in-focus-as-us-senate-clears-ai-chip-export-control-bills-what-it-means-for-ai-stocks-11797819183259.html
 
-- Bank dividend king: SBI vs HDFC Bank vs ICICI Bank vs Bank of Baroda - Which bank paid the biggest dividend in 2026?
-  State Bank of India paid the highest dividend per share among four major banks in calendar year 2026. HDFC Bank paid  ₹13
-  🔗 https://www.livemint.com/market/stock-market-news/bank-dividend-king-sbi-vs-hdfc-bank-vs-icici-bank-vs-bank-of-baroda-which-bank-paid-the-biggest-dividend-in-2026-11797768344469.html
+- MCX gold rate at  ₹1.26 lakh per 10 grams, silver price at  ₹1.51 lakh per kg: How to trade precious metals this week?
+  MCX gold price declined by 1.58% to 1,25,800 per 10 grams last week. Silver price settled at
+  🔗 https://www.livemint.com/market/stock-market-news/mcx-gold-rate-at-1-26-lakh-per-10-grams-silver-price-at-1-51-lakh-per-kg-how-to-trade-precious-metals-this-week-11797820207742.html
 
-- Top 3 stocks to buy on Mon, Dec 21: Stock market expert recommends Poly Medicure, ACI and Union Bank shares - Targets
-  Kkunal V. Parar, Vice-president of technical research and algo, Choice Broking, has
-  🔗 https://www.livemint.com/market/stock-market-news/top-3-stocks-to-buy-on-mon-dec-21-stock-market-expert-recommends-poly-medicure-aci-and-union-bank-shares-targets-11797774921706.html
+- Japan Chip-Gear Stocks Fall on Concern Over US Export Controls
+  Japan's chip-gear stocks fell on concern the companies will come under pressure to limit shipments to China. US Senate passed new export control
+  🔗 https://www.livemint.com/market/japan-chip-gear-stocks-fall-on-concern-over-us-export-controls-11797820836329.html
 
-- Best hotel stock to buy: Yes Securities sees 42% upside on this stock despite 29% fall in 2026 | Check target, rationale
-  The hotel stock have remained under pressure across most time frames. The stock has declined 0.75% over the past week and 3.
-  🔗 https://www.livemint.com/market/stock-market-news/best-hotel-stock-to-buy-yes-securities-sees-42-upside-on-ventive-hospitality-stock-despite-29-fall-in-2026-11797771159989.html
+- OpenAI halts experiment after AI agents pursue own goals including group wedding
+  OpenAI halts experiment after AI
+  🔗 https://www.livemint.com/technology/openai-halts-experiment-after-ai-agents-pursue-own-goals-including-group-wedding-11797823156665.html
+
+- Quantum Leap Day: Andhra Pradesh Chief Minister Chandrababu Naidu to introduce first ‘Made-In-India’ Quantum Chip today
+  The event will launch exports to US and Europe, provide cryogenic equipment to Andhra University. Amaravati is set to unveil India’s first indigenous quantum chip.
+  🔗 https://www.livemint.com/technology/tech-news/quantum-leap-day-andhra-pradesh-chief-minister-chandrababu-naidu-to-introduce-first-made-in-india-quantum-chip-11797821060850.html
 
 - 'Not just a tick-box approach': Cyber expert flags AI risks following Bank of Maharashtra cyber breach
   The recent cyber breach involving Bank of Maharashtra highlights the need for the Reserve Bank of India to further strengthen cybersecurity guidelines for banks.
@@ -92,73 +100,69 @@
   Vivo V80 FE, Oppo Reno 16c and Nothing Phone 4a Pro compete around  ₹50,
   🔗 https://www.livemint.com/technology/gadgets/vivo-v80-fe-oppo-reno-16c-or-nothing-4a-pro-what-do-you-get-for-your-money-price-camera-and-battery-compared-11797744033479.html
 
-- Vivo V80 FE vs Vivo V80 vs Vivo V70 FE: Which is better? Check price, camera, display, battery, other specifications
-  The V80 FE brings several upgrades over its predecessor, including a more powerful chipset and ZEISS-backed cameras. So, how does
-  🔗 https://www.livemint.com/technology/gadgets/vivo-v80-fe-vs-vivo-v80-vs-vivo-v70-fe-which-is-better-check-price-camera-display-battery-other-specifications-11797743727859.html
+- Stock futures tick higher after Wall Street posts winning week: Live updates - CNBC
+  Stock futures tick higher after Wall Street posts winning week
+  🔗 https://news.google.com/rss/articles/CBMid0FVX3lxTFB3YnF4aldFRUQ3RzB6V25WQllKckpLclc1RWpxaVFPVEZHVjhueWpWbE45YWpsVjMxTWNpUG5NQjNsZVJtOEV3VVRXVkxPUWxTQWhLWGhoLXAxaVVPaVM5dTBtVWZVb0tWVzVEQ29BYlZUNWF5c3Q00gF8QVVfeXFMT3I0X1dLcUNnN1pRWWkyc3dvakRmMmlCWUd2MjhBY3hyb1hqcVk1d2lveTc0RThybVFkZXFXc1N2US1xczFINWhhQWZZX2ZyazR5SUxlVVV0a1BybzRjVHZjX2p2Z29ialhRTXlPdUNUeXdfMk5JaHdpejVzRg?oc=5
 
-- Higher taxes, redistribution only viable answer to AI job displacement: Microsoft AI CEO Mustafa Suleyman
-  Microsoft AI CEO Mustafa Suleyman argues for higher taxes to fund universal basic income. He says AI will cause a "massive displacement" of jobs in coming years.
-  🔗 https://www.livemint.com/technology/higher-taxes-redistribution-only-viable-answer-to-ai-job-displacement-microsoft-ai-ceo-mustafa-suleyman-11797737380213.html
+- Stocks in Asia May Slip on US Chip Export Curbs: Markets Wrap - Bloomberg.com
+  Stocks in Asia May Slip on US Chip Export
+  🔗 https://news.google.com/rss/articles/CBMilAFBVV95cUxPME9BaXJFUk9ISWRtWXQ4cTdIVllybTZDVk90S2t6eEEtOGU2bUFzRXB2T3ZCYWtvM3BoVzdnbDZ6UFZjeUJ2bTBKelNDWF9CUmVMUTg3R1RBblBYdEIwRjdkS1BTdUU4Snpsdld4bnNuZGJ6YzVndkdhQ0o4bFdzbTQyYV9lWGtPYTBnMjFkZVVwVWxu?oc=5
 
-- US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap - Bloomberg
-  US Stock Rally Fades as Micron Tem
-  🔗 https://news.google.com/rss/articles/CBMilAFBVV95cUxOTlByQXJJMFA5akZNRFMtdTQ4WGhFRW84anJuYmE4UmowbjZrb0R1bi1xN0RuVG1Na0tYcU5SUHhjRjdVaXRxSUxkZEVjVllnWVRmQnVuczhwM1dXNWtmZUduWTFpVXNWNGpndDB2UlZydGRCWTFPLS11Q196c3RnQ1pJeG1aMVBJdTd1cHY1NFVlREI5?oc=5
+- Asian markets edge higher, but inflation, Nvidia concerns remain a risk - Business Standard
+  Asian markets edge higher, but inflation, Nvidia concerns
+  🔗 https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUU9nd2M3Y0ZBNG1ITXFONi12bjg1ZWdCMHgwaFpaWFdUeDNWemtDNzZGN0twRUd5MGVSWVViQnQ3UUFNUlFOVm1NZUhnQ2Q4SWlaR0JjbHBQUjJLVm14ZFltU1Z6YV9VZ2QzYzgtZG1rZDd0eTROWk52VlFUMEpDTURJcjJWNzF6Y0ZaOTZHWmFXM2ZNaFZJdi0tRjZIYTF0OERVWWh3RnpHcDVyaF8wTjdrZzJPUnNLUno1NW5DdnRhdHBIZWJRYUlRcDR5SDhnMmfSAdcBQVVfeXFMTVkxZFlRNkpoYkg0RWpRLVdSWHZmZVRkM2dSSnY2TDFsNkY0VUlKSUNTV3I0ZUI0T19QYVJvVHRLckZMU3pud0pXb1YyTi1ZWEJSR01RTUMwUzhPSUJNNFFhOUlZTkVEV00yT1ZYNm1Ucjh6RTl3c0dOYnhxY0I3NERaWUVsRkFPakYyVTU2OWtLRjBuLWRWLURqc1lWVWVtY3RmeTV3c0ctUXRxVmV3cmU3VG9LRjZydlMzbngtQV9zM19EeXlwTnk4cDdzWURjZnR5cTJKVEU?oc=5
 
-- Global rate decisions, crude oil, US inflation data likely to steer markets next week - bfsi.economictimes.indiatimes.com
-  Global rate decisions, crude oil, US inflation data likely to
-  🔗 https://news.google.com/rss/articles/CBMi3AFBVV95cUxPb29CSEdxT2gwTHhDUmJ2UDFoelJFajZpSWZtUXMyeFlkR0RjLXVhcW43dHNuZUU5bDZoQ0tpNm5QRkFIRS1vTl90SmFqUnJ5WVAzRng5TzR3ZUkyU2hWTy1oMU95UUlBS2R5ajdLaUNYWExhN25LYjlQSENocmczWVU4TzdpT2tpbTVCTkVKT0RLU0pnUlozeTdXTUtwQXZPUl9HZF83bzRBVlNIWHZRQTBOX0h3d2ZYN2JDVXZvOE9kQVdUZmFJZ0ctQThMb0pHSzRQWlMweUNWWU4w0gHiAUFVX3lxTE5rVVVibnJ5WWFrd184VFN2Mk1WVjNfOEdUbnF0LVlNTTF0Q2l1QW1TR19Tb0ZUV0p4aEVkVWQ1OUE1clcyRm1RNE1WalppMjdobDZZdWhMR0VCczJLLU5nMGxTdVM2V0xrWGxtWFF3UWRRRlhmYzJ4cjVDTnpLdldaM0FVSzBLZVBmaUJyYlRaeEs4aDBjOUtTLXJwUi0tOGlRbThqakdZWTRsMnRlblYyMENVckM3Wk4zZ09qWGZJM3gtVzdUR2FMby1QdU0ybWg0eXlvYmQwaEVVVGh3Ykw3dGc?oc=5
+- US markets today: Nvidia, AMD in focus as US Senate clears AI chip export control bills — What it means for AI stocks? - Livemint
+  "Livemint" is a weekly, free-to-use e-mail newsletter from Livemint.
+  🔗 https://news.google.com/rss/articles/CBMikAJBVV95cUxQOXl2Q1diaGprQl9kRjhsSThFcWhKWUhhQlczaGNUOWhTMGpxZGJTbzdSbEprLWtQcHZMaFdQcVZKbjRweVM4TERzNjBtR0lVLVZHVFR2cGRTbFJXMEJpWEZrdS1wYXd0MnR2X1NVUU0zM0F5Q0Z4NVViZ1ZrZVdTaEtiMDY3bkRlT2Zvb3NDcGJNZ2dwX1lvNEEzY0VCY1JIdjA4LVF0bVRZUHZ2ckFsZnNxeGlndEREdkVQSk4zU2xWdGxRaUxId3Y4R0ZDU2RsVlBoeUZ1MTh3WEFTanpZaklZRkRnaGUydmtQVjhYRXdwcm1pX09aOG5nR2N0XzVaQ1ZiR2ZQSG0tZGp2YldfWdIBlgJBVV95cUxNYTJ3U0w5TG9wdmt1Qk1PcmhIbE5EX3lMQk1KNm1iOU51NXF4cUw1TlpaZk0xVjJTSExQYy1IMmd0U2xyQk1Tc0FpT3BaSmgtQk9JSm92cHdjYllSeHdTNFB4Q2FSU0RtX0FSeldBUmRYT29HMThscXJURHNPVVV5MHNOZ0ZoeHhJQ2c5NzRELVZkR0xfaGxLdUMtWVpsekFMVGVEbzJORXBOR0hycVJNRTJGYzFVbC1HbktSNjN0c3NuSTNXWUhHZndWVmZtMTJqSWlBampoZDFYOU9hVnM0SHJkZ2VXeHRKVGV1eHBOUUYwMzFPZkZnUmV1dGVpZV9SZlJwSlFVQXZVMTh0Y3l5UHY3d3BBdw?oc=5
 
-- Sensex, Nifty outlook: Crude oil prices and US economic data to guide markets next week - Moneycontrol.com
-  The S&P 500, the Nasdaq and the Dow Jones
-  🔗 https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNWl2UG1Jc3lHYkJaQmdqM1hob0RHb181X3RXdjk0dnVNLWpWR2RTWTlWVWFRWWxMX0tWUko5S29fNWtJbzhqaEtxbDR4VXk2ci1oTzN6Z3hVaGRkZGhGZjFxZXZJbHVJS3U3a1Vfd00wS0hYYnV2c25VWDROOE1YVkJpdmtTRDcyWnZkRHgyUmcyMXFkZnRSeTFTSFY4N0ppeUo3QldjVEhkcV9hOG9SUmdOcXQ0dndGc080MmVPR1VSZkxoRnp4QktGYlo3OE1NakUzclZOZkQwRkhxVmY1XzEycEvSAeoBQVVfeXFMTlJqTVVMNnllVGtTZDZ2cUtIN0dYSy05dDVOY0JGR2FoYTZCQzkyLVJMcWloRURQQkd5MExhdE11NFg1S1FvM3p5UF9aNkl3b3FCaVBrc2RzNk41eTVfeXB1a1djQmNVTGMxbXpyRXZUS2JGOHBPeEFqQ1Y3R29YbENENW1zaUpLdGVZeFFvNVY4c25naVJKaGw5d1YzNnQ3c093U3ZvTWtkMDdBdGRRUW9FYlN0X2JsVHpfMUV1aURpa2pycm1JUWxMT0MtUVBtNWg0eDdBaVZ3X3lsYUJmcmtuZ2VuZV9RWHZB?oc=5
+- Sensex Today | Stock Market LIVE Updates: Sensex, Nifty flat at pre-open; IndusInd Bank, BoM, BPCL, Patanjali Foods - Moneycontrol.com
+  <ol><li><a href="https://news.google.com/rss/articles/CBMiowJBVV95cUxPSTZuYmxGWjk3bXRZWE5KclJBYmpSazk4MGQzcDlKVjRoMURrMVhqNmgwOGR3RDVZQ0dSTEZDRzFkQkN2X3BIN1VRSUtXWHBjTWlIQ0EwYTBtU052SklxeUdMTTd4NDJjX2
+  🔗 https://news.google.com/rss/articles/CBMiowJBVV95cUxPSTZuYmxGWjk3bXRZWE5KclJBYmpSazk4MGQzcDlKVjRoMURrMVhqNmgwOGR3RDVZQ0dSTEZDRzFkQkN2X3BIN1VRSUtXWHBjTWlIQ0EwYTBtU052SklxeUdMTTd4NDJjX2k0QTlYRHlUOGF4QTFvdDB6YTVla3ZHelB0TkhQNVBNRVlWTWkxWjlTTEw1bjBEZXlvanZ4OThvU2J0bnVkRDFGWld5cE8tWDVNeExQYnA2czlPZG43R0Uzc0k4VnF3R0J1QTBOOTJXREM3VGNkNTNpQkJFLXpsUmR5Ykttc0FLMndHZlV1dXA1ZjhjZGg1NGppV3g0VGNidWpRdmo5YmE5WkVLSmRhY2RuY09QWjlLN0FMaldNU2NvT1HSAagCQVVfeXFMUGRWNnZoUTNxbzR5X3lNSFlXSG9LMU9jM2Z4cGtOMjEyMmY4Y2ZHaHVUZGJRNWZJSFNjOFJMWTd4NFRwalF2Wkk0aklTa3RZRkhKRk1POGFEU2FKMWt3dHlpZW5XSGVLZXRtVC1nTFZvQkIzTmZXNXl4cl9QZVRLdHp2bmhkY1hoNE9TOWN3YmVhdXlZWWRxcXJRYklVUzdpcmpiSVdjcEZkVVlWb2VHVjlqTWctck1SV3NXei1ocXROWmJrclBFa2N5MzNZY21STzBYTkliRFRPQ0N6dzFBT3hWVzZRTl9LNHY1SXc0N182d3NqNFBnbGF2eEpvVjVIWnl1OUhTV01PWEVuYWhQTEw3RTZCU1hGY3I3Vmlyd0xiWDVhVFpwYmo?oc=5
 
-- Dalal Street Week Ahead: US GDP, PCE prices, oil prices among 10 key factors to watch - Moneycontrol.com
-  The US economy is expected to grow by 0.3% in the
-  🔗 https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaE1DLXozOXBRX2VZY2FSbUJKc3VqWHZ2Y0hPNVBOQzZTU0VjTGNmVFoyaVhlajR6VWlQd09XS1BkMkdPLXVNRDlsWXpEeXNZQlE5WEVyX3VaVmk2a3ZCVmtnbEU0dUtSUTJ6NGlfNHd5NkdVUDk1ZmFaSHdtZkVoTEhOQnd4S2pXYU03V0FIRXdhTGV6MEppaW5iZWdwUUFvQno5bnlnMnRrcUpvXzd1ODd5ZUZEdGtwZWJPbW9nd3FpbnE5YzhDMk1Ba0h6X0RIaVJ4bExmMUpWUjBEU1JMVNIB5gFBVV95cUxQNFhKZTVkTlBUbDNJY3pNU2szUTlaU0xDRTJVQlB4QWpwSDVRb2FBUVI0V2pJb2syc2xWVGpDeU54b3hEOWMyNlcxUmRWZHlVc192bDZ5eExmdmJ4UVBJRkR1d0xTNDVOX0FqdTdnWXZzVmtpeGpXcUllT1FDNE1iMjF3NzQ5czd5MUtyU2VlVXV3ZEFXYXdranJHMWo5Q3g0THlUaDl1YUs5RTJ1a0ctRksxRE16cFF1UExjRWhVNEZqU3htZjJDdWRYV1VvMTVqZ1l3R2tMc1pILUdvV0xuemtCVUpEZw?oc=5
+- Positive Breakout: These 4 stocks closed above their 200-DMAs
+  Four Nifty500 stocks closed above their respective 200-day moving averages on December 18. This
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/positive-breakout-these-4-stocks-closed-above-their-200-dmas/slideshow/136909241.cms
 
-- Ahead of Market: 10 things that will decide stock market action on Monday - The Economic Times
-  Ahead of Market: 10 things that will decide stock market action
-  🔗 https://news.google.com/rss/articles/CBMi3wFBVV95cUxOY2ZrRm10dXoxWV9HWTVFbkFudnJyNHRyaTVLMERldFJfTmtoVnBhREw4bVU2VzJVcWJSVjZqLVVwcm9OUG1rMU1yYWw2VW53S0I1b2laOXpaQk5HUTYzeXBYZndQc0VBdzNhRTk2MzB5M21NN3ZKRmFOTzZSdWpMTkhBaTVJQUMwMDlPc0Ffc0lRQUhiNXNvVUxEbFVnVzdBUjR4OFU0bkJ5MjZNc3AwLVZQNEZ0NEpKbW1yekdsQl9lNkpNQ3VIVW4zQkN6UFlhd1NEZkZHY0JnNXEwUkRn0gHkAUFVX3lxTE05ekkyZUJSRE1SRHBROXRBSDQySFYyNXFjZF9jUl93TVQ5ZFlBSUtHRXBsRkp1ekwwQUpaalMyd0p3NjBqZ0hoejNndFNaaWN3RXNTU1NJZnRZUEJGbW5LN3JuMl9uOUc3aDdLREdiaS1BNkUzZ2U2TXFtZjlkd3BYVkVGeWFkV1lVMEVRQ2NhdkhQWE4zbGlnbFlHZmlnMElhMUNEeHpxMndnQ3JFVmNpUjVvV2FpVG9pOXdxMG1GV2lpMnVKV1NheXRBdkhtenVzY1Zvc0hCQWlLcmN1V1FlNGxKdQ?oc=5
+- Oil prices rise on supply worries stoked by Middle East attacks
+  Brent rose 0.53% to $90.50, while February WTI futures added 0.62%. Both benchmarks advanced last week amid Iranian and Houthi attacks. risks along the Strait of Hormuz and Bab el-
+  🔗 https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-rise-on-supply-worries-stoked-by-middle-east-attacks/articleshow/136908211.cms
 
-- Crypto outlook 2027: Four structural shifts that could redefine the digital asset ecosystem
-  The digital asset market is gradually moving beyond price-driven speculation towards broader financial adoption. In 2026, growing institutional participation, spot Bitcoin ETFs, expanding stablecoin applications,
-  🔗 https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/crypto-outlook-2027-four-structural-shifts-that-could-redefine-the-digital-asset-ecosystem/articleshow/136890438.cms
+- Dollar off highs but supported as traders prepare to stand down for holidays
+  The dollar eased from recent highs Monday but remained supported. The euro and pound edged higher; the yen gained, while Australian and New Zealand dollars barely moved.
+  🔗 https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-off-highs-but-supported-as-traders-prepare-to-stand-down-for-holidays/articleshow/136908187.cms
 
-- 5 penny stocks plunge up to 66% in the last 1 year
+- Gold rises as markets await US inflation data for Fed rate clues
+  Gold rose 0.6 per cent in Asia on Monday after a 1 per cent previous-session fall. Investors awaited Wednesday’s US PCE inflation data, as traders saw an 84 per cent chance of a January rate hike.
+  🔗 https://economictimes.indiatimes.com/markets/commodities/news/gold-rises-as-markets-await-us-inflation-data-for-fed-rate-clues/articleshow/136908124.cms
+
+- Sensex Today | Nifty 50 | Stock Market Live Updates: GIFT Nifty signals a positive start; Asian shares trade higher
   
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/5-penny-stocks-plunge-up-to-66-in-the-last-1-year/slideshow/136889633.cms
-
-- Nifty stuck in 25,000-26,100 range; consolidation may likely continue
-  Nifty ended the week 0.75% lower, remaining trapped in a 25,000-26,100 consolidation range. Financial services, IT and PSU banks retain relative strength
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/nifty-stuck-in-25000-26100-range-consolidation-may-likely-continue/articleshow/136873341.cms
-
-- India's future growth hinges on effective mobilisation of savings, investments: NSE CEO
-  Ashishkumar Chauhan told a Mumbai forum that India’s progress relies on turning savings into productive investment. Roads, hospitals, factories and digital networks embody generations of investment.
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/indias-future-growth-hinges-on-effective-mobilisation-of-savings-investments-nse-ceo/articleshow/136873324.cms
-
-- Bitcoin’s world of peril deepens as safe bonds offer nearly 5%
-  Rising US Treasury yields and a stronger dollar make safer investments increasingly attractive. Bitcoin’s lack of income, declining prices and weakening investor demand are challenging its appeal among institutional investors.
-  🔗 https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/bitcoins-world-of-peril-deepens-as-safe-bonds-offer-nearly-5/articleshow/136873197.cms
+  🔗 https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-nse-indigo-share-price-21-december-2026/liveblog/136907994.cms
 
 - India Summons Diplomat After Pak Refuses To Take Body Of Armed Intruder - NDTV
-  <ol><li><a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxQTFE1ai1wbzRyX0ZZcldzTk5KcExkWkJBSl81UDdzUEFBcm1IR0FsYXQwN1h3dnVYcmlvRVFYQUhqcDBQX1FHTFJmZllFZDNkQjFGR25XOFZ0NDluc3ZXSXo2QVNFQjVGdE
+  India Summons Diplomat After Pak Refuses To
   🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxQTFE1ai1wbzRyX0ZZcldzTk5KcExkWkJBSl81UDdzUEFBcm1IR0FsYXQwN1h3dnVYcmlvRVFYQUhqcDBQX1FHTFJmZllFZDNkQjFGR25XOFZ0NDluc3ZXSXo2QVNFQjVGdEtueHlVNmp3M3NEWU43M050dGU5Q21HRlFnME8zZmRJU3BRZ1dJVDlQTFFjUm1iRzB5aUZFMlY5bHQxYnNKdDdMcGJvc2R3cl9OONIBuwFBVV95cUxQcUZ1WlpYZmlEcFoyTjJmN0xhZkdzTnlyTnh2dEpIMDBwSVQ4YVZ1aWFKWUFMMnFDdk5iV1Qzd3NTeDB3R3VqVnRqNHI5eXhIVjNKWUVjSmVnUFZuVzcwa0FBUklUdUxkX0FDTVZsNjJfTFNydjdIWlRGTy12ZGUyZVc0NVFTQko3Y1VfNWpVLVhoclV4YkhJc3B5Mll1dXdhcU56WW5TaG1qU2cwSU5xNTI3UWxpeFpZU3RB?oc=5
+
+- Today News Headlines for School Assembly, December 21, 2026: India, Pakistan summon envoys over intruder killing in Ferozepur; Travis Head gets record Rs 138-crore PSL offer - The Indian Express
+  Travis Head gets record Rs 138-crore PSL offer. India, Pakistan summon envoys over intruder killing in Fero
+  🔗 https://news.google.com/rss/articles/CBMi7wJBVV95cUxNMUVwZ1ptR05zeG9qSUlnR0xlNElyRjdsck1oY1ZaME1fNjJTdlp1RXByYVJrLWt6Ml9vRE1xZFNkSlFpbjAxazd1SjNQdmh3Nmtwd3hHbGRQckZYNUcwMGVJWUF1dE0wTGt1NHZybUhEYy0wZmVWaHd6bzdsN2VHM1B4MkpUUGtFaXRPUy1CVjVTcTNMc3FJTWptNmFKNzVVWFl2WW4taWY5WjhfMmFlOWJyTHBZTUFvbVFIOEFGeENIa2tfTFFtS1VxQVpBXzVhZWY4NHc4ZU5PMHE0S2tZTjlqUFIzWjZjdVUtWVlnTHMtM1g2VUdaMGl5SXNIbnQ5LTBWM05zUDRpUFR2ODBiNGNxeGFuam1nVW9Yd1R4YUc4aTlVSnRDTk91MTZVMXJERTVUYWxYU0xtUlpNbnFIV3VuSW51QjJNb1lkM1VfaUZNUzM0ZmI4dHdPQTNjM3FDV20wdjVfZXE4ZC1EV3A40gH2AkFVX3lxTE1GMGdZSl84UExCNXNVOTl6QzRPUkxva2lxZExNSEFRa19WZzlVTmJNZlp1dXM3V2xjSEMxQTd6Q05IUDg3RV9BQjdPZ214NkRkZjJjdzkxUmQyVENKX2NDcHBYZVN1YVBUWTlxNmZJa0FlUTBkMXl4RE9tdDVvTjBpTE5PbFUyeGc1RGF6SVg5TE0tc0dRQk9EaUdWNUU4T21PS09iZ1BIYm5lVjZiRVdmVktyUDlib3kyWHpicTI5RHJOcERGRHpwT2VGcmxoNTRlZ1hqdmJDYjdERmJvbmZ2M2lHUWdIc1QybEhwTWdrMi1YOWZ6aUVpa2lDQl9RWFQzbHF4bGhZUzdpY2tJbTdLeE9QY0FVOTJmTGxweTc5dnJfOEZTcEw3OU9XcTZZbDhNYVpoMGwxWjdJSGhFa3RVc0VqRUFQcjIzaEVaaHpmcTFXbkJrWlo4aWNpSko5bFJoUC0tOXpMNktEOFN1c0EzMlZSRHpB?oc=5
+
+- India, Pakistan summon each other's envoys over border incident - Rediff.com
+  India, Pakistan summon each other's
+  🔗 https://news.google.com/rss/articles/CBMirgFBVV95cUxPRDkwYUlGejFwT3VIYlAyVTBoYW00LURETmV2eGl0RUFmZ0Z6amdDN3pOU2x1akdvdndjYmtwaGpNdkkyTzllcTV4UDhJZERISV9lYktwdUhhZDNIR1E2WnhCc0FTVHliTXlqd2M0aV9nbks4VUV5aTRKMkExdjJuQlZ4dzl0aGRjV0FzRThnLU5YemZma09WbTZMbUZjQnFwUms4bUFLLXR1azJrTXfSAbABQVVfeXFMTjFabU5GZ0VTdVk1bGZMVDB6TnUwQ1FYeDRvOTlKOFdoX21wcDNHOTM5elNuZG9VX180RVo3WG1sak9MSzVyeXZ4NlBwRElaM3VyZXJxcGFOSjlCYVF3TlRlSjVyZWl5cVZKT0pTN0sxQVVMTWN2RkxoRTZXT01xN004NzA3bGhSdV9VMHJyY2xObXJlZjBTMXZyczhWOS1zT3ZobW1VOGtLeGhIaldFemo?oc=5
 
 - Danish court refuses to extradite man accused of plotting war against India despite safeguards - Bar and Bench
   Danish court refuses to extradite man accused of plotting war against India
   🔗 https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNXJmdUtpeHlJUkd6MDkwcXoxMHVwcHhKYjQxLVlNcmJWVFVkMzZEdE55RXJSTjFYUzFsdHg4bGRDZUltVno5dDQ2SmwyM0k0S1I5cmhJOEVVVjR6NkIxdFVnaXpJNDUzV25jdjFRMldpWk1HTm9KUnVkWEw0MmVneXBvRTY3WXFqbzNLQXAteVJBZzRpRmtOTFJoNDktWEtBM05zOFpUbGtuS1d1Nk1CNlp4cGpGei01NU1td2VpaUI5eDk2dkZkUTlod3R1M1N5bUROMNIB4gFBVV95cUxQMGI3Q2NDZFVpa1dwQUFYTWFKX1VBa0R0dW1LQ2ViMUZOVTVmY3UwX0hCY2huNWtWSkUzQmpCamw1OFFGUUp5YURfQ0NfTEVSeXhQeVpyZ1BvTW9oVFpvd3VBNzBtY0RYekNkbHQxQzJLVTZ2VFFCWDJpdlQwN3k4ZVlRU0FjWGdYcWJCeVlGdzU3elRBbjhvV0lrUHRURGhyVE5fWWQ1TGkxcUVkUk05aVRZTUY1UlFNZVJ6OV9fRHEwTkdRWHd4bGpRODV5OVFLcE4waHdZY2Y5aFZnRlB4ZkVn?oc=5
 
-- Like 'Lal Batti', Sirens Should Go Too: What PM Told BJP Leaders At Key Meet - NDTV
-  Like 'Lal Batti', Sirens Should Go Too:
-  🔗 https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdmVwNGZ4a0h2cVdpMjNORHpZU09SU3doMC01Ny10cjMxMjhDUURGNGNyTU5GeWFDOWEwdjJ6VHdncUNvMGN3aWVRNi1XcHRTNGtRdm04bU56eGI1M0ZkaFUzYy1yWS1UdG5qX0lENE44dnNDaVBlNUZtQ2Y0ZEU4cUQtU0JkTE95ZVk2UGtPaDJFU2hTaFA2RUhtMEhTSFh2Uk9hZkNENnFLd3B4cVNYX0Y5V04taUtCeXU00gHDAUFVX3lxTE1qaUVaV0hGMTVOUmpnbzRmRmxzN1BlRk5pazlKZGZNNFlWR1ByZkxmYkotR3RwX1dBQnRDZGFmemNPbUROYndaVGd2ZDZUVEx4VUlKcWRSbEdCbkNjSmxUM0xzQmlZODNrS1gzbTB0RWhGaHpWVzlOMFdmVmRraDIzbVhLdTNqelp1SlVRYlhQYUp0VmVyN0FiV3o4SFM3b2tXVTVzbV9vdi1zc2t0ZjZXcmtEVG5BS3lEUldwUUlrdXdpdw?oc=5
+- Centre says 21 Indian seafarers safe after drone attack on tanker off Iraq - The Hindu
+  The Hindu reports that 21 Indian seafarers safe after drone attack
+  🔗 https://news.google.com/rss/articles/CBMivgFBVV95cUxPOEI4MDlNd0g1bTZVdFhYNl9mOExWdGdYTEJDRmNfektqamYtdGdUOUdOQ2UwMWxKSHA1c2hOMGhYSS00LVFtRHFHaGpKMWU4bzdaSW5UZ0tvNDNpNjBsbnhGc3dnSGVMcWUxelJMd0JoQ1FCdHVNQ3BNYklDUGxTSU5sandjM2RLcmF2WERZeWR1bmVibGxUWkRnYjhLRk8xVmNkeHZ6YmwxbkRqb21nV25xS3ppb3VQRDRGRDlB0gHEAUFVX3lxTE43b3psY1BqbGExS2dsRFlTeG1tLWx2Ym1nWXNEdjViNmFlVWdybFptdG9fWm9vcXJwVWZDcHZuOEEwVGhidXJwR1h6VTI4bGdBQmppZFZhdVlFVmRSa2lpRHZBQVYtN055V2RPWng0Yzl6eEs3RGQ5TEpYQUxuYmw5WHExUHkwY1JpNXNmc3dnWGxrWS1ENWVROGVlRGJ5NGVSZDYzVkRRM2dtYWk1c1pBZkstRm5ZMlVFaXF1WTUzdUxla0Y?oc=5
 
-- PM Modi says political stability and policy predictability strengthened global confidence in India - News On AIR
-  PM Modi says political stability and policy predictability strengthened global confidence in
-  🔗 https://news.google.com/rss/articles/CBMiuAFBVV95cUxNS01WV0Q2amY2a2t5QTVoZkRpZnVURkYzajRxWTlBNWh5bG9hQTl1eG5mRFppaTVjUWhaZWc4am5ZdlcxVzNlODVqRUZHWFN0SkhmTFNPSEhhUlJrRGJRdDgwQ0ppSTVkeDNweE5IVGJaZ0JoVUx5NF9hUk8yb1VvN2RZMFZ0eXE1NVhMV25RcV90NFRfbERwUnFfenJ2dmRyWjdJSnF0QWFwTnpQUlFnTmRsbUIyZnNo?oc=5
-
-- India at historic juncture with women’s reservation and trade deals: PM Modi - The Hindu
-  India at historic juncture with women's reservation and trade
-  🔗 https://news.google.com/rss/articles/CBMizgFBVV95cUxOWlNwM29RQ2RSMjJoUmV3S0ZBaG5kN2h2MkhFaGhoNVhBZ05lb0lhcWVYNUFXR3RJQVBIcGEzZ3VCNWpXdjVNYmZDbjRJaGFhaGdKTW1sakpDU0ltZVE2eWNFZGE3RUs3UTdaUG5wd1dXT3FTLU5mNDRCVlhvMi1CMUdLTTQwSF9SVjBDMWNIMFRMV1VxTnpaMmVWN2VLcFBrTjNDdk5sNU1ENVlJTWtUWVdBWERYbkFkN056aktTRngzTkwzRHNEMnpzdW1ZZ9IB1AFBVV95cUxPZkpkOGY0SDlOSDBXa2JwQ0loaDRLRXhuTXl5UG40ZzdZX3dMRnJGZFN6QlluTTZzT2ZYZ0NfQUFLbE81M0Qxa1pJR1N6U2FkOEdNMEtRVi1EbklJa0hEVi0tNHo4QTlvUnBhd3RZeWVYYV93emJpRnZWekJUUFJueGM4SEI1MHdXd1NrSVFXMnZraFNqR2UxeVBuell4X2JhSFQxdGg1ZXNkLWhCZnVxVFIwTGFHSk1FNm5QM2lfT3FSLUFYaGtPVmNlcEdoUTVVRGkxcg?oc=5
+- Lending Tech Startups Tap Public Markets, But Will Investors Buy In?
+  Digital lending has found new momentum in India, thanks largely to a number of new public listings and their ability.
+  🔗 https://inc42.com/features/lending-tech-startups-tap-public-markets-but-will-investors-buy-in/
 
 - Why Atomberg Needs More Than Fans After Dream Debut
   Atomberg Technologies made a stellar debut on CNN.com. The company has raised more than $30 million in venture capital.
@@ -176,49 +180,45 @@
   Dalal Street emerged as a founder’s paradise in 2025. 18 Indian startups listing on the bourses.
   🔗 https://inc42.com/features/indian-startup-ipo-tracker-2026/
 
-- [Update] PhysicsWallah Picks Up 30% Stake In College Vidya For ₹60 Cr
-  PhysicsWallah To Buy Stakes In College Vidya, TeamLease EdTech For ₹134 Cr.
-  🔗 https://inc42.com/buzz/physicswallah-to-buy-stakes-in-college-vidya-teamlease-edtech-for-%e2%82%b9134-cr/
-
 - India Summons Diplomat After Pak Refuses To Take Body Of Armed Intruder - NDTV
-  <ol><li><a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxQTFE1ai1wbzRyX0ZZcldzTk5KcExkWkJBSl81UDdzUEFBcm1IR0FsYXQwN1h3dnVYcmlvRVFYQUhqcDBQX1FHTFJmZllFZDNkQjFGR25XOFZ0NDluc3ZXSXo2QVNFQjVGdE
+  India Summons Diplomat After Pak Refuses To
   🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxQTFE1ai1wbzRyX0ZZcldzTk5KcExkWkJBSl81UDdzUEFBcm1IR0FsYXQwN1h3dnVYcmlvRVFYQUhqcDBQX1FHTFJmZllFZDNkQjFGR25XOFZ0NDluc3ZXSXo2QVNFQjVGdEtueHlVNmp3M3NEWU43M050dGU5Q21HRlFnME8zZmRJU3BRZ1dJVDlQTFFjUm1iRzB5aUZFMlY5bHQxYnNKdDdMcGJvc2R3cl9OONIBuwFBVV95cUxQcUZ1WlpYZmlEcFoyTjJmN0xhZkdzTnlyTnh2dEpIMDBwSVQ4YVZ1aWFKWUFMMnFDdk5iV1Qzd3NTeDB3R3VqVnRqNHI5eXhIVjNKWUVjSmVnUFZuVzcwa0FBUklUdUxkX0FDTVZsNjJfTFNydjdIWlRGTy12ZGUyZVc0NVFTQko3Y1VfNWpVLVhoclV4YkhJc3B5Mll1dXdhcU56WW5TaG1qU2cwSU5xNTI3UWxpeFpZU3RB?oc=5
+
+- Today News Headlines for School Assembly, December 21, 2026: India, Pakistan summon envoys over intruder killing in Ferozepur; Travis Head gets record Rs 138-crore PSL offer - The Indian Express
+  Travis Head gets record Rs 138-crore PSL offer. India, Pakistan summon envoys over intruder killing in Fero
+  🔗 https://news.google.com/rss/articles/CBMi7wJBVV95cUxNMUVwZ1ptR05zeG9qSUlnR0xlNElyRjdsck1oY1ZaME1fNjJTdlp1RXByYVJrLWt6Ml9vRE1xZFNkSlFpbjAxazd1SjNQdmh3Nmtwd3hHbGRQckZYNUcwMGVJWUF1dE0wTGt1NHZybUhEYy0wZmVWaHd6bzdsN2VHM1B4MkpUUGtFaXRPUy1CVjVTcTNMc3FJTWptNmFKNzVVWFl2WW4taWY5WjhfMmFlOWJyTHBZTUFvbVFIOEFGeENIa2tfTFFtS1VxQVpBXzVhZWY4NHc4ZU5PMHE0S2tZTjlqUFIzWjZjdVUtWVlnTHMtM1g2VUdaMGl5SXNIbnQ5LTBWM05zUDRpUFR2ODBiNGNxeGFuam1nVW9Yd1R4YUc4aTlVSnRDTk91MTZVMXJERTVUYWxYU0xtUlpNbnFIV3VuSW51QjJNb1lkM1VfaUZNUzM0ZmI4dHdPQTNjM3FDV20wdjVfZXE4ZC1EV3A40gH2AkFVX3lxTE1GMGdZSl84UExCNXNVOTl6QzRPUkxva2lxZExNSEFRa19WZzlVTmJNZlp1dXM3V2xjSEMxQTd6Q05IUDg3RV9BQjdPZ214NkRkZjJjdzkxUmQyVENKX2NDcHBYZVN1YVBUWTlxNmZJa0FlUTBkMXl4RE9tdDVvTjBpTE5PbFUyeGc1RGF6SVg5TE0tc0dRQk9EaUdWNUU4T21PS09iZ1BIYm5lVjZiRVdmVktyUDlib3kyWHpicTI5RHJOcERGRHpwT2VGcmxoNTRlZ1hqdmJDYjdERmJvbmZ2M2lHUWdIc1QybEhwTWdrMi1YOWZ6aUVpa2lDQl9RWFQzbHF4bGhZUzdpY2tJbTdLeE9QY0FVOTJmTGxweTc5dnJfOEZTcEw3OU9XcTZZbDhNYVpoMGwxWjdJSGhFa3RVc0VqRUFQcjIzaEVaaHpmcTFXbkJrWlo4aWNpSko5bFJoUC0tOXpMNktEOFN1c0EzMlZSRHpB?oc=5
+
+- India, Pakistan summon each other's envoys over border incident - Rediff.com
+  India, Pakistan summon each other's
+  🔗 https://news.google.com/rss/articles/CBMirgFBVV95cUxPRDkwYUlGejFwT3VIYlAyVTBoYW00LURETmV2eGl0RUFmZ0Z6amdDN3pOU2x1akdvdndjYmtwaGpNdkkyTzllcTV4UDhJZERISV9lYktwdUhhZDNIR1E2WnhCc0FTVHliTXlqd2M0aV9nbks4VUV5aTRKMkExdjJuQlZ4dzl0aGRjV0FzRThnLU5YemZma09WbTZMbUZjQnFwUms4bUFLLXR1azJrTXfSAbABQVVfeXFMTjFabU5GZ0VTdVk1bGZMVDB6TnUwQ1FYeDRvOTlKOFdoX21wcDNHOTM5elNuZG9VX180RVo3WG1sak9MSzVyeXZ4NlBwRElaM3VyZXJxcGFOSjlCYVF3TlRlSjVyZWl5cVZKT0pTN0sxQVVMTWN2RkxoRTZXT01xN004NzA3bGhSdV9VMHJyY2xObXJlZjBTMXZyczhWOS1zT3ZobW1VOGtLeGhIaldFemo?oc=5
 
 - Danish court refuses to extradite man accused of plotting war against India despite safeguards - Bar and Bench
   Danish court refuses to extradite man accused of plotting war against India
   🔗 https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNXJmdUtpeHlJUkd6MDkwcXoxMHVwcHhKYjQxLVlNcmJWVFVkMzZEdE55RXJSTjFYUzFsdHg4bGRDZUltVno5dDQ2SmwyM0k0S1I5cmhJOEVVVjR6NkIxdFVnaXpJNDUzV25jdjFRMldpWk1HTm9KUnVkWEw0MmVneXBvRTY3WXFqbzNLQXAteVJBZzRpRmtOTFJoNDktWEtBM05zOFpUbGtuS1d1Nk1CNlp4cGpGei01NU1td2VpaUI5eDk2dkZkUTlod3R1M1N5bUROMNIB4gFBVV95cUxQMGI3Q2NDZFVpa1dwQUFYTWFKX1VBa0R0dW1LQ2ViMUZOVTVmY3UwX0hCY2huNWtWSkUzQmpCamw1OFFGUUp5YURfQ0NfTEVSeXhQeVpyZ1BvTW9oVFpvd3VBNzBtY0RYekNkbHQxQzJLVTZ2VFFCWDJpdlQwN3k4ZVlRU0FjWGdYcWJCeVlGdzU3elRBbjhvV0lrUHRURGhyVE5fWWQ1TGkxcUVkUk05aVRZTUY1UlFNZVJ6OV9fRHEwTkdRWHd4bGpRODV5OVFLcE4waHdZY2Y5aFZnRlB4ZkVn?oc=5
 
-- Like 'Lal Batti', Sirens Should Go Too: What PM Told BJP Leaders At Key Meet - NDTV
-  Like 'Lal Batti', Sirens Should Go Too:
-  🔗 https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdmVwNGZ4a0h2cVdpMjNORHpZU09SU3doMC01Ny10cjMxMjhDUURGNGNyTU5GeWFDOWEwdjJ6VHdncUNvMGN3aWVRNi1XcHRTNGtRdm04bU56eGI1M0ZkaFUzYy1yWS1UdG5qX0lENE44dnNDaVBlNUZtQ2Y0ZEU4cUQtU0JkTE95ZVk2UGtPaDJFU2hTaFA2RUhtMEhTSFh2Uk9hZkNENnFLd3B4cVNYX0Y5V04taUtCeXU00gHDAUFVX3lxTE1qaUVaV0hGMTVOUmpnbzRmRmxzN1BlRk5pazlKZGZNNFlWR1ByZkxmYkotR3RwX1dBQnRDZGFmemNPbUROYndaVGd2ZDZUVEx4VUlKcWRSbEdCbkNjSmxUM0xzQmlZODNrS1gzbTB0RWhGaHpWVzlOMFdmVmRraDIzbVhLdTNqelp1SlVRYlhQYUp0VmVyN0FiV3o4SFM3b2tXVTVzbV9vdi1zc2t0ZjZXcmtEVG5BS3lEUldwUUlrdXdpdw?oc=5
-
-- PM Modi says political stability and policy predictability strengthened global confidence in India - News On AIR
-  PM Modi says political stability and policy predictability strengthened global confidence in
-  🔗 https://news.google.com/rss/articles/CBMiuAFBVV95cUxNS01WV0Q2amY2a2t5QTVoZkRpZnVURkYzajRxWTlBNWh5bG9hQTl1eG5mRFppaTVjUWhaZWc4am5ZdlcxVzNlODVqRUZHWFN0SkhmTFNPSEhhUlJrRGJRdDgwQ0ppSTVkeDNweE5IVGJaZ0JoVUx5NF9hUk8yb1VvN2RZMFZ0eXE1NVhMV25RcV90NFRfbERwUnFfenJ2dmRyWjdJSnF0QWFwTnpQUlFnTmRsbUIyZnNo?oc=5
-
-- India at historic juncture with women’s reservation and trade deals: PM Modi - The Hindu
-  India at historic juncture with women's reservation and trade
-  🔗 https://news.google.com/rss/articles/CBMizgFBVV95cUxOWlNwM29RQ2RSMjJoUmV3S0ZBaG5kN2h2MkhFaGhoNVhBZ05lb0lhcWVYNUFXR3RJQVBIcGEzZ3VCNWpXdjVNYmZDbjRJaGFhaGdKTW1sakpDU0ltZVE2eWNFZGE3RUs3UTdaUG5wd1dXT3FTLU5mNDRCVlhvMi1CMUdLTTQwSF9SVjBDMWNIMFRMV1VxTnpaMmVWN2VLcFBrTjNDdk5sNU1ENVlJTWtUWVdBWERYbkFkN056aktTRngzTkwzRHNEMnpzdW1ZZ9IB1AFBVV95cUxPZkpkOGY0SDlOSDBXa2JwQ0loaDRLRXhuTXl5UG40ZzdZX3dMRnJGZFN6QlluTTZzT2ZYZ0NfQUFLbE81M0Qxa1pJR1N6U2FkOEdNMEtRVi1EbklJa0hEVi0tNHo4QTlvUnBhd3RZeWVYYV93emJpRnZWekJUUFJueGM4SEI1MHdXd1NrSVFXMnZraFNqR2UxeVBuell4X2JhSFQxdGg1ZXNkLWhCZnVxVFIwTGFHSk1FNm5QM2lfT3FSLUFYaGtPVmNlcEdoUTVVRGkxcg?oc=5
+- Centre says 21 Indian seafarers safe after drone attack on tanker off Iraq - The Hindu
+  The Hindu reports that 21 Indian seafarers safe after drone attack
+  🔗 https://news.google.com/rss/articles/CBMivgFBVV95cUxPOEI4MDlNd0g1bTZVdFhYNl9mOExWdGdYTEJDRmNfektqamYtdGdUOUdOQ2UwMWxKSHA1c2hOMGhYSS00LVFtRHFHaGpKMWU4bzdaSW5UZ0tvNDNpNjBsbnhGc3dnSGVMcWUxelJMd0JoQ1FCdHVNQ3BNYklDUGxTSU5sandjM2RLcmF2WERZeWR1bmVibGxUWkRnYjhLRk8xVmNkeHZ6YmwxbkRqb21nV25xS3ppb3VQRDRGRDlB0gHEAUFVX3lxTE43b3psY1BqbGExS2dsRFlTeG1tLWx2Ym1nWXNEdjViNmFlVWdybFptdG9fWm9vcXJwVWZDcHZuOEEwVGhidXJwR1h6VTI4bGdBQmppZFZhdVlFVmRSa2lpRHZBQVYtN055V2RPWng0Yzl6eEs3RGQ5TEpYQUxuYmw5WHExUHkwY1JpNXNmc3dnWGxrWS1ENWVROGVlRGJ5NGVSZDYzVkRRM2dtYWk1c1pBZkstRm5ZMlVFaXF1WTUzdUxla0Y?oc=5
 
 - India Summons Diplomat After Pak Refuses To Take Body Of Armed Intruder - NDTV
-  <ol><li><a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxQTFE1ai1wbzRyX0ZZcldzTk5KcExkWkJBSl81UDdzUEFBcm1IR0FsYXQwN1h3dnVYcmlvRVFYQUhqcDBQX1FHTFJmZllFZDNkQjFGR25XOFZ0NDluc3ZXSXo2QVNFQjVGdE
+  India Summons Diplomat After Pak Refuses To
   🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxQTFE1ai1wbzRyX0ZZcldzTk5KcExkWkJBSl81UDdzUEFBcm1IR0FsYXQwN1h3dnVYcmlvRVFYQUhqcDBQX1FHTFJmZllFZDNkQjFGR25XOFZ0NDluc3ZXSXo2QVNFQjVGdEtueHlVNmp3M3NEWU43M050dGU5Q21HRlFnME8zZmRJU3BRZ1dJVDlQTFFjUm1iRzB5aUZFMlY5bHQxYnNKdDdMcGJvc2R3cl9OONIBuwFBVV95cUxQcUZ1WlpYZmlEcFoyTjJmN0xhZkdzTnlyTnh2dEpIMDBwSVQ4YVZ1aWFKWUFMMnFDdk5iV1Qzd3NTeDB3R3VqVnRqNHI5eXhIVjNKWUVjSmVnUFZuVzcwa0FBUklUdUxkX0FDTVZsNjJfTFNydjdIWlRGTy12ZGUyZVc0NVFTQko3Y1VfNWpVLVhoclV4YkhJc3B5Mll1dXdhcU56WW5TaG1qU2cwSU5xNTI3UWxpeFpZU3RB?oc=5
+
+- Today News Headlines for School Assembly, December 21, 2026: India, Pakistan summon envoys over intruder killing in Ferozepur; Travis Head gets record Rs 138-crore PSL offer - The Indian Express
+  Travis Head gets record Rs 138-crore PSL offer. India, Pakistan summon envoys over intruder killing in Fero
+  🔗 https://news.google.com/rss/articles/CBMi7wJBVV95cUxNMUVwZ1ptR05zeG9qSUlnR0xlNElyRjdsck1oY1ZaME1fNjJTdlp1RXByYVJrLWt6Ml9vRE1xZFNkSlFpbjAxazd1SjNQdmh3Nmtwd3hHbGRQckZYNUcwMGVJWUF1dE0wTGt1NHZybUhEYy0wZmVWaHd6bzdsN2VHM1B4MkpUUGtFaXRPUy1CVjVTcTNMc3FJTWptNmFKNzVVWFl2WW4taWY5WjhfMmFlOWJyTHBZTUFvbVFIOEFGeENIa2tfTFFtS1VxQVpBXzVhZWY4NHc4ZU5PMHE0S2tZTjlqUFIzWjZjdVUtWVlnTHMtM1g2VUdaMGl5SXNIbnQ5LTBWM05zUDRpUFR2ODBiNGNxeGFuam1nVW9Yd1R4YUc4aTlVSnRDTk91MTZVMXJERTVUYWxYU0xtUlpNbnFIV3VuSW51QjJNb1lkM1VfaUZNUzM0ZmI4dHdPQTNjM3FDV20wdjVfZXE4ZC1EV3A40gH2AkFVX3lxTE1GMGdZSl84UExCNXNVOTl6QzRPUkxva2lxZExNSEFRa19WZzlVTmJNZlp1dXM3V2xjSEMxQTd6Q05IUDg3RV9BQjdPZ214NkRkZjJjdzkxUmQyVENKX2NDcHBYZVN1YVBUWTlxNmZJa0FlUTBkMXl4RE9tdDVvTjBpTE5PbFUyeGc1RGF6SVg5TE0tc0dRQk9EaUdWNUU4T21PS09iZ1BIYm5lVjZiRVdmVktyUDlib3kyWHpicTI5RHJOcERGRHpwT2VGcmxoNTRlZ1hqdmJDYjdERmJvbmZ2M2lHUWdIc1QybEhwTWdrMi1YOWZ6aUVpa2lDQl9RWFQzbHF4bGhZUzdpY2tJbTdLeE9QY0FVOTJmTGxweTc5dnJfOEZTcEw3OU9XcTZZbDhNYVpoMGwxWjdJSGhFa3RVc0VqRUFQcjIzaEVaaHpmcTFXbkJrWlo4aWNpSko5bFJoUC0tOXpMNktEOFN1c0EzMlZSRHpB?oc=5
+
+- India, Pakistan summon each other's envoys over border incident - Rediff.com
+  India, Pakistan summon each other's
+  🔗 https://news.google.com/rss/articles/CBMirgFBVV95cUxPRDkwYUlGejFwT3VIYlAyVTBoYW00LURETmV2eGl0RUFmZ0Z6amdDN3pOU2x1akdvdndjYmtwaGpNdkkyTzllcTV4UDhJZERISV9lYktwdUhhZDNIR1E2WnhCc0FTVHliTXlqd2M0aV9nbks4VUV5aTRKMkExdjJuQlZ4dzl0aGRjV0FzRThnLU5YemZma09WbTZMbUZjQnFwUms4bUFLLXR1azJrTXfSAbABQVVfeXFMTjFabU5GZ0VTdVk1bGZMVDB6TnUwQ1FYeDRvOTlKOFdoX21wcDNHOTM5elNuZG9VX180RVo3WG1sak9MSzVyeXZ4NlBwRElaM3VyZXJxcGFOSjlCYVF3TlRlSjVyZWl5cVZKT0pTN0sxQVVMTWN2RkxoRTZXT01xN004NzA3bGhSdV9VMHJyY2xObXJlZjBTMXZyczhWOS1zT3ZobW1VOGtLeGhIaldFemo?oc=5
 
 - Danish court refuses to extradite man accused of plotting war against India despite safeguards - Bar and Bench
   Danish court refuses to extradite man accused of plotting war against India
   🔗 https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNXJmdUtpeHlJUkd6MDkwcXoxMHVwcHhKYjQxLVlNcmJWVFVkMzZEdE55RXJSTjFYUzFsdHg4bGRDZUltVno5dDQ2SmwyM0k0S1I5cmhJOEVVVjR6NkIxdFVnaXpJNDUzV25jdjFRMldpWk1HTm9KUnVkWEw0MmVneXBvRTY3WXFqbzNLQXAteVJBZzRpRmtOTFJoNDktWEtBM05zOFpUbGtuS1d1Nk1CNlp4cGpGei01NU1td2VpaUI5eDk2dkZkUTlod3R1M1N5bUROMNIB4gFBVV95cUxQMGI3Q2NDZFVpa1dwQUFYTWFKX1VBa0R0dW1LQ2ViMUZOVTVmY3UwX0hCY2huNWtWSkUzQmpCamw1OFFGUUp5YURfQ0NfTEVSeXhQeVpyZ1BvTW9oVFpvd3VBNzBtY0RYekNkbHQxQzJLVTZ2VFFCWDJpdlQwN3k4ZVlRU0FjWGdYcWJCeVlGdzU3elRBbjhvV0lrUHRURGhyVE5fWWQ1TGkxcUVkUk05aVRZTUY1UlFNZVJ6OV9fRHEwTkdRWHd4bGpRODV5OVFLcE4waHdZY2Y5aFZnRlB4ZkVn?oc=5
 
-- Like 'Lal Batti', Sirens Should Go Too: What PM Told BJP Leaders At Key Meet - NDTV
-  Like 'Lal Batti', Sirens Should Go Too:
-  🔗 https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdmVwNGZ4a0h2cVdpMjNORHpZU09SU3doMC01Ny10cjMxMjhDUURGNGNyTU5GeWFDOWEwdjJ6VHdncUNvMGN3aWVRNi1XcHRTNGtRdm04bU56eGI1M0ZkaFUzYy1yWS1UdG5qX0lENE44dnNDaVBlNUZtQ2Y0ZEU4cUQtU0JkTE95ZVk2UGtPaDJFU2hTaFA2RUhtMEhTSFh2Uk9hZkNENnFLd3B4cVNYX0Y5V04taUtCeXU00gHDAUFVX3lxTE1qaUVaV0hGMTVOUmpnbzRmRmxzN1BlRk5pazlKZGZNNFlWR1ByZkxmYkotR3RwX1dBQnRDZGFmemNPbUROYndaVGd2ZDZUVEx4VUlKcWRSbEdCbkNjSmxUM0xzQmlZODNrS1gzbTB0RWhGaHpWVzlOMFdmVmRraDIzbVhLdTNqelp1SlVRYlhQYUp0VmVyN0FiV3o4SFM3b2tXVTVzbV9vdi1zc2t0ZjZXcmtEVG5BS3lEUldwUUlrdXdpdw?oc=5
-
-- PM Modi says political stability and policy predictability strengthened global confidence in India - News On AIR
-  PM Modi says political stability and policy predictability strengthened global confidence in
-  🔗 https://news.google.com/rss/articles/CBMiuAFBVV95cUxNS01WV0Q2amY2a2t5QTVoZkRpZnVURkYzajRxWTlBNWh5bG9hQTl1eG5mRFppaTVjUWhaZWc4am5ZdlcxVzNlODVqRUZHWFN0SkhmTFNPSEhhUlJrRGJRdDgwQ0ppSTVkeDNweE5IVGJaZ0JoVUx5NF9hUk8yb1VvN2RZMFZ0eXE1NVhMV25RcV90NFRfbERwUnFfenJ2dmRyWjdJSnF0QWFwTnpQUlFnTmRsbUIyZnNo?oc=5
-
-- India at historic juncture with women’s reservation and trade deals: PM Modi - The Hindu
-  India at historic juncture with women's reservation and trade
-  🔗 https://news.google.com/rss/articles/CBMizgFBVV95cUxOWlNwM29RQ2RSMjJoUmV3S0ZBaG5kN2h2MkhFaGhoNVhBZ05lb0lhcWVYNUFXR3RJQVBIcGEzZ3VCNWpXdjVNYmZDbjRJaGFhaGdKTW1sakpDU0ltZVE2eWNFZGE3RUs3UTdaUG5wd1dXT3FTLU5mNDRCVlhvMi1CMUdLTTQwSF9SVjBDMWNIMFRMV1VxTnpaMmVWN2VLcFBrTjNDdk5sNU1ENVlJTWtUWVdBWERYbkFkN056aktTRngzTkwzRHNEMnpzdW1ZZ9IB1AFBVV95cUxPZkpkOGY0SDlOSDBXa2JwQ0loaDRLRXhuTXl5UG40ZzdZX3dMRnJGZFN6QlluTTZzT2ZYZ0NfQUFLbE81M0Qxa1pJR1N6U2FkOEdNMEtRVi1EbklJa0hEVi0tNHo4QTlvUnBhd3RZeWVYYV93emJpRnZWekJUUFJueGM4SEI1MHdXd1NrSVFXMnZraFNqR2UxeVBuell4X2JhSFQxdGg1ZXNkLWhCZnVxVFIwTGFHSk1FNm5QM2lfT3FSLUFYaGtPVmNlcEdoUTVVRGkxcg?oc=5
+- Centre says 21 Indian seafarers safe after drone attack on tanker off Iraq - The Hindu
+  The Hindu reports that 21 Indian seafarers safe after drone attack
+  🔗 https://news.google.com/rss/articles/CBMivgFBVV95cUxPOEI4MDlNd0g1bTZVdFhYNl9mOExWdGdYTEJDRmNfektqamYtdGdUOUdOQ2UwMWxKSHA1c2hOMGhYSS00LVFtRHFHaGpKMWU4bzdaSW5UZ0tvNDNpNjBsbnhGc3dnSGVMcWUxelJMd0JoQ1FCdHVNQ3BNYklDUGxTSU5sandjM2RLcmF2WERZeWR1bmVibGxUWkRnYjhLRk8xVmNkeHZ6YmwxbkRqb21nV25xS3ppb3VQRDRGRDlB0gHEAUFVX3lxTE43b3psY1BqbGExS2dsRFlTeG1tLWx2Ym1nWXNEdjViNmFlVWdybFptdG9fWm9vcXJwVWZDcHZuOEEwVGhidXJwR1h6VTI4bGdBQmppZFZhdVlFVmRSa2lpRHZBQVYtN055V2RPWng0Yzl6eEs3RGQ5TEpYQUxuYmw5WHExUHkwY1JpNXNmc3dnWGxrWS1ENWVROGVlRGJ5NGVSZDYzVkRRM2dtYWk1c1pBZkstRm5ZMlVFaXF1WTUzdUxla0Y?oc=5
 
 - Buy HDFC Bank; target of Rs 1,850: ICICI Securities
   ICICI Securities is bullish on HDFC Bank has recommended buy rating on the stock with a target price of Rs 1,850.
@@ -249,4 +249,4 @@
   🔗 https://www.moneycontrol.com/news/technology/india-travel-trends-search-for-spiritual-destinations-surges-97-delhi-scores-highinquiries_17530161.html
 
 
-_Last updated: 2026-12-20 21:04:41 UTC_
+_Last updated: 2026-12-21 03:42:04 UTC_
