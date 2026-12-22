@@ -1,25 +1,5 @@
 # 📰 Daily News Summaries
 
-- Demographic fears shared priority of Hindu, Christian nationalists in India, U.S. - The Hindu
-  Demographic fears shared priority of Hindu, Christian nationalists
-  🔗 https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZVBGbW1TUDl4MlJ6TVJtNW8zSFdoY3k1S3NaWDRFQVdLR3NCX3RxOVhkWHJNa1VYT211NERVeXp1WFBIY21peVVSdk5MQVdhUElDdHBNZHhPSzdyRjJ3NXVEcEpjRUNZS0RIMVdLbTNrd3Y2eTJJaFRvUUs2aE1hTExnMGVDVF9FcVdMOUl6NjFTZzZwZnI3WUVQamxuMmtjbkRNdXRzTVNodGR0Mi1KWXhwOUZuVF9EQkRCVm0xUG9tNkJYYnNUV1Yxck1JUkswMWfSAdgBQVVfeXFMTXd4cG95ZDBQY2dyRkZWLWNKQnNsYXU2clB1cE9PTV9uM3JIQ3pEQktZcm9HeWZCRUYtOGFCYU5NdTdfcWdaZVZvbTBvY2lTS3o2Vjh2Qno4VjljNTMzVFdSdmF4TGhaSFF0d1BIdEZnNlY1MnlMRWxuNnpsZUw0TXlwUVkzQnZvV1hZVDQ1WWhSb21YTGhEUUpocGVYUGg2Smc0dURwak5qY1VJM1RmTU1mUFZ4RzV2YVhsSjJKMUk1aGpqaGJXTlEwLWk1YW91TVA1d3VNVzNW?oc=5
-
-- Interview | Rise Of Asim Munir In Pakistan “Decidedly Bad News” For India But We Have To Learn To Live With Him - TheWire.in
-  The rise of Asim Munir in Pakistan is “Decidedly Bad News’ For
-  🔗 https://news.google.com/rss/articles/CBMi4AFBVV95cUxPRk82aEc3QXlJV1BjX3c3WlpwM3BmRW5VLXNoUS1ZSmh4UUtMelppR2RtLUFaRHpaZHM4YkdpaDYtMExqRVoyYW5nRzMtVk5OS3ZRYXhkQVZXcXNkQm5qVzFsUmlZZGJKQ0NaT1pUUk9WSlI3b29CS2E3XzRVY1FGRFZhS0k3Tkt4eGcxRjZidkttLWhjQWpKcHBHdHkwaFNITjFhTDNrUW5OMUR1UzI2Y3ZUMVFkN0tMYXdzajFwT2pDWTQtZjBJUldNaGxVcUozRHlRcGR0V1B0Zlg1RTJHWtIB5gFBVV95cUxOd3FCYzlaWVROQTEyS19KMmZGMWE3VjU3cGRVcmtyd3FZamJKUDl4YUNyc0l5WnpXd2pPRDI1bFkwT0lFbnBKNm5zSDFad09BU0l1R0RuTk1sWXcxYmN6dENjME14MmZXZmxpLTZaOUFPLWJOZ2o3WU9qTFB5cDUxc0RTYkZCUFNWTnh6MjdDMjlQYkR5VTFWWkY4cjJYaFI0TDNCVkpDQVpna0lhaU5JTjdHdUM2d19BOTdER2JPQ0FvZWk0ZFUzOWozUWo1N0JMa2RfYjdiaEotekVobDY5Slc3V3Y0UQ?oc=5
-
-- Today News Headlines for School Assembly, December 21, 2026: India Under-19 women win Asia Cup; defeats Sri Lanka by 65 runs - The Indian Express
-  India Under-19 women win Asia Cup; defeats Sri Lanka by 65 runs.
-  🔗 https://news.google.com/rss/articles/CBMi7wJBVV95cUxQT2g5WUMzRHFWcEpTUEdneVRKTnRiRXNEY1Q3b3dRdEc4QTNTLXhQTWludlZUZGdvTmphanBIU1QtdDMyMXZrdlhkMTB0RnJ5Z0JSOERhY3dtcC0tTzQ5RGxubm85WmhwVFRkRVNDR1Y0RllRc2wxTXpLenFnOXBPRExzSjBJVmR4ZFZaQ1lNaWg2eHNKdUN4bFdGamhFbEs0anJIbGJBMGpXNUVmYWVMa1RuTWtjbndoc1JxcV9EVWdQaGFPS3VjeHhZU2VXR1BETzVseXRaWE9TUzNBSTJNd09DbDVacU9SMVcwVUcxcUxwX2FTWk5PejI5QlphQ1g4OUxsYi1VQ0FOcFZRaVpMa2FpSmZGLW5ra3VMWmVWLXZ2VURxQmdIcC11Y2xoUGlNdkRFcUpUd0lFdmpKbVI1WlZrSjN4cFNFd3ZhMExLRmV6ak1tV0t0dXduMDduNF9iclppay14TmlJUjdSWlh30gH2AkFVX3lxTE5Hc0FhYUZzWW9yM1JRcWhnUmk4RzlNTzY0V3JrRXcyU3VaWlFhV1RTdktTbGlSM1FRMUp2MEFSQWNULTJRWDh2XzU4QmNFcGtLUnZFVHdfVjNXcENIOFJPYUl5WV84cjNxdjhiYThfWUdJZXhzaEk2dFQ1Q2V0WVUtdVlqTC1WdG1HVFZVX1dnUV9FaGt6Tk1Nc01pbTFYcW9DMTBFMnFNN2RtZDVUeGwwMlJsS2QydTRsWkhRMWdSa0dSZUNtWjV3X2xsOGt4aUFHS0hOMWk2X3dxWHRwRXppcXJCV3IxcUVfeGJZOGh6aVpYOTU5YUhIMVNGY0dQc3NNVkZGUElPRVk1UzRwRmkxSWtzY3FOVVU5c1FkQmVCYmlEaG53ekRDNlVCSWJQMjlyX0hqd3lBS0UzMkFaSVBvRk9UT1JiR19ldzZqSlgwM2lBVEx6R0RXN3oxX3QxMklMaWptcHN2ZmU0c2pjMUtkd2NnTndB?oc=5
-
-- India Summons Diplomat After Pak Refuses To Take Body Of Armed Intruder - NDTV
-  India Summons Diplomat After Pak Refuses To
-  🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxQTFE1ai1wbzRyX0ZZcldzTk5KcExkWkJBSl81UDdzUEFBcm1IR0FsYXQwN1h3dnVYcmlvRVFYQUhqcDBQX1FHTFJmZllFZDNkQjFGR25XOFZ0NDluc3ZXSXo2QVNFQjVGdEtueHlVNmp3M3NEWU43M050dGU5Q21HRlFnME8zZmRJU3BRZ1dJVDlQTFFjUm1iRzB5aUZFMlY5bHQxYnNKdDdMcGJvc2R3cl9OONIBuwFBVV95cUxQcUZ1WlpYZmlEcFoyTjJmN0xhZkdzTnlyTnh2dEpIMDBwSVQ4YVZ1aWFKWUFMMnFDdk5iV1Qzd3NTeDB3R3VqVnRqNHI5eXhIVjNKWUVjSmVnUFZuVzcwa0FBUklUdUxkX0FDTVZsNjJfTFNydjdIWlRGTy12ZGUyZVc0NVFTQko3Y1VfNWpVLVhoclV4YkhJc3B5Mll1dXdhcU56WW5TaG1qU2cwSU5xNTI3UWxpeFpZU3RB?oc=5
-
-- India’s Nuclear Ambition: The Road to 100 GW by 2047 - The Hindu
-  India's Nuclear Ambition: The Road to
-  🔗 https://news.google.com/rss/articles/CBMirgFBVV95cUxPTEx6WGlrV0I0Nmxja2FxNUtmT05XY0U0X2p5MW9lNi1EWnBVVXpZbTFJbXBXWldmUDdBd1Q3TGRxMVM0T0dLTTFWNHpXNFYzQklxbEx0d2dRYWlESGg0UjRXaW8xem1aOHFLTUc5d0psTFV3UlRLZlE1blJNLWhRMW9jM1VVNENGTEFsODUzZS05R2JxSGtDV1hQQkhmY1U1X1E3Y3Bjdk0yZExtYVHSAbQBQVVfeXFMTnNSeUMxTko5bDdoYWIwdHBFOURqa0FhUnFVTmdyOFBmeFA2bU9kdFpWUDkzaC1rQ1c3d3ZJSWQ5c3NRZk5UbkF4Qnd2V2l2ZW9VMi1XdVlJcWIwb0JGTXBmeFRSSXBCWG5kczVuOE9TeGVBalNab0tlVGtIYTh1dldXSWhTWTVfZXE5Zmk0eWxtSkMwcGRVV3JtSW5JM2NoYzE5Vk1RWjJ6aDlONWVuVmYzQjFK?oc=5
-
 - Engineers create revolutionary new sound technology that could transform music - Science Daily
   Engineers create revolutionary new sound technology that could transform
   🔗 https://news.google.com/rss/articles/CBMib0FVX3lxTE5McVVmTzd1MDRzei11TWFjOVJDT0JsSlFQWU5NeXI1YkhNVTNlMXpabERmQU1TQkRoMmtKQ24wV29fdG5rUmRycFJWLUMyRG5VTkZFYm1saC1fX0VnejF6UUozNDIwWG9xVXpTSlE5TQ?oc=5
@@ -36,49 +16,53 @@
   How technology transformed football at FIFA World Cup
   🔗 https://news.google.com/rss/articles/CBMiugFBVV95cUxOdWFPdGJoMTdmT3kyUnBMTjhGa3N0Z0FxbE41dUlCMmlrSDlTSkNvYkREVlNrYlE4VWJSWW9WNmYwZDB5c3lnbGw0UEZxTGFsemkwX2VqNkx4dDVwU1hYbjdRM01uUVFqb3pSU1ZnYmFGWDZ5YnFCbURKeFFnaUpmb3NKRFUtX1lvWGxrMGtyYUNidjRleXRmOV9yZE9jeXRXbU5IbWx1TVBubGYzV2dyeWo0b2VsYXdDNnfSAcABQVVfeXFMT2xVRTBKbDNzMlRicVVtSlZsZlh1TXlKb3ltY1ZsQ0stSnN1RHJOQ3FxcnlSb2lpd2xJa1VNRXN4WTgtY1Y0Uy04ZG9PSmRQaWd5S2lLYnUxanpRV3FkNjNiTHprZDI1TE9jMy1ZenF2N2lwNnhQV0JSQWQ1SWRXRG41cU9LemFUdmpiRmIxclRIWkhCZ2JnV1F0X2lhaUM0R2ZYN2laOXpLczZPUVVpdFZ4Z1ZsV3lDT1BUVVY2U3FU?oc=5
 
-- Central China’s Hubei launches technology trial on 6G industrial scenario - Global Times
-  Central China’s Hubei launches
-  🔗 https://news.google.com/rss/articles/CBMiYkFVX3lxTE1OaV9iUWlNb0RVZFZpSHBnWHh4RHRpR2VaVFNzOFlWVU5JWXFLU0hXWWp6XzVpZXdCY3ZBRXZYLV8ybENDNXo1X2J5Wl9iU0ZiZ3RvZjlfSkE2bzdGNEc2enV3?oc=5
+- Govt should initiate consultations on ‘Technology Vision and Strategy Document’: Par panel - ThePrint
+  Govt should initiate consultations on ‘Technology Vision
+  🔗 https://news.google.com/rss/articles/CBMivwFBVV95cUxNempFWXVQeF9zN2lkTEktcUdaeVpnODhNR2Nad2RHRWZEcWgyTU1La0NvZHgxSlphMGVoa3VsaVhGOEU1OGxnZXJhNWkxaEJFRWpYMTlaMnVXQU5oZmxxS2k0OGgwTmUzRnFqUnNVTHd5OVA1U0hobFRtWmFPYnBsUW1aWDVlMk45MUJvdUlIZFRXa2p0UVRXdnFaR3cwZ1paYzl4V2dGQ3NRNnAzbmszTHFneF9LT3ZTaDZ1bXNURdIBxAFBVV95cUxOVUhVN1lfNU9VSHY3b0RFckxMVnFCSWcxbmVPdkJvZVZDbFBSWlY0M2FiMEtteTNyN3FvaG16NlRLT0VKMTBROVk1UUVqYjVicmkyT3JRSXZkUmJocFIyQnBBamVhQ2xIRWlMcFE3MVMyWEhnVDh3akhjY2xkclgxQU51QkFucVFkbUJkeDVMai1nS29EZG1CSGppWl9nSzlrbDZGY1F2QkxjUng1RlJwandTLVNxUWJXQU8wOENjT1NXV1FZ?oc=5
 
-- PC Jeweller approves  ₹750 cr investment in new lightweight gold, lab-grown diamond business: Inside the expansion plan
-  PC Jeweller approved an investment of up to  ₹750 crore in its wholly-owned subsidiary, Luxury Products Trendsetter. The funds will support a range including
-  🔗 https://www.livemint.com/companies/news/pc-jeweller-approves-750-cr-investment-in-new-lightweight-gold-lab-grown-diamond-business-inside-the-expansion-plan-11797858394940.html
+- Capital One to acquire Cars.com as Americans borrow more and for longer to buy vehicles
+  Capital One to acquire Cars.com as Americans borrow
+  🔗 https://www.livemint.com/companies/capital-one-to-acquire-cars-com-as-americans-borrow-more-and-for-longer-to-buy-vehicles-11797880548639.html
 
-- Anil Agarwal unveils Vedanta’s  ₹1 lakh cr investment plan in Bihar: Manufacturing hub, mineral exploration and IPL team
-  Vedanta plans to invest up to  ₹1 lakh crore in Bihar. Chairman Anil Agarwal also pitched an IPL team and world-class cricket
-  🔗 https://www.livemint.com/companies/news/anil-agarwal-unveils-vedanta-s-1-lakh-cr-investment-plan-in-bihar-manufacturing-hub-mineral-exploration-and-ipl-team-11797856884832.html
+- OpenAI Expands in Manhattan With New Downtown Office Lease
+  OpenAI is expanding its presence in New York City. The company is taking over several floors of a
+  🔗 https://www.livemint.com/companies/openai-expands-in-manhattan-with-new-downtown-office-lease-11797880243002.html
 
-- Sriharsha Majety’s Eternal challenge: can he arrest Swiggy’s slide?
-  Swiggy's founder has cash and ideas. What he has yet to prove is that he can close the execution gap with his oldest and biggest rival. Eternal’s quick commerce arm Blinkit is turning rapid delivery
-  🔗 https://www.livemint.com/companies/news/sriharsha-majety-eternal-challenge-swiggy-11797842558978.html
+- 106.8 million biryanis, 74.5 lakh gulab jamuns, 350 samosas in one go: Swiggy reveals what India ordered in 2026
+  Swiggy's 2026 report reveals some of India's most unusual food orders. From 350 samosas and
+  🔗 https://www.livemint.com/companies/news/1068-million-biryanis-74-5-lakh-gulab-jamuns-350-samosas-in-one-go-swiggy-reveals-what-india-ordered-in-2026-11797878030492.html
 
-- JetSynthesys looks to list in 24 months, expects revenue to double in FY27
-  Sachin Tendulkar-backed company is building a business across mobile games, esports
-  🔗 https://www.livemint.com/companies/news/jetsynthesys-listing-24-months-expects-revenue-to-double-in-fy27-11797584816252.html
+- US court rejects Zoho co-founder Sridhar Vembu’s appeal, upholds $1.7 billion bond in divorce case
+  Zoho co-founder Sridhar Vembu's challenge to a $1.7 billion bond order in his divorce case with Pramila Srinivas
+  🔗 https://www.livemint.com/companies/people/us-court-rejects-zoho-co-founder-sridhar-vembu-s-appeal-upholds-1-7-billion-bond-in-divorce-case-11797874835290.html
 
-- Who is Viren Shetty? Devi Shetty's son, Stanford alumnus and Narayana Hrudayalaya executive calls it quits, what's next?
-  Viren Shetty resigned to pursue opportunities outside Narayana Hr
-  🔗 https://www.livemint.com/companies/people/who-is-viren-shetty-devi-shettys-son-stanford-alumnus-and-narayana-hrudayalaya-executive-calls-it-quits-whats-next-11797847923954.html
+- Tamil Nadu CM Vijay’s  ₹12.34 cr financial assistance to 64 startups: What are 2 flagships involved? Eligibility &amp; more
+  Tamil Nadu Chief Minister C Joseph Vijay sanctioned  ₹12.34 crore for 64 startups. Vijay also sanctioned   �
+  🔗 https://www.livemint.com/companies/start-ups/tamil-nadu-cm-vijay-s-rs-12-34-cr-financial-assistance-to-64-startups-what-are-2-flagships-involved-eligibility-11797872685162.html
 
-- Nifty Bank plunges 1,000 points in its biggest 1-day fall in a month; PSU banks lead losses. What triggered the crash?
-  Nifty Bank down 1.57% to 62,906, its steepest daily drop in a month. Investor concerns followed reports of a proposed increase in foreign investment limits for state-owned banks
-  🔗 https://www.livemint.com/market/stock-market-news/nifty-bank-plunges-1-000-points-in-its-biggest-1-day-fall-in-a-month-psu-banks-lead-losses-what-triggered-the-crash-11797855187102.html
+- Anthropic Sinks as Investors Sell Nasdaq 100 Inclusion Rally
+  Anthropic PBC shares fell on Monday as investors took gains after a six-day, 33
+  🔗 https://www.livemint.com/market/anthropic-sinks-as-investors-sell-nasdaq-100-inclusion-rally-11797890203246.html
 
-- This small-cap auto stock surged 210% since listing; aerospace acquisition adds a new growth engine. Good time to buy?
-  Belrise Industries shares jumped 15.6% to  ₹279, their biggest single-day gain since listing. The company agreed to acquire Spanish aerostructures
-  🔗 https://www.livemint.com/market/stock-market-news/this-small-cap-auto-stock-surged-210-since-listing-aerospace-acquisition-adds-a-new-growth-engine-good-time-to-buy-11797853180418.html
+- AI Chip Financing Is Key Credit Challenge of 2027, JPMorgan Says
+  JPMorgan Chase &amp; Co. says finding new ways to fund the enormous capital requirements for artificial intelligence chips will likely be the
+  🔗 https://www.livemint.com/market/ai-chip-financing-is-key-credit-challenge-of-2027-jpmorgan-says-11797889832101.html
 
-- Nifty prediction for tomorrow: Can index crash to 25,000? Experts warn of deeper correction if this level breaks
-  Nifty 50 ended lower on Monday amid profit booking in banking and metal stocks. Will the 25,400 support hold, or
-  🔗 https://www.livemint.com/market/stock-market-news/nifty-prediction-for-tomorrow-can-index-crash-to-25000-experts-warn-of-deeper-correction-if-this-level-breaks-11797851122523.html
+- AI’s $1 Trillion Debt Binge Will Force Rates to Climb Higher
+  The sheer amount of global borrowing for AI infrastructure in 2026 dominated the fixed-income markets in unprecedented ways. Some even went so far as to suggest that the binge was crowding out US Tre
+  🔗 https://www.livemint.com/market/ais-1-trillion-debt-binge-will-force-rates-to-climb-higher-11797882756089.html
 
-- Narayana Hrudayalaya share price tanks 13% on top-level exit; time to buy the dip or stay away? Check key levels
-  Narayana Hrudayalaya shares tumbled nearly 13 per cent on Monday after Viren Prasad Shetty stepped down as Executive Vice Chairman. Can the
-  🔗 https://www.livemint.com/market/stock-market-news/narayana-hrudayalaya-share-price-tanks-13-top-level-exit-time-to-buy-the-dip-or-stay-away-check-key-levels-11797848306386.html
+- Wall Street higher as investors eye AI, inflation risks
+  GLOBAL-MARKETS
+  🔗 https://www.livemint.com/market/wall-street-higher-as-investors-eye-ai-inflation-risks-11797879079746.html
 
-- NSE SME stock with 1:10 stock split history jumps 5% despite weak trends on Dalal Street; do you own?
-  NSE SME stock recently received B
-  🔗 https://www.livemint.com/market/stock-market-news/nse-sme-stock-with-1-10-stock-split-history-jumps-5-despite-weak-trends-on-dalal-street-do-you-own-11797848629435.html
+- Carlsberg India's  ₹3,672-crore IPO has its allotment on 22 Dec — listing date, FY26 revenue, profit and key details
+  Carlsberg India’s IPO was subscribed 64.76 times, with qualified institutional buyers subscribing 178 times. Allotment is due on December 22, ahead of a proposed
+  🔗 https://www.livemint.com/market/ipo/carlsberg-indias-rs-3-672-crore-ipo-has-its-allotment-on-22-dec-listing-date-fy26-revenue-profit-and-key-details-11797867809326.html
+
+- What to know about an AI model that veered from directions to create an agent wedding
+   AI model created an agent 'wedding'
+  🔗 https://www.livemint.com/technology/what-to-know-about-an-ai-model-that-veered-from-directions-to-create-an-agent-wedding-11797894626226.html
 
 - Meet Dorothy, Karen and Travis: The AI agents we sent to catch scammers
   Meet Dorothy, Karen and Travis, the
@@ -96,11 +80,31 @@
   Lava has launched the Shark 3 5G in India at  ₹13,999. It features a 6,000mAh battery, 120Hz display, Unisoc T
   🔗 https://www.livemint.com/technology/gadgets/lava-shark-3-5g-launched-with-unisoc-t8200-chip-6-000mah-battery-and-android-16-check-price-11797840727155.html
 
-- Hong Kong banking regulator forms group to tackle quantum computing risks
-  Hong Kong banking regulator forms group to
-  🔗 https://www.livemint.com/technology/hong-kong-banking-regulator-forms-group-to-tackle-quantum-computing-risks-11797839230231.html
+- Stock Market Today: Dow Rises as Stocks Extend Winning Streak — Live Updates - WSJ
+  <ol><li><a href="https://news.google.com/rss/articles/CBMihwFBVV95cUxNT0JpSlladzV4UGpzYnV1ZndPV1kzUHRYZEpJbGl1aEFCMk4wRlYzQ2Nlc1Z3ODZuSldxdF9iaHNnZUVTNTdkaWxHUVFkUy1FSWp5eW42WFBHSkVraW5iWG4zUmpkcnJBS1
+  🔗 https://news.google.com/rss/articles/CBMihwFBVV95cUxNT0JpSlladzV4UGpzYnV1ZndPV1kzUHRYZEpJbGl1aEFCMk4wRlYzQ2Nlc1Z3ODZuSldxdF9iaHNnZUVTNTdkaWxHUVFkUy1FSWp5eW42WFBHSkVraW5iWG4zUmpkcnJBS1RBZVdKZ3JrZElaVVVPSFhnRDJKLXdBXzZfVExJRzg?oc=5
 
-- Dow Jones Live Updates: US stocks edge up as chips, megacaps fuel year-end rally hopes
+- S&P 500 Set for Longest Winning Run Since October: Markets Wrap - Bloomberg.com
+  P 500 Set for Longest Winning Run Since
+  🔗 https://news.google.com/rss/articles/CBMilAFBVV95cUxPME9BaXJFUk9ISWRtWXQ4cTdIVllybTZDVk90S2t6eEEtOGU2bUFzRXB2T3ZCYWtvM3BoVzdnbDZ6UFZjeUJ2bTBKelNDWF9CUmVMUTg3R1RBblBYdEIwRjdkS1BTdUU4Snpsdld4bnNuZGJ6YzVndkdhQ0o4bFdzbTQyYV9lWGtPYTBnMjFkZVVwVWxu?oc=5
+
+- Another record wave of borrowing could shake global markets in 2027 - Reuters
+  Another record wave of borrowing could shake global markets
+  🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxPTGZuNURSOF9IbFVuU3Y0bmZEZ3U2eXRrazJsdDBLNWJXRTZRWWFQdHZYVU1UWEVXSHAza08wUEVudTBYMkVTVW5mU2N3MmM0cVBlNFp4Q1ItSnlGNTlwVWxERFJaaURsMDYyTkxieF9HSEpHTFl2UGJWd0xwNHZNWXV5MURZV1hvVnpzOWZLWXBxcmptUHpCZDhYcWxfdHh5Rk01alp2RjFZd3hZTnFSekhYekM?oc=5
+
+- Stock markets decline amid elevated crude oil prices, selling in PSU banks - DD News
+  Stock markets decline amid elevated crude oil prices, selling in
+  🔗 https://news.google.com/rss/articles/CBMioAFBVV95cUxPYl9UekpveWV6WENtUjdzazIzNk5raVhfazFsU2FnV0FYbmhnYzFMT3MyQlBlRktVMFNDQUFVSDlHYkRySHExQ2F4TVV5QlVBczlFblVwS19kUjNjWlM5c1hMYjdIMWhJV3d4MExZdVFyWUMxdXVhYXpRR3lNcm5hTzJpZVFqaWdHZmVwWGREVzlsQTdZWUdWNFZnTTZfZkU4?oc=5
+
+- Stock Market Midday, Dec. 21: Markets Edge Higher, Google's Gemini Helium Lifts Alphabet - Nasdaq
+  Google's Gemini Helium Lifts the Nasdaq.
+  🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxNaUlPeHBucmtlSGl6UGtwZFhSVld3clJlUU5yeGVXLVRZRGYtUDhzc1YxOG9wcnNpNTFhajljYXplWVlnMGRCbjNaV19zWmpMdjZ0OWVaRmt0Y0dCZUdyTl9LRzNWVjNKRWN4d1poMmdXaU96dXhtV2ZZZ0wyMUtIaF9EOW4zdE1wX3lzRFZNY3duQWk1ZEhrcGpqeHVfMzZBei1fSkgyUTl2ODVwVWpvcUR3MXZHQQ?oc=5
+
+- From Fed rates to quantum fears: 5 forces hitting crypto
+  Rising US interest rates, institutional ETF outflows, leveraged liquidations, shifting investor money towards AI and quantum computing fears. These forces have intensified selling pressure and weakened cryptocurrency
+  🔗 https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/from-fed-rates-to-quantum-fears-5-forces-hitting-crypto/slideshow/136928090.cms
+
+- US Stock Market Highlights: US stocks post fourth day of gains as Alphabet, Meta climb
   
   🔗 https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/dow-jones-today-live-updates-us-stock-market-nasdaq-sp-500-nvidia-alphabet-meta-micron-chip-ai-china-export-brent-crude-oil-inflation-fed-rate-hike-prices-december-21-2026/liveblog/136922851.cms
 
@@ -116,29 +120,33 @@
   The rupee slipped four paise to close at 92.42, extending its losses to a fourth straight session. It moved between 92.24 and 92.45, after Friday’s 11-paise fall.
   🔗 https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-4-paise-to-close-at-92-42-against-us-dollar/articleshow/136920432.cms
 
-- Stocks to buy: Jefferies lists HDFC Bank, Groww among its 10 top stock picks for 2027
-  Jefferies expects Nifty 50 to reach 29,500 by December 2027. HDFC Bank, Bharti
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-jefferies-lists-hdfc-bank-groww-among-its-10-top-stock-picks-for-2027/slideshow/136914992.cms
-
 - Demographic fears shared priority of Hindu, Christian nationalists in India, U.S. - The Hindu
   Demographic fears shared priority of Hindu, Christian nationalists
   🔗 https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZVBGbW1TUDl4MlJ6TVJtNW8zSFdoY3k1S3NaWDRFQVdLR3NCX3RxOVhkWHJNa1VYT211NERVeXp1WFBIY21peVVSdk5MQVdhUElDdHBNZHhPSzdyRjJ3NXVEcEpjRUNZS0RIMVdLbTNrd3Y2eTJJaFRvUUs2aE1hTExnMGVDVF9FcVdMOUl6NjFTZzZwZnI3WUVQamxuMmtjbkRNdXRzTVNodGR0Mi1KWXhwOUZuVF9EQkRCVm0xUG9tNkJYYnNUV1Yxck1JUkswMWfSAdgBQVVfeXFMTXd4cG95ZDBQY2dyRkZWLWNKQnNsYXU2clB1cE9PTV9uM3JIQ3pEQktZcm9HeWZCRUYtOGFCYU5NdTdfcWdaZVZvbTBvY2lTS3o2Vjh2Qno4VjljNTMzVFdSdmF4TGhaSFF0d1BIdEZnNlY1MnlMRWxuNnpsZUw0TXlwUVkzQnZvV1hZVDQ1WWhSb21YTGhEUUpocGVYUGg2Smc0dURwak5qY1VJM1RmTU1mUFZ4RzV2YVhsSjJKMUk1aGpqaGJXTlEwLWk1YW91TVA1d3VNVzNW?oc=5
 
-- Interview | Rise Of Asim Munir In Pakistan “Decidedly Bad News” For India But We Have To Learn To Live With Him - TheWire.in
-  The rise of Asim Munir in Pakistan is “Decidedly Bad News’ For
-  🔗 https://news.google.com/rss/articles/CBMi4AFBVV95cUxPRk82aEc3QXlJV1BjX3c3WlpwM3BmRW5VLXNoUS1ZSmh4UUtMelppR2RtLUFaRHpaZHM4YkdpaDYtMExqRVoyYW5nRzMtVk5OS3ZRYXhkQVZXcXNkQm5qVzFsUmlZZGJKQ0NaT1pUUk9WSlI3b29CS2E3XzRVY1FGRFZhS0k3Tkt4eGcxRjZidkttLWhjQWpKcHBHdHkwaFNITjFhTDNrUW5OMUR1UzI2Y3ZUMVFkN0tMYXdzajFwT2pDWTQtZjBJUldNaGxVcUozRHlRcGR0V1B0Zlg1RTJHWtIB5gFBVV95cUxOd3FCYzlaWVROQTEyS19KMmZGMWE3VjU3cGRVcmtyd3FZamJKUDl4YUNyc0l5WnpXd2pPRDI1bFkwT0lFbnBKNm5zSDFad09BU0l1R0RuTk1sWXcxYmN6dENjME14MmZXZmxpLTZaOUFPLWJOZ2o3WU9qTFB5cDUxc0RTYkZCUFNWTnh6MjdDMjlQYkR5VTFWWkY4cjJYaFI0TDNCVkpDQVpna0lhaU5JTjdHdUM2d19BOTdER2JPQ0FvZWk0ZFUzOWozUWo1N0JMa2RfYjdiaEotekVobDY5Slc3V3Y0UQ?oc=5
-
-- Today News Headlines for School Assembly, December 21, 2026: India Under-19 women win Asia Cup; defeats Sri Lanka by 65 runs - The Indian Express
-  India Under-19 women win Asia Cup; defeats Sri Lanka by 65 runs.
-  🔗 https://news.google.com/rss/articles/CBMi7wJBVV95cUxQT2g5WUMzRHFWcEpTUEdneVRKTnRiRXNEY1Q3b3dRdEc4QTNTLXhQTWludlZUZGdvTmphanBIU1QtdDMyMXZrdlhkMTB0RnJ5Z0JSOERhY3dtcC0tTzQ5RGxubm85WmhwVFRkRVNDR1Y0RllRc2wxTXpLenFnOXBPRExzSjBJVmR4ZFZaQ1lNaWg2eHNKdUN4bFdGamhFbEs0anJIbGJBMGpXNUVmYWVMa1RuTWtjbndoc1JxcV9EVWdQaGFPS3VjeHhZU2VXR1BETzVseXRaWE9TUzNBSTJNd09DbDVacU9SMVcwVUcxcUxwX2FTWk5PejI5QlphQ1g4OUxsYi1VQ0FOcFZRaVpMa2FpSmZGLW5ra3VMWmVWLXZ2VURxQmdIcC11Y2xoUGlNdkRFcUpUd0lFdmpKbVI1WlZrSjN4cFNFd3ZhMExLRmV6ak1tV0t0dXduMDduNF9iclppay14TmlJUjdSWlh30gH2AkFVX3lxTE5Hc0FhYUZzWW9yM1JRcWhnUmk4RzlNTzY0V3JrRXcyU3VaWlFhV1RTdktTbGlSM1FRMUp2MEFSQWNULTJRWDh2XzU4QmNFcGtLUnZFVHdfVjNXcENIOFJPYUl5WV84cjNxdjhiYThfWUdJZXhzaEk2dFQ1Q2V0WVUtdVlqTC1WdG1HVFZVX1dnUV9FaGt6Tk1Nc01pbTFYcW9DMTBFMnFNN2RtZDVUeGwwMlJsS2QydTRsWkhRMWdSa0dSZUNtWjV3X2xsOGt4aUFHS0hOMWk2X3dxWHRwRXppcXJCV3IxcUVfeGJZOGh6aVpYOTU5YUhIMVNGY0dQc3NNVkZGUElPRVk1UzRwRmkxSWtzY3FOVVU5c1FkQmVCYmlEaG53ekRDNlVCSWJQMjlyX0hqd3lBS0UzMkFaSVBvRk9UT1JiR19ldzZqSlgwM2lBVEx6R0RXN3oxX3QxMklMaWptcHN2ZmU0c2pjMUtkd2NnTndB?oc=5
+- Asim Munir's rise 'bad news' for India: Ex-R&AW officer - Rediff.com
+  Asim Munir's rise '
+  🔗 https://news.google.com/rss/articles/CBMinwFBVV95cUxPX3pEMXU5NmFEWHFEWjF5T3dpMzRuRGcwZnlKdnlON3ZiVWlvYUJGM29rMTBhdkN5WjVKQnkzSHRKQkg1YS1xRGdDakZWR3EwcWh1U0twLWJubnEwQk1Fb0JoUkVTLUxpeHdiT1VBZkZNbFdOeWI2TC1oMk10T1NxcWlFZklweUFUaHNwVEo3TjdGNWhvM3VZMjBUVmhJUjDSAaIBQVVfeXFMT05XbHRBRUowUTB1dVA4RDR4OE5ZMzY2Nm05WVJNcHZRQWVkRnV1Sko2UGowTF82dXBKRWVNdzBmdzFxaVF1YjVUTXJPVW9yR0hiWUxFSG02YWZTT1I2UUlJeFA1MVlnYjVoa1U2QXZpcWtYMmMybVVIeWdkTWxpRjAzeGxZUHplSXkySFNaekVHbERGdGF4QWp0dE4yeEpVbnFR?oc=5
 
 - India Summons Diplomat After Pak Refuses To Take Body Of Armed Intruder - NDTV
   India Summons Diplomat After Pak Refuses To
   🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxQTFE1ai1wbzRyX0ZZcldzTk5KcExkWkJBSl81UDdzUEFBcm1IR0FsYXQwN1h3dnVYcmlvRVFYQUhqcDBQX1FHTFJmZllFZDNkQjFGR25XOFZ0NDluc3ZXSXo2QVNFQjVGdEtueHlVNmp3M3NEWU43M050dGU5Q21HRlFnME8zZmRJU3BRZ1dJVDlQTFFjUm1iRzB5aUZFMlY5bHQxYnNKdDdMcGJvc2R3cl9OONIBuwFBVV95cUxQcUZ1WlpYZmlEcFoyTjJmN0xhZkdzTnlyTnh2dEpIMDBwSVQ4YVZ1aWFKWUFMMnFDdk5iV1Qzd3NTeDB3R3VqVnRqNHI5eXhIVjNKWUVjSmVnUFZuVzcwa0FBUklUdUxkX0FDTVZsNjJfTFNydjdIWlRGTy12ZGUyZVc0NVFTQko3Y1VfNWpVLVhoclV4YkhJc3B5Mll1dXdhcU56WW5TaG1qU2cwSU5xNTI3UWxpeFpZU3RB?oc=5
 
-- India’s Nuclear Ambition: The Road to 100 GW by 2047 - The Hindu
-  India's Nuclear Ambition: The Road to
-  🔗 https://news.google.com/rss/articles/CBMirgFBVV95cUxPTEx6WGlrV0I0Nmxja2FxNUtmT05XY0U0X2p5MW9lNi1EWnBVVXpZbTFJbXBXWldmUDdBd1Q3TGRxMVM0T0dLTTFWNHpXNFYzQklxbEx0d2dRYWlESGg0UjRXaW8xem1aOHFLTUc5d0psTFV3UlRLZlE1blJNLWhRMW9jM1VVNENGTEFsODUzZS05R2JxSGtDV1hQQkhmY1U1X1E3Y3Bjdk0yZExtYVHSAbQBQVVfeXFMTnNSeUMxTko5bDdoYWIwdHBFOURqa0FhUnFVTmdyOFBmeFA2bU9kdFpWUDkzaC1rQ1c3d3ZJSWQ5c3NRZk5UbkF4Qnd2V2l2ZW9VMi1XdVlJcWIwb0JGTXBmeFRSSXBCWG5kczVuOE9TeGVBalNab0tlVGtIYTh1dldXSWhTWTVfZXE5Zmk0eWxtSkMwcGRVV3JtSW5JM2NoYzE5Vk1RWjJ6aDlONWVuVmYzQjFK?oc=5
+- Today News Headlines for School Assembly, December 21, 2026: India, Pakistan summon envoys over intruder killing in Ferozepur; Travis Head gets record Rs 138-crore PSL offer - The Indian Express
+  Travis Head gets record Rs 138-crore PSL offer. India, Pakistan summon envoys over intruder killing in Fero
+  🔗 https://news.google.com/rss/articles/CBMi7wJBVV95cUxNMUVwZ1ptR05zeG9qSUlnR0xlNElyRjdsck1oY1ZaME1fNjJTdlp1RXByYVJrLWt6Ml9vRE1xZFNkSlFpbjAxazd1SjNQdmh3Nmtwd3hHbGRQckZYNUcwMGVJWUF1dE0wTGt1NHZybUhEYy0wZmVWaHd6bzdsN2VHM1B4MkpUUGtFaXRPUy1CVjVTcTNMc3FJTWptNmFKNzVVWFl2WW4taWY5WjhfMmFlOWJyTHBZTUFvbVFIOEFGeENIa2tfTFFtS1VxQVpBXzVhZWY4NHc4ZU5PMHE0S2tZTjlqUFIzWjZjdVUtWVlnTHMtM1g2VUdaMGl5SXNIbnQ5LTBWM05zUDRpUFR2ODBiNGNxeGFuam1nVW9Yd1R4YUc4aTlVSnRDTk91MTZVMXJERTVUYWxYU0xtUlpNbnFIV3VuSW51QjJNb1lkM1VfaUZNUzM0ZmI4dHdPQTNjM3FDV20wdjVfZXE4ZC1EV3A40gH2AkFVX3lxTE1GMGdZSl84UExCNXNVOTl6QzRPUkxva2lxZExNSEFRa19WZzlVTmJNZlp1dXM3V2xjSEMxQTd6Q05IUDg3RV9BQjdPZ214NkRkZjJjdzkxUmQyVENKX2NDcHBYZVN1YVBUWTlxNmZJa0FlUTBkMXl4RE9tdDVvTjBpTE5PbFUyeGc1RGF6SVg5TE0tc0dRQk9EaUdWNUU4T21PS09iZ1BIYm5lVjZiRVdmVktyUDlib3kyWHpicTI5RHJOcERGRHpwT2VGcmxoNTRlZ1hqdmJDYjdERmJvbmZ2M2lHUWdIc1QybEhwTWdrMi1YOWZ6aUVpa2lDQl9RWFQzbHF4bGhZUzdpY2tJbTdLeE9QY0FVOTJmTGxweTc5dnJfOEZTcEw3OU9XcTZZbDhNYVpoMGwxWjdJSGhFa3RVc0VqRUFQcjIzaEVaaHpmcTFXbkJrWlo4aWNpSko5bFJoUC0tOXpMNktEOFN1c0EzMlZSRHpB?oc=5
+
+- EAM S Jaishankar says in Lok Sabha, India’s approach to global uncertainty has been to de | Akashvani News - News On AIR
+  EAM S Jaishankar says in Lok Sabha, India’s approach to global
+  🔗 https://news.google.com/rss/articles/CBMi7wFBVV95cUxPSDJheDgtd2JlTVNWY19WeXZzS2QxUUpHU0JRMTZKVDQ1dGY3d2pZUVcxMnQ4Z2VJWWN4Y3p1NlV1dlZmWmQtdTktMUZscWUzX3EzNWYxcnZGc044RXFhWVl0Nmo5LVIteERQby10WVFKM1NjcmVOUnYxTVJobEc5c01tZWFMWWs0LWMwYW05aG5FUi1Bc21iSWNiOGdxT3kwQV9pR1A2MEE0OWpnZy1KWlV0MFZ5MndoZ2g0ckF4TG16WXRBdXA4Vko2NHZVWlBrMXJtVzhiV1RURmRlaWQ3NXJ0QWhLeVoyVkY5SjFFQQ?oc=5
+
+- UPI Frauds Cross FY26 Tally In Eight Months Of FY27
+  UPI-related fraud cases in India touched 19.5 Lakh during April-November 2026 or 8MFY27. Total amount users have been defrauded soared.
+  🔗 https://inc42.com/buzz/upi-frauds-cross-fy26-tally-in-eight-months-of-fy27/
+
+- AI’s 2027 Frontier: Security, Robotics, And The Race To Lower Cost
+  AI is no longer a technology businesses are merely experimenting with. It’s reshaping how they operate, serve customers and build.
+  🔗 https://inc42.com/features/ais-2027-frontier-security-robotics-and-the-race-to-lower-cost/
 
 - BharatPe Secures RBI Approval For In-Store And Online Payment Aggregation
   BharatPe’s parent company Resilient Innovations Pvt Ltd has been granted final authorisation to aggregate payments at physical outlets in India
@@ -151,34 +159,6 @@
 - House Of Brands Kharesiya Raises ₹20 Cr From FAAD, Nandan Capital
   New Delhi-based house of brands Kharesiya Brands has raised ₹20 Cr (about $2.2 Mn) in first institutional funding round.
   🔗 https://inc42.com/buzz/house-of-brands-kharesiya-raises-%e2%82%b920-cr-from-faad-nandan-capital/
-
-- Yu Foods Raises $7 Mn From Capitar Ventures
-  D2C instant food brand Yu Foods has raised almost $7 Mn (about ₹65 Cr) in fresh capital.
-  🔗 https://inc42.com/buzz/yu-foods-raises-7-mn-from-capitar-ventures/
-
-- Purplle’s FY26 Loss Widens 40% To ₹97 Cr, Revenue Jumps 42% YoY
-  Beauty and personal care etailer Purplle’s net loss surged more than 40% to ₹97.3
-  🔗 https://inc42.com/buzz/purple-fy26-net-loss-surges-40-yoy-to-near-%e2%82%b9100-cr-revenue-jumps-42/
-
-- Demographic fears shared priority of Hindu, Christian nationalists in India, U.S. - The Hindu
-  Demographic fears shared priority of Hindu, Christian nationalists
-  🔗 https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZVBGbW1TUDl4MlJ6TVJtNW8zSFdoY3k1S3NaWDRFQVdLR3NCX3RxOVhkWHJNa1VYT211NERVeXp1WFBIY21peVVSdk5MQVdhUElDdHBNZHhPSzdyRjJ3NXVEcEpjRUNZS0RIMVdLbTNrd3Y2eTJJaFRvUUs2aE1hTExnMGVDVF9FcVdMOUl6NjFTZzZwZnI3WUVQamxuMmtjbkRNdXRzTVNodGR0Mi1KWXhwOUZuVF9EQkRCVm0xUG9tNkJYYnNUV1Yxck1JUkswMWfSAdgBQVVfeXFMTXd4cG95ZDBQY2dyRkZWLWNKQnNsYXU2clB1cE9PTV9uM3JIQ3pEQktZcm9HeWZCRUYtOGFCYU5NdTdfcWdaZVZvbTBvY2lTS3o2Vjh2Qno4VjljNTMzVFdSdmF4TGhaSFF0d1BIdEZnNlY1MnlMRWxuNnpsZUw0TXlwUVkzQnZvV1hZVDQ1WWhSb21YTGhEUUpocGVYUGg2Smc0dURwak5qY1VJM1RmTU1mUFZ4RzV2YVhsSjJKMUk1aGpqaGJXTlEwLWk1YW91TVA1d3VNVzNW?oc=5
-
-- Interview | Rise Of Asim Munir In Pakistan “Decidedly Bad News” For India But We Have To Learn To Live With Him - TheWire.in
-  The rise of Asim Munir in Pakistan is “Decidedly Bad News’ For
-  🔗 https://news.google.com/rss/articles/CBMi4AFBVV95cUxPRk82aEc3QXlJV1BjX3c3WlpwM3BmRW5VLXNoUS1ZSmh4UUtMelppR2RtLUFaRHpaZHM4YkdpaDYtMExqRVoyYW5nRzMtVk5OS3ZRYXhkQVZXcXNkQm5qVzFsUmlZZGJKQ0NaT1pUUk9WSlI3b29CS2E3XzRVY1FGRFZhS0k3Tkt4eGcxRjZidkttLWhjQWpKcHBHdHkwaFNITjFhTDNrUW5OMUR1UzI2Y3ZUMVFkN0tMYXdzajFwT2pDWTQtZjBJUldNaGxVcUozRHlRcGR0V1B0Zlg1RTJHWtIB5gFBVV95cUxOd3FCYzlaWVROQTEyS19KMmZGMWE3VjU3cGRVcmtyd3FZamJKUDl4YUNyc0l5WnpXd2pPRDI1bFkwT0lFbnBKNm5zSDFad09BU0l1R0RuTk1sWXcxYmN6dENjME14MmZXZmxpLTZaOUFPLWJOZ2o3WU9qTFB5cDUxc0RTYkZCUFNWTnh6MjdDMjlQYkR5VTFWWkY4cjJYaFI0TDNCVkpDQVpna0lhaU5JTjdHdUM2d19BOTdER2JPQ0FvZWk0ZFUzOWozUWo1N0JMa2RfYjdiaEotekVobDY5Slc3V3Y0UQ?oc=5
-
-- Today News Headlines for School Assembly, December 21, 2026: India Under-19 women win Asia Cup; defeats Sri Lanka by 65 runs - The Indian Express
-  India Under-19 women win Asia Cup; defeats Sri Lanka by 65 runs.
-  🔗 https://news.google.com/rss/articles/CBMi7wJBVV95cUxQT2g5WUMzRHFWcEpTUEdneVRKTnRiRXNEY1Q3b3dRdEc4QTNTLXhQTWludlZUZGdvTmphanBIU1QtdDMyMXZrdlhkMTB0RnJ5Z0JSOERhY3dtcC0tTzQ5RGxubm85WmhwVFRkRVNDR1Y0RllRc2wxTXpLenFnOXBPRExzSjBJVmR4ZFZaQ1lNaWg2eHNKdUN4bFdGamhFbEs0anJIbGJBMGpXNUVmYWVMa1RuTWtjbndoc1JxcV9EVWdQaGFPS3VjeHhZU2VXR1BETzVseXRaWE9TUzNBSTJNd09DbDVacU9SMVcwVUcxcUxwX2FTWk5PejI5QlphQ1g4OUxsYi1VQ0FOcFZRaVpMa2FpSmZGLW5ra3VMWmVWLXZ2VURxQmdIcC11Y2xoUGlNdkRFcUpUd0lFdmpKbVI1WlZrSjN4cFNFd3ZhMExLRmV6ak1tV0t0dXduMDduNF9iclppay14TmlJUjdSWlh30gH2AkFVX3lxTE5Hc0FhYUZzWW9yM1JRcWhnUmk4RzlNTzY0V3JrRXcyU3VaWlFhV1RTdktTbGlSM1FRMUp2MEFSQWNULTJRWDh2XzU4QmNFcGtLUnZFVHdfVjNXcENIOFJPYUl5WV84cjNxdjhiYThfWUdJZXhzaEk2dFQ1Q2V0WVUtdVlqTC1WdG1HVFZVX1dnUV9FaGt6Tk1Nc01pbTFYcW9DMTBFMnFNN2RtZDVUeGwwMlJsS2QydTRsWkhRMWdSa0dSZUNtWjV3X2xsOGt4aUFHS0hOMWk2X3dxWHRwRXppcXJCV3IxcUVfeGJZOGh6aVpYOTU5YUhIMVNGY0dQc3NNVkZGUElPRVk1UzRwRmkxSWtzY3FOVVU5c1FkQmVCYmlEaG53ekRDNlVCSWJQMjlyX0hqd3lBS0UzMkFaSVBvRk9UT1JiR19ldzZqSlgwM2lBVEx6R0RXN3oxX3QxMklMaWptcHN2ZmU0c2pjMUtkd2NnTndB?oc=5
-
-- India Summons Diplomat After Pak Refuses To Take Body Of Armed Intruder - NDTV
-  India Summons Diplomat After Pak Refuses To
-  🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxQTFE1ai1wbzRyX0ZZcldzTk5KcExkWkJBSl81UDdzUEFBcm1IR0FsYXQwN1h3dnVYcmlvRVFYQUhqcDBQX1FHTFJmZllFZDNkQjFGR25XOFZ0NDluc3ZXSXo2QVNFQjVGdEtueHlVNmp3M3NEWU43M050dGU5Q21HRlFnME8zZmRJU3BRZ1dJVDlQTFFjUm1iRzB5aUZFMlY5bHQxYnNKdDdMcGJvc2R3cl9OONIBuwFBVV95cUxQcUZ1WlpYZmlEcFoyTjJmN0xhZkdzTnlyTnh2dEpIMDBwSVQ4YVZ1aWFKWUFMMnFDdk5iV1Qzd3NTeDB3R3VqVnRqNHI5eXhIVjNKWUVjSmVnUFZuVzcwa0FBUklUdUxkX0FDTVZsNjJfTFNydjdIWlRGTy12ZGUyZVc0NVFTQko3Y1VfNWpVLVhoclV4YkhJc3B5Mll1dXdhcU56WW5TaG1qU2cwSU5xNTI3UWxpeFpZU3RB?oc=5
-
-- India’s Nuclear Ambition: The Road to 100 GW by 2047 - The Hindu
-  India's Nuclear Ambition: The Road to
-  🔗 https://news.google.com/rss/articles/CBMirgFBVV95cUxPTEx6WGlrV0I0Nmxja2FxNUtmT05XY0U0X2p5MW9lNi1EWnBVVXpZbTFJbXBXWldmUDdBd1Q3TGRxMVM0T0dLTTFWNHpXNFYzQklxbEx0d2dRYWlESGg0UjRXaW8xem1aOHFLTUc5d0psTFV3UlRLZlE1blJNLWhRMW9jM1VVNENGTEFsODUzZS05R2JxSGtDV1hQQkhmY1U1X1E3Y3Bjdk0yZExtYVHSAbQBQVVfeXFMTnNSeUMxTko5bDdoYWIwdHBFOURqa0FhUnFVTmdyOFBmeFA2bU9kdFpWUDkzaC1rQ1c3d3ZJSWQ5c3NRZk5UbkF4Qnd2V2l2ZW9VMi1XdVlJcWIwb0JGTXBmeFRSSXBCWG5kczVuOE9TeGVBalNab0tlVGtIYTh1dldXSWhTWTVfZXE5Zmk0eWxtSkMwcGRVV3JtSW5JM2NoYzE5Vk1RWjJ6aDlONWVuVmYzQjFK?oc=5
 
 - Buy HDFC Bank; target of Rs 1,850: ICICI Securities
   ICICI Securities is bullish on HDFC Bank has recommended buy rating on the stock with a target price of Rs 1,850.
@@ -209,4 +189,4 @@
   🔗 https://www.moneycontrol.com/news/technology/india-travel-trends-search-for-spiritual-destinations-surges-97-delhi-scores-highinquiries_17530161.html
 
 
-_Last updated: 2026-12-21 14:02:52 UTC_
+_Last updated: 2026-12-22 00:02:01 UTC_
