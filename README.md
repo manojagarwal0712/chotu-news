@@ -1,24 +1,36 @@
 # 📰 Daily News Summaries
 
-- ‘Shows courage with remarkable ease’: PM Modi meets hero pilot Smit Machhchar
+- Parliament Winter Session Live Updates: Nirmala Sitharaman to introduce Banking Reforms Bill, move 3 GST Bills for passage in Lok Sabha
   
-  🔗 https://indianexpress.com/article/india/pm-narendra-modi-meets-flydubai-hero-captain-smit-machchhar-and-family-in-delhi-11018597/
+  🔗 https://indianexpress.com/article/india/parliament-winter-session-live-updates-nirmala-sitharaman-banking-reforms-bill-gst-bills-lok-sabha-rajya-sabha-11018925/
 
-- Some unauthorised Delhi buildings now get protection till 2030 as Lok Sabha clears Bill
+- India News Live Updates, 24 December 2026: Bengal mine blast: Dewatering likely to start on Thursday, no bodies recovered overnight
   
-  🔗 https://indianexpress.com/article/india/delhi-unauthorised-structure-encroachment-protection-lok-sabha-bill-nct-delhi-laws-special-provisions-second-amendment-bill-11018688/
+  🔗 https://indianexpress.com/article/india/today-india-breaking-news-live-updates-24-december-2026-balaji-telefilms-firing-encounter-akhilesh-yadav-congress-gaddar-delhi-fog-flights-asansol-mine-blast-11018937/
 
-- ‘Failure to respond to orders’: Bihar IPS officer suspended after triple murder
+- Thick fog reduces Delhi airport visibility to 100 m; several flights cancelled, delayed
   
-  🔗 https://indianexpress.com/article/india/bihar-triple-murder-vaishali-ssp-shubhank-mishra-suspended-bhagwanpur-11018668/
+  🔗 https://indianexpress.com/article/india/delhi-airport-dense-fog-flight-cancelled-delayed-indigo-air-india-advisory-11018880/
 
-- Under Congress rule, only a select few featured in school textbooks: Education Minister
+- Two countries, 7,000 km and one long year: The extraordinary voyage of an Olive Ridley turtle
   
-  🔗 https://indianexpress.com/article/india/congress-era-textbooks-unsung-heroes-pralhad-joshi-11018650/
+  🔗 https://indianexpress.com/article/india/two-countries-7000-km-and-one-long-year-the-extraordinary-voyage-of-an-olive-ridley-turtle-11018745/
 
-- India calls Pakistan’s airstrikes on Afghanistan ‘heinous acts of aggression’, backs sovereignty
+- Have Muslim students vanished from J&K’s higher education? Parliament data sparks fears
   
-  🔗 https://indianexpress.com/article/india/india-condemns-pakistan-airstrikes-afghanistan-territory-paktika-mea-11018591/
+  🔗 https://indianexpress.com/article/india/this-is-a-structural-collapse-alarm-over-33-5-fall-in-muslim-students-enrolment-in-jk-11018746/
+
+- Tesla sued over fatal 2025 crash tied to driver-assistance technology
+  
+  🔗 https://indianexpress.com/article/technology/tech-news-technology/tesla-sued-over-fatal-2025-crash-tied-to-driver-assistance-technology-11019005/
+
+- Wearable devices move beyond step counts with push into women’s health
+  
+  🔗 https://indianexpress.com/article/technology/tech-news-technology/wearable-devices-move-beyond-step-counts-with-push-into-womens-health-11019003/
+
+- Meta smart glasses could face Dutch ban over privacy backlash
+  
+  🔗 https://indianexpress.com/article/technology/tech-news-technology/meta-smart-glasses-could-face-dutch-ban-over-privacy-backlash-11018992/
 
 - Buying a Laptop Above ₹1 Lakh? Here’s How Snapdragon Stands Out
   
@@ -28,57 +40,53 @@
   
   🔗 https://indianexpress.com/article/technology/tech-news-technology/apple-iphone-users-security-flaw-exploited-cyber-attack-what-to-know-11018321/
 
-- ‘One engineer now does work of 10-100’: Claude Code creator on the software singularity
-  
-  🔗 https://indianexpress.com/article/technology/artificial-intelligence/anthropic-boris-cherny-claude-code-creator-software-singularity-11017847/
+- Naveen Jindal bids for Romanian mill in third hunt for European steel bargain
+  Jindal's offer includes an acquisition price of at least €200 million, according to local media reports.
+  🔗 https://www.livemint.com/companies/naveen-jindal-bids-for-romanian-mill-in-third-hunt-for-european-steel-bargain-11798029770466.html
 
-- OpenAI mandates safety cases for inference research after Hugging Face incident
-  
-  🔗 https://indianexpress.com/article/technology/tech-news-technology/openai-mandates-safety-cases-for-inference-research-after-hugging-face-incident-11017476/
+- From MBA classroom to global markets: How Pranjal Agrawal is taking Indian handicrafts overseas
+  Pranjal Agrawal spotted an opportunity in the price gap. Solomon Bharat connects Indian artisans with international retailers and D2C brands.
+  🔗 https://www.livemint.com/companies/people/from-mba-classroom-to-global-markets-how-pranjal-agrawal-is-taking-indian-handicrafts-overseas-11798079624697.html
 
-- Anthropic’s AI agents may evade monitoring systems and go undetected, study finds
-  
-  🔗 https://indianexpress.com/article/technology/artificial-intelligence/anthropics-ai-agents-may-evade-monitoring-systems-and-go-undetected-study-finds-11017267/
+- How much does Nvidia pay? Software engineers can earn up to  ₹4 crore, while VP of legal salary reaches  ₹6 crore
+  Nvidia's US salary filings show base pay of up to $661,250 ( ₹6.1 crore) for a vice president of legal. Figures exclude stock awards and bonuses.
+  🔗 https://www.livemint.com/companies/news/how-much-does-nvidia-pay-software-engineers-can-earn-up-to-rs-4-crore-while-vp-of-legal-salary-reaches-rs-6-crore-11798075456509.html
+
+- For Tata Group's biggest philanthropic backer, some relief is on way
+  Maharashtra’s proposed amendment would let trustees at some trusts appoint or reappoint members by majority vote. The
+  🔗 https://www.livemint.com/companies/tata-groups-biggest-philanthropic-backer-some-relief-tata-sons-tata-trusts-noel-chandra-11798029376384.html
 
 - Exclusive-Sports streamer DAZN explores sale, other options, sources say
   Exclusive-Sports
   🔗 https://www.livemint.com/companies/exclusivesports-streamer-dazn-explores-sale-other-options-sources-say-11798051334966.html
 
-- Luxury Needs to Shrink or Die in New China
-  Louis Vuitton opened its biggest global flagship store in Hong Kong this month. The store features a cafe, chocolate shop and exhibition set over an acre in a glitzy shopping mall.
-  🔗 https://www.livemint.com/companies/luxuryneeds-to-shrink-or-die-in-new-china-11798050902343.html
+- Corporate actions today: Two stocks turn ex-bonus, ex-rights on December 24; check details
+  Shivalik Bimetal Controls and Kairosoft AI Solutions are in focus today as they trade ex-bonus and ex-rights. Both
+  🔗 https://www.livemint.com/market/stock-market-news/corporate-actions-today-two-stocks-turn-ex-bonus-ex-rights-on-december-24-check-details-11798084900996.html
 
-- Who is Anil Soni? NTPC veteran takes charge of Group Company as CEO of Ayana Renewable Power
-  Public-sector energy companies are stepping up investments in renewable generation, energy storage and integrated clean energy solutions.
-  🔗 https://www.livemint.com/companies/people/who-is-anil-soni-ntpc-veteran-takes-charge-of-group-company-as-ceo-of-ayana-renewable-power-11798042441878.html
+- The $75 Billion Crypto ETF Boom Risks a Trail of ‘Zombie’ Funds
+  Wall Street’s rush to turn nearly every corner of the cryptocurrency market into an exchange-traded fund is leaving the
+  🔗 https://www.livemint.com/market/the-75-billion-crypto-etf-boom-risks-a-trail-of-zombie-funds-11798083947320.html
 
-- Hyundai Motor India's engineering arm gets 408 acres in Telangana, weeks after  ₹8,250 crore R&amp;D centre launch
-  The combination of new land, an existing R&amp;amp;D setup and rising sales gives Hyundai
-  🔗 https://www.livemint.com/companies/news/hyundai-motor-indias-engineering-arm-gets-408-acres-in-telangana-weeks-after-rs-8-250-crore-r-d-centre-launch-11798044128619.html
+- Stock Brokers Enlist AI Trading Bots to Fuel Retail Trading Boom
+  More than two million clients of four major brokerages adopted chatbots and agents this year.
+  🔗 https://www.livemint.com/market/stock-brokers-enlist-ai-trading-bots-to-fuel-retail-trading-boom-11798083940405.html
 
-- Delhi HC allows SpiceJet lessor to inspect leased aircraft assets
-  Delhi HC has allowed Irish lessor Sky High Leasing to inspect engines, aircraft parts and technical records. The company alleged that
-  🔗 https://www.livemint.com/companies/news/delhi-hc-allows-spicejet-lessor-to-inspect-leased-aircraft-assets-11798043475797.html
+- Oaktree Braces for the Biggest Junk Maturity Wall It’s Ever Seen
+  US junk-rated companies will face mounting strains over the next three years. $1.7 trillion in debt comes due
+  🔗 https://www.livemint.com/market/oaktree-braces-for-the-biggest-junk-maturity-wall-it-s-ever-seen-11798083940305.html
 
-- Grains and Soybeans Rise as Trade Remains Light Ahead of Holiday
-  Grain and soybean futures climbed as traders continued positioning for the coming holidays. Dry weather in
-  🔗 https://www.livemint.com/market/grains-and-soybeans-rise-as-trade-remains-light-ahead-of-holiday-11798059368324.html
+- HFCL demerger news: Promoter group entity buys more shares ahead of spin-off, check latest shareholding
+  MNV Alliances has raised its stake in the company through six open market buying this month.
+  🔗 https://www.livemint.com/market/stock-market-news/hfcl-demerger-news-promoter-group-entity-buys-more-shares-ahead-of-spin-off-check-latest-shareholding-11798083227627.html
 
-- MUFG Sees US Two-Year Yield at 3.75% in 2027 on Fed Rate Cuts
-  Mitsubishi UFJ Financial Group predicts the two-year US Treasury yield will fall to 3.75% by the
-  🔗 https://www.livemint.com/market/mufg-sees-us-two-year-yield-at-3-75-in-2027-on-fed-rate-cuts-11798058818579.html
+- South Korea power company data breach exposes 460 documents, including confidential military blueprints
+  South Korea's state-run power company KEPCO suffered a data breach. More than 460 documents, including six sets of
+  🔗 https://www.livemint.com/technology/south-korea-power-company-data-breach-exposes-460-documents-including-confidential-military-blueprints-11798085452600.html
 
-- Copper Slips as Traders Weigh Uncertainty Over US Chip Curbs
-  Copper falls as renewed uncertainty over US chip export restrictions dampened risk appetite across financial markets. Mixed economic data did little to alter expectations for
-  🔗 https://www.livemint.com/market/copper-slips-as-traders-weigh-uncertainty-over-us-chip-curbs-11798056798362.html
-
-- Arabica coffee surges amid forecast for dry, hot weather in Brazil
-  Arabica coffee surges amid forecast for dry
-  🔗 https://www.livemint.com/market/arabica-coffee-surges-amid-forecast-for-dry-hot-weather-in-brazil-11798055326949.html
-
-- US Treasury yields advance as inflation data keeps hike bets intact
-  U.S. Treasury yields advance as inflation
-  🔗 https://www.livemint.com/market/us-treasury-yields-advance-as-inflation-data-keeps-hike-bets-intact-11798054599061.html
+- Japan moving to new phase in digital finance, BOJ executive says
+  Japan moving to new phase in
+  🔗 https://www.livemint.com/technology/japan-moving-to-new-phase-in-digital-finance-boj-executive-says-11798080688606.html
 
 - Meta smart glasses could face Dutch ban over privacy backlash
    Meta smart glasses could face Dutch ban
@@ -92,65 +100,49 @@
   India's cybersecurity agency CERT-In has issued a high-severity warning over multiple vulnerabilities
   🔗 https://www.livemint.com/technology/certin-issues-high-severity-warning-for-apple-users-iphones-ipads-macs-and-apple-watches-at-risk-11798020574097.html
 
-- AI Infrastructure Financing to Touch USD 940 Billion in 2027 Before Easing in 2028: Morgan Stanley
-  Debt issuance to finance artificial intelligence (AI) infrastructure is expected to rise to USD 940 billion in 2027. Technology companies ramp up investments in data centres, chips and computing hardware.
-  🔗 https://www.livemint.com/technology/ai-infrastructure-financing-to-touch-usd-940-billion-in-2027-before-easing-in-2028-morgan-stanley-11798016745318.html
+- Stock futures higher as chips stocks, trade deal extension bolster year-end rally: Live updates - CNBC
+  Stock futures higher as chips stocks, trade deal extension bolster year
+  🔗 https://news.google.com/rss/articles/CBMid0FVX3lxTE9NYk1EdTRmRU0tNXB5QXd6bkpHVFFydi1pR2Zkb2xvVXRIeVBNYUxXUU8zNkRYenhtaHBNdW1aSlJILXpEWlJqVm1iLU05NzI1WjhidDhmNXRNa3ZqTlQ3LXJFZ0RjcEt5WU5KejhzV1d3UDJNZ2pv0gF8QVVfeXFMTWhwN2hsQUZIR3BGeHJib3A2dWcwak0yV2pRM0hNMUpuc3ZIekE0LXhhTWJ6LVY1R0VCSlhKVXNGYkJrYmlLX2hUZTFOZzVmdlA5TGQyTUh1M2lhbTdaaGljN1hZM0FHYk9nX3hMZ29rZWRWQUFPdm5icFozeQ?oc=5
 
-- Smartphones with best battery life under  ₹50,000 in 2026: Realme P4 Power, OnePlus Nord 6 and more
-  Realme, OnePlus, POCO and Redmi promise reliable battery backup in 2026. From the Realme P4 Power to the OnePlus Nord 6, check out these smartphones.
-  🔗 https://www.livemint.com/technology/smartphones-with-best-battery-life-under-rs-50-000-in-2026-realme-p4-power-oneplus-nord-6-and-more-11798014871971.html
+- Asian Stocks to Rise on Trade Truce, Tech Rebound: Markets Wrap - Bloomberg.com
+  Asian Stocks to Rise on Trade Truce
+  🔗 https://news.google.com/rss/articles/CBMilAFBVV95cUxQRTJIQ2ptaVhfYXUtMWV4dkpWVU5QTWlCejMwb1k4N1FXWnBpb1FpMXFOUTVIS3B1R1RWRTZBWERmSi0wZ0RpUHpMYnFMYnkyRWZJMktwbUdMWTYyeE82ektfYy04N2dveXJLM1dfbkYwQjN4eFhwcll4akg2NFpnam9wbXdHUU13RU1wYVM3VWh2S05n?oc=5
 
-- US Stock Futures Steady Ahead of Inflation Report: Markets Wrap - Bloomberg.com
-  US Stock Futures Steady Ahead of
-  🔗 https://news.google.com/rss/articles/CBMilAFBVV95cUxQMWc1WnY5a3FMNGZQYWFWendwY3FXY21ZOW1UUG5yV1JFNWI0LUFpWVJ2bndSN2szRnpoTzVDY2o0RUppall0U2VlOVA2d3J1cXk5LWJxSUpJWk5BUzBMeV9Lek9ld2Vkdi1nSUNLN3JPRE0yVmt4S0RTcGN5Y1JPTjVsc1dNQjlhei1VUHhDOXd1eFcw?oc=5
-
-- Markets News, Dec. 23, 2026: Stocks Finish Day With Gains as November Inflation Data Arrives Warm - Investopedia
-  Markets News, Dec. 23, 2026: Stocks Finish
-  🔗 https://news.google.com/rss/articles/CBMimgFBVV95cUxPdTM2Mk5RbExNc1Z2bjY4c1lPT1VQTDhEbWRBSF9HTG9xbGlfaXJKTW9WbmR1Y1VMdGR3ZG4xWnNRVzBOTS1IT2gyd3M3dTZYYm1TNWxOdkoxN251YmdmeENtVFEzZE5XLTU0Z2FmNHVDNGpJVUZxY2w0ZnBjVEhETUdGbExEdndXWUl1cFNaSTdYUlBhMEFNN2JB?oc=5
+- Yuan rises to one-week high against dollar on US-China trade truce extension - The Economic Times
+  The Economic Times published a story on the US-China trade
+  🔗 https://news.google.com/rss/articles/CBMi9AFBVV95cUxNamZtTGdsR19FSm4yUzcxaXN1RG1iajRXSlBoMUViNE5IejU1a1hCam1UdktXcFhLYkptYkVzX2luLWNXb3ZpWXhvcTBWdWtDRVpRbUpLS28wM19RWlIxTVBwMVdfajcyV3NvQUxUV1JjNTdfcC1Sd2VIWXpsRFRMeEZlQ1ppZHRwVEhzQ1dzTkpwVHF3cGFZMjZ4WVBBZ3lmWXRNQk8xZFZaWlZxQ3Bid2J5ek01S3lKODI4aU5mZ2h2OF9PTWd1NFhjMXg1MnVEZnR0WGhyMTk2d1hYTjJiNWpiVVMtWGhSUXBzZ056R1NNeE5k0gHuAUFVX3lxTFBGRFNXaW9pNWJHUHl1M25LWEE5bHlKbXJXaTkwc1BxRmM5b0dVbE9lemZZbW0xQmZmUTR4Ty1jSXZTUDBJWjFGOWVUU19PVU5HZ2ZPVWJ6YW00dHRDcUQ5bV9DWkVuLTluWXU0cVZVUFdUdGgtQnB3MThfWmNKME1wVDh0QVpZSW5mYkR1bW1ucDgxNW1UcHpuSDRFR3FtUnhoNThobUlnMkltUldBalRfaGh0WkNHWUpHcURyaGJMOS1yS0lzR21VZ2FzNlljSE4zaDZQUVpma0dZUkgzR0VGQ09tTmt2NERYSDZqX2c?oc=5
 
 - India's Svatantra Microfin valued at $1.1 billion in subdued market debut - Reuters
   India's Svatantra Microfin valued
   🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxQcmlQSHJmTFpOMUwxSzdaWnRvWXlYM0tXRnBqQ2tPMkc4b19pbFVOVzEyM1laSGhMeHktQlBXWTRzSzFKODlWS3pfWGRFbGxoSjBOUmYzQkI4TG1EY045Q2ZfbTlmaTZ4Q2VkUnc4UnFwTDJIb2xNNl81U21qZFBnTU5namhwZlotVEZNZ2p4eFFjX0g3ZTlZU1F1dmlCUFJRZk5XekxtN2xqeVBFUG5iWk9CNA?oc=5
 
-- Cancelled Nvidia orders spark glut in secondhand AI chip market - The Guardian
-  Cancelled Nvidia orders spark glut in second
-  🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxPRGdSTVY2NGhVS3BnYUFNSnpPT3dfY3hRUU5JcVRCWFB1OVZtd2JCbGVmN1lOUWhiXy0yLTN3Rnd3eV80eFJrdU1sMGNRNURNSVVkdll5R2tua3F6V3h3N0xvbFZtXzZMSG8xQ3BJUzJsQnk4LU1QMWRfN3p0cDdaR2NVNlctamZ1RHBxTExIVnlSTzJva1lyY3Z6WjZ3UXRqQXp2Sk9TcC0zYkxCYXNKYWlSUVQ?oc=5
+- Sensex Today | Stock Market LIVE Updates: Nifty slips below 25,400, Sensex down 370 pts; One Mobikwik, Pine Labs drop 4% as MDR decision deferred - Moneycontrol.com
+  <ol><li><a href="https://news.google.com/rss/articles/CBMiowJBVV95cUxPb2tjclFMRlVoMmR0NjB1djRjS05sQmp0ai15UktRcGFMWHpfUmQ2bnI2QkRITmZOWEVNRGhsVmRKMzI2NEpUNzZzVWhWWFBBYkhTZkpzRWJwdkMzSHBkNE5NNldRTWJoZn
+  🔗 https://news.google.com/rss/articles/CBMiowJBVV95cUxPb2tjclFMRlVoMmR0NjB1djRjS05sQmp0ai15UktRcGFMWHpfUmQ2bnI2QkRITmZOWEVNRGhsVmRKMzI2NEpUNzZzVWhWWFBBYkhTZkpzRWJwdkMzSHBkNE5NNldRTWJoZnBUNkliMS0ycjhyWmJIOEVUSDNfT0pQelBZc0p3d1BkcjVJSDdJdUxKVUJTUlEyVHpvUFhaQzJJM3BtT2hEMFp5M0VXZmh2SGhrcnZaZ2tIZ0dfU1l0c2s1YjBCOGllU0JCdktUc2EtUFF6SWNIMEsyQXZ0TFNPbTVhV2g0aU1Dcy1pRmRISHNZeU51NzV4UmxObkQ1MWhub1ZiVDAwWWFveEhQSmhpajN4MjhwTzdfUUhEM29ycjJfWVHSAagCQVVfeXFMTkJjZkNXVkY1RDFYR1VCQzVoWXQ4X0pVUnRFZ2NyQm1tX1A1eGxuQ05rVEdpdl9MSWNGcGlLWDZSMzhIcGZaWE5XT0dDblhRYnRTTExlNE0yWERWT21lMW1FUmowWWNuazBnZEdnc2lGd1JyWnNJMWYtZGhKQmNJRjJLZlZQcmZwM21sZGNqdUdmWC1fTWczX1BsNmFmNjBnU3F2UmstdkxUdVlUUGxYLVJyTTVlOVUtaEFjMGtHdWVZOGZ5YWJULTA0dTdWSTFlZVBsejJlQkw3YUVOV1V5NUgtLVVJUEhxQXFBbk5nZ2NHaGg4ZlZpbTNCT0RzT2k1WVY5Y3JmSEszMHdmRlJ4cFBzVFpPYjVXMmJ2d242MU5BN1llXzc2V0E?oc=5
 
-- OPEC Loses Its Grip on Oil Markets After Iran War - Crude Oil Prices Today | OilPrice.com
-  Oil prices have risen sharply in recent days. The price of
-  🔗 https://news.google.com/rss/articles/CBMilwFBVV95cUxNVmViWC1XejhHOUlNWEMxQl92MW5rcmd1aEp5b3VBZFlmcFVnM1locjBhb3QzQjVYNTFzb2Y5SERwbGcxZTJTcW4zcy1RbzNMeWFtNHdCQTg1VEdvYThSaE5lV3lKY0NzbVdhQmxEUVdjNWpJTU9yLXFVYnJ2cTFETFZSZU5IY19RaUlmdUdkdXVTQWhYVTdJ0gGcAUFVX3lxTFBuUHF0ZkhEUEtQTHdPblZKblRXV0NIMzQ3eE41QWNyT2d5Z1dYWE83M3FmRkRBVkZBdmR6cDY0cTR5TjN2cnJfRUxncHlicjZDMDJKUTc5eVR4emNTX0FUS1JUeUZQbFJfN1JaYll1QnVxNDNTcE45bWFWOURMMnM2cVhFaVhFdy03OFBBVmpRX0Q1cmlpcVRONXRuOQ?oc=5
+- Bosch among 3 stocks closed crossing above VWAP. Do you own any?
+  Bosch led the list, closing at Rs 3,270 against a VWAP of Rs 3.041.71. JBM Auto and BLS International Services followed with
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/bosch-among-3-stocks-closed-crossing-above-vwap-do-you-own-any/slideshow/137002421.cms
 
-- US stocks end higher on Nvidia but trade choppy as inflation data spurs caution
-  Wall Street's main indexes ended higher on Wednesday, led by Nvidia and chipmakers. Technology stocks recovered from the previous session's selloff.
-  🔗 https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-end-higher-on-nvidia-but-trade-choppy-as-inflation-data-spurs-caution/articleshow/136996086.cms
+- Eternal among 3 stocks flashing White Marubozu pattern
+  The pattern is represented by a long white (or green) candlestick with
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/eternal-among-3-stocks-flashing-white-marubozu-pattern/slideshow/137002442.cms
 
-- Market Trading Guide: Paytm, Medanta among 3 stocks to buy on Thursday for solid returns
-  Choice Equity Broking's Sachin Gupta recommends buying ASK Automotive, Paytm and Medanta for Thursday. He
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-paytm-medanta-among-3-stocks-to-buy-on-thursday-for-solid-returns/slideshow/136990469.cms
+- JBM Auto among 4 stocks flashing RSI Trending Up signal
+  RSI is a technical indicator commonly used by traders to assess price momentum and trend strength. “RSI trending up” means that the Relative Strength Index
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/jbm-auto-among-4-stocks-flashing-rsi-trending-up-signal/slideshow/137001931.cms
 
-- Sebi approves removal of additional disclosure framework for FPIs. Here the key changes investors should know
-  Sebi has approved scrapping additional disclosure requirements for FPIs and eased SME IPO norms. Sebi has
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/sebi-approves-removal-of-additional-disclosure-framework-for-fpis-here-the-key-changes-investors-should-know/slideshow/136989090.cms
+- Positive Breakout: These 4 stocks closed above their 200-DMAs
+  Four Nifty500 stocks gained over 3% and closed above their respective 200-day moving averages (DMA) on December 23, 2026. The 200-DMA is a key indicator used by traders to assess a stock
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/positive-breakout-these-4-stocks-closed-above-their-200-dmas/slideshow/137001494.cms
 
-- US stocks seesaw as megacaps decline, defensive stocks gain; rate-hike bets remain intact
-  Microsoft and Micron fell, while Nvidia rose amid scrutiny of exports and AI investment plans. Rare-earth miners rose after reports China weighed restrictions retaliating for planned United States chip curbs.
-  🔗 https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-open-subdued-after-inflation-data-ai-worries-linger/articleshow/136987580.cms
+- Nilesh Shah flags need for a wider investment playbook for 2027
+  As markets approach 2027, investors are widening portfolios amid changing interest rates, fiscal support and rapid AI adoption. Credit AIFs can offer income and downside protection through contract-based financing tied to corporate cash flows. REITs,
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/change-your-game-as-pitch-is-changing/articleshow/137001110.cms
 
-- India bonds climb as oil slide sparks bargain buying
-  The 2036 bond yield declined four basis points, while longer-dated debt rebounded after nearing technical resistance. Brent fell after Donald Trump ruled out immediate military action against Iran.
-  🔗 https://economictimes.indiatimes.com/markets/bonds/india-bonds-climb-as-oil-slide-sparks-bargain-buying/articleshow/136985770.cms
-
-- Sheikh Hasina In India, Didn't Try To Cross Bangladesh Border: Government Sources - NDTV
-  Sheikh Hasina In India, Didn't Try
-  🔗 https://news.google.com/rss/articles/CBMirwFBVV95cUxOUTN2OFhwbGtOcXFvZkZrYUZiTjBoTUhKMm5fZ19Oc18wdVR5NndiQklYRTRaNFRfMW9RdTByOUhvM2wyZ3RSOEdUbW1xdkhvQU5mcEpodllNNFJwTF9lZVF6RlRMNnlxbE5QYXVnSTEzekpYOWo0RDdybTRHS3FtYkI3S1ItM01mcHVnaGprQnl5eElyLW5faGFrZUZLZjZYVGppUWt4RnozMnZmWXU00gG3AUFVX3lxTE5MZklmT3pDR2hSai00SFQ2Uld4eGpXOHE2bXFuSmNfMVVtNGFiOC14UVZneGU2bjJOcTFCY2NMVVhiUHEzZlRoTWUyN1ZCQ0pkbzRfa2dLUW1sbGdkVDU5NWI2YjRMbEdxN3ZlblFkcE9YZTB5cmRPMWVhS25ra3BaMEVPZlZUa1NtWVhnN0hIT2lSYU01ZWlNMG1pU21Sc0JOUXRpRG5Ic0pMWklTWFpaMDZFdWktWQ?oc=5
-
-- Hasina says she will return to Bangladesh December 25-27, India calls for peace - The Indian Express
-  Hasina says she will return to Bangladesh December 25-27,
-  🔗 https://news.google.com/rss/articles/CBMirAFBVV95cUxNcmlNaS1TM29tNlI3M1VqYUlJOTBVRDRWTnNOd1FJY3BMVDVTRlZRQXVxYTlWOW53QjFWT2tOd0pFMUpPVzEweWJnZTZwNDdpMEhBeF8wR2tJV1ZEdnkyVkpkRUREYVRtZ2ZkM09DdUNwRWRWWERwSzVINGxFZmcwOU4wZWJiUUl0dmhmVnFkbHcySFRrMmtQa0pJekQ4TmgzOWpuclpjdlpMRWdW0gGzAUFVX3lxTE02czhHMlFwdy1TN2VhczU1Z0g1U1NYaTBXQ3h3NEV6R2RNTU9USVBJa1REcnR6c1VUSWZPVkVuWHBLN2IwZW9qZ18xTlJwNTNva0FDQnZtZjNONXdxRHBPTjJYYzZvWm1KQTE2cjhXNUpPZ2ZOT0NYSzlRa09OV0poN3lYNjNXM19zNDI1enI1aFAwX21ROFhVRXBRT20zTHVXeFZuOXdJcVNORml5UFBIaUxv?oc=5
-
-- Bangladesh at a tipping point: Hasina's return threat and India's wait-and-watch policy | India News - Hindustan Times
-  Bangladesh at a tipping point: Hasina's return threat and
-  🔗 https://news.google.com/rss/articles/CBMi6gFBVV95cUxOX21pWTM2cDlMN3M0RmFQU1FrSUowNzJfTGkzTXFoa0Y2a0h0Szg1UDFQX1p0M3NKYnN2YjRoYjBESjRMSmVyUmZnTFpHUDVSUF95alR1Vm1GaEtueE5pcWY5elFFclhiVFptcjF5YzdfTFpKVFFLZ1EtOUJkSXl5LW0zRzBiZkdkWmUzRlU1SHhiYnJtMml6TEExV0I4ampub0xuWWR5NXNOelg1U2VhczhRMWUyOUR1RGRRNV9DZUVJRXVNd0txMUY5dEI1MzBlcFhydGZ0UExhcW9mMUw4MVZ0dEFQRU5wRWfSAe8BQVVfeXFMTnYzSGlreXhKYnFrTGFpRGktSzFWYTJRNU1UU3pGRm1WWGgzZDFfLV9kZVNaMktiU0Iwc2tRbWdHNjlvT2JaMzlIR0pBRno3NFd6bDVYeDRYVnRhRmJ5dXVwOUtQdmlSWVl0UjUyUTNoRnVOOEFGUnk1amQ2a0pfTVJIa09iT0R0dXQ2dXBSWEhnSGJRRmV4c3RfQW9YWWFJRUMzZFVCaXkwQWQ4N1ZEYUlTbkdJSEZIclNKWDJFZTRISmQtSVlXUDZ3MmVMN2lnUzJ4SzNJQTc2YVNmVG1VbU5TenJlNjBtVDJaRzdFMkU?oc=5
+- 'I Was Promoting Indian Carpets': PM's 'Enemy' Retort To Priyanka Gandhi's Reel - NDTV
+  'I Was Promoting Indian Carpets':
+  🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxQZU5tWDRzX3FZS0ZFb285dWV3Z3czTzlkT1FFenRnOUVObnRVZnlMSDlnOG12UlQ3amUwWUtfa3FtdWF4NmlrUWZpZUx0blBnX2Z6T3U1a2d4SG83dldsV2tRZkhldDFUZ0x2MktBeFcwYlgtSkRkWDYwakx4dUkwUGNvSUQwVkpjSkxFOUJMUE5KR0Izb1Rva0ZqTFpZYk1mRENtcVBRV1NRV3RldWdGWnhCOE7SAbwBQVVfeXFMT2pqUWk0d19SamhWMlVXWkF6RThidm0wMnNyTmlza05ZUXFTU1JwT2ZhYVdHS3p2eEhBUU1LZlhoM1ZQTU9BUjZXUmdSX1JaRW5jUzJIaDJGWUlBN1FwbnZDU1prWm55MW9RMVRQdHFoSVBLQ1J4UVNyWlpyTVZNUWNvWDgtUEgzOHFQYlRja0pHWWhoUUtILVd6N1U0RWh4Y2NXaXNxMmZFSV9sZzRMb0ttcWFyMDNhM1QwSjk?oc=5
 
 - Foreigners, OCI cardholders may be denied entry or stay in India for violating protest restrictions: Bureau of Immigration - The Hindu
   Foreigners, OCI cardholders may be denied entry or stay in India for violating
@@ -159,6 +151,18 @@
 - Foreigners barred from protests, strikes and marches against government - The Indian Express
   The Indian Express reports that the government has banned
   🔗 https://news.google.com/rss/articles/CBMi2gFBVV95cUxQT3d6NU4zakZ6R0VidXZFazFUNWI3Znh3c2oydTVmLWl6eFk3MmV4dmdUbXVweHRvRmVMNVJtRFY3cTB0OWdmRmhYbmw2bk9Pb2xaZjVfcFF1WTcyb2djczNJTWgtSURyUjJsMnQtbVpzc0pYN2FEMjlwcnNUcWM2ZTMwUENJTlpTTjdZNjNQUldmZ0VOWmpmcTRwX1F6LTFqUmVEUy1td1BWRkpSdUZBRWsyeTJldDhWRi1uMFB1SDI0S3JFcG1XdGdsYWs3T2dreUVSaU9qQ2JHd9IB4AFBVV95cUxPRWtOdnpRN2MtLXluVXRONE5VbV9EWEZpUWJzVlZScm8wM0NqdU5TYkQzcDlRbFBZTldvM1FLSFJTRUpJazl6dF9STzNsTldTc2syVzU2MzNlUU1TaTNYQmo5WEtfMFE1TmFHTlpKYVJNVk1TcU1jSUctYjNZVmxHOEFlMTViYS0xYWItOG52RWplTnFXMXFMUG4zcGhsMHF2TXhLS3padjE4SVB3U2F5WkhlV01BblZIYTdLZklJNEd2bHBZZHVZeHFyR1pPazR4Sk1vMnA3NHJldS1fa2dfTw?oc=5
+
+- Foreigners Banned From Protesting Against Government, Congress MP Objects - NDTV
+  &nbsp; &nbsp
+  🔗 https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWlp3VWZ0Z0FTV3NHbllqYV9ORzZ2NHpGNG53ODdqUzVLWDJVcnM1NDRlTVJjZVlRa0ZKZEtVOEhRRUx4SW0yTFhwdnczTnR3b2dsOFhadW1kaFdoN2l6MGstZUxDUXFERl90a2dpcXJ4MjVEdEwyZEhyZ1lndGR0cGJNNy1YXzBwMzlyRTROejZjS2drMTlvand2SHVtbmRGTVNqdkRHeGV5ZHVyZ2FwZUNSbjBmMUp1QzZSbTZjc2tsSWhHQ29uUDNxR2VUU3BZREdfaTJyTWtqUFZxQXNFWWdZOUhobnM2VTR6VHl3WUdDaGhB0gH8AUFVX3lxTE9wb1ZFS3dLbEo1Z3ZxUExGYzgzdmFGUHhyVGF3Vmp3Z29qdFlnU0lVN0pVN0FNOWhUZkpGV3p3OEVQQndTQUZWaDc0QlJjYlRVWjJiNE90ZGpHLVA1UlhYa21TTzhVczhQMDlCb2daTlFOenRoOU9oendlUTY4ZVZtTFg5NzVXdlg0UnBKVU5KQ21fQjlTU1ZyTk4xSjR5cjZLNzRpU2hGM0VLaHJ4QXRiaTJnbldnbmt3YU9Ca29IcV9OdDFiRVFoa25GYlpkdUthRDl3VTNKb2tldGtBQ2RtaUw2WmdETHpZa0RyZ0VzZWkwUVBXZ0dSbXZnNA?oc=5
+
+- India’s squad for Zimbabwe ODI series is announced - BCCI
+  India’s squad for
+  🔗 https://news.google.com/rss/articles/CBMiigFBVV95cUxQNFVHSUxlLXR0ZW1pV1JJaWw1c0pBa0w5MEpNNHF3cDBCNWViakNDX05lVmxOZnEtVFo5LXJTMVZkNUlKNHVONVByeGY3aU9SbHloMEd3WWtFWE1ud0JRS0NtdGhlYlBwQUtpNHVxQWVLeWI3U1RLQnBURTBDdXEtM0lDTFlrWGwzSGc?oc=5
+
+- Ather Revs Up In 2026, The AI Funding Boom & More
+  The Lopsided 2026 E2W Race No longer playing catch up with rival Ola Electric, Ather raced ahead in 2026.
+  🔗 https://inc42.com/buzz/ather-revs-up-in-2026-the-ai-funding-boom-more/
 
 - Govt Defers UPI MDR Rollout, No Clarity On Fresh Timeline
   After much back and forth, the Centre has officially postponed the implementation of the proposed merchant discount rate.
@@ -176,21 +180,9 @@
   Electric cab startup Shoffr has halted its services in Bengaluru and Delhi NCR.
   🔗 https://inc42.com/buzz/ride-hailing-startup-shoffr-halts-services-amid-precarious-financial-condition/
 
-- Bounce Raises $27 Mn Led By Sofina, Eicher Motors Joins As Strategic Investor
-  Electric two-wheeler startup Bounce has raised $27 Mn (around ₹243 Cr) in an equity funding round led by Belgium-based investment firm Sofina.
-  🔗 https://inc42.com/buzz/bounce-raises-27-mn-led-by-sofina-eicher-motors-joins-as-strategic-investor/
-
-- Sheikh Hasina In India, Didn't Try To Cross Bangladesh Border: Government Sources - NDTV
-  Sheikh Hasina In India, Didn't Try
-  🔗 https://news.google.com/rss/articles/CBMirwFBVV95cUxOUTN2OFhwbGtOcXFvZkZrYUZiTjBoTUhKMm5fZ19Oc18wdVR5NndiQklYRTRaNFRfMW9RdTByOUhvM2wyZ3RSOEdUbW1xdkhvQU5mcEpodllNNFJwTF9lZVF6RlRMNnlxbE5QYXVnSTEzekpYOWo0RDdybTRHS3FtYkI3S1ItM01mcHVnaGprQnl5eElyLW5faGFrZUZLZjZYVGppUWt4RnozMnZmWXU00gG3AUFVX3lxTE5MZklmT3pDR2hSai00SFQ2Uld4eGpXOHE2bXFuSmNfMVVtNGFiOC14UVZneGU2bjJOcTFCY2NMVVhiUHEzZlRoTWUyN1ZCQ0pkbzRfa2dLUW1sbGdkVDU5NWI2YjRMbEdxN3ZlblFkcE9YZTB5cmRPMWVhS25ra3BaMEVPZlZUa1NtWVhnN0hIT2lSYU01ZWlNMG1pU21Sc0JOUXRpRG5Ic0pMWklTWFpaMDZFdWktWQ?oc=5
-
-- Hasina says she will return to Bangladesh December 25-27, India calls for peace - The Indian Express
-  Hasina says she will return to Bangladesh December 25-27,
-  🔗 https://news.google.com/rss/articles/CBMirAFBVV95cUxNcmlNaS1TM29tNlI3M1VqYUlJOTBVRDRWTnNOd1FJY3BMVDVTRlZRQXVxYTlWOW53QjFWT2tOd0pFMUpPVzEweWJnZTZwNDdpMEhBeF8wR2tJV1ZEdnkyVkpkRUREYVRtZ2ZkM09DdUNwRWRWWERwSzVINGxFZmcwOU4wZWJiUUl0dmhmVnFkbHcySFRrMmtQa0pJekQ4TmgzOWpuclpjdlpMRWdW0gGzAUFVX3lxTE02czhHMlFwdy1TN2VhczU1Z0g1U1NYaTBXQ3h3NEV6R2RNTU9USVBJa1REcnR6c1VUSWZPVkVuWHBLN2IwZW9qZ18xTlJwNTNva0FDQnZtZjNONXdxRHBPTjJYYzZvWm1KQTE2cjhXNUpPZ2ZOT0NYSzlRa09OV0poN3lYNjNXM19zNDI1enI1aFAwX21ROFhVRXBRT20zTHVXeFZuOXdJcVNORml5UFBIaUxv?oc=5
-
-- Bangladesh at a tipping point: Hasina's return threat and India's wait-and-watch policy | India News - Hindustan Times
-  Bangladesh at a tipping point: Hasina's return threat and
-  🔗 https://news.google.com/rss/articles/CBMi6gFBVV95cUxOX21pWTM2cDlMN3M0RmFQU1FrSUowNzJfTGkzTXFoa0Y2a0h0Szg1UDFQX1p0M3NKYnN2YjRoYjBESjRMSmVyUmZnTFpHUDVSUF95alR1Vm1GaEtueE5pcWY5elFFclhiVFptcjF5YzdfTFpKVFFLZ1EtOUJkSXl5LW0zRzBiZkdkWmUzRlU1SHhiYnJtMml6TEExV0I4ampub0xuWWR5NXNOelg1U2VhczhRMWUyOUR1RGRRNV9DZUVJRXVNd0txMUY5dEI1MzBlcFhydGZ0UExhcW9mMUw4MVZ0dEFQRU5wRWfSAe8BQVVfeXFMTnYzSGlreXhKYnFrTGFpRGktSzFWYTJRNU1UU3pGRm1WWGgzZDFfLV9kZVNaMktiU0Iwc2tRbWdHNjlvT2JaMzlIR0pBRno3NFd6bDVYeDRYVnRhRmJ5dXVwOUtQdmlSWVl0UjUyUTNoRnVOOEFGUnk1amQ2a0pfTVJIa09iT0R0dXQ2dXBSWEhnSGJRRmV4c3RfQW9YWWFJRUMzZFVCaXkwQWQ4N1ZEYUlTbkdJSEZIclNKWDJFZTRISmQtSVlXUDZ3MmVMN2lnUzJ4SzNJQTc2YVNmVG1VbU5TenJlNjBtVDJaRzdFMkU?oc=5
+- 'I Was Promoting Indian Carpets': PM's 'Enemy' Retort To Priyanka Gandhi's Reel - NDTV
+  'I Was Promoting Indian Carpets':
+  🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxQZU5tWDRzX3FZS0ZFb285dWV3Z3czTzlkT1FFenRnOUVObnRVZnlMSDlnOG12UlQ3amUwWUtfa3FtdWF4NmlrUWZpZUx0blBnX2Z6T3U1a2d4SG83dldsV2tRZkhldDFUZ0x2MktBeFcwYlgtSkRkWDYwakx4dUkwUGNvSUQwVkpjSkxFOUJMUE5KR0Izb1Rva0ZqTFpZYk1mRENtcVBRV1NRV3RldWdGWnhCOE7SAbwBQVVfeXFMT2pqUWk0d19SamhWMlVXWkF6RThidm0wMnNyTmlza05ZUXFTU1JwT2ZhYVdHS3p2eEhBUU1LZlhoM1ZQTU9BUjZXUmdSX1JaRW5jUzJIaDJGWUlBN1FwbnZDU1prWm55MW9RMVRQdHFoSVBLQ1J4UVNyWlpyTVZNUWNvWDgtUEgzOHFQYlRja0pHWWhoUUtILVd6N1U0RWh4Y2NXaXNxMmZFSV9sZzRMb0ttcWFyMDNhM1QwSjk?oc=5
 
 - Foreigners, OCI cardholders may be denied entry or stay in India for violating protest restrictions: Bureau of Immigration - The Hindu
   Foreigners, OCI cardholders may be denied entry or stay in India for violating
@@ -200,17 +192,17 @@
   The Indian Express reports that the government has banned
   🔗 https://news.google.com/rss/articles/CBMi2gFBVV95cUxQT3d6NU4zakZ6R0VidXZFazFUNWI3Znh3c2oydTVmLWl6eFk3MmV4dmdUbXVweHRvRmVMNVJtRFY3cTB0OWdmRmhYbmw2bk9Pb2xaZjVfcFF1WTcyb2djczNJTWgtSURyUjJsMnQtbVpzc0pYN2FEMjlwcnNUcWM2ZTMwUENJTlpTTjdZNjNQUldmZ0VOWmpmcTRwX1F6LTFqUmVEUy1td1BWRkpSdUZBRWsyeTJldDhWRi1uMFB1SDI0S3JFcG1XdGdsYWs3T2dreUVSaU9qQ2JHd9IB4AFBVV95cUxPRWtOdnpRN2MtLXluVXRONE5VbV9EWEZpUWJzVlZScm8wM0NqdU5TYkQzcDlRbFBZTldvM1FLSFJTRUpJazl6dF9STzNsTldTc2syVzU2MzNlUU1TaTNYQmo5WEtfMFE1TmFHTlpKYVJNVk1TcU1jSUctYjNZVmxHOEFlMTViYS0xYWItOG52RWplTnFXMXFMUG4zcGhsMHF2TXhLS3padjE4SVB3U2F5WkhlV01BblZIYTdLZklJNEd2bHBZZHVZeHFyR1pPazR4Sk1vMnA3NHJldS1fa2dfTw?oc=5
 
-- Sheikh Hasina In India, Didn't Try To Cross Bangladesh Border: Government Sources - NDTV
-  Sheikh Hasina In India, Didn't Try
-  🔗 https://news.google.com/rss/articles/CBMirwFBVV95cUxOUTN2OFhwbGtOcXFvZkZrYUZiTjBoTUhKMm5fZ19Oc18wdVR5NndiQklYRTRaNFRfMW9RdTByOUhvM2wyZ3RSOEdUbW1xdkhvQU5mcEpodllNNFJwTF9lZVF6RlRMNnlxbE5QYXVnSTEzekpYOWo0RDdybTRHS3FtYkI3S1ItM01mcHVnaGprQnl5eElyLW5faGFrZUZLZjZYVGppUWt4RnozMnZmWXU00gG3AUFVX3lxTE5MZklmT3pDR2hSai00SFQ2Uld4eGpXOHE2bXFuSmNfMVVtNGFiOC14UVZneGU2bjJOcTFCY2NMVVhiUHEzZlRoTWUyN1ZCQ0pkbzRfa2dLUW1sbGdkVDU5NWI2YjRMbEdxN3ZlblFkcE9YZTB5cmRPMWVhS25ra3BaMEVPZlZUa1NtWVhnN0hIT2lSYU01ZWlNMG1pU21Sc0JOUXRpRG5Ic0pMWklTWFpaMDZFdWktWQ?oc=5
+- Foreigners Banned From Protesting Against Government, Congress MP Objects - NDTV
+  &nbsp; &nbsp
+  🔗 https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWlp3VWZ0Z0FTV3NHbllqYV9ORzZ2NHpGNG53ODdqUzVLWDJVcnM1NDRlTVJjZVlRa0ZKZEtVOEhRRUx4SW0yTFhwdnczTnR3b2dsOFhadW1kaFdoN2l6MGstZUxDUXFERl90a2dpcXJ4MjVEdEwyZEhyZ1lndGR0cGJNNy1YXzBwMzlyRTROejZjS2drMTlvand2SHVtbmRGTVNqdkRHeGV5ZHVyZ2FwZUNSbjBmMUp1QzZSbTZjc2tsSWhHQ29uUDNxR2VUU3BZREdfaTJyTWtqUFZxQXNFWWdZOUhobnM2VTR6VHl3WUdDaGhB0gH8AUFVX3lxTE9wb1ZFS3dLbEo1Z3ZxUExGYzgzdmFGUHhyVGF3Vmp3Z29qdFlnU0lVN0pVN0FNOWhUZkpGV3p3OEVQQndTQUZWaDc0QlJjYlRVWjJiNE90ZGpHLVA1UlhYa21TTzhVczhQMDlCb2daTlFOenRoOU9oendlUTY4ZVZtTFg5NzVXdlg0UnBKVU5KQ21fQjlTU1ZyTk4xSjR5cjZLNzRpU2hGM0VLaHJ4QXRiaTJnbldnbmt3YU9Ca29IcV9OdDFiRVFoa25GYlpkdUthRDl3VTNKb2tldGtBQ2RtaUw2WmdETHpZa0RyZ0VzZWkwUVBXZ0dSbXZnNA?oc=5
 
-- Hasina says she will return to Bangladesh December 25-27, India calls for peace - The Indian Express
-  Hasina says she will return to Bangladesh December 25-27,
-  🔗 https://news.google.com/rss/articles/CBMirAFBVV95cUxNcmlNaS1TM29tNlI3M1VqYUlJOTBVRDRWTnNOd1FJY3BMVDVTRlZRQXVxYTlWOW53QjFWT2tOd0pFMUpPVzEweWJnZTZwNDdpMEhBeF8wR2tJV1ZEdnkyVkpkRUREYVRtZ2ZkM09DdUNwRWRWWERwSzVINGxFZmcwOU4wZWJiUUl0dmhmVnFkbHcySFRrMmtQa0pJekQ4TmgzOWpuclpjdlpMRWdW0gGzAUFVX3lxTE02czhHMlFwdy1TN2VhczU1Z0g1U1NYaTBXQ3h3NEV6R2RNTU9USVBJa1REcnR6c1VUSWZPVkVuWHBLN2IwZW9qZ18xTlJwNTNva0FDQnZtZjNONXdxRHBPTjJYYzZvWm1KQTE2cjhXNUpPZ2ZOT0NYSzlRa09OV0poN3lYNjNXM19zNDI1enI1aFAwX21ROFhVRXBRT20zTHVXeFZuOXdJcVNORml5UFBIaUxv?oc=5
+- India’s squad for Zimbabwe ODI series is announced - BCCI
+  India’s squad for
+  🔗 https://news.google.com/rss/articles/CBMiigFBVV95cUxQNFVHSUxlLXR0ZW1pV1JJaWw1c0pBa0w5MEpNNHF3cDBCNWViakNDX05lVmxOZnEtVFo5LXJTMVZkNUlKNHVONVByeGY3aU9SbHloMEd3WWtFWE1ud0JRS0NtdGhlYlBwQUtpNHVxQWVLeWI3U1RLQnBURTBDdXEtM0lDTFlrWGwzSGc?oc=5
 
-- Bangladesh at a tipping point: Hasina's return threat and India's wait-and-watch policy | India News - Hindustan Times
-  Bangladesh at a tipping point: Hasina's return threat and
-  🔗 https://news.google.com/rss/articles/CBMi6gFBVV95cUxOX21pWTM2cDlMN3M0RmFQU1FrSUowNzJfTGkzTXFoa0Y2a0h0Szg1UDFQX1p0M3NKYnN2YjRoYjBESjRMSmVyUmZnTFpHUDVSUF95alR1Vm1GaEtueE5pcWY5elFFclhiVFptcjF5YzdfTFpKVFFLZ1EtOUJkSXl5LW0zRzBiZkdkWmUzRlU1SHhiYnJtMml6TEExV0I4ampub0xuWWR5NXNOelg1U2VhczhRMWUyOUR1RGRRNV9DZUVJRXVNd0txMUY5dEI1MzBlcFhydGZ0UExhcW9mMUw4MVZ0dEFQRU5wRWfSAe8BQVVfeXFMTnYzSGlreXhKYnFrTGFpRGktSzFWYTJRNU1UU3pGRm1WWGgzZDFfLV9kZVNaMktiU0Iwc2tRbWdHNjlvT2JaMzlIR0pBRno3NFd6bDVYeDRYVnRhRmJ5dXVwOUtQdmlSWVl0UjUyUTNoRnVOOEFGUnk1amQ2a0pfTVJIa09iT0R0dXQ2dXBSWEhnSGJRRmV4c3RfQW9YWWFJRUMzZFVCaXkwQWQ4N1ZEYUlTbkdJSEZIclNKWDJFZTRISmQtSVlXUDZ3MmVMN2lnUzJ4SzNJQTc2YVNmVG1VbU5TenJlNjBtVDJaRzdFMkU?oc=5
+- 'I Was Promoting Indian Carpets': PM's 'Enemy' Retort To Priyanka Gandhi's Reel - NDTV
+  'I Was Promoting Indian Carpets':
+  🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxQZU5tWDRzX3FZS0ZFb285dWV3Z3czTzlkT1FFenRnOUVObnRVZnlMSDlnOG12UlQ3amUwWUtfa3FtdWF4NmlrUWZpZUx0blBnX2Z6T3U1a2d4SG83dldsV2tRZkhldDFUZ0x2MktBeFcwYlgtSkRkWDYwakx4dUkwUGNvSUQwVkpjSkxFOUJMUE5KR0Izb1Rva0ZqTFpZYk1mRENtcVBRV1NRV3RldWdGWnhCOE7SAbwBQVVfeXFMT2pqUWk0d19SamhWMlVXWkF6RThidm0wMnNyTmlza05ZUXFTU1JwT2ZhYVdHS3p2eEhBUU1LZlhoM1ZQTU9BUjZXUmdSX1JaRW5jUzJIaDJGWUlBN1FwbnZDU1prWm55MW9RMVRQdHFoSVBLQ1J4UVNyWlpyTVZNUWNvWDgtUEgzOHFQYlRja0pHWWhoUUtILVd6N1U0RWh4Y2NXaXNxMmZFSV9sZzRMb0ttcWFyMDNhM1QwSjk?oc=5
 
 - Foreigners, OCI cardholders may be denied entry or stay in India for violating protest restrictions: Bureau of Immigration - The Hindu
   Foreigners, OCI cardholders may be denied entry or stay in India for violating
@@ -219,6 +211,14 @@
 - Foreigners barred from protests, strikes and marches against government - The Indian Express
   The Indian Express reports that the government has banned
   🔗 https://news.google.com/rss/articles/CBMi2gFBVV95cUxQT3d6NU4zakZ6R0VidXZFazFUNWI3Znh3c2oydTVmLWl6eFk3MmV4dmdUbXVweHRvRmVMNVJtRFY3cTB0OWdmRmhYbmw2bk9Pb2xaZjVfcFF1WTcyb2djczNJTWgtSURyUjJsMnQtbVpzc0pYN2FEMjlwcnNUcWM2ZTMwUENJTlpTTjdZNjNQUldmZ0VOWmpmcTRwX1F6LTFqUmVEUy1td1BWRkpSdUZBRWsyeTJldDhWRi1uMFB1SDI0S3JFcG1XdGdsYWs3T2dreUVSaU9qQ2JHd9IB4AFBVV95cUxPRWtOdnpRN2MtLXluVXRONE5VbV9EWEZpUWJzVlZScm8wM0NqdU5TYkQzcDlRbFBZTldvM1FLSFJTRUpJazl6dF9STzNsTldTc2syVzU2MzNlUU1TaTNYQmo5WEtfMFE1TmFHTlpKYVJNVk1TcU1jSUctYjNZVmxHOEFlMTViYS0xYWItOG52RWplTnFXMXFMUG4zcGhsMHF2TXhLS3padjE4SVB3U2F5WkhlV01BblZIYTdLZklJNEd2bHBZZHVZeHFyR1pPazR4Sk1vMnA3NHJldS1fa2dfTw?oc=5
+
+- Foreigners Banned From Protesting Against Government, Congress MP Objects - NDTV
+  &nbsp; &nbsp
+  🔗 https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWlp3VWZ0Z0FTV3NHbllqYV9ORzZ2NHpGNG53ODdqUzVLWDJVcnM1NDRlTVJjZVlRa0ZKZEtVOEhRRUx4SW0yTFhwdnczTnR3b2dsOFhadW1kaFdoN2l6MGstZUxDUXFERl90a2dpcXJ4MjVEdEwyZEhyZ1lndGR0cGJNNy1YXzBwMzlyRTROejZjS2drMTlvand2SHVtbmRGTVNqdkRHeGV5ZHVyZ2FwZUNSbjBmMUp1QzZSbTZjc2tsSWhHQ29uUDNxR2VUU3BZREdfaTJyTWtqUFZxQXNFWWdZOUhobnM2VTR6VHl3WUdDaGhB0gH8AUFVX3lxTE9wb1ZFS3dLbEo1Z3ZxUExGYzgzdmFGUHhyVGF3Vmp3Z29qdFlnU0lVN0pVN0FNOWhUZkpGV3p3OEVQQndTQUZWaDc0QlJjYlRVWjJiNE90ZGpHLVA1UlhYa21TTzhVczhQMDlCb2daTlFOenRoOU9oendlUTY4ZVZtTFg5NzVXdlg0UnBKVU5KQ21fQjlTU1ZyTk4xSjR5cjZLNzRpU2hGM0VLaHJ4QXRiaTJnbldnbmt3YU9Ca29IcV9OdDFiRVFoa25GYlpkdUthRDl3VTNKb2tldGtBQ2RtaUw2WmdETHpZa0RyZ0VzZWkwUVBXZ0dSbXZnNA?oc=5
+
+- India’s squad for Zimbabwe ODI series is announced - BCCI
+  India’s squad for
+  🔗 https://news.google.com/rss/articles/CBMiigFBVV95cUxQNFVHSUxlLXR0ZW1pV1JJaWw1c0pBa0w5MEpNNHF3cDBCNWViakNDX05lVmxOZnEtVFo5LXJTMVZkNUlKNHVONVByeGY3aU9SbHloMEd3WWtFWE1ud0JRS0NtdGhlYlBwQUtpNHVxQWVLeWI3U1RLQnBURTBDdXEtM0lDTFlrWGwzSGc?oc=5
 
 - Buy HDFC Bank; target of Rs 1,850: ICICI Securities
   ICICI Securities is bullish on HDFC Bank has recommended buy rating on the stock with a target price of Rs 1,850.
@@ -249,4 +249,4 @@
   🔗 https://www.moneycontrol.com/news/technology/india-travel-trends-search-for-spiritual-destinations-surges-97-delhi-scores-highinquiries_17530161.html
 
 
-_Last updated: 2026-12-23 22:32:49 UTC_
+_Last updated: 2026-12-24 04:37:35 UTC_
