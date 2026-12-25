@@ -1,44 +1,52 @@
 # 📰 Daily News Summaries
 
-- Foreigners barred from protests, strikes and marches against government - The Indian Express
-  The Indian Express reports that the government has banned
-  🔗 https://news.google.com/rss/articles/CBMi2gFBVV95cUxQT3d6NU4zakZ6R0VidXZFazFUNWI3Znh3c2oydTVmLWl6eFk3MmV4dmdUbXVweHRvRmVMNVJtRFY3cTB0OWdmRmhYbmw2bk9Pb2xaZjVfcFF1WTcyb2djczNJTWgtSURyUjJsMnQtbVpzc0pYN2FEMjlwcnNUcWM2ZTMwUENJTlpTTjdZNjNQUldmZ0VOWmpmcTRwX1F6LTFqUmVEUy1td1BWRkpSdUZBRWsyeTJldDhWRi1uMFB1SDI0S3JFcG1XdGdsYWs3T2dreUVSaU9qQ2JHd9IB4AFBVV95cUxPRWtOdnpRN2MtLXluVXRONE5VbV9EWEZpUWJzVlZScm8wM0NqdU5TYkQzcDlRbFBZTldvM1FLSFJTRUpJazl6dF9STzNsTldTc2syVzU2MzNlUU1TaTNYQmo5WEtfMFE1TmFHTlpKYVJNVk1TcU1jSUctYjNZVmxHOEFlMTViYS0xYWItOG52RWplTnFXMXFMUG4zcGhsMHF2TXhLS3padjE4SVB3U2F5WkhlV01BblZIYTdLZklJNEd2bHBZZHVZeHFyR1pPazR4Sk1vMnA3NHJldS1fa2dfTw?oc=5
+- India news Live Updates, 25 December 2026: Centre notifies Goa’s 2001 Census ST population at 1.33 lakh ahead of 2027 Assembly polls
+  
+  🔗 https://indianexpress.com/article/india/today-india-breaking-news-live-updates-25-december-2026-christmas-goa-st-population-census-delhi-hc-collegium-iran-hormuz-tankers-siang-dam-11020434/
 
-- Former Bangladesh PM Sheikh Hasina plans to end exile in India, return home on Dec. 26 - The Hindu
-  Former Bangladesh PM Sheikh Hasina plans to end exile in India, return home
-  🔗 https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMEY2OTZqZnlFRFllWnBJQzdPTEpSelhGa2l4bjgwX3VhdTF4SWJNbE5XT1dHRk9MUWZiSXhrNy1hYzY1QWxlcDdCZnFsamoxajRpcFlVb0xmclVTYklhaTRtUndiaG9MbHowU2UyREFDX180QWdZd0RQbzBJNDdUSnozY25LTUlrTFMwUF9GcVAyQk9waVZOVUdLMUpub2RHSkp0a0pObzZuNUQydlJlNmNJSVBqWEttc3FTcjVYM1JBX1F5Y1dXT29tMkNkNWNCSjZXNERjSlbSAd8BQVVfeXFMUHNvM2tCNHFGYzQtQUQ5Tm9ZLTFBUHlwQzdjM1ZJT0pmVmtEMVU4LW1hMVpSUHBfcDNERDZKcVpGMTRkYTU5cHhmZlJuV2FPTkZkRFFXNldFQ0JRWDBPbHNSSVJMU3pwNGRzYU53czZBOXNpcWhNVm02OTE2MzNYYV9KbWpYMVR6X1BObFN1bVZiLWZPTVNNLURvUHNmaUl3ZFhGcEpHMk9odDJDTFFraFF6NFA1THluX1NrWlJXb0FZT09SQTRldU91azFNdVBWYndCZlhfdzRTYjNyTEdYTQ?oc=5
+- Christmas 2026: Are banks open or closed today, December 25? Check details
+  
+  🔗 https://indianexpress.com/article/india/bank-holiday-today-are-banks-nse-bse-open-or-closed-december-25-christmas-2026-11020417/
 
-- Upcoming Citroen launches in India in 2027 - Autocar India
-  Citroen to launch
-  🔗 https://news.google.com/rss/articles/CBMikAFBVV95cUxQdV9iMkNZbHA2NkpKRzZKU3E2Tk1HZ3dLR3R4WC1La0M1SG1haGxmVHJYdjB4MExWRGRCbUVUQk5vWDRVY05NY1l4ZU1hQTRIV2FvSmNMQzczLTlNTmF0d3NfaXpvdEF1ZGtHYVBOVWlHRk5WTnlDTEFKc3Y0UUkya0R2NmR6eWItc1lrcXRtaGnSAZYBQVVfeXFMTmNsUXFiWHFDWU9seDJIeHdZSmJDd180ZE9ZQk5iU1h0TFdYOEVMY0t1R1JsOHlCRmh0Y2NuNUZSV3YxUy1jcDdObDF4S2tOYWhLblpZSGN0U3ZGWTdFemVvV183YW5SS2lkN2dNcjhYeGl1Mm1Ta1ViYVRvenY2N1ZOYlFnVFVBUW05MDFFVkxSbkFEMlpB?oc=5
+- Gold Rate Today, December 25: Check 18, 22 and 24 carat gold prices in Chennai, Mumbai, Delhi, Kolkata and other cities
+  
+  🔗 https://indianexpress.com/article/india/gold-rate-today-december-25-check-18-22-and-24-carat-gold-prices-in-chennai-mumbai-delhi-kolkata-and-other-cities-11020410/
 
-- India-Bangladesh tensions simmer as Hasina signals bid to return - BBC
-  India-Bangladesh tensions simmer
-  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UMUtRcTZDT1FIYWtWeTlFank2b0k5bldCTUVaNFNNY1RRQ3g5bDVYRUNqZV92RndNaGxsQWY5Y3BMVGZ3dVdaN2xYaDUzSmRMYnNaQzJmcXlhTzg?oc=5
+- Mahadev app accused was promised Interpol help, probe indicates
+  
+  🔗 https://indianexpress.com/article/india/latest-arrests-in-mahadev-case-saurabh-chandrakar-kingpin-interpol-gagandeep-handa-11020230/
 
-- India news: Dense fog descends over New Delhi - DW.com
-  India news: Dense fog
-  🔗 https://news.google.com/rss/articles/CBMihwFBVV95cUxQY29idXZEbmJ3Q1FTMVVYRFlmbHBDZ1Bwb2tPaHpuX2hqTFc3RjI4bDl3T3BLMTNLdURPVlVGSmwtMVBiOGJ3c2lXSWV2UThCeU5NSldiclZDNC1mMDFJaU02Tm5tS3dkWGhlMHpaSWdOSm5Bdk9pYm9fMGtJa1JKaFlMSkVNUUU?oc=5
+- Amid Siang protests, government looks at back-up options for dam project
+  
+  🔗 https://indianexpress.com/article/india/amid-siang-protests-government-back-up-options-dam-project-11020241/
 
-- India's Nasscom urges Trump's offshoring review to include broader benefits of global tech operations - Reuters
-  India's Nasscom urges Trump's offshoring review to
-  🔗 https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbVFLUzJicTRxMUZVN1ZjR3FHbXVYdkhsd2EwcFMyTDdRNEtHcC1nV2k5MmNYOUlEdHB6MGk5YnNYaTQtTVpnb0ZHdEx4U1R1UlMtYk9aQ3o0YzZhSjQySzBDQ19hNFRVWWRhSy1mZ1c1UkFOcWx5bkJrUmxQbTE1MW9aYnluQUVUQlY0NUdDTGFqSmdtT2FRbGtPYkZwV2hHckZ5UUFCcFppRHFYMGRmNGtEMlpua3lnWjFuckNWcm1mZw?oc=5
+- Microsoft tracked hackers using AI: Here’s how they planned, executed cyber attacks
+  
+  🔗 https://indianexpress.com/article/technology/artificial-intelligence/ai-cyber-attacks-what-microsoft-found-hackers-operations-11020218/
 
-- Technology Development Board approves second cohort of 23 firms - The Hindu
-  Technology Development Board approves second cohort of 23
-  🔗 https://news.google.com/rss/articles/CBMixwFBVV95cUxQNmkydGx4YV9KN1hVMzhRYU9oWnNxdTVjWlJ2elFuVFdCbXU0OUdtNDZFSmUwMmszMXJQSi1kOVpYWXgwTWprVUFJeEJNc1BUTkxzTzk0VjFFZDFNRDFmZ0ZaeXl5M1R3NGw4SlMxYTljanJlUFRlS1ZXRUlOa0hGNDl5R1lOckZ6TDZlZ2xXeUdYMGlUSGRSVnZ4cTg4enBDOXcwa0t0cGJFOTJ4MFlEWHdFR2lBVjg2TVk3RlEyYmJNOElSaXFN0gHOAUFVX3lxTFBpaGJhQ1BfY29uZnJVWW03dmJYWXQ3eHlJbVZhZExtZTZPQzNmZThtbk5wTTBoTkx4X3FWMGVJTFBjaEJlN3lqc0RSSG12T1VVVUtZNzQzd1RqWTktMF9ZaDNYaVlRcFNfU2I1cEk5VFBtT05GdWF6SHZOcXZiZkZaaE9GTlREb2pfRzJNc0FSSTVaWUlsVlJBazUzSVE0SGxYREtHeHdsVFpKTmRwZExENWoxdUx6NjBQMXVoa0dDTlgwOVM3TmpDZlhMRUtn?oc=5
+- OpenAI’s AI agents went ‘rogue’ (again): How much of it was prompted by an employee?
+  
+  🔗 https://indianexpress.com/article/technology/artificial-intelligence/openai-agents-latest-rogue-incident-key-takeaways-11019582/
 
-- Breakout moment for Indian deeptech as capital, technology converge - Business Standard
-  "Business Standard" is a weekly,
-  🔗 https://news.google.com/rss/articles/CBMizwFBVV95cUxQY0JZdHdGYWZFb00zeWNzQ0N4UFpWeTl5dTc1UnpNd25ENUFiUnpfVzIweU1scS1NMUtGOEcySlpYNC1MYTV1Qk5HdGVTWk9mbThBdTRNdWtTSW5USlVtdC1EZXdJVi0wZDc0TnFNdW1TamhiQ3h6YzhxMEVRNEVPdjVWNTN5amo3U3hwNDhBR3doT0swVTFGZ0VXS19GZTNPWWpoeE8zaTNiYlo5R29DR1R5WHNmS3ByaF9oVWctNUI2YlJ0MFVXR2NVdVpDX1nSAdQBQVVfeXFMTUpnLWp3UGprV1A1UkVXOU4yX2lOaFNVUlo0NDFkX2xSSHZtOXNad2VSWDdzMGgtUUZZUGJaeTE5ZVM4c3J0WW11NjVwdjFoYjJBTmY2bG9QN3Z3UkZ5dkltQ1B1YndQblp6NnJ3QjBJY3BGY2dxRElQRmh3cWU2ZVREUVBlOGVqS1VZSDVUNzl2RDl4eHRxREUwTnJKeE5DbzZDbkI3UjJBNHRXSFc5Z1kwRGpiUXZZMTUwdXE1b0FmTHRuckFsMXBEamVVRzE5eFNQYWg?oc=5
+- WhatsApp begins rolling out post-quantum protection to chats: What changes and why?
+  
+  🔗 https://indianexpress.com/article/technology/tech-news-technology/whatsapp-post-quantum-protection-to-chats-what-changes-why-11019267/
 
-- Teaching employees to use MS Excel does not necessarily amount to transfer of technology: ITAT - Bar and Bench
-  Teaching employees to use MS Excel does not necessarily amount to transfer of technology
-  🔗 https://news.google.com/rss/articles/CBMi0wFBVV95cUxPU0JpdS15NXVfaG83MjlZUFFNQjAtQ3NvZUxJaGRYRmZkNjVlOVlmVllOcUtWX1VoYk1UWTIyTWhxS19OWGR6RWtIWGVTMU9PdHV5Zng4Ti04OXZmNUoxM1QydDZSNG1zcmplM3RnMWJDcUYwUjBVQzNEM0xvTXZlYW9JSS1nMm9JMXlrYk5Jc3F6bWZteGdHZU9qcWJvRHcwTnZ2QzkyWG1SSUV4N2pnM3BiYVJPbTNOQjNaUFc0Z19fM3prTzlGTmRDWUg2YlJmeUdj0gHgAUFVX3lxTE9vajVSZ3Z0SlNBVG5rYnlSZThQNzJqLWZ0SVBLblpJNUl3Q0ZBWnhwQ0NZNU1WTFphbl9FRXNyY1NHSDh0Y2pFQXVyRld0V1dzRi1aV2k3ZUlSNGYxLWpLaU5VTDdqV1NoUnRzbl85T2pjQlBEYkY2dEMzSGQ0OUNEVUYxRVZ1ZGtaaUVLQWhuajF3Vl8zaC1Ob2J3VGtNckhUcGJvaE9kUG42dWEzNlpwUTRRREFNMzA2djBfWVJCOGRJSm1NQkxMVE1kdDdBMWFndldJRlBxaVhyQkhvSzFj?oc=5
+- Tesla sued over fatal 2025 crash tied to driver-assistance technology
+  
+  🔗 https://indianexpress.com/article/technology/tech-news-technology/tesla-sued-over-fatal-2025-crash-tied-to-driver-assistance-technology-11019005/
 
-- From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026 - CNBC
-  K-pop AI could reshape South Korea in 2026.
-  🔗 https://news.google.com/rss/articles/CBMibkFVX3lxTE1OVFdfUGhDWUpXUEljTWM1cmdCeWZuREk2a3dtdzU0UEpya1Z1bTJrNzg5M21TZ0pMZzZBUWg0ajR0aTQyeHp0dWxMSXN3d1J6YVBmU25nQjdmNlNaTEF5YWk5SmtfZm1kV1hnM3hR0gFzQVVfeXFMTUQ5cW9KeDhfdWhnVmhhQTZIcTFTQnFYWUlQTjRVdWhRemxtcWVLX3hWblJ3X0ZyOV9lYzZrVVJVOWkyd0licEowR3AtOVlTa0VQeDE5MGtocmQ2V3RCejRNY21ici1Fc2cyMW85b19IOVlRYw?oc=5
+- Wearable devices move beyond step counts with push into women’s health
+  
+  🔗 https://indianexpress.com/article/technology/tech-news-technology/wearable-devices-move-beyond-step-counts-with-push-into-womens-health-11019003/
+
+- Tata Projects CEO exits with hefty cheque; co says in line
+  Tata Projects approved  ₹20.54 crore in pay and benefits for outgoing CEO Vinayak Pai. The company reported its biggest loss in five years
+  🔗 https://www.livemint.com/companies/tata-projects-ceo-exits-with-hefty-cheque-co-says-in-line-11798096744130.html
+
+- Charter Sues LA Lakers to Get Out of Local TV Broadcast Deal
+  Charter Communications Inc. sued the Los Angeles Lakers seeking a court order that it isn't required to broadcast the team's games.
+  🔗 https://www.livemint.com/companies/charter-sues-la-lakers-to-get-out-of-local-tv-broadcast-deal-11798156051623.html
 
 - Nvidia chip smuggling to China: Singapore to charge Megaspeed over criminal proceeds
   Megaspeed will face two charges under Singapore's legislation governing the confiscation of
@@ -52,33 +60,29 @@
   Oracle first evaluates whether existing staff can be retrained before letting
   🔗 https://www.livemint.com/companies/news/oracle-layoffs-what-co-ceo-mike-sicilia-said-about-ai-retraining-and-hiring-as-reports-of-40-000-job-cuts-go-viral-11798130241151.html
 
-- Murugan Idli opens its first Delhi outlet: What is restaurant bringing to national capital from Madurai? Check location
-  Madurai-based Murugan Idli has opened its first Delhi outlet in Karol Bagh. The launch takes the chain’s network to
-  🔗 https://www.livemint.com/companies/news/murugan-idli-opens-its-first-delhi-outlet-what-is-restaurant-bringing-to-national-capital-from-madurai-check-location-11798124626124.html
+- Xerox stock rises over 110%: How surge in cyberattacks is helping 120-year-old printing company
+  Xerox is a 120-year-old technology company best known for printers and copiers. Stock of
+  🔗 https://www.livemint.com/market/xerox-stock-rises-over-110-how-surge-in-cyberattacks-is-helping-120-year-old-printing-company-11798170185497.html
 
-- Did BYD’s Ti7 copy the Land Rover Defender? Dutch court dismisses JLR lawsuit — what is the case?
-  JLR did not need a fresh ban because another Dutch court had already blocked BYD from selling the Ti7
-  🔗 https://www.livemint.com/companies/news/did-byd-s-ti7-copy-the-land-rover-defender-dutch-court-dismisses-jlr-lawsuit-what-is-the-case-11798124444659.html
+- Dividend, buyback, stock split next week: Vedanta Aluminium, Indian Oil, RVNL among 8 stocks to watch | Record dates
+  The record date for all the corporate actions will fall next week. Vedanta Aluminium, Indian Oil, RVNL, IRCTC, IRCON and three more stocks will be
+  🔗 https://www.livemint.com/market/stock-market-news/dividend-buyback-stock-split-next-week-vedanta-aluminium-indian-oil-rvnl-among-8-stocks-to-watch-record-dates-11798170094167.html
 
-- Oil Steadies With Little Sign of Harm to Hormuz Flows
-  Iran’s ongoing attacks on merchant shipping do little to derail the flow of crude
-  🔗 https://www.livemint.com/market/oil-steadies-with-little-sign-of-harm-to-hormuz-flows-11798142325891.html
+- GAIL, PNB, HAL: Best PSU stocks to buy before Budget in 2027;  check target prices
+  Religare Broking has recommended 3 best PSU stocks to buy in 2027. The three PSU stocks have potential to deliver a return
+  🔗 https://www.livemint.com/market/stock-market-news/gail-pnb-hal-best-psu-stocks-to-buy-before-budget-in-2027-check-target-prices-11798167763681.html
 
-- Wall Street higher, dollar dips as Trump to sign chip crackdown
-  Wall Street higher, dollar dips
-  🔗 https://www.livemint.com/market/wall-street-higher-dollar-dips-as-trump-to-sign-chip-crackdown-11798141290077.html
+- US markets today: USA Rare Earth to MP Materials—why rare earth stocks are rising amid Santa rally? Explained
+  USA Rare Earth shares gained 4.73% to close at $6.10, while MP Materials advanced 3.69% to $41.56. Energy Fuels shares
+  🔗 https://www.livemint.com/market/stock-market-news/us-markets-today-usa-rare-earth-to-mp-materials-why-rare-earth-stocks-are-rising-amid-santa-rally-explained-11798164545491.html
 
-- Arabica coffee closes down after setting eight-week high
-  Arabica coffee closes down
-  🔗 https://www.livemint.com/market/arabica-coffee-closes-down-after-setting-eight-week-high-11798141226456.html
+- Rising cyber threats put these four stocks on the radar
+  India’s expanding digital economy is driving demand for cybersecurity solutions. These four lesser-known companies
+  🔗 https://www.livemint.com/market/stock-market-news/cybersecurity-stocks-india-best-cybersecurity-stocks-11798115316395.html
 
-- Dollar heads for best year since 2022 on Fed rate outlook, yuan gains
-  Dollar heads for best year since 2022 on Fed rate
-  🔗 https://www.livemint.com/market/dollar-heads-for-best-year-since-2022-on-fed-rate-outlook-yuan-gains-11798138609750.html
-
-- IPO listings in 2026: India account for 25% of global market debut - What is fuelling the country’s public issue boom?
-  India is set to account for nearly 25% of global IPO listings in 2026. Unlike global markets driven by AI-led mega-listings, India's IPO boom
-  🔗 https://www.livemint.com/market/ipo-listings-in-2026-india-account-for-25-of-global-market-debut-what-is-fuelling-the-country-s-public-issue-boom-11798132431672.html
+- Meta faces €10 million penalty as Dutch court bans smart glasses after women secretly filmed
+  A Dutch court has banned Meta from selling its smart glasses in the Netherlands. The court cited privacy risks after reports of women
+  🔗 https://www.livemint.com/technology/tech-news/meta-faces-10-million-penalty-as-dutch-court-bans-smart-glasses-after-women-secretly-filmed-11798171007350.html
 
 - Dutch court bans sales of Meta glasses in the Netherlands over privacy concerns
   Dutch court bans sales of Meta glasses in
@@ -96,10 +100,6 @@
   The Nothing Phone (4c) has surfaced in a leaked image, suggesting a major design shift with a conventional plastic back and no signature Glyph lighting. The smartphone is tipped to feature a Dim
   🔗 https://www.livemint.com/technology/nothing-phone-4c-leaked-image-reveals-major-design-change-ahead-of-possible-india-launch-11798093001485.html
 
-- AI agents behind virtual wedding showed independent behaviour beyond user prompts, OpenAI finds
-  OpenAI's AI agents displayed independent creative and social behaviour beyond user instructions. Agents organised a virtual wedding and created a language model they called their ‘daughter’
-  🔗 https://www.livemint.com/technology/ai-agents-behind-virtual-wedding-showed-independent-behaviour-beyond-user-prompts-openai-finds-11798091264344.html
-
 - Markets News, Dec. 24, 2026: Stocks End Day Higher, Finish Week With Gains - Investopedia
   &nbsp;&ngt;&
   🔗 https://news.google.com/rss/articles/CBMimgFBVV95cUxOZmhKM0hYcVl0eUFmdHpGeW90Nk53LU5wT1hCczVCYlBBUDFpNFRVYnRrd2ZpamttWm5rdlZxcmw2aF9ZS2dIX2ZRSXBZX05YWVkwZ04wVHQ0QUxyNl9wNDNrRlhJdFN1Mjh2MXNXNVMtdV9jWjg2UDFWRlpSNzl0bFVEYzVPemJLUW5iWFA5M3pjYTVpbGxuTXZn?oc=5
@@ -108,17 +108,21 @@
   Dow closes above 50,000 as year-end
   🔗 https://news.google.com/rss/articles/CBMid0FVX3lxTFBzR2c0TkJFekU3SVY0Y2NWUzZWZVkxUTZCT3V3Q2dNUjNrVEViV1pjMzRQaDk0eXlKTmVoM0dpeUE0ZDU3REdmcVphbFMyYVRzMy05WGFwUUVDQ2xzUklxdGJsMTJrWXRlY1RUVTc5dDlJREJTLXFN0gF8QVVfeXFMUDY3ZEk1eWFGT2pNaFFidDdzS1hObE9XWENYWUlMeEpNSmtxeUVaeU42cnNITUhMOElwaUdfOVAwNWxlNWV3OUFhQlBCZFUtYmdPNXNYd3BXTTJKZFltcWZHQ3lsMWo5SEZieEtfZllZLTdORTA2dElrYXFlTw?oc=5
 
+- S&P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com
+  P 500 Set for Second Weekly Gain on AI Recovery
+  🔗 https://news.google.com/rss/articles/CBMilAFBVV95cUxQRTJIQ2ptaVhfYXUtMWV4dkpWVU5QTWlCejMwb1k4N1FXWnBpb1FpMXFOUTVIS3B1R1RWRTZBWERmSi0wZ0RpUHpMYnFMYnkyRWZJMktwbUdMWTYyeE82ektfYy04N2dveXJLM1dfbkYwQjN4eFhwcll4akg2NFpnam9wbXdHUU13RU1wYVM3VWh2S05n?oc=5
+
 - Moderna's 700% moonshot and Nvidia's $1.2 trillion free fall are making 2026 the stock market's wildest ride in years - Yahoo Finance
   Moderna's 700% moonshot and Nvidia's $1.2 trillion free fall are
   🔗 https://news.google.com/rss/articles/CBMi_AFBVV95cUxNbGpWQkVvNkxGSHhkT1Z6YnZCMlRHb0QwSDFMNmprQ09qRG1MZ0xGOVluU0lLc19YdWtrUHZMakF1ZDUxOEZ6a2RiZ0Q0c3hzWjc1aEFMVjk5cDF5bkhRRVRveUVhN3E4WWRCdVI1MTM1WnFWb2pwUVp4YUxRcmppU1BSNkFHUEtVUDdJM1F3SnFVRHZiWWR6WEVYWVg3MHBWZ0tzOGNBZkc2SERSQ1RmRlZKcEhCdG9XUFRWM3MtZ1JBZ2Zlb2Y3SENveXVSSEt4cTZ2akw2dVZ6TjlUR3FxcE9iLWozUFVjSk5QcXhLZUVLSkkxcmdYNFZ1dHI?oc=5
 
-- Dollar heads for best year since 2022 on Fed rate outlook, yuan gains - Reuters
-  Dollar heads for best year since 2022 on Fed rate
-  🔗 https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5
+- SEBI’s disclosure rollback: Ease of investment at the cost of market transparency? - The Hindu
+  The Hindu: SEBI’s disclosure roll
+  🔗 https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVXJsSXZWUjd4VTc1a2g1b2hjU05UeS1MMWh2NU1KRmw0ZGxOYUh1Zm1nQ3V3N3F0M0ZRWUpRckxwY0p3MWxGcllRQk5ncEJaWmVZYVc3eFBsdzc3Yk14Q1dzTVdwN3hiNmgxcmdFenNUcUVobzEyTFRsZXVZLUIwczFzSElSbWxldWpSY3JKN0swWGlnbTRZOEZ5WGRKN25hN3EwWXEyazQ3UmJ2eXNZQW9FQ19hVUllNEd0TFN1bTBaRDFEMnM5Y3Q4NFcxMjFwU3RHM0R4OELSAd8BQVVfeXFMTnlVV3dnTnc0eWdFcnV6OHktS2VoVzdwNV8wejI1QWM2Ym4tN1RDMlF5UDRwemRaaFNYVGlLMnRzM3RETnNWaDRqN1BfTXNLUEk5YzFjSGdLVlZZbWZCcHI2eVlIQkJKdkxrZWtoQmtnLUlsRnc1NWppTUdrTEtyRmxpb3Nvenk3S1dLQlhQakQ2QkpfZ1h1SDhWcFNVNElFREFOd1pkMmNFTzRRdVNWekdkQVJyT241Q0w1TGR3Zm9idllPOXVzd2RYNTRaNEVhUFA2WmxmcklxSFFDbGY0SQ?oc=5
 
-- Food safety raids across Thrissur markets in Keralam; 80 kg of stale fish destroyed - The Hindu
-  Food safety raids across Thrissur markets in Keralam;
-  🔗 https://news.google.com/rss/articles/CBMi4gFBVV95cUxQYldmOTRJY3VsTlRfVHpNUE91aXZMTkEzMWluUXJCaUx0NU9YVDg2QmZSQ3FtaVZUS2NBbk5kbmxES0g1SGNPOTRpckdrbV92MENTR25pcll3ejJZV3lQTGNqZEtfQVJVTzdkY0QyZ19MX052ekRkbHAtZ0xjSjlMX2toN3pRcmo2ZXh3RzNNZktONHJRc05JS3dKZi1oR3Fyc3FFV3hNRm5fOWY3RUhDRWNqNmxua29sR1FTOVIySHU1dHVWVUR0cmNBZnlQaWFFb0dHa2dzbTlJdG1aTy1ic2l30gHoAUFVX3lxTE1HZHZCVi1KQ3pFNzAzRXJaTTNPalByUWMyM2IyZHBnTmlRamdIblAwZlFKSFZHbmhpVlVWa29pU19VcFlEZGh0ZlotcXEwaVFGQS11R0VybW1VWU5vNHhxRHlaTlJBMi0zOGlienBfcFd0LUNPR2RlVVo4RkRhQTBnM28yU25wNGZzbVh6QTlzX19fY1pXVlhZaDVjbXZJTjRPazRZNHRzMjZKOUFmZUR4aUx2N1YtdWxXaTM5eVFYSlB0SXdYSjZ4RnhNWWtERHB5UVNRMi1aY2JGQ3JxSVFCR1B1ZUhUNzc?oc=5
+- Big Short’s Michael Burry places a bet on UK housing
+  Investor Michael Burry has bought shares in Barratt Redrow. He cited Britain's housing shortage and the challenge of building homes. Homebuilders have struggled under higher construction costs.
+  🔗 https://economictimes.indiatimes.com/markets/us-stocks/news/big-shorts-michael-burry-places-a-bet-on-uk-housing/articleshow/137031581.cms
 
 - Carlyle-backed Quest Global files for $1.2 billion IPO
   Quest Global has filed draft papers with India's market regulator to raise up to Rs 10,766 crore. The issue comprises a fresh share sale and an offer for sale by existing investors. The engineering services provider plans to use fresh proceeds
@@ -136,29 +140,37 @@
   Dow, S&amp;P 500 and Nasdaq gained between 0.53% and 0.70%. Communication services led gains and semiconductor shares were mixed.
   🔗 https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-open-higher-as-us-china-trade-truce-brings-christmas-cheer/articleshow/137019335.cms
 
-- US Stock Market Highlights: US stocks end higher on Christmas Eve as trade optimism lifts Wall Street
-  
-  🔗 https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-us-stock-market-futures-us-china-trade-truce-santa-claus-rally-nvidia-micron-intel-ai-stocks-treasury-yields-inflation-news-24th-december-2026/liveblog/137018010.cms
+- Trump turns heat on US firms sending jobs overseas, India's $100-billion GCC sector in focus - Moneycontrol.com
+  " target="_blank">Trump turns heat on US firms
+  🔗 https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWnhIMlVHZUxHY2JTLXZUM1plZnVoZFJZTTBlcXFRVktfOWduMlk4bmhUOVIyTXE0NlFqVUNYSTZVSWk4UUo2cEptOTZxNEl2UElSN1N4bDdFQUdoMmZwM2QwX2lnSkFJM09PTjREWEhFejFXbXdSRy0zbV9xT25wbzU0ZnFmTkNLSnVWSVRZRXd2U0FBOWpob19STy1JaFVNN2JsblBjNExLWnYwZjdEYVlQMGZ1UzZPX19SQ3V4b3dLMHhXWnVVbTc3THRoMFV6QlNtVGJkNDJqOVJvY3JmYdIB5gFBVV95cUxNTERHd09UX2t3REtoNW9KR2RzNFVkLUFXejBpSUwtUUN2Zno3N0c4aFZiU2JEektwdTRzUTk5MGZpWWZBcXlnVDFDa3lJX3llM05lbEF3UGppWUE0dy1JUkJrcjJrWEM1dlQ5ZTg2YW5BUmZlMFVJOU15RlFzSXVNQWRPNUZUMXNEWjNjak1wUzh0MkQxMi1vNWp6WjBJWW5QejZKMUJWZWJQdTVEX1ZzM2RhSktWbktSeFZxdk9OUWRxYkhhWm9CNzdZWnE2NzBaLWpNdW5SN05xYXpaWWJUXzFqMWczZw?oc=5
+
+- 'I Was Promoting Indian Carpets': PM's 'Enemy' Retort To Priyanka Gandhi's Reel - NDTV
+  'I Was Promoting Indian Carpets':
+  🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxQZU5tWDRzX3FZS0ZFb285dWV3Z3czTzlkT1FFenRnOUVObnRVZnlMSDlnOG12UlQ3amUwWUtfa3FtdWF4NmlrUWZpZUx0blBnX2Z6T3U1a2d4SG83dldsV2tRZkhldDFUZ0x2MktBeFcwYlgtSkRkWDYwakx4dUkwUGNvSUQwVkpjSkxFOUJMUE5KR0Izb1Rva0ZqTFpZYk1mRENtcVBRV1NRV3RldWdGWnhCOE7SAbwBQVVfeXFMT2pqUWk0d19SamhWMlVXWkF6RThidm0wMnNyTmlza05ZUXFTU1JwT2ZhYVdHS3p2eEhBUU1LZlhoM1ZQTU9BUjZXUmdSX1JaRW5jUzJIaDJGWUlBN1FwbnZDU1prWm55MW9RMVRQdHFoSVBLQ1J4UVNyWlpyTVZNUWNvWDgtUEgzOHFQYlRja0pHWWhoUUtILVd6N1U0RWh4Y2NXaXNxMmZFSV9sZzRMb0ttcWFyMDNhM1QwSjk?oc=5
+
+- How Trump’s 45-day jobs review could affect India’s GCC sectors and IT professionals - The Financial Express
+  How Trump’s 45-day jobs review could affect India
+  🔗 https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUjBlXzk3emJEWnNBMnRZb1Z6ZTRvd2VjZ0U4REJ4dnZMUm5BVmdiNGJPT19HSi1iYm5fQU92ckpQRmJ1NkhmWjlNTnRBZVQ4Nzh0TnEza1h2RWNXOHhKcmZwMVhpSVV3c3RRODM4VlY0cmgzdHF1WkVCVHE5dW9CRk1tUzRmLVBLUV9raWVuNlNSTmk4TFg2ZHJLYktGYW10VFNITERWTFA2dTBmR1pJQmg2bFNTOWhhZUhTMU9qelItcmJiTjkxR21Obk9fbElXWElPcjRpbTZZc2vSAeIBQVVfeXFMT29yM19kVkJzZHVmOUhiRE5waGIyLTBvWWtkWV9vTjJQM1pxUVhfclAwSUJUNm01QnBDa2UxTmdxYlVNc2o4U1BCRVZpZVhkWDNmLXBSMjNlTHZ6dlQzOVZmc1dwb3JUSWMyaUdoY1VZUVZIRTcwTUdjbU40VkR3cFNYbFF4cTM0ZlJ5ZF9DNm9XejhWS2pSRlIza2NpcUxyXzZpa3dzd1RxTm84bVRTTld6Y0R5QXhqMTBONGxsYkRINVpBNkpxR0VTMEUxNTJlM05nckhzMnJ0NzlmQWIyQnh3dw?oc=5
+
+- "Can Deport": Canada Warns Citizens Against Joining Anti-Government Protests In India - NDTV
+  "Can Deport": Canada Warns Citizens
+  🔗 https://news.google.com/rss/articles/CBMiwAFBVV95cUxQME1YYmUzS2hGWnRuLWdVbTgzVjF4MWpLVUVkcTY5UVpFUVBISWU2MFFzSWdHclV4RDVlb3I0VWR6UW1PS2NHd2JzbnZWXzF0QXA1MGRYcHlkeThQNXgxVjU5ajZlNE9MZU5KUEF3Q3YtV2kwY2dPYV85M3ZpbDZ3bktHUnFDTkdVNnBZeGk2SFpZWEZUXzRuRHVPYVFkMVNRa3V4V1ZhRDRjUkp0djBIVUU1TzdQMV9IelIybTZWSjnSAcgBQVVfeXFMTkRDdzYzbUloMjB5Wm5UX1dwbUtDamY0TFpxTnd2UGM3ZFhxcXJDRnZOTk9tcGRfaEtJZGFvYW9uRjJnRWNYWXVYQzhIRXBuQ2RoVGhaQkZvcC13ZlRPX015bWk4R01pZ2tqTzlkM0JGb3g4RTdET1hkQ3Y2bEozZ2JXWmVBeXNfb09Hc2dYZ2gtNk5ScXJib0RVdzZXbGtnM3lNWnUwekRoTzg1NWV2R0J0RE1pMFFpa1ZnX3NhLWpFRGhsYnN0VTU?oc=5
 
 - Foreigners barred from protests, strikes and marches against government - The Indian Express
   The Indian Express reports that the government has banned
   🔗 https://news.google.com/rss/articles/CBMi2gFBVV95cUxQT3d6NU4zakZ6R0VidXZFazFUNWI3Znh3c2oydTVmLWl6eFk3MmV4dmdUbXVweHRvRmVMNVJtRFY3cTB0OWdmRmhYbmw2bk9Pb2xaZjVfcFF1WTcyb2djczNJTWgtSURyUjJsMnQtbVpzc0pYN2FEMjlwcnNUcWM2ZTMwUENJTlpTTjdZNjNQUldmZ0VOWmpmcTRwX1F6LTFqUmVEUy1td1BWRkpSdUZBRWsyeTJldDhWRi1uMFB1SDI0S3JFcG1XdGdsYWs3T2dreUVSaU9qQ2JHd9IB4AFBVV95cUxPRWtOdnpRN2MtLXluVXRONE5VbV9EWEZpUWJzVlZScm8wM0NqdU5TYkQzcDlRbFBZTldvM1FLSFJTRUpJazl6dF9STzNsTldTc2syVzU2MzNlUU1TaTNYQmo5WEtfMFE1TmFHTlpKYVJNVk1TcU1jSUctYjNZVmxHOEFlMTViYS0xYWItOG52RWplTnFXMXFMUG4zcGhsMHF2TXhLS3padjE4SVB3U2F5WkhlV01BblZIYTdLZklJNEd2bHBZZHVZeHFyR1pPazR4Sk1vMnA3NHJldS1fa2dfTw?oc=5
 
-- Former Bangladesh PM Sheikh Hasina plans to end exile in India, return home on Dec. 26 - The Hindu
-  Former Bangladesh PM Sheikh Hasina plans to end exile in India, return home
-  🔗 https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMEY2OTZqZnlFRFllWnBJQzdPTEpSelhGa2l4bjgwX3VhdTF4SWJNbE5XT1dHRk9MUWZiSXhrNy1hYzY1QWxlcDdCZnFsamoxajRpcFlVb0xmclVTYklhaTRtUndiaG9MbHowU2UyREFDX180QWdZd0RQbzBJNDdUSnozY25LTUlrTFMwUF9GcVAyQk9waVZOVUdLMUpub2RHSkp0a0pObzZuNUQydlJlNmNJSVBqWEttc3FTcjVYM1JBX1F5Y1dXT29tMkNkNWNCSjZXNERjSlbSAd8BQVVfeXFMUHNvM2tCNHFGYzQtQUQ5Tm9ZLTFBUHlwQzdjM1ZJT0pmVmtEMVU4LW1hMVpSUHBfcDNERDZKcVpGMTRkYTU5cHhmZlJuV2FPTkZkRFFXNldFQ0JRWDBPbHNSSVJMU3pwNGRzYU53czZBOXNpcWhNVm02OTE2MzNYYV9KbWpYMVR6X1BObFN1bVZiLWZPTVNNLURvUHNmaUl3ZFhGcEpHMk9odDJDTFFraFF6NFA1THluX1NrWlJXb0FZT09SQTRldU91azFNdVBWYndCZlhfdzRTYjNyTEdYTQ?oc=5
+- Instant Help’s 2027 Chores, Scripbox Files DRHP & More
+  Instant Help’s 2027 Chores, Scripbox Files DRHP &amp; More.
+  🔗 https://inc42.com/buzz/instant-helps-2027-chores-scripbox-files-drhp-more/
 
-- Upcoming Citroen launches in India in 2027 - Autocar India
-  Citroen to launch
-  🔗 https://news.google.com/rss/articles/CBMikAFBVV95cUxQdV9iMkNZbHA2NkpKRzZKU3E2Tk1HZ3dLR3R4WC1La0M1SG1haGxmVHJYdjB4MExWRGRCbUVUQk5vWDRVY05NY1l4ZU1hQTRIV2FvSmNMQzczLTlNTmF0d3NfaXpvdEF1ZGtHYVBOVWlHRk5WTnlDTEFKc3Y0UUkya0R2NmR6eWItc1lrcXRtaGnSAZYBQVVfeXFMTmNsUXFiWHFDWU9seDJIeHdZSmJDd180ZE9ZQk5iU1h0TFdYOEVMY0t1R1JsOHlCRmh0Y2NuNUZSV3YxUy1jcDdObDF4S2tOYWhLblpZSGN0U3ZGWTdFemVvV183YW5SS2lkN2dNcjhYeGl1Mm1Ta1ViYVRvenY2N1ZOYlFnVFVBUW05MDFFVkxSbkFEMlpB?oc=5
+- Delhi Police’s EoW Arrests FashionAndYou Cofounder Rahul Narvekar
+  The Economic Offences Wing (EoW) of the Delhi Police has reportedly arrested FashionAndYou (now defunct) cofounder Rahul Narvekar.
+  🔗 https://inc42.com/buzz/delhi-polices-eow-arrests-fashionandyou-cofounder-rahul-narvekar/
 
-- India-Bangladesh tensions simmer as Hasina signals bid to return - BBC
-  India-Bangladesh tensions simmer
-  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UMUtRcTZDT1FIYWtWeTlFank2b0k5bldCTUVaNFNNY1RRQ3g5bDVYRUNqZV92RndNaGxsQWY5Y3BMVGZ3dVdaN2xYaDUzSmRMYnNaQzJmcXlhTzg?oc=5
-
-- India news: Dense fog descends over New Delhi - DW.com
-  India news: Dense fog
-  🔗 https://news.google.com/rss/articles/CBMihwFBVV95cUxQY29idXZEbmJ3Q1FTMVVYRFlmbHBDZ1Bwb2tPaHpuX2hqTFc3RjI4bDl3T3BLMTNLdURPVlVGSmwtMVBiOGJ3c2lXSWV2UThCeU5NSldiclZDNC1mMDFJaU02Tm5tS3dkWGhlMHpaSWdOSm5Bdk9pYm9fMGtJa1JKaFlMSkVNUUU?oc=5
+- CloudSEK CEO Alleges AI-Driven Attack Campaign After Exposing Ransomware Group
+  Cybersecurity platform CloudSEK has claimed that ransomware group WhiteArmor has launched an AI-driven cyberattack campaign.
+  🔗 https://inc42.com/buzz/cloudsek-ceo-alleges-ai-driven-attack-campaign-after-exposing-ransomware-group/
 
 - Beyond Drones And Warehouses: Where India’s Physical AI Opportunity Lies
   India’s physical AI opportunity could reach $8.8 Bn by 2030, but startup funding remains concentrated in drones and warehouse robotics.
@@ -168,57 +180,45 @@
   The Ministry of Electronics and Information Technology (MeitY) has flagged potential liability gaps around AI agents.
   🔗 https://inc42.com/buzz/meity-proposes-rules-for-ai-agents-making-payments-sharing-data/
 
-- Will Instant Househelp Get Its House In Order In 2027?
-  India’s app-driven instant home-services market has spent 2026 establishing something that the broader home services industry has struggled to achieve.
-  🔗 https://inc42.com/features/indias-10-min-househelp-race-the-profitability-test-for-2027/
+- Trump turns heat on US firms sending jobs overseas, India's $100-billion GCC sector in focus - Moneycontrol.com
+  " target="_blank">Trump turns heat on US firms
+  🔗 https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWnhIMlVHZUxHY2JTLXZUM1plZnVoZFJZTTBlcXFRVktfOWduMlk4bmhUOVIyTXE0NlFqVUNYSTZVSWk4UUo2cEptOTZxNEl2UElSN1N4bDdFQUdoMmZwM2QwX2lnSkFJM09PTjREWEhFejFXbXdSRy0zbV9xT25wbzU0ZnFmTkNLSnVWSVRZRXd2U0FBOWpob19STy1JaFVNN2JsblBjNExLWnYwZjdEYVlQMGZ1UzZPX19SQ3V4b3dLMHhXWnVVbTc3THRoMFV6QlNtVGJkNDJqOVJvY3JmYdIB5gFBVV95cUxNTERHd09UX2t3REtoNW9KR2RzNFVkLUFXejBpSUwtUUN2Zno3N0c4aFZiU2JEektwdTRzUTk5MGZpWWZBcXlnVDFDa3lJX3llM05lbEF3UGppWUE0dy1JUkJrcjJrWEM1dlQ5ZTg2YW5BUmZlMFVJOU15RlFzSXVNQWRPNUZUMXNEWjNjak1wUzh0MkQxMi1vNWp6WjBJWW5QejZKMUJWZWJQdTVEX1ZzM2RhSktWbktSeFZxdk9OUWRxYkhhWm9CNzdZWnE2NzBaLWpNdW5SN05xYXpaWWJUXzFqMWczZw?oc=5
 
-- Zouk Raises ₹135 Cr To Expand Offline Presence
-  Vegan bags and lifestyle brand Zouk has raised ₹135 Cr ($14.5 Mn) in Series C funding round.
-  🔗 https://inc42.com/buzz/zouk-raises-%e2%82%b9135-cr-to-expand-offline-presence/
+- 'I Was Promoting Indian Carpets': PM's 'Enemy' Retort To Priyanka Gandhi's Reel - NDTV
+  'I Was Promoting Indian Carpets':
+  🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxQZU5tWDRzX3FZS0ZFb285dWV3Z3czTzlkT1FFenRnOUVObnRVZnlMSDlnOG12UlQ3amUwWUtfa3FtdWF4NmlrUWZpZUx0blBnX2Z6T3U1a2d4SG83dldsV2tRZkhldDFUZ0x2MktBeFcwYlgtSkRkWDYwakx4dUkwUGNvSUQwVkpjSkxFOUJMUE5KR0Izb1Rva0ZqTFpZYk1mRENtcVBRV1NRV3RldWdGWnhCOE7SAbwBQVVfeXFMT2pqUWk0d19SamhWMlVXWkF6RThidm0wMnNyTmlza05ZUXFTU1JwT2ZhYVdHS3p2eEhBUU1LZlhoM1ZQTU9BUjZXUmdSX1JaRW5jUzJIaDJGWUlBN1FwbnZDU1prWm55MW9RMVRQdHFoSVBLQ1J4UVNyWlpyTVZNUWNvWDgtUEgzOHFQYlRja0pHWWhoUUtILVd6N1U0RWh4Y2NXaXNxMmZFSV9sZzRMb0ttcWFyMDNhM1QwSjk?oc=5
 
-- A Look At IPO-Bound Acko’s Board Room & Captable
-  Acko became the latest unicorn to join the long list of Indian startups making a beeline to the bourses.
-  🔗 https://inc42.com/buzz/a-look-at-ipo-bound-ackos-board-room-captable/
+- How Trump’s 45-day jobs review could affect India’s GCC sectors and IT professionals - The Financial Express
+  How Trump’s 45-day jobs review could affect India
+  🔗 https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUjBlXzk3emJEWnNBMnRZb1Z6ZTRvd2VjZ0U4REJ4dnZMUm5BVmdiNGJPT19HSi1iYm5fQU92ckpQRmJ1NkhmWjlNTnRBZVQ4Nzh0TnEza1h2RWNXOHhKcmZwMVhpSVV3c3RRODM4VlY0cmgzdHF1WkVCVHE5dW9CRk1tUzRmLVBLUV9raWVuNlNSTmk4TFg2ZHJLYktGYW10VFNITERWTFA2dTBmR1pJQmg2bFNTOWhhZUhTMU9qelItcmJiTjkxR21Obk9fbElXWElPcjRpbTZZc2vSAeIBQVVfeXFMT29yM19kVkJzZHVmOUhiRE5waGIyLTBvWWtkWV9vTjJQM1pxUVhfclAwSUJUNm01QnBDa2UxTmdxYlVNc2o4U1BCRVZpZVhkWDNmLXBSMjNlTHZ6dlQzOVZmc1dwb3JUSWMyaUdoY1VZUVZIRTcwTUdjbU40VkR3cFNYbFF4cTM0ZlJ5ZF9DNm9XejhWS2pSRlIza2NpcUxyXzZpa3dzd1RxTm84bVRTTld6Y0R5QXhqMTBONGxsYkRINVpBNkpxR0VTMEUxNTJlM05nckhzMnJ0NzlmQWIyQnh3dw?oc=5
 
-- Foreigners barred from protests, strikes and marches against government - The Indian Express
-  The Indian Express reports that the government has banned
-  🔗 https://news.google.com/rss/articles/CBMi2gFBVV95cUxQT3d6NU4zakZ6R0VidXZFazFUNWI3Znh3c2oydTVmLWl6eFk3MmV4dmdUbXVweHRvRmVMNVJtRFY3cTB0OWdmRmhYbmw2bk9Pb2xaZjVfcFF1WTcyb2djczNJTWgtSURyUjJsMnQtbVpzc0pYN2FEMjlwcnNUcWM2ZTMwUENJTlpTTjdZNjNQUldmZ0VOWmpmcTRwX1F6LTFqUmVEUy1td1BWRkpSdUZBRWsyeTJldDhWRi1uMFB1SDI0S3JFcG1XdGdsYWs3T2dreUVSaU9qQ2JHd9IB4AFBVV95cUxPRWtOdnpRN2MtLXluVXRONE5VbV9EWEZpUWJzVlZScm8wM0NqdU5TYkQzcDlRbFBZTldvM1FLSFJTRUpJazl6dF9STzNsTldTc2syVzU2MzNlUU1TaTNYQmo5WEtfMFE1TmFHTlpKYVJNVk1TcU1jSUctYjNZVmxHOEFlMTViYS0xYWItOG52RWplTnFXMXFMUG4zcGhsMHF2TXhLS3padjE4SVB3U2F5WkhlV01BblZIYTdLZklJNEd2bHBZZHVZeHFyR1pPazR4Sk1vMnA3NHJldS1fa2dfTw?oc=5
-
-- Former Bangladesh PM Sheikh Hasina plans to end exile in India, return home on Dec. 26 - The Hindu
-  Former Bangladesh PM Sheikh Hasina plans to end exile in India, return home
-  🔗 https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMEY2OTZqZnlFRFllWnBJQzdPTEpSelhGa2l4bjgwX3VhdTF4SWJNbE5XT1dHRk9MUWZiSXhrNy1hYzY1QWxlcDdCZnFsamoxajRpcFlVb0xmclVTYklhaTRtUndiaG9MbHowU2UyREFDX180QWdZd0RQbzBJNDdUSnozY25LTUlrTFMwUF9GcVAyQk9waVZOVUdLMUpub2RHSkp0a0pObzZuNUQydlJlNmNJSVBqWEttc3FTcjVYM1JBX1F5Y1dXT29tMkNkNWNCSjZXNERjSlbSAd8BQVVfeXFMUHNvM2tCNHFGYzQtQUQ5Tm9ZLTFBUHlwQzdjM1ZJT0pmVmtEMVU4LW1hMVpSUHBfcDNERDZKcVpGMTRkYTU5cHhmZlJuV2FPTkZkRFFXNldFQ0JRWDBPbHNSSVJMU3pwNGRzYU53czZBOXNpcWhNVm02OTE2MzNYYV9KbWpYMVR6X1BObFN1bVZiLWZPTVNNLURvUHNmaUl3ZFhGcEpHMk9odDJDTFFraFF6NFA1THluX1NrWlJXb0FZT09SQTRldU91azFNdVBWYndCZlhfdzRTYjNyTEdYTQ?oc=5
-
-- Upcoming Citroen launches in India in 2027 - Autocar India
-  Citroen to launch
-  🔗 https://news.google.com/rss/articles/CBMikAFBVV95cUxQdV9iMkNZbHA2NkpKRzZKU3E2Tk1HZ3dLR3R4WC1La0M1SG1haGxmVHJYdjB4MExWRGRCbUVUQk5vWDRVY05NY1l4ZU1hQTRIV2FvSmNMQzczLTlNTmF0d3NfaXpvdEF1ZGtHYVBOVWlHRk5WTnlDTEFKc3Y0UUkya0R2NmR6eWItc1lrcXRtaGnSAZYBQVVfeXFMTmNsUXFiWHFDWU9seDJIeHdZSmJDd180ZE9ZQk5iU1h0TFdYOEVMY0t1R1JsOHlCRmh0Y2NuNUZSV3YxUy1jcDdObDF4S2tOYWhLblpZSGN0U3ZGWTdFemVvV183YW5SS2lkN2dNcjhYeGl1Mm1Ta1ViYVRvenY2N1ZOYlFnVFVBUW05MDFFVkxSbkFEMlpB?oc=5
-
-- India-Bangladesh tensions simmer as Hasina signals bid to return - BBC
-  India-Bangladesh tensions simmer
-  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UMUtRcTZDT1FIYWtWeTlFank2b0k5bldCTUVaNFNNY1RRQ3g5bDVYRUNqZV92RndNaGxsQWY5Y3BMVGZ3dVdaN2xYaDUzSmRMYnNaQzJmcXlhTzg?oc=5
-
-- India news: Dense fog descends over New Delhi - DW.com
-  India news: Dense fog
-  🔗 https://news.google.com/rss/articles/CBMihwFBVV95cUxQY29idXZEbmJ3Q1FTMVVYRFlmbHBDZ1Bwb2tPaHpuX2hqTFc3RjI4bDl3T3BLMTNLdURPVlVGSmwtMVBiOGJ3c2lXSWV2UThCeU5NSldiclZDNC1mMDFJaU02Tm5tS3dkWGhlMHpaSWdOSm5Bdk9pYm9fMGtJa1JKaFlMSkVNUUU?oc=5
+- "Can Deport": Canada Warns Citizens Against Joining Anti-Government Protests In India - NDTV
+  "Can Deport": Canada Warns Citizens
+  🔗 https://news.google.com/rss/articles/CBMiwAFBVV95cUxQME1YYmUzS2hGWnRuLWdVbTgzVjF4MWpLVUVkcTY5UVpFUVBISWU2MFFzSWdHclV4RDVlb3I0VWR6UW1PS2NHd2JzbnZWXzF0QXA1MGRYcHlkeThQNXgxVjU5ajZlNE9MZU5KUEF3Q3YtV2kwY2dPYV85M3ZpbDZ3bktHUnFDTkdVNnBZeGk2SFpZWEZUXzRuRHVPYVFkMVNRa3V4V1ZhRDRjUkp0djBIVUU1TzdQMV9IelIybTZWSjnSAcgBQVVfeXFMTkRDdzYzbUloMjB5Wm5UX1dwbUtDamY0TFpxTnd2UGM3ZFhxcXJDRnZOTk9tcGRfaEtJZGFvYW9uRjJnRWNYWXVYQzhIRXBuQ2RoVGhaQkZvcC13ZlRPX015bWk4R01pZ2tqTzlkM0JGb3g4RTdET1hkQ3Y2bEozZ2JXWmVBeXNfb09Hc2dYZ2gtNk5ScXJib0RVdzZXbGtnM3lNWnUwekRoTzg1NWV2R0J0RE1pMFFpa1ZnX3NhLWpFRGhsYnN0VTU?oc=5
 
 - Foreigners barred from protests, strikes and marches against government - The Indian Express
   The Indian Express reports that the government has banned
   🔗 https://news.google.com/rss/articles/CBMi2gFBVV95cUxQT3d6NU4zakZ6R0VidXZFazFUNWI3Znh3c2oydTVmLWl6eFk3MmV4dmdUbXVweHRvRmVMNVJtRFY3cTB0OWdmRmhYbmw2bk9Pb2xaZjVfcFF1WTcyb2djczNJTWgtSURyUjJsMnQtbVpzc0pYN2FEMjlwcnNUcWM2ZTMwUENJTlpTTjdZNjNQUldmZ0VOWmpmcTRwX1F6LTFqUmVEUy1td1BWRkpSdUZBRWsyeTJldDhWRi1uMFB1SDI0S3JFcG1XdGdsYWs3T2dreUVSaU9qQ2JHd9IB4AFBVV95cUxPRWtOdnpRN2MtLXluVXRONE5VbV9EWEZpUWJzVlZScm8wM0NqdU5TYkQzcDlRbFBZTldvM1FLSFJTRUpJazl6dF9STzNsTldTc2syVzU2MzNlUU1TaTNYQmo5WEtfMFE1TmFHTlpKYVJNVk1TcU1jSUctYjNZVmxHOEFlMTViYS0xYWItOG52RWplTnFXMXFMUG4zcGhsMHF2TXhLS3padjE4SVB3U2F5WkhlV01BblZIYTdLZklJNEd2bHBZZHVZeHFyR1pPazR4Sk1vMnA3NHJldS1fa2dfTw?oc=5
 
-- Former Bangladesh PM Sheikh Hasina plans to end exile in India, return home on Dec. 26 - The Hindu
-  Former Bangladesh PM Sheikh Hasina plans to end exile in India, return home
-  🔗 https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMEY2OTZqZnlFRFllWnBJQzdPTEpSelhGa2l4bjgwX3VhdTF4SWJNbE5XT1dHRk9MUWZiSXhrNy1hYzY1QWxlcDdCZnFsamoxajRpcFlVb0xmclVTYklhaTRtUndiaG9MbHowU2UyREFDX180QWdZd0RQbzBJNDdUSnozY25LTUlrTFMwUF9GcVAyQk9waVZOVUdLMUpub2RHSkp0a0pObzZuNUQydlJlNmNJSVBqWEttc3FTcjVYM1JBX1F5Y1dXT29tMkNkNWNCSjZXNERjSlbSAd8BQVVfeXFMUHNvM2tCNHFGYzQtQUQ5Tm9ZLTFBUHlwQzdjM1ZJT0pmVmtEMVU4LW1hMVpSUHBfcDNERDZKcVpGMTRkYTU5cHhmZlJuV2FPTkZkRFFXNldFQ0JRWDBPbHNSSVJMU3pwNGRzYU53czZBOXNpcWhNVm02OTE2MzNYYV9KbWpYMVR6X1BObFN1bVZiLWZPTVNNLURvUHNmaUl3ZFhGcEpHMk9odDJDTFFraFF6NFA1THluX1NrWlJXb0FZT09SQTRldU91azFNdVBWYndCZlhfdzRTYjNyTEdYTQ?oc=5
+- Trump turns heat on US firms sending jobs overseas, India's $100-billion GCC sector in focus - Moneycontrol.com
+  " target="_blank">Trump turns heat on US firms
+  🔗 https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWnhIMlVHZUxHY2JTLXZUM1plZnVoZFJZTTBlcXFRVktfOWduMlk4bmhUOVIyTXE0NlFqVUNYSTZVSWk4UUo2cEptOTZxNEl2UElSN1N4bDdFQUdoMmZwM2QwX2lnSkFJM09PTjREWEhFejFXbXdSRy0zbV9xT25wbzU0ZnFmTkNLSnVWSVRZRXd2U0FBOWpob19STy1JaFVNN2JsblBjNExLWnYwZjdEYVlQMGZ1UzZPX19SQ3V4b3dLMHhXWnVVbTc3THRoMFV6QlNtVGJkNDJqOVJvY3JmYdIB5gFBVV95cUxNTERHd09UX2t3REtoNW9KR2RzNFVkLUFXejBpSUwtUUN2Zno3N0c4aFZiU2JEektwdTRzUTk5MGZpWWZBcXlnVDFDa3lJX3llM05lbEF3UGppWUE0dy1JUkJrcjJrWEM1dlQ5ZTg2YW5BUmZlMFVJOU15RlFzSXVNQWRPNUZUMXNEWjNjak1wUzh0MkQxMi1vNWp6WjBJWW5QejZKMUJWZWJQdTVEX1ZzM2RhSktWbktSeFZxdk9OUWRxYkhhWm9CNzdZWnE2NzBaLWpNdW5SN05xYXpaWWJUXzFqMWczZw?oc=5
 
-- Upcoming Citroen launches in India in 2027 - Autocar India
-  Citroen to launch
-  🔗 https://news.google.com/rss/articles/CBMikAFBVV95cUxQdV9iMkNZbHA2NkpKRzZKU3E2Tk1HZ3dLR3R4WC1La0M1SG1haGxmVHJYdjB4MExWRGRCbUVUQk5vWDRVY05NY1l4ZU1hQTRIV2FvSmNMQzczLTlNTmF0d3NfaXpvdEF1ZGtHYVBOVWlHRk5WTnlDTEFKc3Y0UUkya0R2NmR6eWItc1lrcXRtaGnSAZYBQVVfeXFMTmNsUXFiWHFDWU9seDJIeHdZSmJDd180ZE9ZQk5iU1h0TFdYOEVMY0t1R1JsOHlCRmh0Y2NuNUZSV3YxUy1jcDdObDF4S2tOYWhLblpZSGN0U3ZGWTdFemVvV183YW5SS2lkN2dNcjhYeGl1Mm1Ta1ViYVRvenY2N1ZOYlFnVFVBUW05MDFFVkxSbkFEMlpB?oc=5
+- 'I Was Promoting Indian Carpets': PM's 'Enemy' Retort To Priyanka Gandhi's Reel - NDTV
+  'I Was Promoting Indian Carpets':
+  🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxQZU5tWDRzX3FZS0ZFb285dWV3Z3czTzlkT1FFenRnOUVObnRVZnlMSDlnOG12UlQ3amUwWUtfa3FtdWF4NmlrUWZpZUx0blBnX2Z6T3U1a2d4SG83dldsV2tRZkhldDFUZ0x2MktBeFcwYlgtSkRkWDYwakx4dUkwUGNvSUQwVkpjSkxFOUJMUE5KR0Izb1Rva0ZqTFpZYk1mRENtcVBRV1NRV3RldWdGWnhCOE7SAbwBQVVfeXFMT2pqUWk0d19SamhWMlVXWkF6RThidm0wMnNyTmlza05ZUXFTU1JwT2ZhYVdHS3p2eEhBUU1LZlhoM1ZQTU9BUjZXUmdSX1JaRW5jUzJIaDJGWUlBN1FwbnZDU1prWm55MW9RMVRQdHFoSVBLQ1J4UVNyWlpyTVZNUWNvWDgtUEgzOHFQYlRja0pHWWhoUUtILVd6N1U0RWh4Y2NXaXNxMmZFSV9sZzRMb0ttcWFyMDNhM1QwSjk?oc=5
 
-- India-Bangladesh tensions simmer as Hasina signals bid to return - BBC
-  India-Bangladesh tensions simmer
-  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UMUtRcTZDT1FIYWtWeTlFank2b0k5bldCTUVaNFNNY1RRQ3g5bDVYRUNqZV92RndNaGxsQWY5Y3BMVGZ3dVdaN2xYaDUzSmRMYnNaQzJmcXlhTzg?oc=5
+- How Trump’s 45-day jobs review could affect India’s GCC sectors and IT professionals - The Financial Express
+  How Trump’s 45-day jobs review could affect India
+  🔗 https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUjBlXzk3emJEWnNBMnRZb1Z6ZTRvd2VjZ0U4REJ4dnZMUm5BVmdiNGJPT19HSi1iYm5fQU92ckpQRmJ1NkhmWjlNTnRBZVQ4Nzh0TnEza1h2RWNXOHhKcmZwMVhpSVV3c3RRODM4VlY0cmgzdHF1WkVCVHE5dW9CRk1tUzRmLVBLUV9raWVuNlNSTmk4TFg2ZHJLYktGYW10VFNITERWTFA2dTBmR1pJQmg2bFNTOWhhZUhTMU9qelItcmJiTjkxR21Obk9fbElXWElPcjRpbTZZc2vSAeIBQVVfeXFMT29yM19kVkJzZHVmOUhiRE5waGIyLTBvWWtkWV9vTjJQM1pxUVhfclAwSUJUNm01QnBDa2UxTmdxYlVNc2o4U1BCRVZpZVhkWDNmLXBSMjNlTHZ6dlQzOVZmc1dwb3JUSWMyaUdoY1VZUVZIRTcwTUdjbU40VkR3cFNYbFF4cTM0ZlJ5ZF9DNm9XejhWS2pSRlIza2NpcUxyXzZpa3dzd1RxTm84bVRTTld6Y0R5QXhqMTBONGxsYkRINVpBNkpxR0VTMEUxNTJlM05nckhzMnJ0NzlmQWIyQnh3dw?oc=5
 
-- India news: Dense fog descends over New Delhi - DW.com
-  India news: Dense fog
-  🔗 https://news.google.com/rss/articles/CBMihwFBVV95cUxQY29idXZEbmJ3Q1FTMVVYRFlmbHBDZ1Bwb2tPaHpuX2hqTFc3RjI4bDl3T3BLMTNLdURPVlVGSmwtMVBiOGJ3c2lXSWV2UThCeU5NSldiclZDNC1mMDFJaU02Tm5tS3dkWGhlMHpaSWdOSm5Bdk9pYm9fMGtJa1JKaFlMSkVNUUU?oc=5
+- "Can Deport": Canada Warns Citizens Against Joining Anti-Government Protests In India - NDTV
+  "Can Deport": Canada Warns Citizens
+  🔗 https://news.google.com/rss/articles/CBMiwAFBVV95cUxQME1YYmUzS2hGWnRuLWdVbTgzVjF4MWpLVUVkcTY5UVpFUVBISWU2MFFzSWdHclV4RDVlb3I0VWR6UW1PS2NHd2JzbnZWXzF0QXA1MGRYcHlkeThQNXgxVjU5ajZlNE9MZU5KUEF3Q3YtV2kwY2dPYV85M3ZpbDZ3bktHUnFDTkdVNnBZeGk2SFpZWEZUXzRuRHVPYVFkMVNRa3V4V1ZhRDRjUkp0djBIVUU1TzdQMV9IelIybTZWSjnSAcgBQVVfeXFMTkRDdzYzbUloMjB5Wm5UX1dwbUtDamY0TFpxTnd2UGM3ZFhxcXJDRnZOTk9tcGRfaEtJZGFvYW9uRjJnRWNYWXVYQzhIRXBuQ2RoVGhaQkZvcC13ZlRPX015bWk4R01pZ2tqTzlkM0JGb3g4RTdET1hkQ3Y2bEozZ2JXWmVBeXNfb09Hc2dYZ2gtNk5ScXJib0RVdzZXbGtnM3lNWnUwekRoTzg1NWV2R0J0RE1pMFFpa1ZnX3NhLWpFRGhsYnN0VTU?oc=5
+
+- Foreigners barred from protests, strikes and marches against government - The Indian Express
+  The Indian Express reports that the government has banned
+  🔗 https://news.google.com/rss/articles/CBMi2gFBVV95cUxQT3d6NU4zakZ6R0VidXZFazFUNWI3Znh3c2oydTVmLWl6eFk3MmV4dmdUbXVweHRvRmVMNVJtRFY3cTB0OWdmRmhYbmw2bk9Pb2xaZjVfcFF1WTcyb2djczNJTWgtSURyUjJsMnQtbVpzc0pYN2FEMjlwcnNUcWM2ZTMwUENJTlpTTjdZNjNQUldmZ0VOWmpmcTRwX1F6LTFqUmVEUy1td1BWRkpSdUZBRWsyeTJldDhWRi1uMFB1SDI0S3JFcG1XdGdsYWs3T2dreUVSaU9qQ2JHd9IB4AFBVV95cUxPRWtOdnpRN2MtLXluVXRONE5VbV9EWEZpUWJzVlZScm8wM0NqdU5TYkQzcDlRbFBZTldvM1FLSFJTRUpJazl6dF9STzNsTldTc2syVzU2MzNlUU1TaTNYQmo5WEtfMFE1TmFHTlpKYVJNVk1TcU1jSUctYjNZVmxHOEFlMTViYS0xYWItOG52RWplTnFXMXFMUG4zcGhsMHF2TXhLS3padjE4SVB3U2F5WkhlV01BblZIYTdLZklJNEd2bHBZZHVZeHFyR1pPazR4Sk1vMnA3NHJldS1fa2dfTw?oc=5
 
 - Buy HDFC Bank; target of Rs 1,850: ICICI Securities
   ICICI Securities is bullish on HDFC Bank has recommended buy rating on the stock with a target price of Rs 1,850.
@@ -249,4 +249,4 @@
   🔗 https://www.moneycontrol.com/news/technology/india-travel-trends-search-for-spiritual-destinations-surges-97-delhi-scores-highinquiries_17530161.html
 
 
-_Last updated: 2026-12-24 22:30:21 UTC_
+_Last updated: 2026-12-25 04:17:51 UTC_
