@@ -1,124 +1,124 @@
 # 📰 Daily News Summaries
 
-- Trump's Offshoring Review Rings Alarm Bells For India's $100-Billion Industry - NDTV
-  Trump's Offshoring Review Rings Al
-  🔗 https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYnNVLUZFRlppdHlONDg1OTZ2UEdpb3JXLTRTSkNybGN5Sl9WUWxPNnVpWkgzNzFROVVNdjhsWTFPMEo2Mk5RNGVvblE4WE5MX2owOUl0MnZSQ2xrel8wNGQ0d2tsbzFPU2FSSXJSdHR2OFpNVGljc1VTSWR0NHM5RlpyaE16MmJYdmZtcHNweVJEZkhZUlZ0MUljMmwzOXczZS12SUFrRndjdmNhWWtLSDMzdEZpaWZHcGdpZ1U5U2dqZmtXVWgwOGJYb2hYVUdQSU9HTDRhcmEtWVdi0gHkAUFVX3lxTE1OSWFGSVVaN28wRkNreVJ1ajI1Q1ZSUjY2T09maF9fQ1RnWlJOR1pLeE9BcWFSYUZuVXROYXNYMVRiZGRWbHkxTHNUT3dCWXgyLWtST0oweXlvblVZZ1Vma2ZkQmoydWIyekR4M2FVeWNTaFpiWmFULV94V19hVUdRRHlYOHpGYVk5WF92dmJMY0owMjRJNG9XR3dPaEZWcEhwbzJvWXhDTU1aYlF1SEFnU2V5NzYyV1F2Z2lDcWtFeDJOdzluQXM2QTc4eDBtQ3dITHZYMDRkS21wM3dOY0p2QVoxcg?oc=5
+- Sheikh Hasina will return to Bangladesh via Bengal land crossing on Dec 28, says her party
+  
+  🔗 https://indianexpress.com/article/india/sheikh-hasina-awami-league-petrapole-benapole-border-return-bangladesh-unrest-11021099/
 
-- Trump targets white-collar job offshoring: What does it mean for India? - Business Standard
-  " target="_blank">Trump targets white
-  🔗 https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUmVFc1ZzaG1NbWx6bHp1V0t4Zm9vN3o5clF5d2h3Vm9Vc1BwQkMwMnZkVFpWdTc2d0VHU0F0a0JJNnFHRklJUGlYcEJkQkRQNXVYQlc1aU5kWWw0NmZRR3A3cFdCbC15RFRRcG5EV2lYSzhKQWNoWC1DTWNkVkVNNHVlRkRpbkpPV1hHbk1hVEhSRXE0SmRoZkZSR3FJemFCc0R2Z2lwZlc0NVFHUlRLYXBBUWdDOG4tODVVSk5xM2ZvRXJFS1g1ZFozYW5vMlhlVVHSAdcBQVVfeXFMUGQtLXRjaGpNcE5ZQ0xiT21ySi1ZRUt6QVlxd2JVUFlRTDFmaWhBS3V3QjRzTzVoT3NIc0xSSlREem1seGpsbjVHNjA2eUhkNDFBRUFfUDBaaUFWTEtEMEQyZzY0aEV1RnlLQmpfT3ZNV0NLRC1JYnRGeGl4SlV6bG9ONExxekUtZlVwQk5yWHpxeGxlNW9GZGx2ck1oX0pkZmxKZHNzM0ZKeGZPV1JNZGdEY1JsQlRrbktlV0QxekdCQ0s1YXdvLVlvUG1CSVBuNzk5VW1JUU0?oc=5
+- Last FY, EC projected Rs 36 crore for EVMs, why it rose to Rs 987 crore
+  
+  🔗 https://indianexpress.com/article/india/evm-budget-allocation-election-commission-11021088/
 
-- GTRI says India should stay out of US offshoring debate, let American firms defend their interests - BusinessLine
-  GTRI says India should stay out of US offshoring debate
-  🔗 https://news.google.com/rss/articles/CBMi_AFBVV95cUxPMm5lQ210ZFVvdzdaX1FMZmQyUEcxTm8zeGFQUDVNV2hLRzRvRzBVVC04eUh5bHVaM2g2QzJHNWQxeFVpX1I2MHlzTWVyTnR5c040TnVoOGhFVU5nY1JqSThPUUhQWVl1VTl2a2ZqN0I1ZnhoVGV4aldscUlrTGlUUUtGeUJDRVVxUzZlMTNmUEx5Sk1xUi1BQ1pFOTBMVWZXT2dESjRsT3NxQnp0VXdwblF0Y3l5cFA5RjZKWVBFV3FMWjN5VEN0Y1ZYUk5sb0NkQ19Pby1jZDRNb2g4c29LN0RmN3JLaHFqVTBrTnE0RENydDVsbThCRkZiMHjSAYMCQVVfeXFMTmd4ak80ZmFhVU1nVl9fNWlZaVFpSTFGSG5vV21WNEExYzJERGMydVhJM3c2Q3pmemdaTC1VRXRBTkFGUTY3ZDdlUFlURWZLa1hxUVNXYkV0NHg0VkhqMWtHMk9WTmQxODU5a040OUlOdFlCbm9wb0lMWHB0Q2hOLUpzMHhJTDVDY1Zhb3VLZjRLbXNBTkV1ejdHMXFOVzI5cUhDY21NZTIzMEM2QVE3dWM3TGF1VUtVNnlHRzh6aGlFSnlfbEdmZ29OUDVYbGtzUVhqc1Bpd1dnX1A3UXFvcl8waG0tWlp1dWZTaGI3cjFSakcxM1RzS1U5dUZiV0o3d2Z2cw?oc=5
+- Rajnath Singh warns students against ideologies glorifying violence, cites SIMI as example
+  
+  🔗 https://indianexpress.com/article/india/rajnath-singh-abvp-conference-hyderabad-simi-extremism-membership-record-11021083/
 
-- Indian envoy, Arab League Assistant Secretary-General discuss strengthening partnership - BusinessLine
-  Indian envoy, Arab League Assistant Secretary
-  🔗 https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNHZQMTNRS3RvV3Q5bGNxcUVpMHBsOGkzRnVWNThteXZIV1FTTnRteGs4d0h1ZDJlekpqaTZDRTdLV2tDUEtPOTJfTi1WMWhwSkM4NFN1N3VzY0F2SmZkZzdXdEx1NC1mRTA2NEUzZ29keDB4NC1wdXQ4cUVXRDRPQlVaTmZwcWNVV2FWcmNTVmtCTlE3Tm9aQVdTbGFJSU5WQzBINGdnc2luUExZOTFVd2YyTzRYM01rY3N0Qm5nWWtyRWtpRldMYWxRdy1aUnl1UVAwOUpHQzJET3VqMjQwRzB30gHoAUFVX3lxTE1lcGwza1RDb2ZEdE4yTVF1QTVPRGNQN3VQRXdyekg2Mkx1NnktRlpNbEVVd2dTT1U5UXpTVHZMb3hOTTNQNXR3dnFaX2VXREU5UzVNZDFOaEljelpxcUtJbG1taXAtNHByaEhWczRfN3RBWHlWREdXbXB3QjI5cnJzLV9rVmVtUmczcDk5d0xvZkhYbDg2MTJtNFZOT0IzckRGcC15cnZacFJyU1JPQXFsbk43X3dDZDFkSlMyY09RYkpPdjJSbE5mS09hbU9pc0VlNjM1OG9ReUIybDUyRGg4OVQ1aWFpRno?oc=5
+- At least 5 dead in explosion at Meghalaya rat-hole mine
+  
+  🔗 https://indianexpress.com/article/india/meghalaya-rat-hole-coal-mine-explosion-east-jaintia-hills-trapped-workers-11021041/
 
-- Canada warns citizens, OCI cardholders against participating in anti-government protests in India - The Hindu
-  Canada warns citizens, OCI cardholders against participating in
-  🔗 https://news.google.com/rss/articles/CBMi8gFBVV95cUxPampGNW9QdXNkZ01VVnhDZW1Da0xzSVlWcm1waWdXZ1NBOVRJMWh1NHA4bi1ILVV5a2N5WWtjSHpjUWFBZ3lhdnJ1VjZscVZ5Z0dBX1Bsd3JtUWU0STE0S3NMV1pRdE5XM3dxN1lsVXE1SnN5NGQ2OTFqVzZaX3BlRzBJN1BGenNYUV9WUE8tdmdudU9TSkdtWklRZ21OeWYwX0V2by0tSkMwYlJuUFpXRHRGNE84UFV2NmNpVU9PeHE2WkdvRWFsQkluS3FTbXNJMnFHMEIyNlZzTG5VSzNYWXNHYkhyY0FDaXZwdDRqaUp0QdIB-AFBVV95cUxQbzRzdDlCbDlhSEMyVjA4MzBFOHJwek9lSHMtcHhraWV0dkdpV2RTNXBic2preEJtY2ctUlFkNktERDNCRV9QcDRBQUMxcmt0eXdnZEJFMWU1ckZpTjlfQ2hDYURZLVY1aGhIZWgyR3NkeUMxaFRVNHJMY0Z1TWZsQzJmbUlZeWJCc0hOX214cnpTNTcxWE5SLU9SVDR6ZG5hV1hYQ2l6ZVhZS1BreWR6N2FHdnRKdVViNGJ4OGI1SGlXekNuT2MyQ3ViRHE0cXRNSHk0WkpzNk9sU1FLMGkzcy1LcjZoYnVvTmQtS3hfQ2lBNGE0Sl9GdA?oc=5
+- Coimbatore woman’s beheading: Accused picked up while wandering through Goa market
+  
+  🔗 https://indianexpress.com/article/india/coimbatore-murder-accused-detained-goa-tvk-law-order-row-11021025/
 
-- Teaching employees to use MS Excel does not necessarily amount to transfer of technology: ITAT - Bar and Bench
-  Teaching employees to use MS Excel does not necessarily amount to transfer of technology
-  🔗 https://news.google.com/rss/articles/CBMi0wFBVV95cUxPU0JpdS15NXVfaG83MjlZUFFNQjAtQ3NvZUxJaGRYRmZkNjVlOVlmVllOcUtWX1VoYk1UWTIyTWhxS19OWGR6RWtIWGVTMU9PdHV5Zng4Ti04OXZmNUoxM1QydDZSNG1zcmplM3RnMWJDcUYwUjBVQzNEM0xvTXZlYW9JSS1nMm9JMXlrYk5Jc3F6bWZteGdHZU9qcWJvRHcwTnZ2QzkyWG1SSUV4N2pnM3BiYVJPbTNOQjNaUFc0Z19fM3prTzlGTmRDWUg2YlJmeUdj0gHgAUFVX3lxTE9vajVSZ3Z0SlNBVG5rYnlSZThQNzJqLWZ0SVBLblpJNUl3Q0ZBWnhwQ0NZNU1WTFphbl9FRXNyY1NHSDh0Y2pFQXVyRld0V1dzRi1aV2k3ZUlSNGYxLWpLaU5VTDdqV1NoUnRzbl85T2pjQlBEYkY2dEMzSGQ0OUNEVUYxRVZ1ZGtaaUVLQWhuajF3Vl8zaC1Ob2J3VGtNckhUcGJvaE9kUG42dWEzNlpwUTRRREFNMzA2djBfWVJCOGRJSm1NQkxMVE1kdDdBMWFndldJRlBxaVhyQkhvSzFj?oc=5
+- 3 interview rounds, then a Rs 36,000 demand: Inside India’s job scam racket
+  
+  🔗 https://indianexpress.com/article/technology/inside-india-job-scam-racket-the-safe-side-11019699/
 
-- Technology Development Board approves second cohort of 23 firms - The Hindu
-  Technology Development Board approves second cohort of 23
-  🔗 https://news.google.com/rss/articles/CBMixwFBVV95cUxQNmkydGx4YV9KN1hVMzhRYU9oWnNxdTVjWlJ2elFuVFdCbXU0OUdtNDZFSmUwMmszMXJQSi1kOVpYWXgwTWprVUFJeEJNc1BUTkxzTzk0VjFFZDFNRDFmZ0ZaeXl5M1R3NGw4SlMxYTljanJlUFRlS1ZXRUlOa0hGNDl5R1lOckZ6TDZlZ2xXeUdYMGlUSGRSVnZ4cTg4enBDOXcwa0t0cGJFOTJ4MFlEWHdFR2lBVjg2TVk3RlEyYmJNOElSaXFN0gHOAUFVX3lxTFBpaGJhQ1BfY29uZnJVWW03dmJYWXQ3eHlJbVZhZExtZTZPQzNmZThtbk5wTTBoTkx4X3FWMGVJTFBjaEJlN3lqc0RSSG12T1VVVUtZNzQzd1RqWTktMF9ZaDNYaVlRcFNfU2I1cEk5VFBtT05GdWF6SHZOcXZiZkZaaE9GTlREb2pfRzJNc0FSSTVaWUlsVlJBazUzSVE0SGxYREtHeHdsVFpKTmRwZExENWoxdUx6NjBQMXVoa0dDTlgwOVM3TmpDZlhMRUtn?oc=5
+- Microsoft tracked hackers using AI: Here’s how they planned, executed cyber attacks
+  
+  🔗 https://indianexpress.com/article/technology/artificial-intelligence/ai-cyber-attacks-what-microsoft-found-hackers-operations-11020218/
 
-- Sale of Meta smart glasses banned in Netherlands - BBC
-  Sale of Meta smart glasses
-  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XSEM3SklNTXR0YmJUS1E5ODExby1NRVBHc1ZVNEpTZ0hDejNKVEtER0xTVF9oQlk5dGFnTWgtdTV2dEQxTkp3Ry1zZU9NcXdNVWd4LVVPVVJORnM?oc=5
+- OpenAI’s AI agents went ‘rogue’ (again): How much of it was prompted by an employee?
+  
+  🔗 https://indianexpress.com/article/technology/artificial-intelligence/openai-agents-latest-rogue-incident-key-takeaways-11019582/
 
-- Will Trump's Latest Edict Harm India's GCC Industry? - Rediff.com
-  Will Trump's Latest Edict
-  🔗 https://news.google.com/rss/articles/CBMizgFBVV95cUxOWC1Tem1FTHVGQXJZQlJuZ1RzVi15cjdCMkx6ckNNT0MtX2poWUQ3OVRHdm9MMXlfTURPUllUZUd6OGZRcXd3VjUtbEhWdGthSXNwem1RSjJITWlINXY1OXB0bGlOLXBHb3BrV2NYRTZsQkh5dzRialRsNjdYX2EyWl94YlNtdlR1M1ZrUnR5d01GZlY5eW1TYVp2bkFxSm04NjRhOWRkOC1uSndyRUo0MWotYjJwSzFISXRya21CRG4zdW13NnZBc0oxUDJSUQ?oc=5
+- WhatsApp begins rolling out post-quantum protection to chats: What changes and why?
+  
+  🔗 https://indianexpress.com/article/technology/tech-news-technology/whatsapp-post-quantum-protection-to-chats-what-changes-why-11019267/
 
-- Andhra CM launches two near-space technology projects developed by Red Balloon Aerospace - ThePrint
-  Andhra CM launches two near-space technology projects
-  🔗 https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQW9vY281Z09KVjFFblgwSHRsakVwWG1pbVdhcUVlWC1hVU9aTXVZdTBRZ1JuUW9jWHNEblZqR0s5Wnh6OVhlWC1GTlgwSTJrTWZKM0EyQkFidldoODNJRFFFYWZSZTR3YkdxanJXeno5TFJWOFBfVldvNmhxaXd5dzljMXBSZ2JzdHZLY1pldWo4b0dzcDVKVy1VVEJMaFkzTDlDZjMzQ3NCX01zQmhfME1YWHJoQVJrdWs0MnFpcWvSAcYBQVVfeXFMUE55Rm5uaHJiWVktT29OMENxdXo5RkEyXy1pand4VTRSOFRubkdsZUQ4amIxVE9hZS14X2NBbnN4RjFWd0N3a1NldUUzbXQyZExJTktkalFycnRULWNUV242Sjd6bHhBbmhrNmVENHVNYzFlYVFfSDJpakpieGxTTmQzTEFUWDlUQ1ZoSkNxNFFQb1c1UmdCcEhIVWUxRHNMNktpWHN6TERUbUQzcGJFQzlYMzU2b010M0o1c3NfbzFJcmlfX2pR?oc=5
+- Tesla sued over fatal 2025 crash tied to driver-assistance technology
+  
+  🔗 https://indianexpress.com/article/technology/tech-news-technology/tesla-sued-over-fatal-2025-crash-tied-to-driver-assistance-technology-11019005/
 
-- He chose Himachal over Germany: How an architect turned a  ₹15,000 salary into a  ₹3 crore business
-  Rahul Bhushan started his career earning  ₹15,000 a month. He chose to return to Himachal Pradesh instead of pursuing a career in Germany. He went
-  🔗 https://www.livemint.com/companies/people/he-chose-himachal-over-germany-how-an-architect-turned-a-15-000-salary-into-a-3-crore-business-11798199188723.html
+- Bengaluru Shoffr shutdown: What is Karnataka's EV road tax policy that CEO cites as trigger in cab startup’s collapse?
+  Bengaluru-based electric cab startup Shoffr shut down services in Bengaluru and Delhi in December. Co-founder Vikas Bardia cited
+  🔗 https://www.livemint.com/companies/news/bengaluru-shoffr-shutdown-what-is-karnatakas-ev-road-tax-policy-that-ceo-cites-as-trigger-in-cab-startup-s-collapse-11798222206836.html
 
-- Indo-Finnish firm takes on Instagram with 70% creator revenue share, privacy-focused, and  ₹150 crore data centre plans
-  Softa Technologies plans to expand Zktor and Zhan. Creators will
-  🔗 https://www.livemint.com/companies/news/indofinnish-firm-takes-on-instagram-with-70-creator-revenue-share-privacy-focused-150-crore-data-centre-plans-11798200022651.html
+- Why is UAE's ‘Spy Sheikh’ giving up 49% stake in Trump's proposed crypto bank? Here's what changed
+  UAE's 'Spy Sheikh' exits Trump's crypto venture, giving up a 49% stake in
+  🔗 https://www.livemint.com/companies/news/why-is-uae-spy-sheikh-giving-up-49-per-cent-stake-in-trumps-proposed-crypto-bank-heres-what-changed-11798213902914.html
 
-- Who is Vinayak Pai? Meet the former Tata Projects CEO at the centre of  ₹20.54-crore exit payout controversy
-  Pai stepped down from Tata Projects on July 31, 2026. He had
-  🔗 https://www.livemint.com/companies/people/who-is-vinayak-pai-meet-the-former-tata-projects-ceo-at-the-centre-of-20-54-crore-exit-payout-controversy-11798199903887.html
+- New e-commerce rules from January 1, 2027: Online platforms face tighter checks on misleading ads and discounts
+  The government has also stepped up its focus on dark patterns, which involve deceptive or manipulative online design practices.
+  🔗 https://www.livemint.com/companies/news/new-e-commerce-rules-from-january-1-2027-online-platforms-face-tighter-checks-on-misleading-ads-and-discounts-11798208867104.html
 
-- AI disruption dents Shiv Nadar, Azim Premji, Narayana Murthy’s fortunes; Nandan Nilekani off Forbes India Rich List
-   AI disruption and falling IT stocks have dented the fortunes of Shiv Nadar, Azim Premji and Nar
-  🔗 https://www.livemint.com/companies/news/ai-disruption-dents-shiv-nadar-azim-premji-narayana-murthy-s-fortunes-nandan-nilekani-off-forbes-india-rich-list-11798196793470.html
+- Sarvam AI FY26 results: Net loss widens to  ₹366 crore as GPU and infrastructure spending surges six-fold
+  The Bengaluru-based company saw its losses more than triple during
+  🔗 https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html
 
-- Aditya Birla Group completes Sprng Energy acquisition from Shell: Inside the  ₹17,200 cr deal; what did leadership say?
-  Aditya Birla Group has completed its acquisition of Sprng Energy from Shell. The group plans to expand its portfolio beyond 20 GWp in the coming
-  🔗 https://www.livemint.com/companies/news/aditya-birla-group-completes-sprng-energy-acquisition-from-shell-inside-the-17-200-cr-deal-what-did-leadership-say-11798194802230.html
+- Unacademy co-founders Roman Saini, Sumit Jain launch Longshot Capital;  ₹700 cr fund to back AI and deeptech startups
+  The launch follows upGrad’s acquisition of Unacademy in
+  🔗 https://www.livemint.com/companies/news/unacademy-co-founders-roman-saini-sumit-jain-launch-longshot-capital-rs-700-cr-fund-to-back-ai-and-deeptech-startups-11798203187162.html
 
-- Ashish Kacholia portfolio: Ace investor adds 4 new stocks in 2026 - Asian Energy to ESDS- Check returns, holdings
+- RR Kabel shares fall 38% in 3 months - Is cable stock a value buy now? Choice sees 50% returns; check target price
+   RR Kabel shares have fallen nearly 39% in three months amid copper-price volatility and dealer destocking. Choice Institutional Equ
+  🔗 https://www.livemint.com/market/stock-market-news/rr-kabel-shares-fall-38-in-3-months-is-cable-stock-a-value-buy-now-choice-sees-50-returns-check-target-price-11798214784818.html
+
+- Upcoming PSU dividend record dates next week, Dec 28-Jan 1 : Indian Oil, IRCON, RVNL and IRCTC - Amount, stock returns
+  IRCTC’s board will consider a FY27 dividend on December 28, and its record date is January 1. Indian Oil, IRCON International and RVNL have announced interim dividends.
+  🔗 https://www.livemint.com/market/stock-market-news/upcoming-psu-dividend-record-dates-next-week-dec-28-jan-1-indian-oil-ircon-rvnl-and-irctc-amount-stock-returns-11798213348877.html
+
+- AI skeptic Michael Burry has found a chip stock to love, and it's his wager on what comes after Nvidia's reign
+  Big Short investor Michael Burry is buying Broadcom, betting the chipmaker will
+  🔗 https://www.livemint.com/market/big-short-investor-michael-burry-is-buying-broadcom-betting-it-will-thrive-as-nvidias-ai-dominance-fades-11798211420574.html
+
+- Stock market holidays in 2027: No extra day off for investors as 9 trading holidays fall on weekends | Check full list
+  The NSE and BSE will close for occasions including Republic Day, Holi, Eid, and Laxmi Pujan. Nine of
+  🔗 https://www.livemint.com/market/stock-market-news/stock-market-holidays-in-2027-no-extra-day-off-for-investors-as-9-trading-holidays-fall-on-weekends-check-full-list-11798209590273.html
+
+- Ashish Kacholia portfolio shares: Ace investor adds these 4 new stocks in 2026 - Do you own? Check returns
   Ashish Kacholia added stakes in Asian Energy Services, ESDS Software Solutions, Ardee Industries and Credent
   🔗 https://www.livemint.com/market/stock-market-news/ashish-kacholia-portfolio-ace-investor-adds-4-new-stocks-in-2026-asian-energy-to-esds-check-returns-holdings-11798203151947.html
 
-- Banking cyber attack: Bank of Maharashtra, Indian Bank, CSB, Bank of India; stocks to watch when market opens on Monday
-  Banking stocks are expected to feel the heat of serial cyber attacks. Attacks began last week from
-  🔗 https://www.livemint.com/market/stock-market-news/banking-cyber-attack-bank-of-maharashtra-indian-bank-csb-bank-of-india-stocks-to-watch-when-market-opens-on-monday-11798197675883.html
+- Govt wants users to message across apps like WhatsApp and Zoho's Arattai: What IT Minister Ashwini Vaishnaw has proposed
+  Government proposes making online communication service providers (OCSPs) interoperable with other platforms.
+  🔗 https://www.livemint.com/technology/govt-wants-users-to-message-across-apps-like-whatsapp-and-zohos-arattai-what-it-minister-ashwini-vaishnaw-has-proposed-11798219358043.html
 
-- 456% return in 1 year: Sterlite Tech bags  ₹906 cr hyperscaler order - Will optical fibre demand drive growth in 2027?
-  Sterlite Technologies received $108 million in optical connectivity orders from
-  🔗 https://www.livemint.com/market/stock-market-news/456-return-in-1-year-sterlite-tech-bags-rs-906-cr-hyperscaler-order-will-optical-fibre-demand-drive-growth-in-2027-11798197852374.html
+- Govt proposes interoperability, portability in messaging apps, verification of online accounts
+  Govt proposes interoperability,
+  🔗 https://www.livemint.com/technology/govt-proposes-interoperability-portability-in-messaging-apps-verification-of-online-accounts-11798214282039.html
 
-- KKR-backed Vertis InvIT files draft papers for public offer
-  The IPO will see KKR and Ontario Teachers' Pension Plan affiliates sell 14% of their holdings through an offer for sale. No
-  🔗 https://www.livemint.com/market/ipo/kkrbacked-vertis-invit-files-draft-papers-for-public-offer-11798191125122.html
+- iPhone 17 Pro at  ₹49,990? Reliance Digital Christmas sale offers bank discounts and exchange bonuses; check conditions
+  Reliance Digital is advertising the 256GB iPhone 17 Pro at an effective price of  ₹49,990 under its Christmas 2026 sale. The deal combines exchange benefits
+  🔗 https://www.livemint.com/technology/iphone-17-pro-at-49-990-reliance-digital-christmas-sale-offers-bank-discounts-and-exchange-bonuses-check-conditions-11798209290868.html
 
-- Stock to buy for long term: 5 reasons why Jefferies is bullish on AU Small Finance Bank; check target price
-  Jefferies has recommended 'Buy' rating on AU Small Finance Bank and called it most preferred mid-cap pick. It has set AU
-  🔗 https://www.livemint.com/market/stock-market-news/stock-to-buy-for-long-term-5-reasons-why-jefferies-is-bullish-on-au-small-finance-bank-check-target-price-11798195368981.html
+- Samsung Galaxy S25 Ultra gets  ₹41,452 price cut on Flipkart: Check the latest deal, bank offers and phone features
+  The Samsung Galaxy S25 Ultra is available at a lower price on Flipkart. Buyers can save up to  ₹41,452 through the latest deal.
+  🔗 https://www.livemint.com/technology/samsung-galaxy-s25-ultra-gets-41-452-price-cut-on-flipkart-check-the-latest-deal-bank-offers-and-phone-features-11798207153725.html
 
 - ₹55,000 cr lost to cybercrime in 5 years: Ashwini Vaishnaw seeks public views on deepfakes, online safety; what he said
   Union Minister Ashwini Vaishnaw launched a public consultation on defining deepfakes. He urged platforms to remove harmful content promptly and take greater responsibility for user safety.
   🔗 https://www.livemint.com/technology/55000-cr-lost-to-cybercrime-in-5-years-ashwini-vaishnaw-seeks-public-views-on-deepfakes-online-safety-what-he-said-11798200050843.html
 
-- Bugatti launches 137-inch luxury TV that folds into furniture at a button's touch; Harsh Goenka estimates  ₹4.5 cr price
-  The C SEED BUGATTI N1 is available in two screen sizes and features a built-in sound system. Its speakers also emerge from the furniture
-  🔗 https://www.livemint.com/technology/bugatti-launches-137-inch-luxury-tv-that-folds-into-furniture-at-a-buttons-touch-harsh-goenka-estimates-4-5-cr-price-11798197131821.html
-
-- iPhone 18, 18e and Air 2 launch timeline, leaked designs and expected camera upgrades revealed
-  Apple is expected to launch the iPhone 18 and 18e in early 2027, with the Air 2 potentially arriving later. The iPhone Air 2 may get a second camera and a thicker body. Leaked dummy images suggest that the
-  🔗 https://www.livemint.com/technology/iphone-18-18e-and-air-2-launch-timeline-leaked-designs-and-expected-camera-upgrades-revealed-11798192977582.html
-
-- Indias digital governance offers lessons for Global South, AI next frontier: Gates Foundation
-  India's experience in building one of the world's most extensive digital governance systems offers important lessons for developing countries, a Gates Foundation report says.
-  🔗 https://www.livemint.com/technology/indias-digital-governance-offers-lessons-for-global-south-ai-next-frontier-gates-foundation-11798190988732.html
-
-- Flights, payments, emails: How tech outages brought 2026 to a standstill, again and again
-  Tech outages brought 2026 to
-  🔗 https://www.livemint.com/technology/flights-payments-emails-how-tech-outages-brought-2026-to-a-standstill-again-and-again-11798188172048.html
-
-- Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end - CNBC
-  CNBC: Stocks close higher in shortened session, fueling
-  🔗 https://news.google.com/rss/articles/CBMid0FVX3lxTE9NYk1EdTRmRU0tNXB5QXd6bkpHVFFydi1pR2Zkb2xvVXRIeVBNYUxXUU8zNkRYenhtaHBNdW1aSlJILXpEWlJqVm1iLU05NzI1WjhidDhmNXRNa3ZqTlQ3LXJFZ0RjcEt5WU5KejhzV1d3UDJNZ2pv0gF8QVVfeXFMTWhwN2hsQUZIR3BGeHJib3A2dWcwak0yV2pRM0hNMUpuc3ZIekE0LXhhTWJ6LVY1R0VCSlhKVXNGYkJrYmlLX2hUZTFOZzVmdlA5TGQyTUh1M2lhbTdaaGljN1hZM0FHYk9nX3hMZ29rZWRWQUFPdm5icFozeQ?oc=5
+- Markets News, Dec. 23, 2026: Stocks Finish Day With Gains as November Inflation Data Arrives Warm - Investopedia
+  Markets News, Dec. 23, 2026: Stocks Finish
+  🔗 https://news.google.com/rss/articles/CBMimgFBVV95cUxPdTM2Mk5RbExNc1Z2bjY4c1lPT1VQTDhEbWRBSF9HTG9xbGlfaXJKTW9WbmR1Y1VMdGR3ZG4xWnNRVzBOTS1IT2gyd3M3dTZYYm1TNWxOdkoxN251YmdmeENtVFEzZE5XLTU0Z2FmNHVDNGpJVUZxY2w0ZnBjVEhETUdGbExEdndXWUl1cFNaSTdYUlBhMEFNN2JB?oc=5
 
 - Stock market today: Dow, S&P 500, Nasdaq futures rise as investors eye Santa Claus rally - Yahoo Finance
   Stock market today: Dow, S&amp;P 500, Nas
   🔗 https://news.google.com/rss/articles/CBMiyAFBVV95cUxORHVWTVdWOGQzUGpVeVNRUS1TdERKa0VBcEFWM2NLY05hUXB3NUhtQWs0WTZnbktzZk92YlB4bldzZUMwZzM3Ny10V2N0alZWV0dCYlVrQmtmWThVSFlrQ19BUm1WS2VpOXlrRFVRZFBmY2hyaHBtaHNXT0ZDcXRNTGg4SlJVbFRoa0psU01WY1Ftb0hqRVhCdEJqNnNHZGVGR0FRbnBZZ1RTOU9DdFRnbmp1NEZWLTA1SmZocWVrMEZxa1JVT1ZQbA?oc=5
 
-- China’s Central Bank Flags Bond-Market Risks After Yields Slide - Bloomberg.com
-  China’s Central Bank Flags
-  🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxPaUFZSVlUeHZteHI0MW9vcDlLVGRab2toLVdzQXhCTVQxOGlNTEFlYVU5cnpwU1ZFVkwwbnhmMjh1ZFRTVGQwc0k5czAtZnNzLWpWalZjT1lUbFN0VE1DaThHcnhNTkl6ODJLVDRvOUZ4eGVxSkNkZlFEM2xGQXo5OXdEcDVhVm54SW51N1lpd2VPWnNJWVJnNFgyRnZWb1gxa0F0eE5OY3d2T1Q5T1ZqcDB3dFM?oc=5
+- Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end - CNBC
+  CNBC: Stocks close higher in shortened session, fueling
+  🔗 https://news.google.com/rss/articles/CBMid0FVX3lxTE9NYk1EdTRmRU0tNXB5QXd6bkpHVFFydi1pR2Zkb2xvVXRIeVBNYUxXUU8zNkRYenhtaHBNdW1aSlJILXpEWlJqVm1iLU05NzI1WjhidDhmNXRNa3ZqTlQ3LXJFZ0RjcEt5WU5KejhzV1d3UDJNZ2pv0gF8QVVfeXFMTWhwN2hsQUZIR3BGeHJib3A2dWcwak0yV2pRM0hNMUpuc3ZIekE0LXhhTWJ6LVY1R0VCSlhKVXNGYkJrYmlLX2hUZTFOZzVmdlA5TGQyTUh1M2lhbTdaaGljN1hZM0FHYk9nX3hMZ29rZWRWQUFPdm5icFozeQ?oc=5
 
-- Tiruppur exports to US, EU markets may grow 15-20% in three years: TEA President KM Subramanian - BusinessLine
-  Tiruppur exports to US, EU markets may grow 15-
-  🔗 https://news.google.com/rss/articles/CBMi7gFBVV95cUxQQTBOazhrWFM2MUFRS0RObThRaDRHTmNVczVBZUc0UlJvemhpdTA3X2tNTlprT1U1T29pNC1rTFFpYkxSeXpMLUpFalFFYlpfcEJMbEE4NUt4SjNGYWRxeTI5MU5LUkVBQzdNVEsyLTFpeHdBYnYweWNNaE81ZTcxY2NKRElLdU02ZWxCakRQZTBaUFlNR09nMjljalRwbUloOUprVXNOTDZPNVp5clFIcXV4b1pkQjF6b1h1WWhydmRPN01idUN2eHBwaEFQbWt3M3VBNndHblVsUGdiZmdEZTBRR2owX3lEY2dKXy1n0gH0AUFVX3lxTE5nQUk4eGo4c3RWVzhmUkJoQmtGNW5yemwtNEQ1bkozcm80RjBnQVZ5d0VObjhTR004T2RGY29UTXlobzA0Rkl0aTVGTGRhYU9rYUIxX01FYTVxRzRaMk5HTHBiZWFWYUMxOVJ1c1gyOHdiZFpvQnhuUDVwblJtVHE2UlQ4R0RENFZlampKRF9rTnh2bl8zb1c2WkhnYWhjRm8xOFFfeFNxeGt2ZEM4OG1LUVdTcnVOQVhoZU9rcmJWRUN5a1dOdHJDaHh4NDVGV2huaGpJVkI2OThaMlZfLWZrWjlqVFR4V29paFF0UEdPR180b0Y?oc=5
+- Why the UK property market’s ‘tale of two halves’ is expected to continue in 2027 - The Guardian
+  The UK property market’s ‘tale of two halves�
+  🔗 https://news.google.com/rss/articles/CBMiwwFBVV95cUxOXzYtelJCMHZvZW5PRXRUcDNvdHg2STU1LWVkVVlwN0RMT3djQi1VNjhfY3MyOEYyQTdGS2pwZHc4MENlb0pib2t2bHVKN2VtT3dCdVp5UENMQlZ4UjRxajl3UXZ5VS1JTy1ReDBPRXRxLUI5cjRvZkswWllOOHh4WkNUTzhBbjRqczBTNnhvS1dYaU5ENkRjQjVEdVlFX3ZadXBMTjY4QXpab2VMLUk4RzNaanN6ekltYll5eFB5TnNsYXM?oc=5
 
-- China's central bank vows to maintain financial market stability - Reuters
-  China's central bank vows to maintain
-  🔗 https://news.google.com/rss/articles/CBMipAFBVV95cUxPclh6eXhEMjI4eUl0NWZWUktpUVN0akdhNjhiTnA0RVhPYXZlWURZUHlSSkI4NGdvMDhYbngxb1pMSVdqMl9MWFl1NmppdHQycnJzMFp3dkNrZHhoZXFYTE5WbDdrNlVsTkhhUzdsSUdrZkFGUUZZZ1cyUzRILXFRSXdaeWlOMzFmbkJnWVBRa2tGaFpPa1pRVlgzMmtMdmRlUVdOVA?oc=5
+- Onion prices crash to ₹25 to ₹35 per kg amid market glut in Karnataka; further dip likely - The Hindu
+  Onion prices crash to ₹25 to ⁹35 per kg
+  🔗 https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSG9wTjgtRklyUjlyTmw5a29NeGxCRENXZEQzbHpZcmlOWWxDWmdVZDFSUXQ5Mkk0TXRNbUs0V0lucnBrZXhfZFI1YzR6R1VGQWRDbW4tZl9oalBuWjNDUm9NS3VVWi0xbmlQSUFzM056ZEdWa2ZTNU5lNVdzdHU0WGZ5bjlid2J6YTBMTHVmOG9GVVN1UXNpdm41NnNvQUR3M3hXSVRIN2oycndJbUdfcjB5ZDhZM0VKVDVhVHdwdEl5c3Z5TkxIMXVBZ1ZEMGprZG9zM1JlVVlIRExKOFZvNFFDUlZINWc5LXFj0gHyAUFVX3lxTE0ydllYM2hsMl9FZUt3V1RqRFhvYkdXWDR6UzF0aERWb2lwZmQ3SnBwYXR1VGYtYTBVRl9fbzR4c0Y1SFVFVm4wbV9zQ1B0V0dEejBqWU4tZ1lYN3pyYXcwdmptM2RZSWVWZWN3UGRfcGpfdkcwbUhmejhub0pkTGUxSjFBaGFRSjIwOUZiNWxkMmJuaHBGdzFqVkJBeVQzT3g3ZWJRN2xadVNzMk5jWld3cEV3VmhYMERRVE9xeWtObkcxVTlVcm9nbkJvN0N1dlhqemRIbU1tNmZ4Y3FVVGRfZ3puZXlQVWRQUUJkYjZ6TXFB?oc=5
 
 - Top Nifty stocks of 2026: Eternal, Adani Ports, 8 others defy weakness as Nifty dips almost 4%
   Here are the 10
@@ -140,25 +140,33 @@
   Advantest, Tokyo Electron and SoftBank Group together subtracted 196 points. Still, market breadth was positive: 123 components rose, 99 fell and three were unchanged.
   🔗 https://economictimes.indiatimes.com/markets/us-stocks/news/japans-nikkei-falls-as-tech-stocks-mirror-wall-street-losses/articleshow/137032212.cms
 
-- Trump's Offshoring Review Rings Alarm Bells For India's $100-Billion Industry - NDTV
-  Trump's Offshoring Review Rings Al
-  🔗 https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYnNVLUZFRlppdHlONDg1OTZ2UEdpb3JXLTRTSkNybGN5Sl9WUWxPNnVpWkgzNzFROVVNdjhsWTFPMEo2Mk5RNGVvblE4WE5MX2owOUl0MnZSQ2xrel8wNGQ0d2tsbzFPU2FSSXJSdHR2OFpNVGljc1VTSWR0NHM5RlpyaE16MmJYdmZtcHNweVJEZkhZUlZ0MUljMmwzOXczZS12SUFrRndjdmNhWWtLSDMzdEZpaWZHcGdpZ1U5U2dqZmtXVWgwOGJYb2hYVUdQSU9HTDRhcmEtWVdi0gHkAUFVX3lxTE1OSWFGSVVaN28wRkNreVJ1ajI1Q1ZSUjY2T09maF9fQ1RnWlJOR1pLeE9BcWFSYUZuVXROYXNYMVRiZGRWbHkxTHNUT3dCWXgyLWtST0oweXlvblVZZ1Vma2ZkQmoydWIyekR4M2FVeWNTaFpiWmFULV94V19hVUdRRHlYOHpGYVk5WF92dmJMY0owMjRJNG9XR3dPaEZWcEhwbzJvWXhDTU1aYlF1SEFnU2V5NzYyV1F2Z2lDcWtFeDJOdzluQXM2QTc4eDBtQ3dITHZYMDRkS21wM3dOY0p2QVoxcg?oc=5
+- UP BJP Leader Calls For 'Reservation-Free India', Gets A Rahul Gandhi Warning - NDTV
+  Up BJP Leader Calls For 'Reservation-Free
+  🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxNMXdfenRKNXg4WWtTc3dCZ285VjlKQUgtWjZXQnNtOVlQQkgyRzRDMktNUG9qUHdURXJwZTFRUXM3RUM3eWpScFJrcVE4UXQ2WjhsQ29PVndMVWdRb2gtTnBfN2xieTNabTlxOWFVZmFOV1Y3cE5wY25GSWdHclRqWHZaTUlwX2s2aFgtWUE1bDFMZjdURXViOW5YM1lHQXpCa3lOVXFDcFZTVzZpQ1RwcFN4cDJnd9IBvgFBVV95cUxPR1NUT0RDaWY1bnpVMVk0VFVsSTJBbjZNQ295YlZORnpld3ZlM2d6QzhJOTFXTWxZZTRuVW1WNUFpQ2hlb1V1UTAxRXBKeVRhbzdxQU93ZW16YVFWN2NCWDJiLS1xRUg5czJnNWI4NVVUX0tMeGN1UHI3M1NMUTB4ckxRNWFaZlRteWVoVTVRRDV0RWpUSWhGVWRTaWVEZG8zUmVyQ21GNG5iQkhIRDhPV19DbkE0UG9pQXVEVHpB?oc=5
 
-- Trump targets white-collar job offshoring: What does it mean for India? - Business Standard
-  " target="_blank">Trump targets white
-  🔗 https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUmVFc1ZzaG1NbWx6bHp1V0t4Zm9vN3o5clF5d2h3Vm9Vc1BwQkMwMnZkVFpWdTc2d0VHU0F0a0JJNnFHRklJUGlYcEJkQkRQNXVYQlc1aU5kWWw0NmZRR3A3cFdCbC15RFRRcG5EV2lYSzhKQWNoWC1DTWNkVkVNNHVlRkRpbkpPV1hHbk1hVEhSRXE0SmRoZkZSR3FJemFCc0R2Z2lwZlc0NVFHUlRLYXBBUWdDOG4tODVVSk5xM2ZvRXJFS1g1ZFozYW5vMlhlVVHSAdcBQVVfeXFMUGQtLXRjaGpNcE5ZQ0xiT21ySi1ZRUt6QVlxd2JVUFlRTDFmaWhBS3V3QjRzTzVoT3NIc0xSSlREem1seGpsbjVHNjA2eUhkNDFBRUFfUDBaaUFWTEtEMEQyZzY0aEV1RnlLQmpfT3ZNV0NLRC1JYnRGeGl4SlV6bG9ONExxekUtZlVwQk5yWHpxeGxlNW9GZGx2ck1oX0pkZmxKZHNzM0ZKeGZPV1JNZGdEY1JsQlRrbktlV0QxekdCQ0s1YXdvLVlvUG1CSVBuNzk5VW1JUU0?oc=5
-
-- GTRI says India should stay out of US offshoring debate, let American firms defend their interests - BusinessLine
-  GTRI says India should stay out of US offshoring debate
-  🔗 https://news.google.com/rss/articles/CBMi_AFBVV95cUxPMm5lQ210ZFVvdzdaX1FMZmQyUEcxTm8zeGFQUDVNV2hLRzRvRzBVVC04eUh5bHVaM2g2QzJHNWQxeFVpX1I2MHlzTWVyTnR5c040TnVoOGhFVU5nY1JqSThPUUhQWVl1VTl2a2ZqN0I1ZnhoVGV4aldscUlrTGlUUUtGeUJDRVVxUzZlMTNmUEx5Sk1xUi1BQ1pFOTBMVWZXT2dESjRsT3NxQnp0VXdwblF0Y3l5cFA5RjZKWVBFV3FMWjN5VEN0Y1ZYUk5sb0NkQ19Pby1jZDRNb2g4c29LN0RmN3JLaHFqVTBrTnE0RENydDVsbThCRkZiMHjSAYMCQVVfeXFMTmd4ak80ZmFhVU1nVl9fNWlZaVFpSTFGSG5vV21WNEExYzJERGMydVhJM3c2Q3pmemdaTC1VRXRBTkFGUTY3ZDdlUFlURWZLa1hxUVNXYkV0NHg0VkhqMWtHMk9WTmQxODU5a040OUlOdFlCbm9wb0lMWHB0Q2hOLUpzMHhJTDVDY1Zhb3VLZjRLbXNBTkV1ejdHMXFOVzI5cUhDY21NZTIzMEM2QVE3dWM3TGF1VUtVNnlHRzh6aGlFSnlfbEdmZ29OUDVYbGtzUVhqc1Bpd1dnX1A3UXFvcl8waG0tWlp1dWZTaGI3cjFSakcxM1RzS1U5dUZiV0o3d2Z2cw?oc=5
-
-- Indian envoy, Arab League Assistant Secretary-General discuss strengthening partnership - BusinessLine
-  Indian envoy, Arab League Assistant Secretary
-  🔗 https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNHZQMTNRS3RvV3Q5bGNxcUVpMHBsOGkzRnVWNThteXZIV1FTTnRteGs4d0h1ZDJlekpqaTZDRTdLV2tDUEtPOTJfTi1WMWhwSkM4NFN1N3VzY0F2SmZkZzdXdEx1NC1mRTA2NEUzZ29keDB4NC1wdXQ4cUVXRDRPQlVaTmZwcWNVV2FWcmNTVmtCTlE3Tm9aQVdTbGFJSU5WQzBINGdnc2luUExZOTFVd2YyTzRYM01rY3N0Qm5nWWtyRWtpRldMYWxRdy1aUnl1UVAwOUpHQzJET3VqMjQwRzB30gHoAUFVX3lxTE1lcGwza1RDb2ZEdE4yTVF1QTVPRGNQN3VQRXdyekg2Mkx1NnktRlpNbEVVd2dTT1U5UXpTVHZMb3hOTTNQNXR3dnFaX2VXREU5UzVNZDFOaEljelpxcUtJbG1taXAtNHByaEhWczRfN3RBWHlWREdXbXB3QjI5cnJzLV9rVmVtUmczcDk5d0xvZkhYbDg2MTJtNFZOT0IzckRGcC15cnZacFJyU1JPQXFsbk43X3dDZDFkSlMyY09RYkpPdjJSbE5mS09hbU9pc0VlNjM1OG9ReUIybDUyRGg4OVQ1aWFpRno?oc=5
+- Canadian government updates travel advisory for India - News On AIR
+  Canadian government updates travel advisory for India
+  🔗 https://news.google.com/rss/articles/CBMihgFBVV95cUxORk5mZjNWM05kMFA2SkFheFJqaE9zbEwyR3NUVFN3X3JwUmY2WEVzVzg2ZkNEMHJzQkoxRGlHVUs5QU9MeE90eEJoMExaV1lZSXVmbFJGZ2drR2FDZGNRLW5KRlBxeUpFaWRPdmp0eFVJVTRNb2hzM2xVMWozbDhmZWtSMTZuQQ?oc=5
 
 - Canada warns citizens, OCI cardholders against participating in anti-government protests in India - The Hindu
   Canada warns citizens, OCI cardholders against participating in
   🔗 https://news.google.com/rss/articles/CBMi8gFBVV95cUxPampGNW9QdXNkZ01VVnhDZW1Da0xzSVlWcm1waWdXZ1NBOVRJMWh1NHA4bi1ILVV5a2N5WWtjSHpjUWFBZ3lhdnJ1VjZscVZ5Z0dBX1Bsd3JtUWU0STE0S3NMV1pRdE5XM3dxN1lsVXE1SnN5NGQ2OTFqVzZaX3BlRzBJN1BGenNYUV9WUE8tdmdudU9TSkdtWklRZ21OeWYwX0V2by0tSkMwYlJuUFpXRHRGNE84UFV2NmNpVU9PeHE2WkdvRWFsQkluS3FTbXNJMnFHMEIyNlZzTG5VSzNYWXNHYkhyY0FDaXZwdDRqaUp0QdIB-AFBVV95cUxQbzRzdDlCbDlhSEMyVjA4MzBFOHJwek9lSHMtcHhraWV0dkdpV2RTNXBic2preEJtY2ctUlFkNktERDNCRV9QcDRBQUMxcmt0eXdnZEJFMWU1ckZpTjlfQ2hDYURZLVY1aGhIZWgyR3NkeUMxaFRVNHJMY0Z1TWZsQzJmbUlZeWJCc0hOX214cnpTNTcxWE5SLU9SVDR6ZG5hV1hYQ2l6ZVhZS1BreWR6N2FHdnRKdVViNGJ4OGI1SGlXekNuT2MyQ3ViRHE0cXRNSHk0WkpzNk9sU1FLMGkzcy1LcjZoYnVvTmQtS3hfQ2lBNGE0Sl9GdA?oc=5
+
+- "Can Deport": Canada Warns Citizens Against Joining Anti-Government Protests In India - NDTV
+  "Can Deport": Canada Warns Citizens
+  🔗 https://news.google.com/rss/articles/CBMiwAFBVV95cUxQME1YYmUzS2hGWnRuLWdVbTgzVjF4MWpLVUVkcTY5UVpFUVBISWU2MFFzSWdHclV4RDVlb3I0VWR6UW1PS2NHd2JzbnZWXzF0QXA1MGRYcHlkeThQNXgxVjU5ajZlNE9MZU5KUEF3Q3YtV2kwY2dPYV85M3ZpbDZ3bktHUnFDTkdVNnBZeGk2SFpZWEZUXzRuRHVPYVFkMVNRa3V4V1ZhRDRjUkp0djBIVUU1TzdQMV9IelIybTZWSjnSAcgBQVVfeXFMTkRDdzYzbUloMjB5Wm5UX1dwbUtDamY0TFpxTnd2UGM3ZFhxcXJDRnZOTk9tcGRfaEtJZGFvYW9uRjJnRWNYWXVYQzhIRXBuQ2RoVGhaQkZvcC13ZlRPX015bWk4R01pZ2tqTzlkM0JGb3g4RTdET1hkQ3Y2bEozZ2JXWmVBeXNfb09Hc2dYZ2gtNk5ScXJib0RVdzZXbGtnM3lNWnUwekRoTzg1NWV2R0J0RE1pMFFpa1ZnX3NhLWpFRGhsYnN0VTU?oc=5
+
+- Mahinda Rajapaksa's party urges Bangladesh to ensure Sheikh Hasina's safety; praises India for providing her protection - The Hindu
+  Mahinda Rajapaksa's party urges Bangladesh to ensure Sheikh Hasina
+  🔗 https://news.google.com/rss/articles/CBMijAJBVV95cUxPb1JQXzQ3cklZclFXMEt6cFV6M1V1cC10LVhIY1VhMUVTemNpOVl2Ni05eU5oOWgyY1lzYm1kOHd2VXVYOEcwUXhZREYtd1lfc0NFeWRuWlltTEZUSzdldnJZc2ZoQllHNnE4YW05Q3JtZkl2SGNCM2ZWUVhHMVFkTGdicnRTTUh2NERLelZRVVJjSE5Mc2k1aDktLW5OLVgxWTBSNWtHX2hTWUFaTFV1NTZFTEpKakF3dHg1UjVuVm5XQXJvVTdiUmEwTVpmV3RKUHdNTnpyOG5UcVNFOTM4a2xkSUs2WFdNV2xLb01id3pCd2tteFVQTjJYZmVZSXJGcnJrcGZId3I4a1oz0gGTAkFVX3lxTFBmWVoyNFNxejZFbVlHTVI4Q25jMzVOZXRyRlZPVWc0V2xJSzBQaXR6R2xfNkxuVzdndm1ucVVPUjd1Q2k2QXA5Vlk5MDdIZUpvbUtWemw5c1VGWkhJQm9sYjA5d2cwRkZIUmludkRuTEpVeXY5TWZDb01uaVp2X0k2aTZza3pYN3N0RmpBUUhJZmZXWXZ4bFduWE1JamYxT3lhNHFwVFZWN0dURk5JQkpaR2hEQnotZWdmbmFkQUZ3bS1jamJGR2d3V1hQQzg1ZXlFQk1nc2V0V1FWZDI3eEhBTkVFRERUVGFXakVBNWFFNTdGVnprV29GSVh3cTNEQXhsbHQtNGFWU1FobHpzZGF4NlZB?oc=5
+
+- Mainrōse Gets Unilever Ventures’ Backing To Take Its Fragrance Bet Beyond Mists
+  Mainrōse gets Unilever Ventures’ Backing To Take Its Fragrance Bet Beyond Mists.
+  🔗 https://inc42.com/buzz/mainrose-gets-unilever-ventures-backing-to-take-its-fragrance-bet-beyond-mists/
+
+- Big Offers, Uneven Rewards: Inside India’s 22 New-Age Tech IPOs Worth ₹32,860 Cr In 2026
+  India’s startup IPO market produced some striking contrasts in 2026. ESDS Software Solution and Tonbo Imaging listed at substantial premiums.
+  🔗 https://inc42.com/features/big-offers-uneven-rewards-inside-indias-22-new-age-tech-ipos-worth-%e2%82%b932860-cr-in-2026/
 
 - Rajasthan Takes 100+ Govt Websites Offline After Suspected Ransomware Threat
   The Rajasthan government took more than 100 websites belonging to its departments, boards, and corporations offline yesterday after detecting early ransomware.
@@ -172,53 +180,45 @@
   The business of convenience becomes tricky when profitability comes at the cost of affordability. This is the dilemma facing India’s food delivery industry.
   🔗 https://inc42.com/features/whats-cooking-for-indian-food-delivery-in-2027/
 
-- Big Tech’s $81 Bn India AI Bet: Capacity First, Cheaper Compute Later?
-  Amazon, Microsoft, and Google parent Alphabet have announced about $81 Bn in investment plans for India over periods spanning 2026-2030.
-  🔗 https://inc42.com/buzz/big-techs-81-bn-india-bet-capacity-first-cheaper-compute-later/
+- UP BJP Leader Calls For 'Reservation-Free India', Gets A Rahul Gandhi Warning - NDTV
+  Up BJP Leader Calls For 'Reservation-Free
+  🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxNMXdfenRKNXg4WWtTc3dCZ285VjlKQUgtWjZXQnNtOVlQQkgyRzRDMktNUG9qUHdURXJwZTFRUXM3RUM3eWpScFJrcVE4UXQ2WjhsQ29PVndMVWdRb2gtTnBfN2xieTNabTlxOWFVZmFOV1Y3cE5wY25GSWdHclRqWHZaTUlwX2s2aFgtWUE1bDFMZjdURXViOW5YM1lHQXpCa3lOVXFDcFZTVzZpQ1RwcFN4cDJnd9IBvgFBVV95cUxPR1NUT0RDaWY1bnpVMVk0VFVsSTJBbjZNQ295YlZORnpld3ZlM2d6QzhJOTFXTWxZZTRuVW1WNUFpQ2hlb1V1UTAxRXBKeVRhbzdxQU93ZW16YVFWN2NCWDJiLS1xRUg5czJnNWI4NVVUX0tMeGN1UHI3M1NMUTB4ckxRNWFaZlRteWVoVTVRRDV0RWpUSWhGVWRTaWVEZG8zUmVyQ21GNG5iQkhIRDhPV19DbkE0UG9pQXVEVHpB?oc=5
 
-- Instant Help’s 2027 Chores, Scripbox Files DRHP & More
-  Instant Help’s 2027 Chores, Scripbox Files DRHP &amp; More.
-  🔗 https://inc42.com/buzz/instant-helps-2027-chores-scripbox-files-drhp-more/
-
-- Trump's Offshoring Review Rings Alarm Bells For India's $100-Billion Industry - NDTV
-  Trump's Offshoring Review Rings Al
-  🔗 https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYnNVLUZFRlppdHlONDg1OTZ2UEdpb3JXLTRTSkNybGN5Sl9WUWxPNnVpWkgzNzFROVVNdjhsWTFPMEo2Mk5RNGVvblE4WE5MX2owOUl0MnZSQ2xrel8wNGQ0d2tsbzFPU2FSSXJSdHR2OFpNVGljc1VTSWR0NHM5RlpyaE16MmJYdmZtcHNweVJEZkhZUlZ0MUljMmwzOXczZS12SUFrRndjdmNhWWtLSDMzdEZpaWZHcGdpZ1U5U2dqZmtXVWgwOGJYb2hYVUdQSU9HTDRhcmEtWVdi0gHkAUFVX3lxTE1OSWFGSVVaN28wRkNreVJ1ajI1Q1ZSUjY2T09maF9fQ1RnWlJOR1pLeE9BcWFSYUZuVXROYXNYMVRiZGRWbHkxTHNUT3dCWXgyLWtST0oweXlvblVZZ1Vma2ZkQmoydWIyekR4M2FVeWNTaFpiWmFULV94V19hVUdRRHlYOHpGYVk5WF92dmJMY0owMjRJNG9XR3dPaEZWcEhwbzJvWXhDTU1aYlF1SEFnU2V5NzYyV1F2Z2lDcWtFeDJOdzluQXM2QTc4eDBtQ3dITHZYMDRkS21wM3dOY0p2QVoxcg?oc=5
-
-- Trump targets white-collar job offshoring: What does it mean for India? - Business Standard
-  " target="_blank">Trump targets white
-  🔗 https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUmVFc1ZzaG1NbWx6bHp1V0t4Zm9vN3o5clF5d2h3Vm9Vc1BwQkMwMnZkVFpWdTc2d0VHU0F0a0JJNnFHRklJUGlYcEJkQkRQNXVYQlc1aU5kWWw0NmZRR3A3cFdCbC15RFRRcG5EV2lYSzhKQWNoWC1DTWNkVkVNNHVlRkRpbkpPV1hHbk1hVEhSRXE0SmRoZkZSR3FJemFCc0R2Z2lwZlc0NVFHUlRLYXBBUWdDOG4tODVVSk5xM2ZvRXJFS1g1ZFozYW5vMlhlVVHSAdcBQVVfeXFMUGQtLXRjaGpNcE5ZQ0xiT21ySi1ZRUt6QVlxd2JVUFlRTDFmaWhBS3V3QjRzTzVoT3NIc0xSSlREem1seGpsbjVHNjA2eUhkNDFBRUFfUDBaaUFWTEtEMEQyZzY0aEV1RnlLQmpfT3ZNV0NLRC1JYnRGeGl4SlV6bG9ONExxekUtZlVwQk5yWHpxeGxlNW9GZGx2ck1oX0pkZmxKZHNzM0ZKeGZPV1JNZGdEY1JsQlRrbktlV0QxekdCQ0s1YXdvLVlvUG1CSVBuNzk5VW1JUU0?oc=5
-
-- GTRI says India should stay out of US offshoring debate, let American firms defend their interests - BusinessLine
-  GTRI says India should stay out of US offshoring debate
-  🔗 https://news.google.com/rss/articles/CBMi_AFBVV95cUxPMm5lQ210ZFVvdzdaX1FMZmQyUEcxTm8zeGFQUDVNV2hLRzRvRzBVVC04eUh5bHVaM2g2QzJHNWQxeFVpX1I2MHlzTWVyTnR5c040TnVoOGhFVU5nY1JqSThPUUhQWVl1VTl2a2ZqN0I1ZnhoVGV4aldscUlrTGlUUUtGeUJDRVVxUzZlMTNmUEx5Sk1xUi1BQ1pFOTBMVWZXT2dESjRsT3NxQnp0VXdwblF0Y3l5cFA5RjZKWVBFV3FMWjN5VEN0Y1ZYUk5sb0NkQ19Pby1jZDRNb2g4c29LN0RmN3JLaHFqVTBrTnE0RENydDVsbThCRkZiMHjSAYMCQVVfeXFMTmd4ak80ZmFhVU1nVl9fNWlZaVFpSTFGSG5vV21WNEExYzJERGMydVhJM3c2Q3pmemdaTC1VRXRBTkFGUTY3ZDdlUFlURWZLa1hxUVNXYkV0NHg0VkhqMWtHMk9WTmQxODU5a040OUlOdFlCbm9wb0lMWHB0Q2hOLUpzMHhJTDVDY1Zhb3VLZjRLbXNBTkV1ejdHMXFOVzI5cUhDY21NZTIzMEM2QVE3dWM3TGF1VUtVNnlHRzh6aGlFSnlfbEdmZ29OUDVYbGtzUVhqc1Bpd1dnX1A3UXFvcl8waG0tWlp1dWZTaGI3cjFSakcxM1RzS1U5dUZiV0o3d2Z2cw?oc=5
-
-- Indian envoy, Arab League Assistant Secretary-General discuss strengthening partnership - BusinessLine
-  Indian envoy, Arab League Assistant Secretary
-  🔗 https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNHZQMTNRS3RvV3Q5bGNxcUVpMHBsOGkzRnVWNThteXZIV1FTTnRteGs4d0h1ZDJlekpqaTZDRTdLV2tDUEtPOTJfTi1WMWhwSkM4NFN1N3VzY0F2SmZkZzdXdEx1NC1mRTA2NEUzZ29keDB4NC1wdXQ4cUVXRDRPQlVaTmZwcWNVV2FWcmNTVmtCTlE3Tm9aQVdTbGFJSU5WQzBINGdnc2luUExZOTFVd2YyTzRYM01rY3N0Qm5nWWtyRWtpRldMYWxRdy1aUnl1UVAwOUpHQzJET3VqMjQwRzB30gHoAUFVX3lxTE1lcGwza1RDb2ZEdE4yTVF1QTVPRGNQN3VQRXdyekg2Mkx1NnktRlpNbEVVd2dTT1U5UXpTVHZMb3hOTTNQNXR3dnFaX2VXREU5UzVNZDFOaEljelpxcUtJbG1taXAtNHByaEhWczRfN3RBWHlWREdXbXB3QjI5cnJzLV9rVmVtUmczcDk5d0xvZkhYbDg2MTJtNFZOT0IzckRGcC15cnZacFJyU1JPQXFsbk43X3dDZDFkSlMyY09RYkpPdjJSbE5mS09hbU9pc0VlNjM1OG9ReUIybDUyRGg4OVQ1aWFpRno?oc=5
+- Canadian government updates travel advisory for India - News On AIR
+  Canadian government updates travel advisory for India
+  🔗 https://news.google.com/rss/articles/CBMihgFBVV95cUxORk5mZjNWM05kMFA2SkFheFJqaE9zbEwyR3NUVFN3X3JwUmY2WEVzVzg2ZkNEMHJzQkoxRGlHVUs5QU9MeE90eEJoMExaV1lZSXVmbFJGZ2drR2FDZGNRLW5KRlBxeUpFaWRPdmp0eFVJVTRNb2hzM2xVMWozbDhmZWtSMTZuQQ?oc=5
 
 - Canada warns citizens, OCI cardholders against participating in anti-government protests in India - The Hindu
   Canada warns citizens, OCI cardholders against participating in
   🔗 https://news.google.com/rss/articles/CBMi8gFBVV95cUxPampGNW9QdXNkZ01VVnhDZW1Da0xzSVlWcm1waWdXZ1NBOVRJMWh1NHA4bi1ILVV5a2N5WWtjSHpjUWFBZ3lhdnJ1VjZscVZ5Z0dBX1Bsd3JtUWU0STE0S3NMV1pRdE5XM3dxN1lsVXE1SnN5NGQ2OTFqVzZaX3BlRzBJN1BGenNYUV9WUE8tdmdudU9TSkdtWklRZ21OeWYwX0V2by0tSkMwYlJuUFpXRHRGNE84UFV2NmNpVU9PeHE2WkdvRWFsQkluS3FTbXNJMnFHMEIyNlZzTG5VSzNYWXNHYkhyY0FDaXZwdDRqaUp0QdIB-AFBVV95cUxQbzRzdDlCbDlhSEMyVjA4MzBFOHJwek9lSHMtcHhraWV0dkdpV2RTNXBic2preEJtY2ctUlFkNktERDNCRV9QcDRBQUMxcmt0eXdnZEJFMWU1ckZpTjlfQ2hDYURZLVY1aGhIZWgyR3NkeUMxaFRVNHJMY0Z1TWZsQzJmbUlZeWJCc0hOX214cnpTNTcxWE5SLU9SVDR6ZG5hV1hYQ2l6ZVhZS1BreWR6N2FHdnRKdVViNGJ4OGI1SGlXekNuT2MyQ3ViRHE0cXRNSHk0WkpzNk9sU1FLMGkzcy1LcjZoYnVvTmQtS3hfQ2lBNGE0Sl9GdA?oc=5
 
-- Trump's Offshoring Review Rings Alarm Bells For India's $100-Billion Industry - NDTV
-  Trump's Offshoring Review Rings Al
-  🔗 https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYnNVLUZFRlppdHlONDg1OTZ2UEdpb3JXLTRTSkNybGN5Sl9WUWxPNnVpWkgzNzFROVVNdjhsWTFPMEo2Mk5RNGVvblE4WE5MX2owOUl0MnZSQ2xrel8wNGQ0d2tsbzFPU2FSSXJSdHR2OFpNVGljc1VTSWR0NHM5RlpyaE16MmJYdmZtcHNweVJEZkhZUlZ0MUljMmwzOXczZS12SUFrRndjdmNhWWtLSDMzdEZpaWZHcGdpZ1U5U2dqZmtXVWgwOGJYb2hYVUdQSU9HTDRhcmEtWVdi0gHkAUFVX3lxTE1OSWFGSVVaN28wRkNreVJ1ajI1Q1ZSUjY2T09maF9fQ1RnWlJOR1pLeE9BcWFSYUZuVXROYXNYMVRiZGRWbHkxTHNUT3dCWXgyLWtST0oweXlvblVZZ1Vma2ZkQmoydWIyekR4M2FVeWNTaFpiWmFULV94V19hVUdRRHlYOHpGYVk5WF92dmJMY0owMjRJNG9XR3dPaEZWcEhwbzJvWXhDTU1aYlF1SEFnU2V5NzYyV1F2Z2lDcWtFeDJOdzluQXM2QTc4eDBtQ3dITHZYMDRkS21wM3dOY0p2QVoxcg?oc=5
+- "Can Deport": Canada Warns Citizens Against Joining Anti-Government Protests In India - NDTV
+  "Can Deport": Canada Warns Citizens
+  🔗 https://news.google.com/rss/articles/CBMiwAFBVV95cUxQME1YYmUzS2hGWnRuLWdVbTgzVjF4MWpLVUVkcTY5UVpFUVBISWU2MFFzSWdHclV4RDVlb3I0VWR6UW1PS2NHd2JzbnZWXzF0QXA1MGRYcHlkeThQNXgxVjU5ajZlNE9MZU5KUEF3Q3YtV2kwY2dPYV85M3ZpbDZ3bktHUnFDTkdVNnBZeGk2SFpZWEZUXzRuRHVPYVFkMVNRa3V4V1ZhRDRjUkp0djBIVUU1TzdQMV9IelIybTZWSjnSAcgBQVVfeXFMTkRDdzYzbUloMjB5Wm5UX1dwbUtDamY0TFpxTnd2UGM3ZFhxcXJDRnZOTk9tcGRfaEtJZGFvYW9uRjJnRWNYWXVYQzhIRXBuQ2RoVGhaQkZvcC13ZlRPX015bWk4R01pZ2tqTzlkM0JGb3g4RTdET1hkQ3Y2bEozZ2JXWmVBeXNfb09Hc2dYZ2gtNk5ScXJib0RVdzZXbGtnM3lNWnUwekRoTzg1NWV2R0J0RE1pMFFpa1ZnX3NhLWpFRGhsYnN0VTU?oc=5
 
-- Trump targets white-collar job offshoring: What does it mean for India? - Business Standard
-  " target="_blank">Trump targets white
-  🔗 https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUmVFc1ZzaG1NbWx6bHp1V0t4Zm9vN3o5clF5d2h3Vm9Vc1BwQkMwMnZkVFpWdTc2d0VHU0F0a0JJNnFHRklJUGlYcEJkQkRQNXVYQlc1aU5kWWw0NmZRR3A3cFdCbC15RFRRcG5EV2lYSzhKQWNoWC1DTWNkVkVNNHVlRkRpbkpPV1hHbk1hVEhSRXE0SmRoZkZSR3FJemFCc0R2Z2lwZlc0NVFHUlRLYXBBUWdDOG4tODVVSk5xM2ZvRXJFS1g1ZFozYW5vMlhlVVHSAdcBQVVfeXFMUGQtLXRjaGpNcE5ZQ0xiT21ySi1ZRUt6QVlxd2JVUFlRTDFmaWhBS3V3QjRzTzVoT3NIc0xSSlREem1seGpsbjVHNjA2eUhkNDFBRUFfUDBaaUFWTEtEMEQyZzY0aEV1RnlLQmpfT3ZNV0NLRC1JYnRGeGl4SlV6bG9ONExxekUtZlVwQk5yWHpxeGxlNW9GZGx2ck1oX0pkZmxKZHNzM0ZKeGZPV1JNZGdEY1JsQlRrbktlV0QxekdCQ0s1YXdvLVlvUG1CSVBuNzk5VW1JUU0?oc=5
+- Mahinda Rajapaksa's party urges Bangladesh to ensure Sheikh Hasina's safety; praises India for providing her protection - The Hindu
+  Mahinda Rajapaksa's party urges Bangladesh to ensure Sheikh Hasina
+  🔗 https://news.google.com/rss/articles/CBMijAJBVV95cUxPb1JQXzQ3cklZclFXMEt6cFV6M1V1cC10LVhIY1VhMUVTemNpOVl2Ni05eU5oOWgyY1lzYm1kOHd2VXVYOEcwUXhZREYtd1lfc0NFeWRuWlltTEZUSzdldnJZc2ZoQllHNnE4YW05Q3JtZkl2SGNCM2ZWUVhHMVFkTGdicnRTTUh2NERLelZRVVJjSE5Mc2k1aDktLW5OLVgxWTBSNWtHX2hTWUFaTFV1NTZFTEpKakF3dHg1UjVuVm5XQXJvVTdiUmEwTVpmV3RKUHdNTnpyOG5UcVNFOTM4a2xkSUs2WFdNV2xLb01id3pCd2tteFVQTjJYZmVZSXJGcnJrcGZId3I4a1oz0gGTAkFVX3lxTFBmWVoyNFNxejZFbVlHTVI4Q25jMzVOZXRyRlZPVWc0V2xJSzBQaXR6R2xfNkxuVzdndm1ucVVPUjd1Q2k2QXA5Vlk5MDdIZUpvbUtWemw5c1VGWkhJQm9sYjA5d2cwRkZIUmludkRuTEpVeXY5TWZDb01uaVp2X0k2aTZza3pYN3N0RmpBUUhJZmZXWXZ4bFduWE1JamYxT3lhNHFwVFZWN0dURk5JQkpaR2hEQnotZWdmbmFkQUZ3bS1jamJGR2d3V1hQQzg1ZXlFQk1nc2V0V1FWZDI3eEhBTkVFRERUVGFXakVBNWFFNTdGVnprV29GSVh3cTNEQXhsbHQtNGFWU1FobHpzZGF4NlZB?oc=5
 
-- GTRI says India should stay out of US offshoring debate, let American firms defend their interests - BusinessLine
-  GTRI says India should stay out of US offshoring debate
-  🔗 https://news.google.com/rss/articles/CBMi_AFBVV95cUxPMm5lQ210ZFVvdzdaX1FMZmQyUEcxTm8zeGFQUDVNV2hLRzRvRzBVVC04eUh5bHVaM2g2QzJHNWQxeFVpX1I2MHlzTWVyTnR5c040TnVoOGhFVU5nY1JqSThPUUhQWVl1VTl2a2ZqN0I1ZnhoVGV4aldscUlrTGlUUUtGeUJDRVVxUzZlMTNmUEx5Sk1xUi1BQ1pFOTBMVWZXT2dESjRsT3NxQnp0VXdwblF0Y3l5cFA5RjZKWVBFV3FMWjN5VEN0Y1ZYUk5sb0NkQ19Pby1jZDRNb2g4c29LN0RmN3JLaHFqVTBrTnE0RENydDVsbThCRkZiMHjSAYMCQVVfeXFMTmd4ak80ZmFhVU1nVl9fNWlZaVFpSTFGSG5vV21WNEExYzJERGMydVhJM3c2Q3pmemdaTC1VRXRBTkFGUTY3ZDdlUFlURWZLa1hxUVNXYkV0NHg0VkhqMWtHMk9WTmQxODU5a040OUlOdFlCbm9wb0lMWHB0Q2hOLUpzMHhJTDVDY1Zhb3VLZjRLbXNBTkV1ejdHMXFOVzI5cUhDY21NZTIzMEM2QVE3dWM3TGF1VUtVNnlHRzh6aGlFSnlfbEdmZ29OUDVYbGtzUVhqc1Bpd1dnX1A3UXFvcl8waG0tWlp1dWZTaGI3cjFSakcxM1RzS1U5dUZiV0o3d2Z2cw?oc=5
+- UP BJP Leader Calls For 'Reservation-Free India', Gets A Rahul Gandhi Warning - NDTV
+  Up BJP Leader Calls For 'Reservation-Free
+  🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxNMXdfenRKNXg4WWtTc3dCZ285VjlKQUgtWjZXQnNtOVlQQkgyRzRDMktNUG9qUHdURXJwZTFRUXM3RUM3eWpScFJrcVE4UXQ2WjhsQ29PVndMVWdRb2gtTnBfN2xieTNabTlxOWFVZmFOV1Y3cE5wY25GSWdHclRqWHZaTUlwX2s2aFgtWUE1bDFMZjdURXViOW5YM1lHQXpCa3lOVXFDcFZTVzZpQ1RwcFN4cDJnd9IBvgFBVV95cUxPR1NUT0RDaWY1bnpVMVk0VFVsSTJBbjZNQ295YlZORnpld3ZlM2d6QzhJOTFXTWxZZTRuVW1WNUFpQ2hlb1V1UTAxRXBKeVRhbzdxQU93ZW16YVFWN2NCWDJiLS1xRUg5czJnNWI4NVVUX0tMeGN1UHI3M1NMUTB4ckxRNWFaZlRteWVoVTVRRDV0RWpUSWhGVWRTaWVEZG8zUmVyQ21GNG5iQkhIRDhPV19DbkE0UG9pQXVEVHpB?oc=5
 
-- Indian envoy, Arab League Assistant Secretary-General discuss strengthening partnership - BusinessLine
-  Indian envoy, Arab League Assistant Secretary
-  🔗 https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNHZQMTNRS3RvV3Q5bGNxcUVpMHBsOGkzRnVWNThteXZIV1FTTnRteGs4d0h1ZDJlekpqaTZDRTdLV2tDUEtPOTJfTi1WMWhwSkM4NFN1N3VzY0F2SmZkZzdXdEx1NC1mRTA2NEUzZ29keDB4NC1wdXQ4cUVXRDRPQlVaTmZwcWNVV2FWcmNTVmtCTlE3Tm9aQVdTbGFJSU5WQzBINGdnc2luUExZOTFVd2YyTzRYM01rY3N0Qm5nWWtyRWtpRldMYWxRdy1aUnl1UVAwOUpHQzJET3VqMjQwRzB30gHoAUFVX3lxTE1lcGwza1RDb2ZEdE4yTVF1QTVPRGNQN3VQRXdyekg2Mkx1NnktRlpNbEVVd2dTT1U5UXpTVHZMb3hOTTNQNXR3dnFaX2VXREU5UzVNZDFOaEljelpxcUtJbG1taXAtNHByaEhWczRfN3RBWHlWREdXbXB3QjI5cnJzLV9rVmVtUmczcDk5d0xvZkhYbDg2MTJtNFZOT0IzckRGcC15cnZacFJyU1JPQXFsbk43X3dDZDFkSlMyY09RYkpPdjJSbE5mS09hbU9pc0VlNjM1OG9ReUIybDUyRGg4OVQ1aWFpRno?oc=5
+- Canadian government updates travel advisory for India - News On AIR
+  Canadian government updates travel advisory for India
+  🔗 https://news.google.com/rss/articles/CBMihgFBVV95cUxORk5mZjNWM05kMFA2SkFheFJqaE9zbEwyR3NUVFN3X3JwUmY2WEVzVzg2ZkNEMHJzQkoxRGlHVUs5QU9MeE90eEJoMExaV1lZSXVmbFJGZ2drR2FDZGNRLW5KRlBxeUpFaWRPdmp0eFVJVTRNb2hzM2xVMWozbDhmZWtSMTZuQQ?oc=5
 
 - Canada warns citizens, OCI cardholders against participating in anti-government protests in India - The Hindu
   Canada warns citizens, OCI cardholders against participating in
   🔗 https://news.google.com/rss/articles/CBMi8gFBVV95cUxPampGNW9QdXNkZ01VVnhDZW1Da0xzSVlWcm1waWdXZ1NBOVRJMWh1NHA4bi1ILVV5a2N5WWtjSHpjUWFBZ3lhdnJ1VjZscVZ5Z0dBX1Bsd3JtUWU0STE0S3NMV1pRdE5XM3dxN1lsVXE1SnN5NGQ2OTFqVzZaX3BlRzBJN1BGenNYUV9WUE8tdmdudU9TSkdtWklRZ21OeWYwX0V2by0tSkMwYlJuUFpXRHRGNE84UFV2NmNpVU9PeHE2WkdvRWFsQkluS3FTbXNJMnFHMEIyNlZzTG5VSzNYWXNHYkhyY0FDaXZwdDRqaUp0QdIB-AFBVV95cUxQbzRzdDlCbDlhSEMyVjA4MzBFOHJwek9lSHMtcHhraWV0dkdpV2RTNXBic2preEJtY2ctUlFkNktERDNCRV9QcDRBQUMxcmt0eXdnZEJFMWU1ckZpTjlfQ2hDYURZLVY1aGhIZWgyR3NkeUMxaFRVNHJMY0Z1TWZsQzJmbUlZeWJCc0hOX214cnpTNTcxWE5SLU9SVDR6ZG5hV1hYQ2l6ZVhZS1BreWR6N2FHdnRKdVViNGJ4OGI1SGlXekNuT2MyQ3ViRHE0cXRNSHk0WkpzNk9sU1FLMGkzcy1LcjZoYnVvTmQtS3hfQ2lBNGE0Sl9GdA?oc=5
+
+- "Can Deport": Canada Warns Citizens Against Joining Anti-Government Protests In India - NDTV
+  "Can Deport": Canada Warns Citizens
+  🔗 https://news.google.com/rss/articles/CBMiwAFBVV95cUxQME1YYmUzS2hGWnRuLWdVbTgzVjF4MWpLVUVkcTY5UVpFUVBISWU2MFFzSWdHclV4RDVlb3I0VWR6UW1PS2NHd2JzbnZWXzF0QXA1MGRYcHlkeThQNXgxVjU5ajZlNE9MZU5KUEF3Q3YtV2kwY2dPYV85M3ZpbDZ3bktHUnFDTkdVNnBZeGk2SFpZWEZUXzRuRHVPYVFkMVNRa3V4V1ZhRDRjUkp0djBIVUU1TzdQMV9IelIybTZWSjnSAcgBQVVfeXFMTkRDdzYzbUloMjB5Wm5UX1dwbUtDamY0TFpxTnd2UGM3ZFhxcXJDRnZOTk9tcGRfaEtJZGFvYW9uRjJnRWNYWXVYQzhIRXBuQ2RoVGhaQkZvcC13ZlRPX015bWk4R01pZ2tqTzlkM0JGb3g4RTdET1hkQ3Y2bEozZ2JXWmVBeXNfb09Hc2dYZ2gtNk5ScXJib0RVdzZXbGtnM3lNWnUwekRoTzg1NWV2R0J0RE1pMFFpa1ZnX3NhLWpFRGhsYnN0VTU?oc=5
+
+- Mahinda Rajapaksa's party urges Bangladesh to ensure Sheikh Hasina's safety; praises India for providing her protection - The Hindu
+  Mahinda Rajapaksa's party urges Bangladesh to ensure Sheikh Hasina
+  🔗 https://news.google.com/rss/articles/CBMijAJBVV95cUxPb1JQXzQ3cklZclFXMEt6cFV6M1V1cC10LVhIY1VhMUVTemNpOVl2Ni05eU5oOWgyY1lzYm1kOHd2VXVYOEcwUXhZREYtd1lfc0NFeWRuWlltTEZUSzdldnJZc2ZoQllHNnE4YW05Q3JtZkl2SGNCM2ZWUVhHMVFkTGdicnRTTUh2NERLelZRVVJjSE5Mc2k1aDktLW5OLVgxWTBSNWtHX2hTWUFaTFV1NTZFTEpKakF3dHg1UjVuVm5XQXJvVTdiUmEwTVpmV3RKUHdNTnpyOG5UcVNFOTM4a2xkSUs2WFdNV2xLb01id3pCd2tteFVQTjJYZmVZSXJGcnJrcGZId3I4a1oz0gGTAkFVX3lxTFBmWVoyNFNxejZFbVlHTVI4Q25jMzVOZXRyRlZPVWc0V2xJSzBQaXR6R2xfNkxuVzdndm1ucVVPUjd1Q2k2QXA5Vlk5MDdIZUpvbUtWemw5c1VGWkhJQm9sYjA5d2cwRkZIUmludkRuTEpVeXY5TWZDb01uaVp2X0k2aTZza3pYN3N0RmpBUUhJZmZXWXZ4bFduWE1JamYxT3lhNHFwVFZWN0dURk5JQkpaR2hEQnotZWdmbmFkQUZ3bS1jamJGR2d3V1hQQzg1ZXlFQk1nc2V0V1FWZDI3eEhBTkVFRERUVGFXakVBNWFFNTdGVnprV29GSVh3cTNEQXhsbHQtNGFWU1FobHpzZGF4NlZB?oc=5
 
 - Buy HDFC Bank; target of Rs 1,850: ICICI Securities
   ICICI Securities is bullish on HDFC Bank has recommended buy rating on the stock with a target price of Rs 1,850.
@@ -249,4 +249,4 @@
   🔗 https://www.moneycontrol.com/news/technology/india-travel-trends-search-for-spiritual-destinations-surges-97-delhi-scores-highinquiries_17530161.html
 
 
-_Last updated: 2026-12-25 13:01:20 UTC_
+_Last updated: 2026-12-25 22:26:15 UTC_
