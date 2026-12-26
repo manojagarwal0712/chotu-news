@@ -4,109 +4,109 @@
   Up BJP Leader Calls For 'Reservation-Free
   🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxNMXdfenRKNXg4WWtTc3dCZ285VjlKQUgtWjZXQnNtOVlQQkgyRzRDMktNUG9qUHdURXJwZTFRUXM3RUM3eWpScFJrcVE4UXQ2WjhsQ29PVndMVWdRb2gtTnBfN2xieTNabTlxOWFVZmFOV1Y3cE5wY25GSWdHclRqWHZaTUlwX2s2aFgtWUE1bDFMZjdURXViOW5YM1lHQXpCa3lOVXFDcFZTVzZpQ1RwcFN4cDJnd9IBvgFBVV95cUxPR1NUT0RDaWY1bnpVMVk0VFVsSTJBbjZNQ295YlZORnpld3ZlM2d6QzhJOTFXTWxZZTRuVW1WNUFpQ2hlb1V1UTAxRXBKeVRhbzdxQU93ZW16YVFWN2NCWDJiLS1xRUg5czJnNWI4NVVUX0tMeGN1UHI3M1NMUTB4ckxRNWFaZlRteWVoVTVRRDV0RWpUSWhGVWRTaWVEZG8zUmVyQ21GNG5iQkhIRDhPV19DbkE0UG9pQXVEVHpB?oc=5
 
-- Asim Munir, bad news for India? No, New Delhi should thank him instead - Firstpost
-  Asim Munir, bad news for India? No
-  🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxQckhUaXM3WVlxdVQ0MnZWN2xrNnVWbWpYNmdPVkFhZlhGX0ZZMVdnU3VRb0JUZ2NlWlVaM09lWDJfMEQzSklyTVdZcWc0R3RyVWFpWi1venZxYXhpMHV6SFZqZllqdTFGVWJwSGFGNDRDamYtUXRtSFUyLVVqS2pVWFV5QV9TVS1wT0xscWtLQnRIMzVWSFF1MHN5cWNJSGFvV3FlaXhCaTltZTNJVDlXSU9pazFVZ9IBuwFBVV95cUxQZHNaYzQzbTg0R1BubGJLd1ZxZDFQTXhtMlpGMnpXZ3ZDM2hpRThMVzZvLUdCaGhSLTh0VWNES3l3VEpJVzBCZE9lb0UzRmVuZzExM1dTTElVMnlXZFY4QXhZcFlRRWlCNWJkbkVNSTNoa2U5aVBQOHczQ3M0VzUzMzlzajgxVHFBLTZxMTJNc01IZjFyU095bEhxdy1PLWFoNWo1ekxnOFFnZGFOc3pPV0htcmpBdkpFWUJZ?oc=5
+- Manmohan Singh transformed India's economic destiny: Congress hails ex-PM on death anniversary - The Hindu
+  Manmohan Singh transformed India's economic destiny, says
+  🔗 https://news.google.com/rss/articles/CBMi5gFBVV95cUxNbG13cV91ZnBDbHdSMi1Fb2xRQkFtZzhveGNUWC1LbExmUVY5UjE0RV8tM2pJa0h6VzhxYWNWeDVualkyVElfcXFUZEJGNml6Rkxyb3pHeXZET2tFdUh6NzYweGd3TmpENVV2cFpWMWJieVVVYmZRT3ZjVU9JZVVUV0lkWElQY2xKZEJZSDVCQUJBdFNuTWRoM3BQVFFWSkhRUjhGNVdwZ1ZPaVJRMlpPbFNTbHptQzMxSThCaFRSYnFleElpeXRuN3VMQTJWdDJtdEt0dlFrRkh6TUZXUkdQWHNaczBlUdIB7AFBVV95cUxPMHJxRS1XRi1YTERBS295UE5waHNmTUFYZnFoaV9aTkJfQmZZYnpmUUhFUjV2QWcyRGo0Vi15N1RBb25vVjgwaXNYUzFHdU5mdk1KOTgtOUFTRklpeTNUSmxScktfT2xQZWRmaGxuOVpTWlM2NkY2SzZac1ZXVWVJS3VUM0d4Z3p0TkZJQUFoWGRYSzRYUWotSUJYTFFjZ3g5Wm01NWU2ajFMRXVsbXlTekJPQjV2LUc1RHNLNzY0WXEwUElMVVBxVjU1NWllVUtWQmN6RndKOWU5WkJ2X1ZTMnVXYVE5aHU0SUt1RA?oc=5
 
-- Canadian government updates travel advisory for India - News On AIR
-  Canadian government updates travel advisory for India
-  🔗 https://news.google.com/rss/articles/CBMihgFBVV95cUxORk5mZjNWM05kMFA2SkFheFJqaE9zbEwyR3NUVFN3X3JwUmY2WEVzVzg2ZkNEMHJzQkoxRGlHVUs5QU9MeE90eEJoMExaV1lZSXVmbFJGZ2drR2FDZGNRLW5KRlBxeUpFaWRPdmp0eFVJVTRNb2hzM2xVMWozbDhmZWtSMTZuQQ?oc=5
+- India news Updates, 25 December 2026: Akhilesh says SP-Congress alliance intact despite Rahul’s ‘traitor’ remark - The Indian Express
+  India news Updates, 25 December 2026: Akhilesh says SP
+  🔗 https://news.google.com/rss/articles/CBMimAJBVV95cUxOZ0dDdnhnWVdiX2NINnJ1cWpTbHQ2S0xURDlrVENSR2QtNlZvVFRHcG5ZR196WlQ5UncxMXFyZ2R0STNUX0FuZGpraE1Ic1RWLTN1dkV0dmZERHlDYlFhT3piVmwxTklNTVFCODZ3SE1oeUxWSnpCRmFWSlJhY2p2M1FmUE5vcHI4MlRwN1FaRXdNcDRiM0xWV0tpMUNqdW9GZDhrck5rZjFhVTdmWC1xZmFNaWo3ZDhpblR2RHRTQWFSeEo5N1J3WVh4MlRIUzVCVU0tR25ONUhLNkZNUTY5WE8yMG1GbVNmZU1IRldYZFMySmdiRVVUTzJrcklfdkU3Ulh0dHJQeWhuQUlXYUtjZmh3STl5TXhU0gGfAkFVX3lxTFBxSXFwQUdYbW5CamJXVmhyZnFvV1JVdWtPYnliY1JhREFBQzdfN0JJblh6MWhxLUlBdzRodnVqQlQ5T3NGaTd6WmMyTEJQbGVFb0xqZEg3NktYQWRjS1RnaERjdThOazQ0R0dNbzAxYV9vZV82c3lqVnhyVU82M0tjbXh0TWIzY1F4ZXN1cFBCdWFSc1M5cktpOXl6c3Nzb3ByZXZxS29SbVJXWWRUOVlJajVvbGZQNnlpZzFlRUxVZUsxWC0yVnRtbEdqdF9QS1BZQURVT2hkLTE4cThpYmRjM002Y0o1Y0EzVExpcUFjWmx6RHcyY2hjSFNSTUZtSnFpclFxQUVnMWVQN2dUMVM5OXY1ZWVHWUJhcTNnNWVF?oc=5
 
-- Canada warns citizens, OCI cardholders against participating in anti-government protests in India - The Hindu
-  Canada warns citizens, OCI cardholders against participating in
-  🔗 https://news.google.com/rss/articles/CBMi8gFBVV95cUxPampGNW9QdXNkZ01VVnhDZW1Da0xzSVlWcm1waWdXZ1NBOVRJMWh1NHA4bi1ILVV5a2N5WWtjSHpjUWFBZ3lhdnJ1VjZscVZ5Z0dBX1Bsd3JtUWU0STE0S3NMV1pRdE5XM3dxN1lsVXE1SnN5NGQ2OTFqVzZaX3BlRzBJN1BGenNYUV9WUE8tdmdudU9TSkdtWklRZ21OeWYwX0V2by0tSkMwYlJuUFpXRHRGNE84UFV2NmNpVU9PeHE2WkdvRWFsQkluS3FTbXNJMnFHMEIyNlZzTG5VSzNYWXNHYkhyY0FDaXZwdDRqaUp0QdIB-AFBVV95cUxQbzRzdDlCbDlhSEMyVjA4MzBFOHJwek9lSHMtcHhraWV0dkdpV2RTNXBic2preEJtY2ctUlFkNktERDNCRV9QcDRBQUMxcmt0eXdnZEJFMWU1ckZpTjlfQ2hDYURZLVY1aGhIZWgyR3NkeUMxaFRVNHJMY0Z1TWZsQzJmbUlZeWJCc0hOX214cnpTNTcxWE5SLU9SVDR6ZG5hV1hYQ2l6ZVhZS1BreWR6N2FHdnRKdVViNGJ4OGI1SGlXekNuT2MyQ3ViRHE0cXRNSHk0WkpzNk9sU1FLMGkzcy1LcjZoYnVvTmQtS3hfQ2lBNGE0Sl9GdA?oc=5
+- Finance Minister Sitharaman says Nari Shakti Vandan Adhiniyam to transform India’s democratic, economic landscape - News On AIR
+  Nari Shakti Vandan Adhiniyam to transform India
+  🔗 https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNXYxYXE2aHZjNTF6QVhvbURZVTN0WDhkRkJSdU9mX1NpSDdLQlY0ZDBHVVBJd283cW1kMkI1S0lUN05WSFBoQXVhZ0wwQXkyZkp5UzF4RTF0SDhrdXNoSWw1eUFvYklnSTV3YS1JOExnb3dCMy0xM2JNZFlxR3prb3ZUOW12WDVZRmRsTHVIdGVYZ0JPVVFPWU1KQWR3b0g1NXZTZ0NYT3M2dUJiVHgwb3lWZkJMOGZ0UVRUemJudUVnSnMzdjUyLXRmdURNam1ncjdn?oc=5
 
-- "Can Deport": Canada Warns Citizens Against Joining Anti-Government Protests In India - NDTV
-  "Can Deport": Canada Warns Citizens
-  🔗 https://news.google.com/rss/articles/CBMiwAFBVV95cUxQME1YYmUzS2hGWnRuLWdVbTgzVjF4MWpLVUVkcTY5UVpFUVBISWU2MFFzSWdHclV4RDVlb3I0VWR6UW1PS2NHd2JzbnZWXzF0QXA1MGRYcHlkeThQNXgxVjU5ajZlNE9MZU5KUEF3Q3YtV2kwY2dPYV85M3ZpbDZ3bktHUnFDTkdVNnBZeGk2SFpZWEZUXzRuRHVPYVFkMVNRa3V4V1ZhRDRjUkp0djBIVUU1TzdQMV9IelIybTZWSjnSAcgBQVVfeXFMTkRDdzYzbUloMjB5Wm5UX1dwbUtDamY0TFpxTnd2UGM3ZFhxcXJDRnZOTk9tcGRfaEtJZGFvYW9uRjJnRWNYWXVYQzhIRXBuQ2RoVGhaQkZvcC13ZlRPX015bWk4R01pZ2tqTzlkM0JGb3g4RTdET1hkQ3Y2bEozZ2JXWmVBeXNfb09Hc2dYZ2gtNk5ScXJib0RVdzZXbGtnM3lNWnUwekRoTzg1NWV2R0J0RE1pMFFpa1ZnX3NhLWpFRGhsYnN0VTU?oc=5
+- 2026: Protests, viral one-liners and cricket - what got India talking this year - BBC
+  CNN.com has compiled a list of the top
+  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE40OTZ3TndleVZTMm12RGJodFNCNnYydmNVX29xVTZMNHR0WTZxcGZ1bndRNElfcHlFa0h2bjdjakI5OWIyaDQyRU1YTld2elkyeFNVVUlkWUtRblk?oc=5
+
+- Andhra Pradesh constitutes panels to strengthen critical minerals research and technology - The Hindu
+  Andhra Pradesh constitutes panels to strengthen critical minerals research
+  🔗 https://news.google.com/rss/articles/CBMi9gFBVV95cUxNYXNhMFY4SnRHTmEyUlgwalpjM2llbDdFQWpyOVB0Z19MTHFUTXhEZEpRZTg2VjJoOUR4OXBlNTd1bHV0SDJELWtkTVNYT1lKVHBQNnNpbjFGN3A3YXhBeWlKV09mU2o2SUpIb181aHNXRjhTTGU5Z1lnSTkydnhPcE1hVEpfS25mbGV6Yk1RVndDdy1vQXNMYVhIbVNNV19NNkNpcVVKZ2twZTAzcjVsdUlBY3ZNaDJTOUlIOGxDMm9uUXlWRl9MT3NDRUFmY00yZzRhbzZzVks4X2oyTXpvUTlXN2J4VU5nUldZYkhWMTJQNk5sZHfSAfwBQVVfeXFMT0F3Y2xicl9PeXJ2QXpMY1c1TVJlaW5DSncxLUpqNUpWMzZIS0ozY1MyMUVFUGZIc1hSekZkNkM5bVhwTGF6VU9YWXU4OXlUaGNtVEVNTnh6WnFjZy0yOEkybnRleFV4OEhlSy11TTF6OWdPM3pHNVRMcXZpM3lpSFhncEVjSlBOSTM4dFlyeEJhWDJFTEo3bUpPNHVqNWNLM3cwalB3eFh1V0gyY2o5UndvMjlCb2JESTI0TEtBeUxLQlNUUVUtNG5ndnJUXzhhdHVIb3hQREtWLTJFZHBFX0FFVG5rejRNbkZLTzVlUmIwUDRkR0w2N1F6eFJs?oc=5
+
+- Honda reveals why its "unique technology" no longer worked under F1's new rules - Motorsport.com
+  Honda reveals why its "unique technology" no longer
+  🔗 https://news.google.com/rss/articles/CBMivgFBVV95cUxQcHd2TUtGblV2X1FWSk13eGw2MEI3YXZmeVhXNTJoUTBkeW9RYzFCXy1hclBTc0hjYzRBb2R5V1BjR3dxRnBEdjgxNl9TbDM0M0hYelJ1dW1hNXY3Y3dzS2V3T2Zac0tJa1l2b3lmWmtpLUZLLWVzaXZMMG9Kdzl3N0RDY09MSTZ1VGRiTjVsR0VBSzd5Y29BamMxa1dsUms3ZGRpQnN5ejhjRlBBTExWeC12N1VHUFVJQk9MM3pR?oc=5
 
 - Technology must never eclipse light of humanity, King says in Christmas broadcast - BBC
   Technology must never eclipse light of humanity, King says
   🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE40RmptUXhFWUE2dmdyb05NSVlEbV9DRmMzVkNWazRzNWhmdngxdmtMQmh0bkhEZWI0WnZwZmZOLS1KQzdPUEdyeG5EMnlaVFRRa08zTTM2ZURiZ3c?oc=5
 
-- TDB-DST announces 23 Projects under Second Cohort of RDI Scheme, Committing ₹1,214.33 Crore in Support - Press Information Bureau
-  TDB-DST announces 23 Projects under Second Cohort of RDI
-  🔗 https://news.google.com/rss/articles/CBMigAFBVV95cUxQUzlndkFhUmxDLXpMVWdzUEhWTXhaZHJxRy1xVGR1SENUeHp4YTBWZVgxN284X0lsMzFFTU9SRmhyRmNmUmUxRnpobmRUWnp6U0NiWnNta0dmVGh1TUpzelRRU1VZVy1xam0tcWs5N0xVcmpLaUhFaXc5d19xVjREeQ?oc=5
+- King Charles Warns of A.I. Dangers in Christmas Address - The New York Times
+  King Charles warns of A.I. dangers in
+  🔗 https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYzM5b3lNZDZTYTYySWdPODV1a1VLV3ZzYUI4bE1rMXB2V3plbndiSDVLVHFZM21pbGxCX2lxaE1hNFVzN0w1VTItNHRjUDJwcEVZckEzZjFtWTdXRTZXeTRaV2hwdTdaZ0NzMHlrY1hHVXBLRVl5RUZZaEhUQjhkbGJNaG81RWVCdms4?oc=5
 
-- Teaching employees to use MS Excel does not necessarily amount to transfer of technology: ITAT - Bar and Bench
-  Teaching employees to use MS Excel does not necessarily amount to transfer of technology
-  🔗 https://news.google.com/rss/articles/CBMi0wFBVV95cUxPU0JpdS15NXVfaG83MjlZUFFNQjAtQ3NvZUxJaGRYRmZkNjVlOVlmVllOcUtWX1VoYk1UWTIyTWhxS19OWGR6RWtIWGVTMU9PdHV5Zng4Ti04OXZmNUoxM1QydDZSNG1zcmplM3RnMWJDcUYwUjBVQzNEM0xvTXZlYW9JSS1nMm9JMXlrYk5Jc3F6bWZteGdHZU9qcWJvRHcwTnZ2QzkyWG1SSUV4N2pnM3BiYVJPbTNOQjNaUFc0Z19fM3prTzlGTmRDWUg2YlJmeUdj0gHgAUFVX3lxTE9vajVSZ3Z0SlNBVG5rYnlSZThQNzJqLWZ0SVBLblpJNUl3Q0ZBWnhwQ0NZNU1WTFphbl9FRXNyY1NHSDh0Y2pFQXVyRld0V1dzRi1aV2k3ZUlSNGYxLWpLaU5VTDdqV1NoUnRzbl85T2pjQlBEYkY2dEMzSGQ0OUNEVUYxRVZ1ZGtaaUVLQWhuajF3Vl8zaC1Ob2J3VGtNckhUcGJvaE9kUG42dWEzNlpwUTRRREFNMzA2djBfWVJCOGRJSm1NQkxMVE1kdDdBMWFndldJRlBxaVhyQkhvSzFj?oc=5
+- King Charles urges compassion over technology in Christmas message, reflects on changing world - The Economic Times
+  King Charles urges compassion over technology in Christmas message, reflects on changing
+  🔗 https://news.google.com/rss/articles/CBMiiAJBVV95cUxQbzlGU0RjMDNQVm5pZmJwbXYxWUFTZENGTXZyMzZjU2pEYTdmMWQ2T3plZE9EZE5xdGVSNk9JSzIzNkF6ZlBZdEYwVDZick5UYTBTWXM5UTZtbDFrR05veWZrd1lpenkwNGN6eUZFalBXdXltb0ppUTUyZHAwb1BEcGQ0U1BZZmhEd3c5c0hHQ2ZkSTd2blczbDFCWGhnbGRGVlpmQ1dvOEl1X1JTMF9PazhQWTdxNGZFVk41RnhNdGhLSFJKU0dad28xemtLSTVTZXhFbmJHeU0zRnI5blNmVDEyRWs3ZFc2UnBKQmxDcktzb05peU83NnVXNVFXOTV1Z0I5ak5lOEnSAY4CQVVfeXFMTzYwMExWMmw3YnZDRTBGY0QzLVdZZ0ZCc3d0WlJsemxlNGZ4NF9ud21oeHM1R3RQT19mOWZieldvQ2wxakpYV1dXc1gxZWZFSW84REF0LUVwdmdwZG1NMU9IVDA4UXZjVVhNOW5HU0Y3eV8xTUpuZkdxR244WmpiaHlRalRrdkVxQlhfdkQyNGRFWnVmYlc3VmFrdG4yTmNsajNQZm5mQ2tRSTV0NThHaDVHLXRFZmhwS0hUS2VibmZCYUUwd0V4bjZ5dEhyRnF5STg3UUJJLUpOZVRFTXpCMTZGTV92ODdPMTdJMHRWZzl2R2Q1aTZlcjZOOG93YWd5bklYQnBrMGN5NEM5TGV3?oc=5
 
-- Andhra CM launches two near-space technology projects developed by Red Balloon Aerospace - ThePrint
-  Andhra CM launches two near-space technology projects
-  🔗 https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQW9vY281Z09KVjFFblgwSHRsakVwWG1pbVdhcUVlWC1hVU9aTXVZdTBRZ1JuUW9jWHNEblZqR0s5Wnh6OVhlWC1GTlgwSTJrTWZKM0EyQkFidldoODNJRFFFYWZSZTR3YkdxanJXeno5TFJWOFBfVldvNmhxaXd5dzljMXBSZ2JzdHZLY1pldWo4b0dzcDVKVy1VVEJMaFkzTDlDZjMzQ3NCX01zQmhfME1YWHJoQVJrdWs0MnFpcWvSAcYBQVVfeXFMUE55Rm5uaHJiWVktT29OMENxdXo5RkEyXy1pand4VTRSOFRubkdsZUQ4amIxVE9hZS14X2NBbnN4RjFWd0N3a1NldUUzbXQyZExJTktkalFycnRULWNUV242Sjd6bHhBbmhrNmVENHVNYzFlYVFfSDJpakpieGxTTmQzTEFUWDlUQ1ZoSkNxNFFQb1c1UmdCcEhIVWUxRHNMNktpWHN6TERUbUQzcGJFQzlYMzU2b010M0o1c3NfbzFJcmlfX2pR?oc=5
+- SpiceJet denies fund diversion, calls Ajay Singh property claims false; what about pending salaries and flights?
+  SpiceJet rejects allegations of fund diversion and claims against promoter Ajay Singh.
+  🔗 https://www.livemint.com/companies/news/spicejet-denies-fund-diversion-calls-ajay-singh-property-claims-false-what-about-pending-salaries-and-flights-11798286129612.html
 
-- A car that chats, parks and charges itself? Hefei's vehicle technology - CGTN
-  A car that chats, parks and charges itself
-  🔗 https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNERWVzBCalFBd0hyNURaWDNLbFpndjg4dGZMSG5xWnhTV1pLNVZEeGRZMlY0RjE2cGJFTWJQX0dheXpkSm15OE9aWFB0alNtRklMNFUwdDFYejl1ZTZpT05pMlZBYWNGREtkRzFIOTlCdFA1RXF1b05Zdno4b2ZSMHR3dVJHU2RGYkY4a1AtdTVaVG5HZXVWNGYzVWIzTVcyWW1KdnFMb1V4a0ZBQVZaS2hSQTg1OHg1c1FxSEgwdWpnMTA?oc=5
+- Who is R Anandakrishnan? Why the TVS veteran resigned from Sundaram Clayton board—and what’s next
+  R Anandakrishnan exit comes just weeks after Venu Srinivasan and his son, Sud
+  🔗 https://www.livemint.com/companies/people/who-is-r-anandakrishnan-why-the-tvs-veteran-resigned-from-sundaram-clayton-board-and-what-s-next-11798283279179.html
 
-- Coinbase ‘exploited’, ‘$86 million’ siphoned off, but chief says 'small amount' taken: Here's what happened
-  The largest US crypto exchange confirmed on Christmas Day that a flaw in how it processes deposits had been
-  🔗 https://www.livemint.com/companies/coinbase-exploited-86-million-siphoned-off-but-chief-says-small-amount-taken-heres-what-happened-11798255982359.html
+- SoftBank hits pause on SB Energy IPO as Masayoshi Son’s $500 billion AI dream runs into a funding hurdle
+  Masayoshi Son’s $500 billion US data centre ambition faces a funding hurdle. Soft
+  🔗 https://www.livemint.com/companies/news/why-masayoshi-sons-500-billion-data-center-bet-is-getting-tested-by-unit-ipo-pause-11798280842896.html
 
-- Andhra CM N Chandrababu Naidu inaugurates Bengaluru-based Ethereal's  ₹578 crore rocket testing facility | Details
-  Andhra Pradesh CM N Chandrababu Naidu inaugurated EtherealX's  ₹578-crore rocket testing facility in Tirupati. The project is
-  🔗 https://www.livemint.com/companies/news/andhra-cm-n-chandrababu-naidu-inaugurates-bengaluru-based-ethereals-rs-578-crore-rocket-testing-facility-details-11798255527817.html
+- Bank of Maharashtra’s  ₹92 cr cyberattack: What's Pune auto driver’s connection to case? Details here
+  Pune police found that an auto-rickshaw driver in the city was allegedly offered money in exchange for access to his
+  🔗 https://www.livemint.com/companies/news/bank-of-maharashtra-rs-92-crore-cyberattack-what-pune-auto-driver-s-connection-to-case-details-how-fraud-happened-11798276203534.html
 
-- Japan residents sue GLP to halt data centre project, first suit against developer
-  Japan residents sue GLP to halt data centre project
-  🔗 https://www.livemint.com/companies/japan-residents-sue-glp-to-halt-data-centre-project-first-suit-against-developer-11798256147161.html
+- Bharat Forge beats Tata and L&amp;T to build India’s fifth-generation fighter; Baba Kalyani calls it ‘defining moment’
+  A Bharat Forge-led consortium with BEML and Data Patterns has been selected
+  🔗 https://www.livemint.com/companies/news/bharat-forge-beats-tata-and-l-t-to-build-india-s-fifth-generation-fighter-baba-kalyani-calls-it-defining-moment-11798272343771.html
 
-- Toyota Sets 2027 Production Target at 10 Million Cars
-  Toyota Motor Corp. is targeting global output of 10 million cars next year. It is capitalizing on growing demand for hybrid and electric vehicles in
-  🔗 https://www.livemint.com/companies/toyota-sets-2027-production-target-at-10-million-cars-11798255154733.html
+- Top 3 stocks to buy: Chola Finance, Hindustan Zinc, Divi's Lab by Sumeet Bagadia | Targets, stop-loss, market prediction
+  Sumeet Bagadia of Choice Broking believes the near
+  🔗 https://www.livemint.com/market/stock-market-news/top-3-stocks-to-buy-chola-finance-hindustan-zinc-divis-lab-by-sumeet-bagadia-targets-stop-loss-market-prediction-11798283018799.html
 
-- Bombay HC crackdown on 100 entities selling fake Purplle cosmetics on Amazon, Flipkart, Meesho — what's the case?
-  100 named sellers and John Doe defendants restrained from infringing Manash Lifestyle’s trademarks
-  🔗 https://www.livemint.com/companies/news/bombay-hc-crackdown-on-100-entities-selling-fake-purplle-cosmetics-on-amazon-flipkart-meesho-whats-the-case-11798251516789.html
+- Reliance to acquire 52% stake in Hathway: How has the cable and broadband stock performed over years? Check returns
+  Reliance Industries plans to acquire a 52.86% stake in Hathway Cable and Datacom.
+  🔗 https://www.livemint.com/market/stock-market-news/reliance-to-acquire-52-stake-in-hathway-how-has-the-cable-and-broadband-stock-performed-over-years-check-returns-11798281544848.html
 
-- Gold outlook 2027: Wall Street sees 20% rebound; why Goldman Sachs, UBS, BofA expect prices to hit $5,000
-  Analysts expect gold prices to recover in 2027, with a median forecast near $4
-  🔗 https://www.livemint.com/market/commodities/gold-outlook-2027-wall-street-sees-20-rebound-why-goldman-sachs-ubs-bofa-expect-prices-to-hit-5000-11798254824669.html
+- D-street's dividend darlings: 10 stocks that haven't missed a payout in 10 years - TCS, ITC, ONGC, NTPC, to Coal India
+  TCS, Infosys, HCLTech, ITC, NTPC, ONGC, Power Grid, Coal India, Indian Oil and CRISIL have paid dividends every
+  🔗 https://www.livemint.com/market/stock-market-news/dstreets-dividend-darlings-10-stocks-that-havent-missed-a-payout-in-10-years-tcs-itc-ongc-ntpc-to-coal-india-11798277222908.html
 
-- US Markets: Could slowing down AI make Anthropic billions? Why its 2027 safety bet could be a major business opportunity
-  Researchers warn that increasingly capable systems could emerge by 2027. Anthropic
-  🔗 https://www.livemint.com/market/stock-market-news/us-markets-could-slowing-down-ai-make-anthropic-billions-why-its-2027-safety-bet-could-be-a-major-business-opportunity-11798251440932.html
+- High dividend paying stock: Maharashtra Scooters name changed; check new scrip symbol on NSE
+  The company has already paid dividend on two occasions in 2026, aggregating to  ₹220 per share. Maharashtra Scooters new name is now Baj
+  🔗 https://www.livemint.com/market/stock-market-news/high-dividend-paying-stock-maharashtra-scooters-name-changed-check-new-scrip-symbol-on-nse-11798276389682.html
 
-- US Markets: Michael Burry dumps Nvidia for Broadcom in 2027; Why JPMorgan, Bernstein and Jefferies see upside
-  Broadcom is gaining Wall Street and investor support as demand for custom AI chips grows. Michael Burry bought shares and long-term options after exiting Nvidia.
-  🔗 https://www.livemint.com/market/stock-market-news/us-markets-michael-burry-dumps-nvidia-for-broadcom-in-2027-why-jpmorgan-bernstein-and-jefferies-see-upside-11798248141171.html
+- Cyberattacks surge: Can Wipro, HCLTech turn rising cyber threats into revenue growth? Experts decode opportunity
+  Cybersecurity accounts for an estimated 10% of Wipro revenue and 8% of HCLTech revenue. AI-driven cyberattacks are increasing demand
+  🔗 https://www.livemint.com/market/stock-market-news/cyberattacks-surge-can-wipro-hcltech-turn-rising-cyber-threats-into-revenue-growth-experts-decode-opportunity-11798270890755.html
 
-- US markets today: Anthropic vs Nvidia vs Broadcom vs AMD: Which AI chip stock to buy amid Santa rally? Experts' views
-   AI stocks have experienced heightened volatility in December. Investors reassess semiconductor valuations, AI infrastructure spending, geopolitical risks and
-  🔗 https://www.livemint.com/market/stock-market-news/us-markets-today-anthropic-vs-nvidia-vs-broadcom-vs-amd-which-ai-chip-stock-to-buy-amid-santa-rally-experts-views-11798184828695.html
+- Aadhaar, PAN, UPI leaks: How Nagpur tech firm’s NEXIVAULT works—and can it keep your data safe?
+  NEXIVAULT comes with 31 built-in detection rules that cover Aadhar numbers, PAN, IFSC codes, U
+  🔗 https://www.livemint.com/technology/tech-news/aadhaar-pan-upi-leaks-how-nagpur-tech-firm-s-nexivault-works-and-can-it-keep-your-data-safe-11798280400381.html
 
-- The near 94,000-crore cushion to India's FPI sell-off
-  FPIs sold a net  ₹2 trillion worth of shares on stock exchanges through 24 December. They
-  🔗 https://www.livemint.com/market/foreign-investors-fpi-stock-exchanges-equity-primary-market-ipo-11798179539536.html
+- Banks face race to build AI-powered interfaces as 57% of customers open to third-party financial agents: McKinsey
+  57 per cent of customers willing to consider using third-party AI agents. Retail banks may have to transform their mobile applications into conversational AI platforms.
+  🔗 https://www.livemint.com/technology/banks-face-race-to-build-ai-powered-interfaces-as-57-of-customers-open-to-third-party-financial-agents-mckinsey-11798278940484.html
 
-- Govt wants users to message across apps like WhatsApp and Zoho's Arattai: What IT Minister Ashwini Vaishnaw has proposed
-  Government proposes making online communication service providers (OCSPs) interoperable with other platforms.
-  🔗 https://www.livemint.com/technology/govt-wants-users-to-message-across-apps-like-whatsapp-and-zohos-arattai-what-it-minister-ashwini-vaishnaw-has-proposed-11798219358043.html
+- AI shopping agents set to reshape consumer buying, forcing brands to rethink digital visibility: McKinsey
+  Artificial intelligence tools are expected to move beyond helping consumers discover and compare products to completing purchases on their behalf, McKinsey says.
+  🔗 https://www.livemint.com/technology/ai-shopping-agents-set-to-reshape-consumer-buying-forcing-brands-to-rethink-digital-visibility-mckinsey-11798278087453.html
 
-- Govt proposes interoperability, portability in messaging apps, verification of online accounts
-  Govt proposes interoperability,
-  🔗 https://www.livemint.com/technology/govt-proposes-interoperability-portability-in-messaging-apps-verification-of-online-accounts-11798214282039.html
+- A Hardware Blitz Would Power Apple’s Next Leap
+  Apple will release 15 to 20 new products in 2027, one analyst says.
+  🔗 https://www.livemint.com/technology/a-hardware-blitz-would-power-apple-s-next-leap-11798268656941.html
 
-- iPhone 17 Pro at  ₹49,990? Reliance Digital Christmas sale offers bank discounts and exchange bonuses; check conditions
-  Reliance Digital is advertising the 256GB iPhone 17 Pro at an effective price of  ₹49,990 under its Christmas 2026 sale. The deal combines exchange benefits
-  🔗 https://www.livemint.com/technology/iphone-17-pro-at-49-990-reliance-digital-christmas-sale-offers-bank-discounts-and-exchange-bonuses-check-conditions-11798209290868.html
-
-- Samsung Galaxy S25 Ultra gets  ₹41,452 price cut on Flipkart: Check the latest deal, bank offers and phone features
-  The Samsung Galaxy S25 Ultra is available at a lower price on Flipkart. Buyers can save up to  ₹41,452 through the latest deal.
-  🔗 https://www.livemint.com/technology/samsung-galaxy-s25-ultra-gets-41-452-price-cut-on-flipkart-check-the-latest-deal-bank-offers-and-phone-features-11798207153725.html
-
-- ₹55,000 cr lost to cybercrime in 5 years: Ashwini Vaishnaw seeks public views on deepfakes, online safety; what he said
-  Union Minister Ashwini Vaishnaw launched a public consultation on defining deepfakes. He urged platforms to remove harmful content promptly and take greater responsibility for user safety.
-  🔗 https://www.livemint.com/technology/55000-cr-lost-to-cybercrime-in-5-years-ashwini-vaishnaw-seeks-public-views-on-deepfakes-online-safety-what-he-said-11798200050843.html
+- Ukrainian soldiers use ground robot to evacuate 4 civilians from a front-line village
+  Ukrainian soldiers use ground robot to
+  🔗 https://www.livemint.com/technology/ukrainian-soldiers-use-ground-robot-to-evacuate-4-civilians-from-a-front-line-village-11798261251796.html
 
 - Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end - CNBC
   CNBC: Stocks close higher in shortened session, fueling
   🔗 https://news.google.com/rss/articles/CBMid0FVX3lxTE9NYk1EdTRmRU0tNXB5QXd6bkpHVFFydi1pR2Zkb2xvVXRIeVBNYUxXUU8zNkRYenhtaHBNdW1aSlJILXpEWlJqVm1iLU05NzI1WjhidDhmNXRNa3ZqTlQ3LXJFZ0RjcEt5WU5KejhzV1d3UDJNZ2pv0gF8QVVfeXFMTWhwN2hsQUZIR3BGeHJib3A2dWcwak0yV2pRM0hNMUpuc3ZIekE0LXhhTWJ6LVY1R0VCSlhKVXNGYkJrYmlLX2hUZTFOZzVmdlA5TGQyTUh1M2lhbTdaaGljN1hZM0FHYk9nX3hMZ29rZWRWQUFPdm5icFozeQ?oc=5
 
-- Markets News, Dec. 23, 2026: Stocks Finish Day With Gains as November Inflation Data Arrives Warm - Investopedia
-  Markets News, Dec. 23, 2026: Stocks Finish
-  🔗 https://news.google.com/rss/articles/CBMimgFBVV95cUxPdTM2Mk5RbExNc1Z2bjY4c1lPT1VQTDhEbWRBSF9HTG9xbGlfaXJKTW9WbmR1Y1VMdGR3ZG4xWnNRVzBOTS1IT2gyd3M3dTZYYm1TNWxOdkoxN251YmdmeENtVFEzZE5XLTU0Z2FmNHVDNGpJVUZxY2w0ZnBjVEhETUdGbExEdndXWUl1cFNaSTdYUlBhMEFNN2JB?oc=5
+- Markets News, Dec. 24, 2026: Stocks End Day Higher, Finish Week With Gains - Investopedia
+  &nbsp;&ngt;&
+  🔗 https://news.google.com/rss/articles/CBMimgFBVV95cUxOZmhKM0hYcVl0eUFmdHpGeW90Nk53LU5wT1hCczVCYlBBUDFpNFRVYnRrd2ZpamttWm5rdlZxcmw2aF9ZS2dIX2ZRSXBZX05YWVkwZ04wVHQ0QUxyNl9wNDNrRlhJdFN1Mjh2MXNXNVMtdV9jWjg2UDFWRlpSNzl0bFVEYzVPemJLUW5iWFA5M3pjYTVpbGxuTXZn?oc=5
 
 - Why The Santa Claus Rally Is Make-Or-Break For The 2026 Stock Market - Forbes
   The Santa Claus Rally is Make-Or-Break
@@ -116,109 +116,109 @@
   Your $1,000-a-Night
   🔗 https://news.google.com/rss/articles/CBMivAFBVV95cUxON2NkNDFmVDB3c0Jxa2pQWW0yVWhSYkZhQ1BKUGsxOTJIRG8xanpWOERxSXpocGxlOHpZQTJJOUI0NzhWVmp6d2E5NnJVTHBQMEhfNWoyaF9EZGtyMzh6ZExKMEpiR0owLWhfQ3N2aHF6ODNHMDh3RklnZ2RzRmNna1h3ZVRmZGc1S05ualZ0c05SNU1acFF1WW5wV2x0V3NESldwX3lzWkFtZjhiRUMtS3JZNGdub0tMRnhaSg?oc=5
 
-- A year of market shocks leaves Wall Street split on 2027 trades - The Economic Times
-  A year of market shocks leaves Wall Street split on 2027
-  🔗 https://news.google.com/rss/articles/CBMiwAJBVV95cUxOeHRTTzdJRGZZNGxKa1MwMkRybWl4TVFpT01jQlRUY2FIVHlLV2U4V0FMYW45bkxWNWZrNWt0WWROMnFIbzZNZmQ4YnpvVVlPVm95Q3RnOEZXbnFicFBxcFZmS2p1NTF5T0hoV2xKZDNuTzNuWk41aHc1MnN5Z1poZXBYcC1ZVVZ2amdwMW00MGpoSmU3MHlLUkc0eGp2ZWlKaW1zT1FVNXFPX0puSzZEVlVENU1kRDlqZ3JLd3J4UjFpdE9uOHY3bzVLOHg1Y1lGRkRDdW5TZGY1d0pYQS1BVWtLeTVSeXUzQm5QcFVzWFJqUWFiOFVQdmhFd0FUNFpwNE83VjROTEtCRnNTcmNEN085Z3l2MUEwTTFQQ3NRcmdPWUc4YlhiMzlWcFRHMFJ0TEhZWXUwRzJNU25fd1RjR9IB3AFBVV95cUxOVmdZY1ZnczlHX3pjNF9jRGthRmY2djhJZjdzU0owZzFZZzBxMXZCTjR5RjFmaFJNQnFDWjUwWlBpWDlJSUstdTlqeV9TUXI1dTdEXzdkRUh1a2hvVjRtUUhxc3FKSmFMbWQ5T0RqM3dBSndWLVpVXzB1Y3VzSXRyeXpuVWJieldiZE5EemY1Q3lBcmpYeDlhVXRnREljdEd2ZTRiR2NOTFc0TUZzaVE1U3I0dElJcy1CenVFSzQtenprRHhBZlYwbFpjY1dlbHdrc0RiMXI1SGRlOVpP?oc=5
+- Fuzhou builds a Maritime Granary: upgraded standards help signature aquatic products tap global markets - TheWire.in
+  Fuzhou builds a Maritime Granary: upgraded standards help
+  🔗 https://news.google.com/rss/articles/CBMi2AFBVV95cUxOdUd5VGJ3QmZlbnExUHUwRXRVanQxNjlUS0I5cVVlSVQ1cjNjUi1RVmhFZkw2QWdLVnVoOTlYN0RUaG5VcnVKY3pMZndXdFFVaW5SRGRjc0U3akU0MklqU1JxdTVuLXR5ZXhBUVdHY0hNZW9RVFRkdnVSZkk0VTV0SHhwRThnSjlNbnVieWVxNjNDcV9IYXpKWmVPTm9oV1NsdzIxVkRsSE1LZjBpUzlSd093a1U5UUd4NGVLc3U3ZWswbnFHY1VkbW9TYkZMbFdnQ1k4RlczdzjSAd4BQVVfeXFMTWNFTHppVWtLSU4wQVNPVFcxeG1fU2ppRk9wcnBXMFNwRmxKMUg5a1lCeVRrbUx3eU5NdG5WT3g4MElhUzl5VDh3bC01dFNCaDlGSzZodFR4dVRfcE9UY1FqYUdGTThheU80M3NzUjJtXzFPcWs5WUdnMEtPajQ5Ynd6ZmdGaThKT2JNVF9nY3FLNGIxeVhHSVJMYUFUV2Q4Wm5IalBzdFF2VXNmdm9MN3hBaUxLM0pFMk1DY1BLc0xDc3FxUFppejJ0TEkwd2JITS1MUUlwVnFkaGFiUkZR?oc=5
 
-- US-China trade truce lifts emerging market stocks
-  MSCI's developing-market equity index gained 0.9%. Taiwan's stocks advanced 2%. US technology gains countered worries over tighter chip-export limits.
-  🔗 https://economictimes.indiatimes.com/markets/us-stocks/news/us-china-trade-truce-lifts-emerging-market-stocks/articleshow/137052406.cms
+- Cheers to the new year! 3 alcohol stocks to buy before welcoming 2027
+  Karnataka’s tax reforms benefited beer and premium spirits, while Maharashtra's lower-duty MML category
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/cheers-to-the-new-year-3-alcohol-stocks-to-buy-before-welcoming-2027/slideshow/137059253.cms
 
-- A year of market shocks leaves Wall Street split on 2027 trades
-  Wall Street's 2027 outlook is split as investors weigh inflation, interest rates and artificial intelligence investment. Continued spending could support growth and fuel inflation; a pullback may weaken activity, prompt rate cuts and reshape portfolios.
-  🔗 https://economictimes.indiatimes.com/markets/us-stocks/news/a-year-of-market-shocks-leaves-wall-street-split-on-2027-trades/articleshow/137052309.cms
+- Dalal Street Week Ahead: Can bulls regain control in final week of 2026?
+  Nifty ended the truncated week lower, losing 448 points as resistance near record highs continued to limit gains. Analysts identify resistance at 25,750–26,000 and support around 25,000.
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/dalal-street-week-ahead-can-bulls-regain-control-in-final-week-of-2026/articleshow/137056695.cms
 
-- Top Nifty stocks of 2026: Eternal, Adani Ports, 8 others defy weakness as Nifty dips almost 4%
-  Here are the 10
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/top-nifty-stocks-of-2026-eternal-adani-ports-8-others-defy-weakness-as-nifty-dips-almost-4/slideshow/137036594.cms
+- TCS and Infosys among 5 stocks with highest dividend yield. Check these income generators
+  Here are the top 5 stocks with the highest dividend yield, as reported by ETWealth.
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/tcs-and-infosys-among-5-stocks-with-highest-dividend-yield-check-these-income-generators/slideshow/137057933.cms
 
-- Budget 2027: 10 expectations for the Indian economy and capital markets
-  India’s growth story needs a broader push. This article outlines ten ideas to unlock capital, strengthen energy security, improve the investment climate and make trade agreements more effective.
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/budget-2027-10-expectations-for-the-indian-economy-and-capital-markets/articleshow/137036117.cms
+- D-Street's defence darlings! These 8 stocks rally up to 400% returns in 2026
+  The rally in defence stocks comes amid a sharp rise
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/d-streets-defence-darlings-these-8-stocks-rally-up-to-400-returns-in-2026/slideshow/137057726.cms
 
-- Up to 72% gains in 1 month! Cyberattack wave puts these 7 cybersecurity stocks on a tear. Own any?
-  Investor interest in cybersecurity stocks has picked up amid concerns that increasingly advanced AI models could
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/up-to-72-gains-in-1-month-cyberattack-wave-puts-these-7-cybersecurity-stocks-on-a-tear-own-any/slideshow/137033825.cms
-
-- UP BJP Leader Calls For 'Reservation-Free India', Gets A Rahul Gandhi Warning - NDTV
-  Up BJP Leader Calls For 'Reservation-Free
-  🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxNMXdfenRKNXg4WWtTc3dCZ285VjlKQUgtWjZXQnNtOVlQQkgyRzRDMktNUG9qUHdURXJwZTFRUXM3RUM3eWpScFJrcVE4UXQ2WjhsQ29PVndMVWdRb2gtTnBfN2xieTNabTlxOWFVZmFOV1Y3cE5wY25GSWdHclRqWHZaTUlwX2s2aFgtWUE1bDFMZjdURXViOW5YM1lHQXpCa3lOVXFDcFZTVzZpQ1RwcFN4cDJnd9IBvgFBVV95cUxPR1NUT0RDaWY1bnpVMVk0VFVsSTJBbjZNQ295YlZORnpld3ZlM2d6QzhJOTFXTWxZZTRuVW1WNUFpQ2hlb1V1UTAxRXBKeVRhbzdxQU93ZW16YVFWN2NCWDJiLS1xRUg5czJnNWI4NVVUX0tMeGN1UHI3M1NMUTB4ckxRNWFaZlRteWVoVTVRRDV0RWpUSWhGVWRTaWVEZG8zUmVyQ21GNG5iQkhIRDhPV19DbkE0UG9pQXVEVHpB?oc=5
-
-- Asim Munir, bad news for India? No, New Delhi should thank him instead - Firstpost
-  Asim Munir, bad news for India? No
-  🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxQckhUaXM3WVlxdVQ0MnZWN2xrNnVWbWpYNmdPVkFhZlhGX0ZZMVdnU3VRb0JUZ2NlWlVaM09lWDJfMEQzSklyTVdZcWc0R3RyVWFpWi1venZxYXhpMHV6SFZqZllqdTFGVWJwSGFGNDRDamYtUXRtSFUyLVVqS2pVWFV5QV9TVS1wT0xscWtLQnRIMzVWSFF1MHN5cWNJSGFvV3FlaXhCaTltZTNJVDlXSU9pazFVZ9IBuwFBVV95cUxQZHNaYzQzbTg0R1BubGJLd1ZxZDFQTXhtMlpGMnpXZ3ZDM2hpRThMVzZvLUdCaGhSLTh0VWNES3l3VEpJVzBCZE9lb0UzRmVuZzExM1dTTElVMnlXZFY4QXhZcFlRRWlCNWJkbkVNSTNoa2U5aVBQOHczQ3M0VzUzMzlzajgxVHFBLTZxMTJNc01IZjFyU095bEhxdy1PLWFoNWo1ekxnOFFnZGFOc3pPV0htcmpBdkpFWUJZ?oc=5
-
-- Canadian government updates travel advisory for India - News On AIR
-  Canadian government updates travel advisory for India
-  🔗 https://news.google.com/rss/articles/CBMihgFBVV95cUxORk5mZjNWM05kMFA2SkFheFJqaE9zbEwyR3NUVFN3X3JwUmY2WEVzVzg2ZkNEMHJzQkoxRGlHVUs5QU9MeE90eEJoMExaV1lZSXVmbFJGZ2drR2FDZGNRLW5KRlBxeUpFaWRPdmp0eFVJVTRNb2hzM2xVMWozbDhmZWtSMTZuQQ?oc=5
-
-- Canada warns citizens, OCI cardholders against participating in anti-government protests in India - The Hindu
-  Canada warns citizens, OCI cardholders against participating in
-  🔗 https://news.google.com/rss/articles/CBMi8gFBVV95cUxPampGNW9QdXNkZ01VVnhDZW1Da0xzSVlWcm1waWdXZ1NBOVRJMWh1NHA4bi1ILVV5a2N5WWtjSHpjUWFBZ3lhdnJ1VjZscVZ5Z0dBX1Bsd3JtUWU0STE0S3NMV1pRdE5XM3dxN1lsVXE1SnN5NGQ2OTFqVzZaX3BlRzBJN1BGenNYUV9WUE8tdmdudU9TSkdtWklRZ21OeWYwX0V2by0tSkMwYlJuUFpXRHRGNE84UFV2NmNpVU9PeHE2WkdvRWFsQkluS3FTbXNJMnFHMEIyNlZzTG5VSzNYWXNHYkhyY0FDaXZwdDRqaUp0QdIB-AFBVV95cUxQbzRzdDlCbDlhSEMyVjA4MzBFOHJwek9lSHMtcHhraWV0dkdpV2RTNXBic2preEJtY2ctUlFkNktERDNCRV9QcDRBQUMxcmt0eXdnZEJFMWU1ckZpTjlfQ2hDYURZLVY1aGhIZWgyR3NkeUMxaFRVNHJMY0Z1TWZsQzJmbUlZeWJCc0hOX214cnpTNTcxWE5SLU9SVDR6ZG5hV1hYQ2l6ZVhZS1BreWR6N2FHdnRKdVViNGJ4OGI1SGlXekNuT2MyQ3ViRHE0cXRNSHk0WkpzNk9sU1FLMGkzcy1LcjZoYnVvTmQtS3hfQ2lBNGE0Sl9GdA?oc=5
-
-- "Can Deport": Canada Warns Citizens Against Joining Anti-Government Protests In India - NDTV
-  "Can Deport": Canada Warns Citizens
-  🔗 https://news.google.com/rss/articles/CBMiwAFBVV95cUxQME1YYmUzS2hGWnRuLWdVbTgzVjF4MWpLVUVkcTY5UVpFUVBISWU2MFFzSWdHclV4RDVlb3I0VWR6UW1PS2NHd2JzbnZWXzF0QXA1MGRYcHlkeThQNXgxVjU5ajZlNE9MZU5KUEF3Q3YtV2kwY2dPYV85M3ZpbDZ3bktHUnFDTkdVNnBZeGk2SFpZWEZUXzRuRHVPYVFkMVNRa3V4V1ZhRDRjUkp0djBIVUU1TzdQMV9IelIybTZWSjnSAcgBQVVfeXFMTkRDdzYzbUloMjB5Wm5UX1dwbUtDamY0TFpxTnd2UGM3ZFhxcXJDRnZOTk9tcGRfaEtJZGFvYW9uRjJnRWNYWXVYQzhIRXBuQ2RoVGhaQkZvcC13ZlRPX015bWk4R01pZ2tqTzlkM0JGb3g4RTdET1hkQ3Y2bEozZ2JXWmVBeXNfb09Hc2dYZ2gtNk5ScXJib0RVdzZXbGtnM3lNWnUwekRoTzg1NWV2R0J0RE1pMFFpa1ZnX3NhLWpFRGhsYnN0VTU?oc=5
-
-- Mainrōse Gets Unilever Ventures’ Backing To Take Its Fragrance Bet Beyond Mists
-  Mainrōse gets Unilever Ventures’ Backing To Take Its Fragrance Bet Beyond Mists.
-  🔗 https://inc42.com/buzz/mainrose-gets-unilever-ventures-backing-to-take-its-fragrance-bet-beyond-mists/
-
-- Big Offers, Uneven Rewards: Inside India’s 22 New-Age Tech IPOs Worth ₹32,860 Cr In 2026
-  India’s startup IPO market produced some striking contrasts in 2026. ESDS Software Solution and Tonbo Imaging listed at substantial premiums.
-  🔗 https://inc42.com/features/big-offers-uneven-rewards-inside-indias-22-new-age-tech-ipos-worth-%e2%82%b932860-cr-in-2026/
-
-- Rajasthan Takes 100+ Govt Websites Offline After Suspected Ransomware Threat
-  The Rajasthan government took more than 100 websites belonging to its departments, boards, and corporations offline yesterday after detecting early ransomware.
-  🔗 https://inc42.com/buzz/rajasthan-takes-100-govt-websites-offline-after-suspected-ransomware-threat/
-
-- Eternal Gets ₹99 Cr GST Demand Order From Maharashtra Authorities
-  Foodtech major Eternal, the parent company of Zomato and Blinkit, has received a GST demand order of ₹98.51 Cr.
-  🔗 https://inc42.com/buzz/eternal-gets-%e2%82%b999-cr-gst-demand-order-from-maharashtra-authorities/
-
-- What’s Cooking For Indian Food Delivery In 2027?
-  The business of convenience becomes tricky when profitability comes at the cost of affordability. This is the dilemma facing India’s food delivery industry.
-  🔗 https://inc42.com/features/whats-cooking-for-indian-food-delivery-in-2027/
+- Concurrent Gainers: 4 stocks gain for 5 days in a row
+  4 stocks from the BSE 500 index advanced in all five consecutive sessions from  December 17 to December 24.
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-4-stocks-gain-for-5-days-in-a-row/slideshow/137056066.cms
 
 - UP BJP Leader Calls For 'Reservation-Free India', Gets A Rahul Gandhi Warning - NDTV
   Up BJP Leader Calls For 'Reservation-Free
   🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxNMXdfenRKNXg4WWtTc3dCZ285VjlKQUgtWjZXQnNtOVlQQkgyRzRDMktNUG9qUHdURXJwZTFRUXM3RUM3eWpScFJrcVE4UXQ2WjhsQ29PVndMVWdRb2gtTnBfN2xieTNabTlxOWFVZmFOV1Y3cE5wY25GSWdHclRqWHZaTUlwX2s2aFgtWUE1bDFMZjdURXViOW5YM1lHQXpCa3lOVXFDcFZTVzZpQ1RwcFN4cDJnd9IBvgFBVV95cUxPR1NUT0RDaWY1bnpVMVk0VFVsSTJBbjZNQ295YlZORnpld3ZlM2d6QzhJOTFXTWxZZTRuVW1WNUFpQ2hlb1V1UTAxRXBKeVRhbzdxQU93ZW16YVFWN2NCWDJiLS1xRUg5czJnNWI4NVVUX0tMeGN1UHI3M1NMUTB4ckxRNWFaZlRteWVoVTVRRDV0RWpUSWhGVWRTaWVEZG8zUmVyQ21GNG5iQkhIRDhPV19DbkE0UG9pQXVEVHpB?oc=5
 
-- Asim Munir, bad news for India? No, New Delhi should thank him instead - Firstpost
-  Asim Munir, bad news for India? No
-  🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxQckhUaXM3WVlxdVQ0MnZWN2xrNnVWbWpYNmdPVkFhZlhGX0ZZMVdnU3VRb0JUZ2NlWlVaM09lWDJfMEQzSklyTVdZcWc0R3RyVWFpWi1venZxYXhpMHV6SFZqZllqdTFGVWJwSGFGNDRDamYtUXRtSFUyLVVqS2pVWFV5QV9TVS1wT0xscWtLQnRIMzVWSFF1MHN5cWNJSGFvV3FlaXhCaTltZTNJVDlXSU9pazFVZ9IBuwFBVV95cUxQZHNaYzQzbTg0R1BubGJLd1ZxZDFQTXhtMlpGMnpXZ3ZDM2hpRThMVzZvLUdCaGhSLTh0VWNES3l3VEpJVzBCZE9lb0UzRmVuZzExM1dTTElVMnlXZFY4QXhZcFlRRWlCNWJkbkVNSTNoa2U5aVBQOHczQ3M0VzUzMzlzajgxVHFBLTZxMTJNc01IZjFyU095bEhxdy1PLWFoNWo1ekxnOFFnZGFOc3pPV0htcmpBdkpFWUJZ?oc=5
+- Manmohan Singh transformed India's economic destiny: Congress hails ex-PM on death anniversary - The Hindu
+  Manmohan Singh transformed India's economic destiny, says
+  🔗 https://news.google.com/rss/articles/CBMi5gFBVV95cUxNbG13cV91ZnBDbHdSMi1Fb2xRQkFtZzhveGNUWC1LbExmUVY5UjE0RV8tM2pJa0h6VzhxYWNWeDVualkyVElfcXFUZEJGNml6Rkxyb3pHeXZET2tFdUh6NzYweGd3TmpENVV2cFpWMWJieVVVYmZRT3ZjVU9JZVVUV0lkWElQY2xKZEJZSDVCQUJBdFNuTWRoM3BQVFFWSkhRUjhGNVdwZ1ZPaVJRMlpPbFNTbHptQzMxSThCaFRSYnFleElpeXRuN3VMQTJWdDJtdEt0dlFrRkh6TUZXUkdQWHNaczBlUdIB7AFBVV95cUxPMHJxRS1XRi1YTERBS295UE5waHNmTUFYZnFoaV9aTkJfQmZZYnpmUUhFUjV2QWcyRGo0Vi15N1RBb25vVjgwaXNYUzFHdU5mdk1KOTgtOUFTRklpeTNUSmxScktfT2xQZWRmaGxuOVpTWlM2NkY2SzZac1ZXVWVJS3VUM0d4Z3p0TkZJQUFoWGRYSzRYUWotSUJYTFFjZ3g5Wm01NWU2ajFMRXVsbXlTekJPQjV2LUc1RHNLNzY0WXEwUElMVVBxVjU1NWllVUtWQmN6RndKOWU5WkJ2X1ZTMnVXYVE5aHU0SUt1RA?oc=5
 
-- Canadian government updates travel advisory for India - News On AIR
-  Canadian government updates travel advisory for India
-  🔗 https://news.google.com/rss/articles/CBMihgFBVV95cUxORk5mZjNWM05kMFA2SkFheFJqaE9zbEwyR3NUVFN3X3JwUmY2WEVzVzg2ZkNEMHJzQkoxRGlHVUs5QU9MeE90eEJoMExaV1lZSXVmbFJGZ2drR2FDZGNRLW5KRlBxeUpFaWRPdmp0eFVJVTRNb2hzM2xVMWozbDhmZWtSMTZuQQ?oc=5
+- India news Updates, 25 December 2026: Akhilesh says SP-Congress alliance intact despite Rahul’s ‘traitor’ remark - The Indian Express
+  India news Updates, 25 December 2026: Akhilesh says SP
+  🔗 https://news.google.com/rss/articles/CBMimAJBVV95cUxOZ0dDdnhnWVdiX2NINnJ1cWpTbHQ2S0xURDlrVENSR2QtNlZvVFRHcG5ZR196WlQ5UncxMXFyZ2R0STNUX0FuZGpraE1Ic1RWLTN1dkV0dmZERHlDYlFhT3piVmwxTklNTVFCODZ3SE1oeUxWSnpCRmFWSlJhY2p2M1FmUE5vcHI4MlRwN1FaRXdNcDRiM0xWV0tpMUNqdW9GZDhrck5rZjFhVTdmWC1xZmFNaWo3ZDhpblR2RHRTQWFSeEo5N1J3WVh4MlRIUzVCVU0tR25ONUhLNkZNUTY5WE8yMG1GbVNmZU1IRldYZFMySmdiRVVUTzJrcklfdkU3Ulh0dHJQeWhuQUlXYUtjZmh3STl5TXhU0gGfAkFVX3lxTFBxSXFwQUdYbW5CamJXVmhyZnFvV1JVdWtPYnliY1JhREFBQzdfN0JJblh6MWhxLUlBdzRodnVqQlQ5T3NGaTd6WmMyTEJQbGVFb0xqZEg3NktYQWRjS1RnaERjdThOazQ0R0dNbzAxYV9vZV82c3lqVnhyVU82M0tjbXh0TWIzY1F4ZXN1cFBCdWFSc1M5cktpOXl6c3Nzb3ByZXZxS29SbVJXWWRUOVlJajVvbGZQNnlpZzFlRUxVZUsxWC0yVnRtbEdqdF9QS1BZQURVT2hkLTE4cThpYmRjM002Y0o1Y0EzVExpcUFjWmx6RHcyY2hjSFNSTUZtSnFpclFxQUVnMWVQN2dUMVM5OXY1ZWVHWUJhcTNnNWVF?oc=5
 
-- Canada warns citizens, OCI cardholders against participating in anti-government protests in India - The Hindu
-  Canada warns citizens, OCI cardholders against participating in
-  🔗 https://news.google.com/rss/articles/CBMi8gFBVV95cUxPampGNW9QdXNkZ01VVnhDZW1Da0xzSVlWcm1waWdXZ1NBOVRJMWh1NHA4bi1ILVV5a2N5WWtjSHpjUWFBZ3lhdnJ1VjZscVZ5Z0dBX1Bsd3JtUWU0STE0S3NMV1pRdE5XM3dxN1lsVXE1SnN5NGQ2OTFqVzZaX3BlRzBJN1BGenNYUV9WUE8tdmdudU9TSkdtWklRZ21OeWYwX0V2by0tSkMwYlJuUFpXRHRGNE84UFV2NmNpVU9PeHE2WkdvRWFsQkluS3FTbXNJMnFHMEIyNlZzTG5VSzNYWXNHYkhyY0FDaXZwdDRqaUp0QdIB-AFBVV95cUxQbzRzdDlCbDlhSEMyVjA4MzBFOHJwek9lSHMtcHhraWV0dkdpV2RTNXBic2preEJtY2ctUlFkNktERDNCRV9QcDRBQUMxcmt0eXdnZEJFMWU1ckZpTjlfQ2hDYURZLVY1aGhIZWgyR3NkeUMxaFRVNHJMY0Z1TWZsQzJmbUlZeWJCc0hOX214cnpTNTcxWE5SLU9SVDR6ZG5hV1hYQ2l6ZVhZS1BreWR6N2FHdnRKdVViNGJ4OGI1SGlXekNuT2MyQ3ViRHE0cXRNSHk0WkpzNk9sU1FLMGkzcy1LcjZoYnVvTmQtS3hfQ2lBNGE0Sl9GdA?oc=5
+- Finance Minister Sitharaman says Nari Shakti Vandan Adhiniyam to transform India’s democratic, economic landscape - News On AIR
+  Nari Shakti Vandan Adhiniyam to transform India
+  🔗 https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNXYxYXE2aHZjNTF6QVhvbURZVTN0WDhkRkJSdU9mX1NpSDdLQlY0ZDBHVVBJd283cW1kMkI1S0lUN05WSFBoQXVhZ0wwQXkyZkp5UzF4RTF0SDhrdXNoSWw1eUFvYklnSTV3YS1JOExnb3dCMy0xM2JNZFlxR3prb3ZUOW12WDVZRmRsTHVIdGVYZ0JPVVFPWU1KQWR3b0g1NXZTZ0NYT3M2dUJiVHgwb3lWZkJMOGZ0UVRUemJudUVnSnMzdjUyLXRmdURNam1ncjdn?oc=5
 
-- "Can Deport": Canada Warns Citizens Against Joining Anti-Government Protests In India - NDTV
-  "Can Deport": Canada Warns Citizens
-  🔗 https://news.google.com/rss/articles/CBMiwAFBVV95cUxQME1YYmUzS2hGWnRuLWdVbTgzVjF4MWpLVUVkcTY5UVpFUVBISWU2MFFzSWdHclV4RDVlb3I0VWR6UW1PS2NHd2JzbnZWXzF0QXA1MGRYcHlkeThQNXgxVjU5ajZlNE9MZU5KUEF3Q3YtV2kwY2dPYV85M3ZpbDZ3bktHUnFDTkdVNnBZeGk2SFpZWEZUXzRuRHVPYVFkMVNRa3V4V1ZhRDRjUkp0djBIVUU1TzdQMV9IelIybTZWSjnSAcgBQVVfeXFMTkRDdzYzbUloMjB5Wm5UX1dwbUtDamY0TFpxTnd2UGM3ZFhxcXJDRnZOTk9tcGRfaEtJZGFvYW9uRjJnRWNYWXVYQzhIRXBuQ2RoVGhaQkZvcC13ZlRPX015bWk4R01pZ2tqTzlkM0JGb3g4RTdET1hkQ3Y2bEozZ2JXWmVBeXNfb09Hc2dYZ2gtNk5ScXJib0RVdzZXbGtnM3lNWnUwekRoTzg1NWV2R0J0RE1pMFFpa1ZnX3NhLWpFRGhsYnN0VTU?oc=5
+- 2026: Protests, viral one-liners and cricket - what got India talking this year - BBC
+  CNN.com has compiled a list of the top
+  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE40OTZ3TndleVZTMm12RGJodFNCNnYydmNVX29xVTZMNHR0WTZxcGZ1bndRNElfcHlFa0h2bjdjakI5OWIyaDQyRU1YTld2elkyeFNVVUlkWUtRblk?oc=5
+
+- 2026: The Year Travel Tech Went Off The Beaten Track
+  If one were to sum up 2026 for India’s travel tech players, it would be the year they looked to&#82
+  🔗 https://inc42.com/features/2026-the-year-travel-tech-went-off-the-beaten-track/
+
+- CRED Gets RBI Nod To Acquire Remaining 74.78% Stake In Newtap Finance
+  Fintech unicorn CRED has received approval from the RBI to acquire the remaining 74.78% stake in NBFC Newtap Finance.
+  🔗 https://inc42.com/buzz/cred-gets-rbi-nod-to-acquire-remaining-74-78-stake-in-newtap-finance/
+
+- MapmyIndia’s Rohan Verma Seeks Govt Action Over WhatsApp’s Mappls Exclusion
+  MapmyIndia’s joint MD Rohan Verma has sought government intervention over WhatsApp's alleged exclusion of Mappls from its location-sharing choices.
+  🔗 https://inc42.com/buzz/mapmyindias-rohan-verma-seeks-govt-action-over-whatsapps-mappls-exclusion/
+
+- Skyroot Targets 40 Rockets A Year With Tirupati Manufacturing Campus
+  Spacetech unicorn Skyroot Aerospace has begun work on its approximately 300-acre rocket manufacturing and testing campus, Xpanse.
+  🔗 https://inc42.com/buzz/skyroot-targets-40-rockets-a-year-with-tirupati-manufacturing-campus/
+
+- Why Bengaluru Draws Half Of India’s AI Startup Funding
+  Three of India’s five biggest AI funding rounds in the first nine months of 2026 had a Bengaluru connection.
+  🔗 https://inc42.com/features/why-bengaluru-draws-half-of-indias-ai-startup-funding/
 
 - UP BJP Leader Calls For 'Reservation-Free India', Gets A Rahul Gandhi Warning - NDTV
   Up BJP Leader Calls For 'Reservation-Free
   🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxNMXdfenRKNXg4WWtTc3dCZ285VjlKQUgtWjZXQnNtOVlQQkgyRzRDMktNUG9qUHdURXJwZTFRUXM3RUM3eWpScFJrcVE4UXQ2WjhsQ29PVndMVWdRb2gtTnBfN2xieTNabTlxOWFVZmFOV1Y3cE5wY25GSWdHclRqWHZaTUlwX2s2aFgtWUE1bDFMZjdURXViOW5YM1lHQXpCa3lOVXFDcFZTVzZpQ1RwcFN4cDJnd9IBvgFBVV95cUxPR1NUT0RDaWY1bnpVMVk0VFVsSTJBbjZNQ295YlZORnpld3ZlM2d6QzhJOTFXTWxZZTRuVW1WNUFpQ2hlb1V1UTAxRXBKeVRhbzdxQU93ZW16YVFWN2NCWDJiLS1xRUg5czJnNWI4NVVUX0tMeGN1UHI3M1NMUTB4ckxRNWFaZlRteWVoVTVRRDV0RWpUSWhGVWRTaWVEZG8zUmVyQ21GNG5iQkhIRDhPV19DbkE0UG9pQXVEVHpB?oc=5
 
-- Asim Munir, bad news for India? No, New Delhi should thank him instead - Firstpost
-  Asim Munir, bad news for India? No
-  🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxQckhUaXM3WVlxdVQ0MnZWN2xrNnVWbWpYNmdPVkFhZlhGX0ZZMVdnU3VRb0JUZ2NlWlVaM09lWDJfMEQzSklyTVdZcWc0R3RyVWFpWi1venZxYXhpMHV6SFZqZllqdTFGVWJwSGFGNDRDamYtUXRtSFUyLVVqS2pVWFV5QV9TVS1wT0xscWtLQnRIMzVWSFF1MHN5cWNJSGFvV3FlaXhCaTltZTNJVDlXSU9pazFVZ9IBuwFBVV95cUxQZHNaYzQzbTg0R1BubGJLd1ZxZDFQTXhtMlpGMnpXZ3ZDM2hpRThMVzZvLUdCaGhSLTh0VWNES3l3VEpJVzBCZE9lb0UzRmVuZzExM1dTTElVMnlXZFY4QXhZcFlRRWlCNWJkbkVNSTNoa2U5aVBQOHczQ3M0VzUzMzlzajgxVHFBLTZxMTJNc01IZjFyU095bEhxdy1PLWFoNWo1ekxnOFFnZGFOc3pPV0htcmpBdkpFWUJZ?oc=5
+- Manmohan Singh transformed India's economic destiny: Congress hails ex-PM on death anniversary - The Hindu
+  Manmohan Singh transformed India's economic destiny, says
+  🔗 https://news.google.com/rss/articles/CBMi5gFBVV95cUxNbG13cV91ZnBDbHdSMi1Fb2xRQkFtZzhveGNUWC1LbExmUVY5UjE0RV8tM2pJa0h6VzhxYWNWeDVualkyVElfcXFUZEJGNml6Rkxyb3pHeXZET2tFdUh6NzYweGd3TmpENVV2cFpWMWJieVVVYmZRT3ZjVU9JZVVUV0lkWElQY2xKZEJZSDVCQUJBdFNuTWRoM3BQVFFWSkhRUjhGNVdwZ1ZPaVJRMlpPbFNTbHptQzMxSThCaFRSYnFleElpeXRuN3VMQTJWdDJtdEt0dlFrRkh6TUZXUkdQWHNaczBlUdIB7AFBVV95cUxPMHJxRS1XRi1YTERBS295UE5waHNmTUFYZnFoaV9aTkJfQmZZYnpmUUhFUjV2QWcyRGo0Vi15N1RBb25vVjgwaXNYUzFHdU5mdk1KOTgtOUFTRklpeTNUSmxScktfT2xQZWRmaGxuOVpTWlM2NkY2SzZac1ZXVWVJS3VUM0d4Z3p0TkZJQUFoWGRYSzRYUWotSUJYTFFjZ3g5Wm01NWU2ajFMRXVsbXlTekJPQjV2LUc1RHNLNzY0WXEwUElMVVBxVjU1NWllVUtWQmN6RndKOWU5WkJ2X1ZTMnVXYVE5aHU0SUt1RA?oc=5
 
-- Canadian government updates travel advisory for India - News On AIR
-  Canadian government updates travel advisory for India
-  🔗 https://news.google.com/rss/articles/CBMihgFBVV95cUxORk5mZjNWM05kMFA2SkFheFJqaE9zbEwyR3NUVFN3X3JwUmY2WEVzVzg2ZkNEMHJzQkoxRGlHVUs5QU9MeE90eEJoMExaV1lZSXVmbFJGZ2drR2FDZGNRLW5KRlBxeUpFaWRPdmp0eFVJVTRNb2hzM2xVMWozbDhmZWtSMTZuQQ?oc=5
+- India news Updates, 25 December 2026: Akhilesh says SP-Congress alliance intact despite Rahul’s ‘traitor’ remark - The Indian Express
+  India news Updates, 25 December 2026: Akhilesh says SP
+  🔗 https://news.google.com/rss/articles/CBMimAJBVV95cUxOZ0dDdnhnWVdiX2NINnJ1cWpTbHQ2S0xURDlrVENSR2QtNlZvVFRHcG5ZR196WlQ5UncxMXFyZ2R0STNUX0FuZGpraE1Ic1RWLTN1dkV0dmZERHlDYlFhT3piVmwxTklNTVFCODZ3SE1oeUxWSnpCRmFWSlJhY2p2M1FmUE5vcHI4MlRwN1FaRXdNcDRiM0xWV0tpMUNqdW9GZDhrck5rZjFhVTdmWC1xZmFNaWo3ZDhpblR2RHRTQWFSeEo5N1J3WVh4MlRIUzVCVU0tR25ONUhLNkZNUTY5WE8yMG1GbVNmZU1IRldYZFMySmdiRVVUTzJrcklfdkU3Ulh0dHJQeWhuQUlXYUtjZmh3STl5TXhU0gGfAkFVX3lxTFBxSXFwQUdYbW5CamJXVmhyZnFvV1JVdWtPYnliY1JhREFBQzdfN0JJblh6MWhxLUlBdzRodnVqQlQ5T3NGaTd6WmMyTEJQbGVFb0xqZEg3NktYQWRjS1RnaERjdThOazQ0R0dNbzAxYV9vZV82c3lqVnhyVU82M0tjbXh0TWIzY1F4ZXN1cFBCdWFSc1M5cktpOXl6c3Nzb3ByZXZxS29SbVJXWWRUOVlJajVvbGZQNnlpZzFlRUxVZUsxWC0yVnRtbEdqdF9QS1BZQURVT2hkLTE4cThpYmRjM002Y0o1Y0EzVExpcUFjWmx6RHcyY2hjSFNSTUZtSnFpclFxQUVnMWVQN2dUMVM5OXY1ZWVHWUJhcTNnNWVF?oc=5
 
-- Canada warns citizens, OCI cardholders against participating in anti-government protests in India - The Hindu
-  Canada warns citizens, OCI cardholders against participating in
-  🔗 https://news.google.com/rss/articles/CBMi8gFBVV95cUxPampGNW9QdXNkZ01VVnhDZW1Da0xzSVlWcm1waWdXZ1NBOVRJMWh1NHA4bi1ILVV5a2N5WWtjSHpjUWFBZ3lhdnJ1VjZscVZ5Z0dBX1Bsd3JtUWU0STE0S3NMV1pRdE5XM3dxN1lsVXE1SnN5NGQ2OTFqVzZaX3BlRzBJN1BGenNYUV9WUE8tdmdudU9TSkdtWklRZ21OeWYwX0V2by0tSkMwYlJuUFpXRHRGNE84UFV2NmNpVU9PeHE2WkdvRWFsQkluS3FTbXNJMnFHMEIyNlZzTG5VSzNYWXNHYkhyY0FDaXZwdDRqaUp0QdIB-AFBVV95cUxQbzRzdDlCbDlhSEMyVjA4MzBFOHJwek9lSHMtcHhraWV0dkdpV2RTNXBic2preEJtY2ctUlFkNktERDNCRV9QcDRBQUMxcmt0eXdnZEJFMWU1ckZpTjlfQ2hDYURZLVY1aGhIZWgyR3NkeUMxaFRVNHJMY0Z1TWZsQzJmbUlZeWJCc0hOX214cnpTNTcxWE5SLU9SVDR6ZG5hV1hYQ2l6ZVhZS1BreWR6N2FHdnRKdVViNGJ4OGI1SGlXekNuT2MyQ3ViRHE0cXRNSHk0WkpzNk9sU1FLMGkzcy1LcjZoYnVvTmQtS3hfQ2lBNGE0Sl9GdA?oc=5
+- Finance Minister Sitharaman says Nari Shakti Vandan Adhiniyam to transform India’s democratic, economic landscape - News On AIR
+  Nari Shakti Vandan Adhiniyam to transform India
+  🔗 https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNXYxYXE2aHZjNTF6QVhvbURZVTN0WDhkRkJSdU9mX1NpSDdLQlY0ZDBHVVBJd283cW1kMkI1S0lUN05WSFBoQXVhZ0wwQXkyZkp5UzF4RTF0SDhrdXNoSWw1eUFvYklnSTV3YS1JOExnb3dCMy0xM2JNZFlxR3prb3ZUOW12WDVZRmRsTHVIdGVYZ0JPVVFPWU1KQWR3b0g1NXZTZ0NYT3M2dUJiVHgwb3lWZkJMOGZ0UVRUemJudUVnSnMzdjUyLXRmdURNam1ncjdn?oc=5
 
-- "Can Deport": Canada Warns Citizens Against Joining Anti-Government Protests In India - NDTV
-  "Can Deport": Canada Warns Citizens
-  🔗 https://news.google.com/rss/articles/CBMiwAFBVV95cUxQME1YYmUzS2hGWnRuLWdVbTgzVjF4MWpLVUVkcTY5UVpFUVBISWU2MFFzSWdHclV4RDVlb3I0VWR6UW1PS2NHd2JzbnZWXzF0QXA1MGRYcHlkeThQNXgxVjU5ajZlNE9MZU5KUEF3Q3YtV2kwY2dPYV85M3ZpbDZ3bktHUnFDTkdVNnBZeGk2SFpZWEZUXzRuRHVPYVFkMVNRa3V4V1ZhRDRjUkp0djBIVUU1TzdQMV9IelIybTZWSjnSAcgBQVVfeXFMTkRDdzYzbUloMjB5Wm5UX1dwbUtDamY0TFpxTnd2UGM3ZFhxcXJDRnZOTk9tcGRfaEtJZGFvYW9uRjJnRWNYWXVYQzhIRXBuQ2RoVGhaQkZvcC13ZlRPX015bWk4R01pZ2tqTzlkM0JGb3g4RTdET1hkQ3Y2bEozZ2JXWmVBeXNfb09Hc2dYZ2gtNk5ScXJib0RVdzZXbGtnM3lNWnUwekRoTzg1NWV2R0J0RE1pMFFpa1ZnX3NhLWpFRGhsYnN0VTU?oc=5
+- 2026: Protests, viral one-liners and cricket - what got India talking this year - BBC
+  CNN.com has compiled a list of the top
+  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE40OTZ3TndleVZTMm12RGJodFNCNnYydmNVX29xVTZMNHR0WTZxcGZ1bndRNElfcHlFa0h2bjdjakI5OWIyaDQyRU1YTld2elkyeFNVVUlkWUtRblk?oc=5
+
+- UP BJP Leader Calls For 'Reservation-Free India', Gets A Rahul Gandhi Warning - NDTV
+  Up BJP Leader Calls For 'Reservation-Free
+  🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxNMXdfenRKNXg4WWtTc3dCZ285VjlKQUgtWjZXQnNtOVlQQkgyRzRDMktNUG9qUHdURXJwZTFRUXM3RUM3eWpScFJrcVE4UXQ2WjhsQ29PVndMVWdRb2gtTnBfN2xieTNabTlxOWFVZmFOV1Y3cE5wY25GSWdHclRqWHZaTUlwX2s2aFgtWUE1bDFMZjdURXViOW5YM1lHQXpCa3lOVXFDcFZTVzZpQ1RwcFN4cDJnd9IBvgFBVV95cUxPR1NUT0RDaWY1bnpVMVk0VFVsSTJBbjZNQ295YlZORnpld3ZlM2d6QzhJOTFXTWxZZTRuVW1WNUFpQ2hlb1V1UTAxRXBKeVRhbzdxQU93ZW16YVFWN2NCWDJiLS1xRUg5czJnNWI4NVVUX0tMeGN1UHI3M1NMUTB4ckxRNWFaZlRteWVoVTVRRDV0RWpUSWhGVWRTaWVEZG8zUmVyQ21GNG5iQkhIRDhPV19DbkE0UG9pQXVEVHpB?oc=5
+
+- Manmohan Singh transformed India's economic destiny: Congress hails ex-PM on death anniversary - The Hindu
+  Manmohan Singh transformed India's economic destiny, says
+  🔗 https://news.google.com/rss/articles/CBMi5gFBVV95cUxNbG13cV91ZnBDbHdSMi1Fb2xRQkFtZzhveGNUWC1LbExmUVY5UjE0RV8tM2pJa0h6VzhxYWNWeDVualkyVElfcXFUZEJGNml6Rkxyb3pHeXZET2tFdUh6NzYweGd3TmpENVV2cFpWMWJieVVVYmZRT3ZjVU9JZVVUV0lkWElQY2xKZEJZSDVCQUJBdFNuTWRoM3BQVFFWSkhRUjhGNVdwZ1ZPaVJRMlpPbFNTbHptQzMxSThCaFRSYnFleElpeXRuN3VMQTJWdDJtdEt0dlFrRkh6TUZXUkdQWHNaczBlUdIB7AFBVV95cUxPMHJxRS1XRi1YTERBS295UE5waHNmTUFYZnFoaV9aTkJfQmZZYnpmUUhFUjV2QWcyRGo0Vi15N1RBb25vVjgwaXNYUzFHdU5mdk1KOTgtOUFTRklpeTNUSmxScktfT2xQZWRmaGxuOVpTWlM2NkY2SzZac1ZXVWVJS3VUM0d4Z3p0TkZJQUFoWGRYSzRYUWotSUJYTFFjZ3g5Wm01NWU2ajFMRXVsbXlTekJPQjV2LUc1RHNLNzY0WXEwUElMVVBxVjU1NWllVUtWQmN6RndKOWU5WkJ2X1ZTMnVXYVE5aHU0SUt1RA?oc=5
+
+- India news Updates, 25 December 2026: Akhilesh says SP-Congress alliance intact despite Rahul’s ‘traitor’ remark - The Indian Express
+  India news Updates, 25 December 2026: Akhilesh says SP
+  🔗 https://news.google.com/rss/articles/CBMimAJBVV95cUxOZ0dDdnhnWVdiX2NINnJ1cWpTbHQ2S0xURDlrVENSR2QtNlZvVFRHcG5ZR196WlQ5UncxMXFyZ2R0STNUX0FuZGpraE1Ic1RWLTN1dkV0dmZERHlDYlFhT3piVmwxTklNTVFCODZ3SE1oeUxWSnpCRmFWSlJhY2p2M1FmUE5vcHI4MlRwN1FaRXdNcDRiM0xWV0tpMUNqdW9GZDhrck5rZjFhVTdmWC1xZmFNaWo3ZDhpblR2RHRTQWFSeEo5N1J3WVh4MlRIUzVCVU0tR25ONUhLNkZNUTY5WE8yMG1GbVNmZU1IRldYZFMySmdiRVVUTzJrcklfdkU3Ulh0dHJQeWhuQUlXYUtjZmh3STl5TXhU0gGfAkFVX3lxTFBxSXFwQUdYbW5CamJXVmhyZnFvV1JVdWtPYnliY1JhREFBQzdfN0JJblh6MWhxLUlBdzRodnVqQlQ5T3NGaTd6WmMyTEJQbGVFb0xqZEg3NktYQWRjS1RnaERjdThOazQ0R0dNbzAxYV9vZV82c3lqVnhyVU82M0tjbXh0TWIzY1F4ZXN1cFBCdWFSc1M5cktpOXl6c3Nzb3ByZXZxS29SbVJXWWRUOVlJajVvbGZQNnlpZzFlRUxVZUsxWC0yVnRtbEdqdF9QS1BZQURVT2hkLTE4cThpYmRjM002Y0o1Y0EzVExpcUFjWmx6RHcyY2hjSFNSTUZtSnFpclFxQUVnMWVQN2dUMVM5OXY1ZWVHWUJhcTNnNWVF?oc=5
+
+- Finance Minister Sitharaman says Nari Shakti Vandan Adhiniyam to transform India’s democratic, economic landscape - News On AIR
+  Nari Shakti Vandan Adhiniyam to transform India
+  🔗 https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNXYxYXE2aHZjNTF6QVhvbURZVTN0WDhkRkJSdU9mX1NpSDdLQlY0ZDBHVVBJd283cW1kMkI1S0lUN05WSFBoQXVhZ0wwQXkyZkp5UzF4RTF0SDhrdXNoSWw1eUFvYklnSTV3YS1JOExnb3dCMy0xM2JNZFlxR3prb3ZUOW12WDVZRmRsTHVIdGVYZ0JPVVFPWU1KQWR3b0g1NXZTZ0NYT3M2dUJiVHgwb3lWZkJMOGZ0UVRUemJudUVnSnMzdjUyLXRmdURNam1ncjdn?oc=5
+
+- 2026: Protests, viral one-liners and cricket - what got India talking this year - BBC
+  CNN.com has compiled a list of the top
+  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE40OTZ3TndleVZTMm12RGJodFNCNnYydmNVX29xVTZMNHR0WTZxcGZ1bndRNElfcHlFa0h2bjdjakI5OWIyaDQyRU1YTld2elkyeFNVVUlkWUtRblk?oc=5
 
 - Buy HDFC Bank; target of Rs 1,850: ICICI Securities
   ICICI Securities is bullish on HDFC Bank has recommended buy rating on the stock with a target price of Rs 1,850.
@@ -249,4 +249,4 @@
   🔗 https://www.moneycontrol.com/news/technology/india-travel-trends-search-for-spiritual-destinations-surges-97-delhi-scores-highinquiries_17530161.html
 
 
-_Last updated: 2026-12-26 04:17:45 UTC_
+_Last updated: 2026-12-26 12:21:31 UTC_
