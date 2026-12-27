@@ -1,64 +1,76 @@
 # 📰 Daily News Summaries
 
-- UP BJP Leader Calls For 'Reservation-Free India', Gets A Rahul Gandhi Warning - NDTV
-  Up BJP Leader Calls For 'Reservation-Free
-  🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxNMXdfenRKNXg4WWtTc3dCZ285VjlKQUgtWjZXQnNtOVlQQkgyRzRDMktNUG9qUHdURXJwZTFRUXM3RUM3eWpScFJrcVE4UXQ2WjhsQ29PVndMVWdRb2gtTnBfN2xieTNabTlxOWFVZmFOV1Y3cE5wY25GSWdHclRqWHZaTUlwX2s2aFgtWUE1bDFMZjdURXViOW5YM1lHQXpCa3lOVXFDcFZTVzZpQ1RwcFN4cDJnd9IBvgFBVV95cUxPR1NUT0RDaWY1bnpVMVk0VFVsSTJBbjZNQ295YlZORnpld3ZlM2d6QzhJOTFXTWxZZTRuVW1WNUFpQ2hlb1V1UTAxRXBKeVRhbzdxQU93ZW16YVFWN2NCWDJiLS1xRUg5czJnNWI4NVVUX0tMeGN1UHI3M1NMUTB4ckxRNWFaZlRteWVoVTVRRDV0RWpUSWhGVWRTaWVEZG8zUmVyQ21GNG5iQkhIRDhPV19DbkE0UG9pQXVEVHpB?oc=5
+- In a first for North Central Railway, Mathura TTE generates over Rs 1 crore through ticket checking
+  
+  🔗 https://indianexpress.com/article/india/mathura-crorepati-tte-vipin-kumar-1-crore-ticket-checking-11022388/
 
-- Four Pakistan nationals who obtained Indian passports using forged documents held at Delhi airport: Police - The Hindu
-  Four Pakistan nationals who obtained Indian passports using forged documents held at Delhi airport
-  🔗 https://news.google.com/rss/articles/CBMi_AFBVV95cUxQeHh0V0FWTHBOUF9DZF9lbE5vU3FMZVVhMWJWalFHcTF2MTJKZElIcUpRQmw4VW5tbGg0LUdtakE1ZzBWRWUtdnkybU5RdTZUN0FlVUFSdGtFNHptRURFbElneVdPYTFwY3dmaEMzdFotWlIzSzBKRTFJYXJhTUxUYUc2a2x1TjJRVVBpUHFXTVhaRlg0cjBUdVZ2dTlmT1FzN2xKVTRuSnFQOS1EUlFfZ0kyaEd1NzU0Uzc3aFp4SnNlLTNzNTJkeENfaklpeHFyelVoLU1USnhQaldVaGlwRHRCNm9WWFpvc3dPQnh2RUJpeUM5aW9icUhlQ2XSAYMCQVVfeXFMT2pQR1FkcDZjSkpWQVJDbi1COWVvdFl2X0lzMUNqY214cWllaTRna0drYzQ3NnhEY25Na1pJdnFQMmJlZ0tOLWJNQW9GUngzdFpVUXhILWZNUlZoZ1NWS253cS1xeTZxNEs1RE1JbkVKV0RfaWM2b09sQmNhYmw0XzR6X0VwTnBRRlI5TFpQbTdEYlA0c3c4cWdSaW9MUk5OZ0ZsWHF0UTF3S1ZzSklCZ3FCNEwzc3VQelRwbEpyY2Z0cGZJSGFVWTBNN2JlVGFuN2xhdml0RllRWHg4LWpkSHEwOF8tZXAtUnFpSEEzVGZYRXMtX0M1ZUhKVGdPSFl1LWV6WQ?oc=5
+- 9 pilgrims killed in road accident in Karnataka on Bengaluru-Mysuru highway
+  
+  🔗 https://indianexpress.com/article/india/9-pilgrims-killed-in-road-accident-in-karnataka-on-bengaluru-mysuru-highway-11022375/
 
-- India and Israel to expand academic, scientific partnerships in 2027 - News On AIR
-  India and Israel to expand academic, scientific partnerships in
-  🔗 https://news.google.com/rss/articles/CBMimAFBVV95cUxOV012Z2hDRllnMVNTT3N0UzJxV1lmbFBORU5OWXlaVXBuTVFNVnpkYm9nQTh1UXlfcmJwUExaMVpTM1pPVWN6bm1fV2pocEI3TEgwaEFqajlXeV9laUx2MnoyX1VoQnNET19hT0g3UUQzcFZyS3JpWS0zcTdCN3pnWFhLVmt1ci1BckE2TDB2RTFHUFNBdWhkdQ?oc=5
+- ‘His phone went silent after 6 pm’: Assam family mourns miner killed in Meghalaya blast
+  
+  🔗 https://indianexpress.com/article/india/assam-family-mourns-miner-killed-in-meghalaya-blast-11022165/
 
-- 2026: Protests, viral one-liners and cricket - what got India talking this year - BBC
-  CNN.com has compiled a list of the top
-  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE40OTZ3TndleVZTMm12RGJodFNCNnYydmNVX29xVTZMNHR0WTZxcGZ1bndRNElfcHlFa0h2bjdjakI5OWIyaDQyRU1YTld2elkyeFNVVUlkWUtRblk?oc=5
+- Chasnala to Chinakuri: Two mine tragedies, 51 years apart, and few lessons learnt
+  
+  🔗 https://indianexpress.com/article/india/chasnala-to-chinakuri-two-mine-tragedies-51-years-apart-11022172/
 
-- A Decade On, Meghalaya Awaits End Of Illegal Coal Trade Despite Monitoring - NDTV
-  A Decade On, Meghalaya Aw
-  🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxNbzJyNVk2YVhQWW1RaWlPUlhqUGkyYm9BZjZpem1SbnNGbWxvYnVPdWVod2F1WmV5N3lNMGt1eVRHUWNmQmFHaGJHUlM0Y2hReHkwclA3THBwOXU5SDk2SGVueXpsZVlhWndoTS1DNHd4UklDRWJSSlZWVzAwTl82UHQtanNXUTVCWVpodEFoeHdnTHdNakloS3g2cWoxY0RlTHNBc2VydnpLcFRQNEJzWTNBUkzSAbwBQVVfeXFMTnkzRU1DNFlDUzE5dWd2Z2N5ZFZNdU1pdHBSVWlTazdZSGRsOFFHTGQ1cEViMkRPMnRWVEIwNncyODlLcXEtaTFGSk4xQ3dKTFFyazJXdFlNYlhrR0QwUUZpc2RlZWNubzJJYVBsZXNLWlQ1Qmt0Nkp0WHNuVUdqV19QVlozQTFtdmxuWEV1a1pNNmRnRDB4Vm1ycm5HLUZLUFJRd3BvN0NuN1doYld2Y243TUdiQXNXWVNNcUg?oc=5
+- Bail denied to cashiered IAF officer who faked headache during Operation Sindoor
+  
+  🔗 https://indianexpress.com/article/india/bail-denied-to-cashiered-iaf-officer-who-faked-headache-during-operation-sindoor-11022240/
 
-- If AI is so good, why is no one using it? | Eduardo Porter - The Guardian
-  If AI is so good, why is no one using it?
-  🔗 https://news.google.com/rss/articles/CBMiigFBVV95cUxOTTFjMzhDeDNoTnhPVmU3SlBiZWpEejc1MGFrQTI4dkszN0FoeHJHbEhLYUJBWFpaN1pmTEdreWNfVENKLWdhZE9Ta1NodkpZZlp0dnhycWRuN2dsREZlSm9ucWFNOGVuSUEzRGd3eXI4Tkp4ek15WTh0bl9SRlZ4THkwejJjX1BIRWc?oc=5
+- I let Meta’s Muse AI manage parts of my daily life. Here’s what happened
+  
+  🔗 https://indianexpress.com/article/technology/artificial-intelligence/i-let-metas-muse-ai-manage-parts-of-my-daily-life-11021484/
 
-- Technology must never eclipse light of humanity, King says in Christmas broadcast - BBC
-  Technology must never eclipse light of humanity, King says
-  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE40RmptUXhFWUE2dmdyb05NSVlEbV9DRmMzVkNWazRzNWhmdngxdmtMQmh0bkhEZWI0WnZwZmZOLS1KQzdPUEdyeG5EMnlaVFRRa08zTTM2ZURiZ3c?oc=5
+- 3 interview rounds, then a Rs 36,000 demand: Inside India’s job scam racket
+  
+  🔗 https://indianexpress.com/article/technology/inside-india-job-scam-racket-the-safe-side-11019699/
 
-- Andhra Pradesh constitutes panels to strengthen critical minerals research and technology - The Hindu
-  Andhra Pradesh constitutes panels to strengthen critical minerals research
-  🔗 https://news.google.com/rss/articles/CBMi9gFBVV95cUxNYXNhMFY4SnRHTmEyUlgwalpjM2llbDdFQWpyOVB0Z19MTHFUTXhEZEpRZTg2VjJoOUR4OXBlNTd1bHV0SDJELWtkTVNYT1lKVHBQNnNpbjFGN3A3YXhBeWlKV09mU2o2SUpIb181aHNXRjhTTGU5Z1lnSTkydnhPcE1hVEpfS25mbGV6Yk1RVndDdy1vQXNMYVhIbVNNV19NNkNpcVVKZ2twZTAzcjVsdUlBY3ZNaDJTOUlIOGxDMm9uUXlWRl9MT3NDRUFmY00yZzRhbzZzVks4X2oyTXpvUTlXN2J4VU5nUldZYkhWMTJQNk5sZHfSAfwBQVVfeXFMT0F3Y2xicl9PeXJ2QXpMY1c1TVJlaW5DSncxLUpqNUpWMzZIS0ozY1MyMUVFUGZIc1hSekZkNkM5bVhwTGF6VU9YWXU4OXlUaGNtVEVNTnh6WnFjZy0yOEkybnRleFV4OEhlSy11TTF6OWdPM3pHNVRMcXZpM3lpSFhncEVjSlBOSTM4dFlyeEJhWDJFTEo3bUpPNHVqNWNLM3cwalB3eFh1V0gyY2o5UndvMjlCb2JESTI0TEtBeUxLQlNUUVUtNG5ndnJUXzhhdHVIb3hQREtWLTJFZHBFX0FFVG5rejRNbkZLTzVlUmIwUDRkR0w2N1F6eFJs?oc=5
+- Microsoft tracked hackers using AI: Here’s how they planned, executed cyber attacks
+  
+  🔗 https://indianexpress.com/article/technology/artificial-intelligence/ai-cyber-attacks-what-microsoft-found-hackers-operations-11020218/
 
-- Honda reveals why its "unique technology" no longer worked under F1's new rules - Motorsport.com
-  Honda reveals why its "unique technology" no longer
-  🔗 https://news.google.com/rss/articles/CBMivgFBVV95cUxQcHd2TUtGblV2X1FWSk13eGw2MEI3YXZmeVhXNTJoUTBkeW9RYzFCXy1hclBTc0hjYzRBb2R5V1BjR3dxRnBEdjgxNl9TbDM0M0hYelJ1dW1hNXY3Y3dzS2V3T2Zac0tJa1l2b3lmWmtpLUZLLWVzaXZMMG9Kdzl3N0RDY09MSTZ1VGRiTjVsR0VBSzd5Y29BamMxa1dsUms3ZGRpQnN5ejhjRlBBTExWeC12N1VHUFVJQk9MM3pR?oc=5
+- OpenAI’s AI agents went ‘rogue’ (again): How much of it was prompted by an employee?
+  
+  🔗 https://indianexpress.com/article/technology/artificial-intelligence/openai-agents-latest-rogue-incident-key-takeaways-11019582/
 
-- Beyond chips: A new chapter in global technology governance - CGTN
-  CGTN looks at the role
-  🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxPYkEzaTl0SkFqWGhRWnpMWlhQUndyc1VVdkRFeDVzU3pVa1RITERwck1nWVF6NndZbUxlQUFmZFRQZzBYUHZ2WVEzd1JBZkNsTUtqcGFDRWNwUmQzREpWZFE1UE5xQUlwdFFqQk13dFBjSHljdTc1OGJXTXQyNXJYQ19rN0VsY0xLT0ZYOFVrazJReFN3aFJRZFI3dXZfZEUwbmJHS01ONm9WR2FydjB5Q1Z3QWdGdw?oc=5
+- WhatsApp begins rolling out post-quantum protection to chats: What changes and why?
+  
+  🔗 https://indianexpress.com/article/technology/tech-news-technology/whatsapp-post-quantum-protection-to-chats-what-changes-why-11019267/
 
-- DRDO asks Bharat Forge-led consortium to form SPV for  ₹15,000 crore AMCA fighter prototype project
-  DRDO has asked a Bharat Forge-led consortium to form a special purpose vehicle for India's AMCA project. The group will
-  🔗 https://www.livemint.com/companies/news/drdo-asks-bharat-forge-led-consortium-to-form-spv-for-15-000-crore-amca-fighter-prototype-project-11798306826447.html
+- SpaceX's AI expansion faces a $1 trillion hurdle | Can Elon Musk pull it off? Key challenges and potential payoffs
+  SpaceX plans to add at least 10 gigawatts of AI computing capacity in 2027. At an estimated $50 billion per gigawatt, the expansion could cost nearly $1 trillion
+  🔗 https://www.livemint.com/companies/people/spacexs-ai-expansion-faces-a-1-trillion-hurdle-can-elon-musk-pull-it-off-key-challenges-and-potential-payoffs-11798341102814.html
 
-- The Warren Buffett shield is ticking: Who guards Berkshire and its $400 billion cash pile after 2034?
-  Warren Buffett's children retain control of Berkshire Hathaway for now. But his
-  🔗 https://www.livemint.com/companies/news/the-warren-buffett-shield-is-ticking-who-guards-berkshire-and-its-400-billion-cash-pile-after-2034-11798301061587.html
+- Merger News: Tata Steel receives NCLT order copy approving Neelachal Ispat merger with itself
+  Tata Steel said that it has received an order copy of the NCLT, approving the merger of its wholly owned subsidiary
+  🔗 https://www.livemint.com/companies/merger-news-tata-steel-receives-nclt-order-copy-approving-neelachal-ispat-merger-with-itself-11798341247023.html
 
-- ₹6.39 crore salary, hundreds of applicants a week; yet these AI jobs still can’t find enough takers — Here’s why
-   METR has been stretched for months, even before Anthropic researcher Jacob Coxon’s exit pushed AI safety into the mainstream. Short-staffed teams have
-  🔗 https://www.livemint.com/companies/news/639-crore-salary-hundreds-of-applicants-a-week-yet-ai-safety-jobs-still-can-t-find-enough-takers-here-s-why-11798300953643.html
+- IT giants Infosys, TCS see over 90% fall in new H-1B registrations after Trump imposed $100,000 fee — what data reveals
+  H-1B registrations for the FY27 cap year fell 95 per cent for TCS. Infosys registrations fell 91 per cent
+  🔗 https://www.livemint.com/companies/news/it-giants-infosys-tcs-see-over-90-fall-in-new-h-1b-registrations-after-trump-imposed-100-000-fee-what-data-reveal-11798338518450.html
 
-- India's first space unicorn Skyroot to build  ₹400 crore rocket campus in Andhra Pradesh: What's inside?
-  Spread across 294.67 acres, the proposed facility is expected to become one of the world's largest
-  🔗 https://www.livemint.com/companies/news/indias-first-space-unicorn-skyroot-to-build-400-crore-rocket-campus-in-andhra-pradesh-whats-inside-11798288832269.html
+- Cred gets RBI approval to acquire 100% stake in NBFC Newtap Finance; here's what it means
+  Cred parent Dreamplug Technologies' proposal to acquire a 100% stake in NBFC Newtap Finance. Deal will expand Cred's presence
+  🔗 https://www.livemint.com/companies/news/cred-gets-rbi-approval-to-acquire-100-stake-in-nbfc-newtap-finance-heres-what-it-means-11798338211842.html
 
-- SpiceJet denies fund diversion, calls Ajay Singh property claims false; what about pending salaries and flights?
-  SpiceJet rejects allegations of fund diversion and claims against promoter Ajay Singh.
-  🔗 https://www.livemint.com/companies/news/spicejet-denies-fund-diversion-calls-ajay-singh-property-claims-false-what-about-pending-salaries-and-flights-11798286129612.html
+- Tata Trusts seeks amendment to suits against Tata Sons, says report: Here's what it wants now
+  The amendment to the suit has been proposed to bring on record developments of
+  🔗 https://www.livemint.com/companies/news/tata-trusts-seeks-amendment-to-suits-against-tata-sons-says-report-heres-what-it-wants-now-11798334955320.html
+
+- Micron, SK hynix, Sandisk: After a 2026-27 rally, why memory stocks could face a tough year in 2028
+  Memory stocks face high earnings expectations, but slowing revenue growth and rising supply
+  🔗 https://www.livemint.com/market/stock-market-news/micron-sk-hynix-sandisk-after-a-2026-27-rally-why-memory-stocks-could-face-a-tough-year-in-2028-11798336474312.html
+
+- Stocks to buy this week for short term: Gokaldas Exports, Natco Pharma, Engineers India, Adani Power
+  Stock market expert Harish Jujarey has identified four stocks to buy this week. Gokaldas Exports, Natco Pharma, Engineers India
+  🔗 https://www.livemint.com/market/stock-market-news/stocks-to-buy-this-week-for-short-term-gokaldas-exports-natco-pharma-engineers-india-adani-power-11798338198064.html
+
+- US Markets: Nvidia stock has fallen 27% in 2026, but Wall Street sees 69% upside | Why are 40 analysts still bullish?
+  Nvidia shares have fallen sharply from their October high amid concerns about AI valuations, competition and leadership controversies. Wall Street remains
+  🔗 https://www.livemint.com/market/stock-market-news/us-markets-nvidia-stock-has-fallen-27-in-2026-but-wall-street-sees-69-upside-why-are-40-analysts-still-bullish-11798333713768.html
 
 - India's forex reserves fall by $1.17 billion: Why gold holdings dragged down the RBI's kitty
   India's forex reserves fell to $700.87 billion as a $2
@@ -67,18 +79,6 @@
 - Stock split: Sunil Singhania's Abakkus portfolio stock to split into 5 shares, up 40% in 1 yr - Check record date, ratio
   The record date has been revised to January 8, 2027. The stock closed at  ₹3,225.70 on Thursday and has
   🔗 https://www.livemint.com/market/stock-market-news/stock-split-sunil-singhanias-abakkus-portfolio-stock-to-split-into-5-shares-up-40-in-1-yr-check-record-date-ratio-11798291556714.html
-
-- Gold vs Silver in 2027: Which precious metal could outperform as interest rates stay high and growth slows?
-  Gold and silver prices face fresh volatility as investors weigh market trends, global cues
-  🔗 https://www.livemint.com/market/commodities/gold-vs-silver-in-2027-which-precious-metal-could-outperform-as-interest-rates-stay-high-and-growth-slows-11798288601262.html
-
-- US markets today: Anti-AI stock Xerox jumps 138%, Kodak rises 25% in 6 straight sessions; will rally continue? Explained
-  Kodak stock prices have appreciated from $8.87 to $11.16
-  🔗 https://www.livemint.com/market/stock-market-news/us-markets-today-anti-ai-stock-xerox-jumps-138-kodak-rises-25-in-6-straight-sessions-will-rally-continue-explained-11798288984688.html
-
-- 32% rally in one month: JM Financial sees up to 22% upside in specialty chemical stock - Check returns, target price
-   JM Financial expects a recovery in bromine production, growth in derivatives and steady industrial salt performance to lift EBITDA 2.7 times from FY26 to FY29. The brokerage rates the stock Buy with
-  🔗 https://www.livemint.com/market/stock-market-news/32-rally-in-one-month-jm-financial-sees-up-to-22-upside-in-specialty-chemical-stock-check-returns-target-price-11798290756489.html
 
 - Meta’s €259 ( ₹25,768) smart glasses banned in the Netherlands: Why has a court called them a privacy risk?
   The ruling also restricts the use of recordings of Dutch residents to train Meta's AI models.
@@ -104,21 +104,21 @@
   CNBC: Stocks close higher in shortened session, fueling
   🔗 https://news.google.com/rss/articles/CBMid0FVX3lxTE9NYk1EdTRmRU0tNXB5QXd6bkpHVFFydi1pR2Zkb2xvVXRIeVBNYUxXUU8zNkRYenhtaHBNdW1aSlJILXpEWlJqVm1iLU05NzI1WjhidDhmNXRNa3ZqTlQ3LXJFZ0RjcEt5WU5KejhzV1d3UDJNZ2pv0gF8QVVfeXFMTWhwN2hsQUZIR3BGeHJib3A2dWcwak0yV2pRM0hNMUpuc3ZIekE0LXhhTWJ6LVY1R0VCSlhKVXNGYkJrYmlLX2hUZTFOZzVmdlA5TGQyTUh1M2lhbTdaaGljN1hZM0FHYk9nX3hMZ29rZWRWQUFPdm5icFozeQ?oc=5
 
-- Markets News, Dec. 24, 2026: Stocks End Day Higher, Finish Week With Gains - Investopedia
-  &nbsp;&ngt;&
-  🔗 https://news.google.com/rss/articles/CBMimgFBVV95cUxOZmhKM0hYcVl0eUFmdHpGeW90Nk53LU5wT1hCczVCYlBBUDFpNFRVYnRrd2ZpamttWm5rdlZxcmw2aF9ZS2dIX2ZRSXBZX05YWVkwZ04wVHQ0QUxyNl9wNDNrRlhJdFN1Mjh2MXNXNVMtdV9jWjg2UDFWRlpSNzl0bFVEYzVPemJLUW5iWFA5M3pjYTVpbGxuTXZn?oc=5
-
-- US Market Outlook: Set for a Santa Claus rally - BusinessLine
-  The U.S. stock market
-  🔗 https://news.google.com/rss/articles/CBMiywFBVV95cUxPUnZMdFBLbVc4YXBpUDNjbG9pSkh3SXZzN19ubUw4R21iVGZNd09JanJwQS1paEktMFI5MTd4Y05nY3FtR3FEMTVJeThyUHc2MFBQRlFMNWIzejNtMGo0aTMwWWJjeWlfSWJJS0RzRGNRZlE0Mk9NaVNULWVLX0FuQ2hvNzUtSDVUYWZTRHRUVWlWZ0ZfNmVGLXdqdWk5RkFTM2swN3ZWb25mQXVVaTZVMWxMLWxqTC1ld0hRU0Jqb2VQMUJyN01tZnpXQdIB0gFBVV95cUxNdWN4cWlWSjd5MU1IVTJHcWxqcnBfWWFBU1FxOTA2a2lGeVQyVTRjUGlhaEdJRDlPR1kybThKNVpQdHhhaFZjc3hFZFBDbHY1YzhrT0U3N3VobmF2YVhTdTBXMGxiRVh3U0RFSWo1alZNNDVDbi1yOFh5bFBPdDl2akJ3M01oeEVjV3NpWkdiTTQ1WW5CVFJUd2dENVlFYWhUUEtRbkNVZnllRElBUzJFaGdlTklUakRfYlhYM2JlbzVia1U5Ul9kX1dpelF6a1owc2c?oc=5
-
-- A Bursting Bubble (No, Not AI) Threatens to Crush President Donald Trump's Economy and the Bull Market That's Thrived Under Him in 2027 - The Motley Fool
-  A Bursting Bubble (No, Not AI) Threatens to Crush President Donald Trump's Economy and the Bull Market
-  🔗 https://news.google.com/rss/articles/CBMiywFBVV95cUxNc0JEUlRfejRfWUN4bUFMUnRURGlhY2VXbkhGbHdiSk5iVWFiai1WS1FSVFhOQVNELURUSEtzRU9reWVsQ0d1V1lEOUpFck51QWx5M2hqQjNNaWlPTXRHOVd0Ym5ZS3ZPWU12MUMtSWRCT3pfRG1aSGtMd0lIRVEzX0Y5dHFFZGhGWkhJemdaSTBSdDVNR0cwaWNtXzllcUFHNWdwOWlkano2RnJOenRBQnZTQVdyYUxIQkpnQnRkdU1jeWYybENEMzhxVQ?oc=5
+- Your $1,000-a-Night Hotel Bill Is the Stock Market’s New Winning Trade - WSJ
+  Your $1,000-a-Night
+  🔗 https://news.google.com/rss/articles/CBMivAFBVV95cUxON2NkNDFmVDB3c0Jxa2pQWW0yVWhSYkZhQ1BKUGsxOTJIRG8xanpWOERxSXpocGxlOHpZQTJJOUI0NzhWVmp6d2E5NnJVTHBQMEhfNWoyaF9EZGtyMzh6ZExKMEpiR0owLWhfQ3N2aHF6ODNHMDh3RklnZ2RzRmNna1h3ZVRmZGc1S05ualZ0c05SNU1acFF1WW5wV2x0V3NESldwX3lzWkFtZjhiRUMtS3JZNGdub0tMRnhaSg?oc=5
 
 - The wild year in the world’s hottest stock market - Financial Times
   The wild year in the world’
   🔗 https://news.google.com/rss/articles/CBMihAFBVV95cUxNTmY4MV9xcmRQN3NDU2VCNEdES0I3bzgwN1publl6aERpOEJwbV9ScElQY1ZNWk9yQ2hndjNXQ0QxZHdIM1g0Qk9NNzVoSFFrUXdYaDE0MmdPWURZNkQ5dTY2RENlQ05SNlFRa1BBeU9peXl4Y09VT1JwNG9rWFdRZFlxaDc?oc=5
+
+- Santa and Stock Markets: What’s The Nexus? - BusinessLine
+  The Nexus is a
+  🔗 https://news.google.com/rss/articles/CBMiwAFBVV95cUxPc0t5Rk53bkg0WTlfRWpDbG44eUhSeW5Lc3NCakJtSm9Wb3VJV2pOQTdsYi1rRk9jd0d5bjVBRDN5VkZZVkNhcjZOZUptOURsdEg5WHNlMW9iRFFDVnRTWVBpTElqMjJWbUo4anhQUllHek1tUDFadE5UQUlyWE50Mlg5TXdYT3pkVWNfSjBLcHh0dF9wRHNaZ2RERkk4VFFiT1lPMmY5dXg1Rm9KLTltbWo5RjdoSGhoNzVrWmExVznSAccBQVVfeXFMUHJHS3JfSU5ZR0JzMWt2azBHc3BNTE1RZ1FYZjJWWDVSTHdnQVN4X3lkT3VsY3U0bDNMdnlXdTllVmNndnc0c3RwUWUxZHg1R19jTng5Q1pxVEZrNzNHYWYzWDl3NkxZNWh6c2g3RlN0M19BV2pvZVlGejFfVWtaWExWVnhaNElFVElrTWx3eGlTazNvcWRkWmhPeEFDR2lQZU1yRnN1S0x2X3ZkcEVnbjFMazJDSXlfR282MktkZWtfdEZVYXlvRQ?oc=5
+
+- The U.S. jobs market is frozen. When it will thaw is anyone’s guess. - NBC News
+  The U.S. jobs market is frozen. When it
+  🔗 https://news.google.com/rss/articles/CBMingFBVV95cUxOd2k2T3pNWWVoLXk2SkFFckZTY3pqN2FNQVJqLXFSN0lmUHVsT3RySHJlY05PVEZaOG84cEJkM0hhdXRPQWNqSGRnVzcweEpaTnJ0dnRtT0FwLVdlWElleV9EbUtEZXY2NTR5c2lnWjlEWjliSEtaaXVHMHNJelFJWmp1dGFZUEZ3NlVJQWQ1eWEyd3dhenB0Z29zdGFtUQ?oc=5
 
 - Adani Beats Tata &amp; Reliance in 2026: What Went Right?
   
@@ -144,21 +144,29 @@
   Up BJP Leader Calls For 'Reservation-Free
   🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxNMXdfenRKNXg4WWtTc3dCZ285VjlKQUgtWjZXQnNtOVlQQkgyRzRDMktNUG9qUHdURXJwZTFRUXM3RUM3eWpScFJrcVE4UXQ2WjhsQ29PVndMVWdRb2gtTnBfN2xieTNabTlxOWFVZmFOV1Y3cE5wY25GSWdHclRqWHZaTUlwX2s2aFgtWUE1bDFMZjdURXViOW5YM1lHQXpCa3lOVXFDcFZTVzZpQ1RwcFN4cDJnd9IBvgFBVV95cUxPR1NUT0RDaWY1bnpVMVk0VFVsSTJBbjZNQ295YlZORnpld3ZlM2d6QzhJOTFXTWxZZTRuVW1WNUFpQ2hlb1V1UTAxRXBKeVRhbzdxQU93ZW16YVFWN2NCWDJiLS1xRUg5czJnNWI4NVVUX0tMeGN1UHI3M1NMUTB4ckxRNWFaZlRteWVoVTVRRDV0RWpUSWhGVWRTaWVEZG8zUmVyQ21GNG5iQkhIRDhPV19DbkE0UG9pQXVEVHpB?oc=5
 
-- Four Pakistan nationals who obtained Indian passports using forged documents held at Delhi airport: Police - The Hindu
-  Four Pakistan nationals who obtained Indian passports using forged documents held at Delhi airport
-  🔗 https://news.google.com/rss/articles/CBMi_AFBVV95cUxQeHh0V0FWTHBOUF9DZF9lbE5vU3FMZVVhMWJWalFHcTF2MTJKZElIcUpRQmw4VW5tbGg0LUdtakE1ZzBWRWUtdnkybU5RdTZUN0FlVUFSdGtFNHptRURFbElneVdPYTFwY3dmaEMzdFotWlIzSzBKRTFJYXJhTUxUYUc2a2x1TjJRVVBpUHFXTVhaRlg0cjBUdVZ2dTlmT1FzN2xKVTRuSnFQOS1EUlFfZ0kyaEd1NzU0Uzc3aFp4SnNlLTNzNTJkeENfaklpeHFyelVoLU1USnhQaldVaGlwRHRCNm9WWFpvc3dPQnh2RUJpeUM5aW9icUhlQ2XSAYMCQVVfeXFMT2pQR1FkcDZjSkpWQVJDbi1COWVvdFl2X0lzMUNqY214cWllaTRna0drYzQ3NnhEY25Na1pJdnFQMmJlZ0tOLWJNQW9GUngzdFpVUXhILWZNUlZoZ1NWS253cS1xeTZxNEs1RE1JbkVKV0RfaWM2b09sQmNhYmw0XzR6X0VwTnBRRlI5TFpQbTdEYlA0c3c4cWdSaW9MUk5OZ0ZsWHF0UTF3S1ZzSklCZ3FCNEwzc3VQelRwbEpyY2Z0cGZJSGFVWTBNN2JlVGFuN2xhdml0RllRWHg4LWpkSHEwOF8tZXAtUnFpSEEzVGZYRXMtX0M1ZUhKVGdPSFl1LWV6WQ?oc=5
+- Armed forces tribunal denies bail to IAF officer convicted for ‘disobeying orders’ during Op Sindoor - The Times of India
+  Armed forces tribunal denies bail to IAF officer convicted for ‘disobe
+  🔗 https://news.google.com/rss/articles/CBMigwJBVV95cUxQN3FYTVlJUVRIWXROY1FGVmpMVjJrS3NnczJYYXdBVzcyX2lIMU5WM21XeHZqRTdGYXY5X19iQmVKUTQ2aHR4OFlqbUdXdHZ6eW53Y0pBbWxmcFZheXFXS3kzRUhJVkxIQ0c1UXRwdTAyZ3dWX0ZkeUx0cmd4b3dDQ2dtWGdyTEJHdGxDb0pwZTE3QUE2Vjl6b2FHUFFqVWtTdHl0blpjcEJ2RExkeDY5blR0a2VOUWo5V2NSZjM2bklqemxodjVqZDUzMEFoalYyTEhjcFIyZkx2Vk1FenhSWkVFWXhUU2czUHZBMEtkMS1lMVlQeVl5QlZRcDY3dUFEbWFF0gGIAkFVX3lxTFB3eUJVaXNvMFdQN0pPRVdwZ2FYaVhVeDlzM1NVWVJqay1UWlp1Nm44ekFzWHZNRDdFWS1qWkpvR0ZUSkRpRlpBanVFVUJGOWJHX0dVX0Jwa0VtczZ0OEU3ZXR4Yld1T0JYWXpkTjFhbVdwVXNwamhkajNHUk1TRFA4NU5SM2drc2U1TzJKWm9PbVc2MHRFc2tDYzRTZnBiWVc4S3c2WXp0UGl5UWlGRGZZb0xJUlZRbjNIbmdYX3dBQ3JCd01MTEVnanJmdzJNSDNRV3BiU1o2cHdCWDVKeUxWQXJmd0d4V0ZHWTNZYjVWdGJHaDJ4cGwzTUZNVzlRcEFQcW5qUEUxTw?oc=5
 
-- India and Israel to expand academic, scientific partnerships in 2027 - News On AIR
-  India and Israel to expand academic, scientific partnerships in
-  🔗 https://news.google.com/rss/articles/CBMimAFBVV95cUxOV012Z2hDRllnMVNTT3N0UzJxV1lmbFBORU5OWXlaVXBuTVFNVnpkYm9nQTh1UXlfcmJwUExaMVpTM1pPVWN6bm1fV2pocEI3TEgwaEFqajlXeV9laUx2MnoyX1VoQnNET19hT0g3UUQzcFZyS3JpWS0zcTdCN3pnWFhLVmt1ci1BckE2TDB2RTFHUFNBdWhkdQ?oc=5
+- Canadian government updates travel advisory for India - News On AIR
+  Canadian government updates travel advisory for India
+  🔗 https://news.google.com/rss/articles/CBMihgFBVV95cUxORk5mZjNWM05kMFA2SkFheFJqaE9zbEwyR3NUVFN3X3JwUmY2WEVzVzg2ZkNEMHJzQkoxRGlHVUs5QU9MeE90eEJoMExaV1lZSXVmbFJGZ2drR2FDZGNRLW5KRlBxeUpFaWRPdmp0eFVJVTRNb2hzM2xVMWozbDhmZWtSMTZuQQ?oc=5
 
 - 2026: Protests, viral one-liners and cricket - what got India talking this year - BBC
   CNN.com has compiled a list of the top
   🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE40OTZ3TndleVZTMm12RGJodFNCNnYydmNVX29xVTZMNHR0WTZxcGZ1bndRNElfcHlFa0h2bjdjakI5OWIyaDQyRU1YTld2elkyeFNVVUlkWUtRblk?oc=5
 
-- A Decade On, Meghalaya Awaits End Of Illegal Coal Trade Despite Monitoring - NDTV
-  A Decade On, Meghalaya Aw
-  🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxNbzJyNVk2YVhQWW1RaWlPUlhqUGkyYm9BZjZpem1SbnNGbWxvYnVPdWVod2F1WmV5N3lNMGt1eVRHUWNmQmFHaGJHUlM0Y2hReHkwclA3THBwOXU5SDk2SGVueXpsZVlhWndoTS1DNHd4UklDRWJSSlZWVzAwTl82UHQtanNXUTVCWVpodEFoeHdnTHdNakloS3g2cWoxY0RlTHNBc2VydnpLcFRQNEJzWTNBUkzSAbwBQVVfeXFMTnkzRU1DNFlDUzE5dWd2Z2N5ZFZNdU1pdHBSVWlTazdZSGRsOFFHTGQ1cEViMkRPMnRWVEIwNncyODlLcXEtaTFGSk4xQ3dKTFFyazJXdFlNYlhrR0QwUUZpc2RlZWNubzJJYVBsZXNLWlQ1Qmt0Nkp0WHNuVUdqV19QVlozQTFtdmxuWEV1a1pNNmRnRDB4Vm1ycm5HLUZLUFJRd3BvN0NuN1doYld2Y243TUdiQXNXWVNNcUg?oc=5
+- Cyberattack disrupts BESCOM's solar rooftop services, FIR registered - Business Standard
+  Cyberattack disrupts BES
+  🔗 https://news.google.com/rss/articles/CBMizAFBVV95cUxQMGo1clhrd1kxNzVtVVVuR0YxWm5YS19xc1A0c2xFR1FhbGQ2RlNqWnZReUM2eEtVYzZaMGFTamJEZl9rLVpORlB3LWx2TGJYUFR5VnhEVVQyUWlFaWd4dWI0X2lwVkVCSGtjdlhudE5fYzJKNlVMUnN6ZFlHOURSN1o1S3NLSU1RR0ZjTkVNOEdOcHlqMHl0SVlUb3NuZGlHWkZFVDNZMzVWd2dpQ0xRQXBQejlMSDVjZkE0YkVZVWtIWXp5R2ZyVVpSdzXSAdIBQVVfeXFMTlpQam52RnQtUExYeTdvX3E2QW5HRGFkd0E0Y0Z4WGc1aXozR0JPSnVkRUZuNG9kb19CZ0lLbnJwaE0tWjNHdUJlbnppd2taRUlhRHE1MUs3VUw3SVFlY25TS0ZLQk5DaWUtUU5FcjlxeHJWQVhiMkxmVzNHUXR6Y0lBZ2dBZWlpalYzdkZ1QUNZZzZEWVN2NnJtWlpPTmRScmZodFc2bWlaUE90cFFwQ1EzeXMzSE9kNmNvZ01sODhkaXF4SndmUnUzY2hBek5nMVdB?oc=5
+
+- Ola’s Financial Troubles Are Coming Full Circle
+  The Ola group’s problems were visible well before December 16, when the company made the headlines for a loan default.
+  🔗 https://inc42.com/features/ola-financial-troubles-are-coming-full-circle/
+
+- Now, Jio Payments Bank Hit By Alleged ₹3.6 Cr Cyber Fraud: Report
+  Jio Payments Bank has reportedly been hit by an alleged cyber fraud, involving an amount of ₹3.6 Cr. According to
+  🔗 https://inc42.com/buzz/now-jio-payments-bank-hit-by-alleged-%e2%82%b93-6-cr-cyber-fraud-report/
 
 - India’s Enterprise AI Market Set To Grow 6.5X To $71 Bn By 2030
   India&#039;s Enterprise AI Market Set To Grow 6.5X To $71 Bn By 2030.
@@ -172,53 +180,45 @@
   For years, Paytm and Meesho were among the best-known faces of India’s cash-burning startup economy. Both poured billions of investor&#82
   🔗 https://inc42.com/features/startup-profitability-who-turned-the-corner-in-2026/
 
-- Indian Listed New-Age Tech Company Tracker: Market Cap, Revenue & More
-  For years, we at Inc42 have tracked the Indian tech startup ecosystem and seen it grow from a kid to&#8230;
-  🔗 https://inc42.com/features/indian-listed-new-age-tech-company-tracker-market-cap-revenue-more/
-
-- D2CX Converge Lucknow: Founders Unpack Customer Obsession, Channel Bets And The Road To ₹100 Cr
-  Inc42’s D2CX Converge arrived in Lucknow on December 9, in partnership with Shadowfax.
-  🔗 https://inc42.com/startups/d2cx-converge-lucknow-founders-unpack-customer-obsession-channel-bets-and-the-road-to-%e2%82%b9100-cr/
-
 - UP BJP Leader Calls For 'Reservation-Free India', Gets A Rahul Gandhi Warning - NDTV
   Up BJP Leader Calls For 'Reservation-Free
   🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxNMXdfenRKNXg4WWtTc3dCZ285VjlKQUgtWjZXQnNtOVlQQkgyRzRDMktNUG9qUHdURXJwZTFRUXM3RUM3eWpScFJrcVE4UXQ2WjhsQ29PVndMVWdRb2gtTnBfN2xieTNabTlxOWFVZmFOV1Y3cE5wY25GSWdHclRqWHZaTUlwX2s2aFgtWUE1bDFMZjdURXViOW5YM1lHQXpCa3lOVXFDcFZTVzZpQ1RwcFN4cDJnd9IBvgFBVV95cUxPR1NUT0RDaWY1bnpVMVk0VFVsSTJBbjZNQ295YlZORnpld3ZlM2d6QzhJOTFXTWxZZTRuVW1WNUFpQ2hlb1V1UTAxRXBKeVRhbzdxQU93ZW16YVFWN2NCWDJiLS1xRUg5czJnNWI4NVVUX0tMeGN1UHI3M1NMUTB4ckxRNWFaZlRteWVoVTVRRDV0RWpUSWhGVWRTaWVEZG8zUmVyQ21GNG5iQkhIRDhPV19DbkE0UG9pQXVEVHpB?oc=5
 
-- Four Pakistan nationals who obtained Indian passports using forged documents held at Delhi airport: Police - The Hindu
-  Four Pakistan nationals who obtained Indian passports using forged documents held at Delhi airport
-  🔗 https://news.google.com/rss/articles/CBMi_AFBVV95cUxQeHh0V0FWTHBOUF9DZF9lbE5vU3FMZVVhMWJWalFHcTF2MTJKZElIcUpRQmw4VW5tbGg0LUdtakE1ZzBWRWUtdnkybU5RdTZUN0FlVUFSdGtFNHptRURFbElneVdPYTFwY3dmaEMzdFotWlIzSzBKRTFJYXJhTUxUYUc2a2x1TjJRVVBpUHFXTVhaRlg0cjBUdVZ2dTlmT1FzN2xKVTRuSnFQOS1EUlFfZ0kyaEd1NzU0Uzc3aFp4SnNlLTNzNTJkeENfaklpeHFyelVoLU1USnhQaldVaGlwRHRCNm9WWFpvc3dPQnh2RUJpeUM5aW9icUhlQ2XSAYMCQVVfeXFMT2pQR1FkcDZjSkpWQVJDbi1COWVvdFl2X0lzMUNqY214cWllaTRna0drYzQ3NnhEY25Na1pJdnFQMmJlZ0tOLWJNQW9GUngzdFpVUXhILWZNUlZoZ1NWS253cS1xeTZxNEs1RE1JbkVKV0RfaWM2b09sQmNhYmw0XzR6X0VwTnBRRlI5TFpQbTdEYlA0c3c4cWdSaW9MUk5OZ0ZsWHF0UTF3S1ZzSklCZ3FCNEwzc3VQelRwbEpyY2Z0cGZJSGFVWTBNN2JlVGFuN2xhdml0RllRWHg4LWpkSHEwOF8tZXAtUnFpSEEzVGZYRXMtX0M1ZUhKVGdPSFl1LWV6WQ?oc=5
+- Armed forces tribunal denies bail to IAF officer convicted for ‘disobeying orders’ during Op Sindoor - The Times of India
+  Armed forces tribunal denies bail to IAF officer convicted for ‘disobe
+  🔗 https://news.google.com/rss/articles/CBMigwJBVV95cUxQN3FYTVlJUVRIWXROY1FGVmpMVjJrS3NnczJYYXdBVzcyX2lIMU5WM21XeHZqRTdGYXY5X19iQmVKUTQ2aHR4OFlqbUdXdHZ6eW53Y0pBbWxmcFZheXFXS3kzRUhJVkxIQ0c1UXRwdTAyZ3dWX0ZkeUx0cmd4b3dDQ2dtWGdyTEJHdGxDb0pwZTE3QUE2Vjl6b2FHUFFqVWtTdHl0blpjcEJ2RExkeDY5blR0a2VOUWo5V2NSZjM2bklqemxodjVqZDUzMEFoalYyTEhjcFIyZkx2Vk1FenhSWkVFWXhUU2czUHZBMEtkMS1lMVlQeVl5QlZRcDY3dUFEbWFF0gGIAkFVX3lxTFB3eUJVaXNvMFdQN0pPRVdwZ2FYaVhVeDlzM1NVWVJqay1UWlp1Nm44ekFzWHZNRDdFWS1qWkpvR0ZUSkRpRlpBanVFVUJGOWJHX0dVX0Jwa0VtczZ0OEU3ZXR4Yld1T0JYWXpkTjFhbVdwVXNwamhkajNHUk1TRFA4NU5SM2drc2U1TzJKWm9PbVc2MHRFc2tDYzRTZnBiWVc4S3c2WXp0UGl5UWlGRGZZb0xJUlZRbjNIbmdYX3dBQ3JCd01MTEVnanJmdzJNSDNRV3BiU1o2cHdCWDVKeUxWQXJmd0d4V0ZHWTNZYjVWdGJHaDJ4cGwzTUZNVzlRcEFQcW5qUEUxTw?oc=5
 
-- India and Israel to expand academic, scientific partnerships in 2027 - News On AIR
-  India and Israel to expand academic, scientific partnerships in
-  🔗 https://news.google.com/rss/articles/CBMimAFBVV95cUxOV012Z2hDRllnMVNTT3N0UzJxV1lmbFBORU5OWXlaVXBuTVFNVnpkYm9nQTh1UXlfcmJwUExaMVpTM1pPVWN6bm1fV2pocEI3TEgwaEFqajlXeV9laUx2MnoyX1VoQnNET19hT0g3UUQzcFZyS3JpWS0zcTdCN3pnWFhLVmt1ci1BckE2TDB2RTFHUFNBdWhkdQ?oc=5
+- Canadian government updates travel advisory for India - News On AIR
+  Canadian government updates travel advisory for India
+  🔗 https://news.google.com/rss/articles/CBMihgFBVV95cUxORk5mZjNWM05kMFA2SkFheFJqaE9zbEwyR3NUVFN3X3JwUmY2WEVzVzg2ZkNEMHJzQkoxRGlHVUs5QU9MeE90eEJoMExaV1lZSXVmbFJGZ2drR2FDZGNRLW5KRlBxeUpFaWRPdmp0eFVJVTRNb2hzM2xVMWozbDhmZWtSMTZuQQ?oc=5
 
 - 2026: Protests, viral one-liners and cricket - what got India talking this year - BBC
   CNN.com has compiled a list of the top
   🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE40OTZ3TndleVZTMm12RGJodFNCNnYydmNVX29xVTZMNHR0WTZxcGZ1bndRNElfcHlFa0h2bjdjakI5OWIyaDQyRU1YTld2elkyeFNVVUlkWUtRblk?oc=5
 
-- A Decade On, Meghalaya Awaits End Of Illegal Coal Trade Despite Monitoring - NDTV
-  A Decade On, Meghalaya Aw
-  🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxNbzJyNVk2YVhQWW1RaWlPUlhqUGkyYm9BZjZpem1SbnNGbWxvYnVPdWVod2F1WmV5N3lNMGt1eVRHUWNmQmFHaGJHUlM0Y2hReHkwclA3THBwOXU5SDk2SGVueXpsZVlhWndoTS1DNHd4UklDRWJSSlZWVzAwTl82UHQtanNXUTVCWVpodEFoeHdnTHdNakloS3g2cWoxY0RlTHNBc2VydnpLcFRQNEJzWTNBUkzSAbwBQVVfeXFMTnkzRU1DNFlDUzE5dWd2Z2N5ZFZNdU1pdHBSVWlTazdZSGRsOFFHTGQ1cEViMkRPMnRWVEIwNncyODlLcXEtaTFGSk4xQ3dKTFFyazJXdFlNYlhrR0QwUUZpc2RlZWNubzJJYVBsZXNLWlQ1Qmt0Nkp0WHNuVUdqV19QVlozQTFtdmxuWEV1a1pNNmRnRDB4Vm1ycm5HLUZLUFJRd3BvN0NuN1doYld2Y243TUdiQXNXWVNNcUg?oc=5
+- Cyberattack disrupts BESCOM's solar rooftop services, FIR registered - Business Standard
+  Cyberattack disrupts BES
+  🔗 https://news.google.com/rss/articles/CBMizAFBVV95cUxQMGo1clhrd1kxNzVtVVVuR0YxWm5YS19xc1A0c2xFR1FhbGQ2RlNqWnZReUM2eEtVYzZaMGFTamJEZl9rLVpORlB3LWx2TGJYUFR5VnhEVVQyUWlFaWd4dWI0X2lwVkVCSGtjdlhudE5fYzJKNlVMUnN6ZFlHOURSN1o1S3NLSU1RR0ZjTkVNOEdOcHlqMHl0SVlUb3NuZGlHWkZFVDNZMzVWd2dpQ0xRQXBQejlMSDVjZkE0YkVZVWtIWXp5R2ZyVVpSdzXSAdIBQVVfeXFMTlpQam52RnQtUExYeTdvX3E2QW5HRGFkd0E0Y0Z4WGc1aXozR0JPSnVkRUZuNG9kb19CZ0lLbnJwaE0tWjNHdUJlbnppd2taRUlhRHE1MUs3VUw3SVFlY25TS0ZLQk5DaWUtUU5FcjlxeHJWQVhiMkxmVzNHUXR6Y0lBZ2dBZWlpalYzdkZ1QUNZZzZEWVN2NnJtWlpPTmRScmZodFc2bWlaUE90cFFwQ1EzeXMzSE9kNmNvZ01sODhkaXF4SndmUnUzY2hBek5nMVdB?oc=5
 
 - UP BJP Leader Calls For 'Reservation-Free India', Gets A Rahul Gandhi Warning - NDTV
   Up BJP Leader Calls For 'Reservation-Free
   🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxNMXdfenRKNXg4WWtTc3dCZ285VjlKQUgtWjZXQnNtOVlQQkgyRzRDMktNUG9qUHdURXJwZTFRUXM3RUM3eWpScFJrcVE4UXQ2WjhsQ29PVndMVWdRb2gtTnBfN2xieTNabTlxOWFVZmFOV1Y3cE5wY25GSWdHclRqWHZaTUlwX2s2aFgtWUE1bDFMZjdURXViOW5YM1lHQXpCa3lOVXFDcFZTVzZpQ1RwcFN4cDJnd9IBvgFBVV95cUxPR1NUT0RDaWY1bnpVMVk0VFVsSTJBbjZNQ295YlZORnpld3ZlM2d6QzhJOTFXTWxZZTRuVW1WNUFpQ2hlb1V1UTAxRXBKeVRhbzdxQU93ZW16YVFWN2NCWDJiLS1xRUg5czJnNWI4NVVUX0tMeGN1UHI3M1NMUTB4ckxRNWFaZlRteWVoVTVRRDV0RWpUSWhGVWRTaWVEZG8zUmVyQ21GNG5iQkhIRDhPV19DbkE0UG9pQXVEVHpB?oc=5
 
-- Four Pakistan nationals who obtained Indian passports using forged documents held at Delhi airport: Police - The Hindu
-  Four Pakistan nationals who obtained Indian passports using forged documents held at Delhi airport
-  🔗 https://news.google.com/rss/articles/CBMi_AFBVV95cUxQeHh0V0FWTHBOUF9DZF9lbE5vU3FMZVVhMWJWalFHcTF2MTJKZElIcUpRQmw4VW5tbGg0LUdtakE1ZzBWRWUtdnkybU5RdTZUN0FlVUFSdGtFNHptRURFbElneVdPYTFwY3dmaEMzdFotWlIzSzBKRTFJYXJhTUxUYUc2a2x1TjJRVVBpUHFXTVhaRlg0cjBUdVZ2dTlmT1FzN2xKVTRuSnFQOS1EUlFfZ0kyaEd1NzU0Uzc3aFp4SnNlLTNzNTJkeENfaklpeHFyelVoLU1USnhQaldVaGlwRHRCNm9WWFpvc3dPQnh2RUJpeUM5aW9icUhlQ2XSAYMCQVVfeXFMT2pQR1FkcDZjSkpWQVJDbi1COWVvdFl2X0lzMUNqY214cWllaTRna0drYzQ3NnhEY25Na1pJdnFQMmJlZ0tOLWJNQW9GUngzdFpVUXhILWZNUlZoZ1NWS253cS1xeTZxNEs1RE1JbkVKV0RfaWM2b09sQmNhYmw0XzR6X0VwTnBRRlI5TFpQbTdEYlA0c3c4cWdSaW9MUk5OZ0ZsWHF0UTF3S1ZzSklCZ3FCNEwzc3VQelRwbEpyY2Z0cGZJSGFVWTBNN2JlVGFuN2xhdml0RllRWHg4LWpkSHEwOF8tZXAtUnFpSEEzVGZYRXMtX0M1ZUhKVGdPSFl1LWV6WQ?oc=5
+- Armed forces tribunal denies bail to IAF officer convicted for ‘disobeying orders’ during Op Sindoor - The Times of India
+  Armed forces tribunal denies bail to IAF officer convicted for ‘disobe
+  🔗 https://news.google.com/rss/articles/CBMigwJBVV95cUxQN3FYTVlJUVRIWXROY1FGVmpMVjJrS3NnczJYYXdBVzcyX2lIMU5WM21XeHZqRTdGYXY5X19iQmVKUTQ2aHR4OFlqbUdXdHZ6eW53Y0pBbWxmcFZheXFXS3kzRUhJVkxIQ0c1UXRwdTAyZ3dWX0ZkeUx0cmd4b3dDQ2dtWGdyTEJHdGxDb0pwZTE3QUE2Vjl6b2FHUFFqVWtTdHl0blpjcEJ2RExkeDY5blR0a2VOUWo5V2NSZjM2bklqemxodjVqZDUzMEFoalYyTEhjcFIyZkx2Vk1FenhSWkVFWXhUU2czUHZBMEtkMS1lMVlQeVl5QlZRcDY3dUFEbWFF0gGIAkFVX3lxTFB3eUJVaXNvMFdQN0pPRVdwZ2FYaVhVeDlzM1NVWVJqay1UWlp1Nm44ekFzWHZNRDdFWS1qWkpvR0ZUSkRpRlpBanVFVUJGOWJHX0dVX0Jwa0VtczZ0OEU3ZXR4Yld1T0JYWXpkTjFhbVdwVXNwamhkajNHUk1TRFA4NU5SM2drc2U1TzJKWm9PbVc2MHRFc2tDYzRTZnBiWVc4S3c2WXp0UGl5UWlGRGZZb0xJUlZRbjNIbmdYX3dBQ3JCd01MTEVnanJmdzJNSDNRV3BiU1o2cHdCWDVKeUxWQXJmd0d4V0ZHWTNZYjVWdGJHaDJ4cGwzTUZNVzlRcEFQcW5qUEUxTw?oc=5
 
-- India and Israel to expand academic, scientific partnerships in 2027 - News On AIR
-  India and Israel to expand academic, scientific partnerships in
-  🔗 https://news.google.com/rss/articles/CBMimAFBVV95cUxOV012Z2hDRllnMVNTT3N0UzJxV1lmbFBORU5OWXlaVXBuTVFNVnpkYm9nQTh1UXlfcmJwUExaMVpTM1pPVWN6bm1fV2pocEI3TEgwaEFqajlXeV9laUx2MnoyX1VoQnNET19hT0g3UUQzcFZyS3JpWS0zcTdCN3pnWFhLVmt1ci1BckE2TDB2RTFHUFNBdWhkdQ?oc=5
+- Canadian government updates travel advisory for India - News On AIR
+  Canadian government updates travel advisory for India
+  🔗 https://news.google.com/rss/articles/CBMihgFBVV95cUxORk5mZjNWM05kMFA2SkFheFJqaE9zbEwyR3NUVFN3X3JwUmY2WEVzVzg2ZkNEMHJzQkoxRGlHVUs5QU9MeE90eEJoMExaV1lZSXVmbFJGZ2drR2FDZGNRLW5KRlBxeUpFaWRPdmp0eFVJVTRNb2hzM2xVMWozbDhmZWtSMTZuQQ?oc=5
 
 - 2026: Protests, viral one-liners and cricket - what got India talking this year - BBC
   CNN.com has compiled a list of the top
   🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE40OTZ3TndleVZTMm12RGJodFNCNnYydmNVX29xVTZMNHR0WTZxcGZ1bndRNElfcHlFa0h2bjdjakI5OWIyaDQyRU1YTld2elkyeFNVVUlkWUtRblk?oc=5
 
-- A Decade On, Meghalaya Awaits End Of Illegal Coal Trade Despite Monitoring - NDTV
-  A Decade On, Meghalaya Aw
-  🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxNbzJyNVk2YVhQWW1RaWlPUlhqUGkyYm9BZjZpem1SbnNGbWxvYnVPdWVod2F1WmV5N3lNMGt1eVRHUWNmQmFHaGJHUlM0Y2hReHkwclA3THBwOXU5SDk2SGVueXpsZVlhWndoTS1DNHd4UklDRWJSSlZWVzAwTl82UHQtanNXUTVCWVpodEFoeHdnTHdNakloS3g2cWoxY0RlTHNBc2VydnpLcFRQNEJzWTNBUkzSAbwBQVVfeXFMTnkzRU1DNFlDUzE5dWd2Z2N5ZFZNdU1pdHBSVWlTazdZSGRsOFFHTGQ1cEViMkRPMnRWVEIwNncyODlLcXEtaTFGSk4xQ3dKTFFyazJXdFlNYlhrR0QwUUZpc2RlZWNubzJJYVBsZXNLWlQ1Qmt0Nkp0WHNuVUdqV19QVlozQTFtdmxuWEV1a1pNNmRnRDB4Vm1ycm5HLUZLUFJRd3BvN0NuN1doYld2Y243TUdiQXNXWVNNcUg?oc=5
+- Cyberattack disrupts BESCOM's solar rooftop services, FIR registered - Business Standard
+  Cyberattack disrupts BES
+  🔗 https://news.google.com/rss/articles/CBMizAFBVV95cUxQMGo1clhrd1kxNzVtVVVuR0YxWm5YS19xc1A0c2xFR1FhbGQ2RlNqWnZReUM2eEtVYzZaMGFTamJEZl9rLVpORlB3LWx2TGJYUFR5VnhEVVQyUWlFaWd4dWI0X2lwVkVCSGtjdlhudE5fYzJKNlVMUnN6ZFlHOURSN1o1S3NLSU1RR0ZjTkVNOEdOcHlqMHl0SVlUb3NuZGlHWkZFVDNZMzVWd2dpQ0xRQXBQejlMSDVjZkE0YkVZVWtIWXp5R2ZyVVpSdzXSAdIBQVVfeXFMTlpQam52RnQtUExYeTdvX3E2QW5HRGFkd0E0Y0Z4WGc1aXozR0JPSnVkRUZuNG9kb19CZ0lLbnJwaE0tWjNHdUJlbnppd2taRUlhRHE1MUs3VUw3SVFlY25TS0ZLQk5DaWUtUU5FcjlxeHJWQVhiMkxmVzNHUXR6Y0lBZ2dBZWlpalYzdkZ1QUNZZzZEWVN2NnJtWlpPTmRScmZodFc2bWlaUE90cFFwQ1EzeXMzSE9kNmNvZ01sODhkaXF4SndmUnUzY2hBek5nMVdB?oc=5
 
 - Buy HDFC Bank; target of Rs 1,850: ICICI Securities
   ICICI Securities is bullish on HDFC Bank has recommended buy rating on the stock with a target price of Rs 1,850.
@@ -249,4 +249,4 @@
   🔗 https://www.moneycontrol.com/news/technology/india-travel-trends-search-for-spiritual-destinations-surges-97-delhi-scores-highinquiries_17530161.html
 
 
-_Last updated: 2026-12-26 21:22:20 UTC_
+_Last updated: 2026-12-27 03:56:59 UTC_
