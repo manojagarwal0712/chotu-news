@@ -1,84 +1,88 @@
 # 📰 Daily News Summaries
 
-- In a first for North Central Railway, Mathura TTE generates over Rs 1 crore through ticket checking
+- After RJD rift, Bihar Congress looks to reclaim political ground with yatra
   
-  🔗 https://indianexpress.com/article/india/mathura-crorepati-tte-vipin-kumar-1-crore-ticket-checking-11022388/
+  🔗 https://indianexpress.com/article/india/bihar-congress-to-launch-yatra-after-january-15-over-delimitation-law-and-rjd-alliance-rift-11022921/
 
-- 9 pilgrims killed in road accident in Karnataka on Bengaluru-Mysuru highway
+- A hooch tragedy claimed 42 lives in Odisha. 25 days later, main accused nabbed in Ranchi
   
-  🔗 https://indianexpress.com/article/india/9-pilgrims-killed-in-road-accident-in-karnataka-on-bengaluru-mysuru-highway-11022375/
+  🔗 https://indianexpress.com/article/india/odisha-hooch-tragedy-main-accused-arrested-ranchi-11022836/
 
-- ‘His phone went silent after 6 pm’: Assam family mourns miner killed in Meghalaya blast
+- Border villages deserted after 1962 war are coming alive again: PM Modi
   
-  🔗 https://indianexpress.com/article/india/assam-family-mourns-miner-killed-in-meghalaya-blast-11022165/
+  🔗 https://indianexpress.com/article/india/mann-ki-baat-narendra-modi-border-villages-naxalism-trade-agreements-diaspora-11022774/
 
-- Chasnala to Chinakuri: Two mine tragedies, 51 years apart, and few lessons learnt
+- Kashmir snowfall disrupts road, air traffic; Railways helps 25,000 passengers, announces special trains
   
-  🔗 https://indianexpress.com/article/india/chasnala-to-chinakuri-two-mine-tragedies-51-years-apart-11022172/
+  🔗 https://indianexpress.com/article/india/kashmir-snowfall-railways-special-trains-11000-passengers-11022760/
 
-- Bail denied to cashiered IAF officer who faked headache during Operation Sindoor
+- After Assembly storming, Chhattisgarh government moves to address tribal discontent, offers action on 15 demands
   
-  🔗 https://indianexpress.com/article/india/bail-denied-to-cashiered-iaf-officer-who-faked-headache-during-operation-sindoor-11022240/
+  🔗 https://indianexpress.com/article/india/chhattisgarh-government-assembly-storming-tribal-discontent-11022624/
 
-- I let Meta’s Muse AI manage parts of my daily life. Here’s what happened
+- Asus Nvidia laptop, Logitech MX Keypad, Epson printer and Ledger Nano: 4 devices to boost productivity
   
-  🔗 https://indianexpress.com/article/technology/artificial-intelligence/i-let-metas-muse-ai-manage-parts-of-my-daily-life-11021484/
+  🔗 https://indianexpress.com/article/technology/gadgets/nvidia-laptop-logitech-mx-keypad-epson-printer-and-ledger-nano-4-devices-to-boost-productivity-11022818/
 
-- 3 interview rounds, then a Rs 36,000 demand: Inside India’s job scam racket
+- What happens when you challenge AI chatbots’ medical advice? Key findings from study
   
-  🔗 https://indianexpress.com/article/technology/inside-india-job-scam-racket-the-safe-side-11019699/
+  🔗 https://indianexpress.com/article/technology/artificial-intelligence/ai-chatbots-medical-advice-new-research-study-11022704/
 
-- Microsoft tracked hackers using AI: Here’s how they planned, executed cyber attacks
+- Chirp Halo review: Can a wireless stimulator stand in for my therapy sessions?
   
-  🔗 https://indianexpress.com/article/technology/artificial-intelligence/ai-cyber-attacks-what-microsoft-found-hackers-operations-11020218/
+  🔗 https://indianexpress.com/article/technology/tech-reviews/chirp-halo-review-wireless-muscle-stimulator-11022531/
 
-- OpenAI’s AI agents went ‘rogue’ (again): How much of it was prompted by an employee?
+- South Korea says suspected AI hack exposes data of 860,000 travellers
   
-  🔗 https://indianexpress.com/article/technology/artificial-intelligence/openai-agents-latest-rogue-incident-key-takeaways-11019582/
+  🔗 https://indianexpress.com/article/technology/tech-news-technology/south-korea-says-suspected-ai-hack-exposes-data-of-860000-travellers-11022521/
 
-- WhatsApp begins rolling out post-quantum protection to chats: What changes and why?
+- Coinbase says hackers exploited bug to steal corporate cash
   
-  🔗 https://indianexpress.com/article/technology/tech-news-technology/whatsapp-post-quantum-protection-to-chats-what-changes-why-11019267/
+  🔗 https://indianexpress.com/article/technology/tech-news-technology/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash-11022522/
 
-- SpaceX's AI expansion faces a $1 trillion hurdle | Can Elon Musk pull it off? Key challenges and potential payoffs
-  SpaceX plans to add at least 10 gigawatts of AI computing capacity in 2027. At an estimated $50 billion per gigawatt, the expansion could cost nearly $1 trillion
-  🔗 https://www.livemint.com/companies/people/spacexs-ai-expansion-faces-a-1-trillion-hurdle-can-elon-musk-pull-it-off-key-challenges-and-potential-payoffs-11798341102814.html
+- WeWork India secures  ₹464 crore Amgen contract for Hyderabad workspace: When will deal commence? Check tenure &amp; details
+  WeWork India signed a 31-month agreement with Amgen Technology to manage a 313,633-square-foot office at Hyderabad’s Phoenix Equinox. The
+  🔗 https://www.livemint.com/companies/news/wework-india-secures-464-crore-amgen-contract-for-hyderabad-workspace-when-will-deal-commence-check-tenure-deta-11798369543659.html
 
-- Merger News: Tata Steel receives NCLT order copy approving Neelachal Ispat merger with itself
-  Tata Steel said that it has received an order copy of the NCLT, approving the merger of its wholly owned subsidiary
-  🔗 https://www.livemint.com/companies/merger-news-tata-steel-receives-nclt-order-copy-approving-neelachal-ispat-merger-with-itself-11798341247023.html
+- AI Memory Race Heats Up as SK Hynix Starts HBM4E Output Early
+  The race to be the leader in the next-
+  🔗 https://www.livemint.com/companies/ai-memory-race-heats-up-as-sk-hynix-starts-hbm4e-output-early-11798373791743.html
 
-- IT giants Infosys, TCS see over 90% fall in new H-1B registrations after Trump imposed $100,000 fee — what data reveals
-  H-1B registrations for the FY27 cap year fell 95 per cent for TCS. Infosys registrations fell 91 per cent
-  🔗 https://www.livemint.com/companies/news/it-giants-infosys-tcs-see-over-90-fall-in-new-h-1b-registrations-after-trump-imposed-100-000-fee-what-data-reveal-11798338518450.html
+- 17,000 jobs at risk? Realme faces backlash from Indian distributors over proposed shift in business model
+  Realme's proposed shift from super agents to regular distributors has triggered a row with Indian partners. AIMRA has flagged  ₹8,
+  🔗 https://www.livemint.com/companies/news/17000-jobs-at-risk-realme-faces-backlash-from-indian-distributors-over-proposed-shift-in-business-model-11798369536880.html
 
-- Cred gets RBI approval to acquire 100% stake in NBFC Newtap Finance; here's what it means
-  Cred parent Dreamplug Technologies' proposal to acquire a 100% stake in NBFC Newtap Finance. Deal will expand Cred's presence
-  🔗 https://www.livemint.com/companies/news/cred-gets-rbi-approval-to-acquire-100-stake-in-nbfc-newtap-finance-heres-what-it-means-11798338211842.html
+- Who is Ranjana Raj? Prime Minister Narendra Modi talks about Patna startup founder in Mann Ki Baat
+  Prime Minister Narendra Modi highlighted Bihar entrepreneur Ranjana Raj on Mann Ki Baat. Her Being Electro startup turns discarded electronics into repair services and products.
+  🔗 https://www.livemint.com/companies/people/who-is-ranjana-raj-prime-minister-narendra-modi-talks-about-patna-startup-founder-in-mann-ki-baat-11798363264359.html
 
-- Tata Trusts seeks amendment to suits against Tata Sons, says report: Here's what it wants now
-  The amendment to the suit has been proposed to bring on record developments of
-  🔗 https://www.livemint.com/companies/news/tata-trusts-seeks-amendment-to-suits-against-tata-sons-says-report-heres-what-it-wants-now-11798334955320.html
+- Oracle's AI growth is strong, but can it overcome rising debt and negative cash flow?
+  Oracle’s AI and cloud businesses are growing, supported by major contracts and enterprise offerings
+  🔗 https://www.livemint.com/companies/news/oracles-ai-growth-is-strong-but-can-it-overcome-rising-debt-and-negative-cash-flow-11798344227707.html
 
-- Micron, SK hynix, Sandisk: After a 2026-27 rally, why memory stocks could face a tough year in 2028
-  Memory stocks face high earnings expectations, but slowing revenue growth and rising supply
-  🔗 https://www.livemint.com/market/stock-market-news/micron-sk-hynix-sandisk-after-a-2026-27-rally-why-memory-stocks-could-face-a-tough-year-in-2028-11798336474312.html
+- Eternal stock in focus on Monday after hitting  ₹500 cr order milestone across Blinkit, Zomato, District on Christmas
+  Eternal shares will remain in focus on Monday, December 28, after it recorded net order value above  ₹500 crore across Blinkit,
+  🔗 https://www.livemint.com/market/stock-market-news/eternal-stock-in-focus-on-monday-after-hitting-rs-500-cr-order-milestone-across-blinkit-zomato-district-on-christmas-11798372157219.html
 
-- Stocks to buy this week for short term: Gokaldas Exports, Natco Pharma, Engineers India, Adani Power
-  Stock market expert Harish Jujarey has identified four stocks to buy this week. Gokaldas Exports, Natco Pharma, Engineers India
-  🔗 https://www.livemint.com/market/stock-market-news/stocks-to-buy-this-week-for-short-term-gokaldas-exports-natco-pharma-engineers-india-adani-power-11798338198064.html
+- Forecast 2027: MCX Gold rates on losing streak for 3rd week; down 31% from 2026 peak - What do technical indicators say?
+  Gold and silver extended their declines as a stronger US dollar and expectations of further Federal Reserve rate hikes pressured precious metals. Gold fell 0.6% on the
+  🔗 https://www.livemint.com/market/commodities/forecast-2027-mcx-gold-rates-on-losing-streak-for-3rd-week-down-31-from-2026-peak-what-do-technical-indicators-say-11798369968882.html
 
-- US Markets: Nvidia stock has fallen 27% in 2026, but Wall Street sees 69% upside | Why are 40 analysts still bullish?
-  Nvidia shares have fallen sharply from their October high amid concerns about AI valuations, competition and leadership controversies. Wall Street remains
-  🔗 https://www.livemint.com/market/stock-market-news/us-markets-nvidia-stock-has-fallen-27-in-2026-but-wall-street-sees-69-upside-why-are-40-analysts-still-bullish-11798333713768.html
+- Indian Oil dividend record date this week: Maharatna PSU to reward investors - Check amount, timeline and other details
+  Indian Oil Corporation declared an interim dividend of  ₹3 per share for FY2026–27, with December 30, 2026, set as the record date.
+  🔗 https://www.livemint.com/market/stock-market-news/indian-oil-dividend-record-date-this-week-maharatna-psu-to-reward-investors-check-amount-timeline-and-other-details-11798366605668.html
 
-- India's forex reserves fall by $1.17 billion: Why gold holdings dragged down the RBI's kitty
-  India's forex reserves fell to $700.87 billion as a $2
-  🔗 https://www.livemint.com/market/commodities/indias-forex-reserves-fall-by-1-17-billion-why-gold-holdings-dragged-down-the-rbis-kitty-11798301626467.html
+- What will move Indian stock markets this week? US Fed minutes, IIP data, crude oil prices among key triggers - List
+  US Fed minutes, India’s IIP data and crude oil prices will be in focus in the final trading week of 2026. FII flows and monthly auto
+  🔗 https://www.livemint.com/market/stock-market-news/stock-market-this-week-us-fed-minutes-iip-data-crude-oil-prices-among-key-triggers-for-final-week-of-2026-11798367769817.html
 
-- Stock split: Sunil Singhania's Abakkus portfolio stock to split into 5 shares, up 40% in 1 yr - Check record date, ratio
-  The record date has been revised to January 8, 2027. The stock closed at  ₹3,225.70 on Thursday and has
-  🔗 https://www.livemint.com/market/stock-market-news/stock-split-sunil-singhanias-abakkus-portfolio-stock-to-split-into-5-shares-up-40-in-1-yr-check-record-date-ratio-11798291556714.html
+- Vedanta Aluminium share buyback record date this week: Check price, premium, size, route, and other details
+  Vedanta Aluminium has announced a buyback of up to 8 crore shares at  ₹425 each. The tender offer record date is December 29, 2026.
+  🔗 https://www.livemint.com/market/stock-market-news/vedanta-aluminium-share-buyback-record-date-this-week-check-price-premium-size-route-and-other-details-11798368270937.html
+
+- Discounts on Apple products: Vijay Sales offers for premium iPhones and MacBooks; check no-cost EMI options and more
+  Vijay Sales is offering discounts of up to 10% on select iPhone 18 Pro and Pro Max models. MacBook discounts reach 15%, alongside instant discounts and no-cost EMI on
+  🔗 https://www.livemint.com/technology/discounts-on-apple-products-vijay-sales-offers-for-premium-iphones-and-macbooks-check-no-cost-emi-options-and-more-11798356644328.html
 
 - Meta’s €259 ( ₹25,768) smart glasses banned in the Netherlands: Why has a court called them a privacy risk?
   The ruling also restricts the use of recordings of Dutch residents to train Meta's AI models.
@@ -96,69 +100,69 @@
   57 per cent of customers willing to consider using third-party AI agents. Retail banks may have to transform their mobile applications into conversational AI platforms.
   🔗 https://www.livemint.com/technology/banks-face-race-to-build-ai-powered-interfaces-as-57-of-customers-open-to-third-party-financial-agents-mckinsey-11798278940484.html
 
-- AI shopping agents set to reshape consumer buying, forcing brands to rethink digital visibility: McKinsey
-  Artificial intelligence tools are expected to move beyond helping consumers discover and compare products to completing purchases on their behalf, McKinsey says.
-  🔗 https://www.livemint.com/technology/ai-shopping-agents-set-to-reshape-consumer-buying-forcing-brands-to-rethink-digital-visibility-mckinsey-11798278087453.html
-
 - Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end - CNBC
   CNBC: Stocks close higher in shortened session, fueling
   🔗 https://news.google.com/rss/articles/CBMid0FVX3lxTE9NYk1EdTRmRU0tNXB5QXd6bkpHVFFydi1pR2Zkb2xvVXRIeVBNYUxXUU8zNkRYenhtaHBNdW1aSlJILXpEWlJqVm1iLU05NzI1WjhidDhmNXRNa3ZqTlQ3LXJFZ0RjcEt5WU5KejhzV1d3UDJNZ2pv0gF8QVVfeXFMTWhwN2hsQUZIR3BGeHJib3A2dWcwak0yV2pRM0hNMUpuc3ZIekE0LXhhTWJ6LVY1R0VCSlhKVXNGYkJrYmlLX2hUZTFOZzVmdlA5TGQyTUh1M2lhbTdaaGljN1hZM0FHYk9nX3hMZ29rZWRWQUFPdm5icFozeQ?oc=5
 
-- Your $1,000-a-Night Hotel Bill Is the Stock Market’s New Winning Trade - WSJ
-  Your $1,000-a-Night
-  🔗 https://news.google.com/rss/articles/CBMivAFBVV95cUxON2NkNDFmVDB3c0Jxa2pQWW0yVWhSYkZhQ1BKUGsxOTJIRG8xanpWOERxSXpocGxlOHpZQTJJOUI0NzhWVmp6d2E5NnJVTHBQMEhfNWoyaF9EZGtyMzh6ZExKMEpiR0owLWhfQ3N2aHF6ODNHMDh3RklnZ2RzRmNna1h3ZVRmZGc1S05ualZ0c05SNU1acFF1WW5wV2x0V3NESldwX3lzWkFtZjhiRUMtS3JZNGdub0tMRnhaSg?oc=5
+- 104 housing markets where home prices are falling heading into 2027 - Fast Company
+  104 housing markets where home prices are falling heading into
+  🔗 https://news.google.com/rss/articles/CBMimgFBVV95cUxPbjBMaDU4THVESmJYSFZ1OEwzclY5emk0Sm12ZDVjc2lmMjRlZE5YN2dJdUY5dTZTOEFpU2F2WVoySVRBWW5jbWJjbFFrRkRFVnRucG9ZMFRvaU54Q0lQTnZpZ1RDc1JzZW1yYW5oY0QwVlpfRkg3ZENKNUZ5NEpudHdGWUx1S3ZseTFmRm1pWXUtUU9aUzd0eWln?oc=5
 
-- The wild year in the world’s hottest stock market - Financial Times
-  The wild year in the world’
-  🔗 https://news.google.com/rss/articles/CBMihAFBVV95cUxNTmY4MV9xcmRQN3NDU2VCNEdES0I3bzgwN1publl6aERpOEJwbV9ScElQY1ZNWk9yQ2hndjNXQ0QxZHdIM1g0Qk9NNzVoSFFrUXdYaDE0MmdPWURZNkQ5dTY2RENlQ05SNlFRa1BBeU9peXl4Y09VT1JwNG9rWFdRZFlxaDc?oc=5
+- WSJ’s Take On the Year: Top Stocks & What Could Break Markets in 2027 - WSJ
+  &nbsp;&ngt;<font color="#
+  🔗 https://news.google.com/rss/articles/CBMi7AFBVV95cUxOSjlwWVg5bmh6X0FPby02TVZTenFta044WjFTOGxUVktQd1JiY1RPRzV2U184a0xXSFFHeFhrZjBJZ0YxbXZXcVFIOFFRM1U3QkNLY2MzaTJ5ZmlNNk9DWS13SzJKeWVsRXFZZWRFM3IyY3NPWFp2SDhtdDZLcW4xWHZ6UTI0M2daMVRzSVQ1SkpuSG5FbE1COW9KbWxzMHVwbEpuazhyNkRSRjEtTUdndEQwQUNuRUplRURnS2c1VTJDYTlJVkNjbzFDN09SX0l0M2JHTUVhTUxCaWtfaDRWeVVEU05Sam1iN1RQWg?oc=5
 
-- Santa and Stock Markets: What’s The Nexus? - BusinessLine
-  The Nexus is a
-  🔗 https://news.google.com/rss/articles/CBMiwAFBVV95cUxPc0t5Rk53bkg0WTlfRWpDbG44eUhSeW5Lc3NCakJtSm9Wb3VJV2pOQTdsYi1rRk9jd0d5bjVBRDN5VkZZVkNhcjZOZUptOURsdEg5WHNlMW9iRFFDVnRTWVBpTElqMjJWbUo4anhQUllHek1tUDFadE5UQUlyWE50Mlg5TXdYT3pkVWNfSjBLcHh0dF9wRHNaZ2RERkk4VFFiT1lPMmY5dXg1Rm9KLTltbWo5RjdoSGhoNzVrWmExVznSAccBQVVfeXFMUHJHS3JfSU5ZR0JzMWt2azBHc3BNTE1RZ1FYZjJWWDVSTHdnQVN4X3lkT3VsY3U0bDNMdnlXdTllVmNndnc0c3RwUWUxZHg1R19jTng5Q1pxVEZrNzNHYWYzWDl3NkxZNWh6c2g3RlN0M19BV2pvZVlGejFfVWtaWExWVnhaNElFVElrTWx3eGlTazNvcWRkWmhPeEFDR2lQZU1yRnN1S0x2X3ZkcEVnbjFMazJDSXlfR282MktkZWtfdEZVYXlvRQ?oc=5
+- The best of Finshots 2026: Money, Markets, and everything in between - Finshots
+  The best of Finshots 2026:
+  🔗 https://news.google.com/rss/articles/CBMiekFVX3lxTE5KOGtQbzd5SWV0ay1lV2dCYnBnYzVyUk9pdUVrd0k0amVBZ3dHRlhma0dYb2JIWkxnMV94ODFZUDlvMlVHaWIzdXJFQzRaOFQ1N3hKOTctQ2s1a3pHemMyYkJ2NUxBYWxNNUNmajZvWG5LdFpXSTduRHF3?oc=5
 
-- The U.S. jobs market is frozen. When it will thaw is anyone’s guess. - NBC News
-  The U.S. jobs market is frozen. When it
-  🔗 https://news.google.com/rss/articles/CBMingFBVV95cUxOd2k2T3pNWWVoLXk2SkFFckZTY3pqN2FNQVJqLXFSN0lmUHVsT3RySHJlY05PVEZaOG84cEJkM0hhdXRPQWNqSGRnVzcweEpaTnJ0dnRtT0FwLVdlWElleV9EbUtEZXY2NTR5c2lnWjlEWjliSEtaaXVHMHNJelFJWmp1dGFZUEZ3NlVJQWQ1eWEyd3dhenB0Z29zdGFtUQ?oc=5
+- Gold may rebound 40% to $5,000 in 2027 after sharp correction in 2026, say experts - BusinessLine
+  Gold may rebound 40% to $5,000 in 2027
+  🔗 https://news.google.com/rss/articles/CBMi4gFBVV95cUxPVG5kRW43S2doSmlWcWExLVNPcEZ4UkJabDRoZG04by1tNl8yZE9feVJzMTFMUnk0NGtLVV9ybXZZRFBQcDhxcXdPeTdhMnNnREZLNElld1ZsME1xVWhWa2RmczVjeTZYYzR2U0tOeWJ2cXZsVHU3Q2c5Y1llT25mdWRuNk4tZ1FJMWgzcEgzdTBrSTBRa1kycmZnVDVnR3JOUHYtYk1JZkxMT0RRdTB2VmhkRWFYQnItZ0lvMm95cG9wQ25EeUVrR3VQT29vY1EzSml3ZEh2T2JhMERYMWtJdlZn0gHoAUFVX3lxTE93SzFGQjByOG80Q0ZsSHZhc3VETGctbFQySTk2bVN3S2ZKX3B1RjBEbUNIdHFoOGRfcXN0bjlnbjdoVWp3Mzd0eXNDb1hSS0xTT0JWSE9SdVRRTmpwbUtjbEtQTFFQWTBtQXJwWnUxcW1kS0hCMnRBRXR3TkNWaHVQRzRDTVpLQkxxUE9NQlpUeFdTR3BlQXprRDJfNjB6TDRoOTFEQWVodk5URG5LOFloaGpUSkU4SVBaRWY3OFhmeWxmUjM2aTl6UTUzcjQyNUV1OS1lZUVtLWwzY2hIMTZidDNGc2xsSEY?oc=5
+
+- After a forgettable 2026 for Nifty, 10 ways investors could make money in 2027
+  After a volatile 2026, Indian equities could find support from improving earnings, foreign investor inflows and attractive valuations in 2027. Brokerages share 10 investment strategies spanning largecaps, mid
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/after-a-forgettable-2026-for-nifty-10-ways-investors-could-make-money-in-2027/slideshow/137078531.cms
+
+- Flat market, wild year: The lesson 2026 offers for 2027
+  The Nifty is down just 2.3% in 2026, but investors have endured war, an oil shock, inflation and a sharp market recovery. SAMCO Group founder Jimeet Modi outlines four
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/flat-market-wild-year-the-lesson-2026-offers-for-2027/articleshow/137074927.cms
+
+- 4 penny stocks plunge up to 71% in six months. Do you own any?
+  Kalind, Motisons Jewellers, Pashupati Cotspin and Sadhana Nitro Chem feature among the worst performers in a screen of low-priced stocks.
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/4-penny-stocks-plunge-up-to-71-in-six-months-do-you-own-any/slideshow/137074900.cms
+
+- Multibaggers of 2026: 7 largecap stocks rally up to 286% in 1 year despite overall market weakness
+  Sensex and Nifty remain down over 3% in 2026. Seven large-cap stocks with market capitalisations above Rs 50,000 crore have delivered multibagger returns. Laurus Labs, A
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/multibaggers-of-2026-7-largecap-stocks-rally-up-to-286-in-1-year-despite-overall-market-weakness/slideshow/137074829.cms
 
 - Adani Beats Tata &amp; Reliance in 2026: What Went Right?
   
   🔗 https://economictimes.indiatimes.com/markets/stocks/adani-beats-tata-reliance-in-2026-what-went-right/videoshow/137062071.cms
 
-- Cheers to the new year! 3 alcohol stocks to buy before welcoming 2027
-  Karnataka’s tax reforms benefited beer and premium spirits, while Maharashtra's lower-duty MML category
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/cheers-to-the-new-year-3-alcohol-stocks-to-buy-before-welcoming-2027/slideshow/137059253.cms
-
-- Dalal Street Week Ahead: Can bulls regain control in final week of 2026?
-  Nifty ended the truncated week lower, losing 448 points as resistance near record highs continued to limit gains. Analysts identify resistance at 25,750–26,000 and support around 25,000.
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/dalal-street-week-ahead-can-bulls-regain-control-in-final-week-of-2026/articleshow/137056695.cms
-
-- TCS and Infosys among 5 stocks with highest dividend yield. Check these income generators
-  Here are the top 5 stocks with the highest dividend yield, as reported by ETWealth.
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/tcs-and-infosys-among-5-stocks-with-highest-dividend-yield-check-these-income-generators/slideshow/137057933.cms
-
-- D-Street's defence darlings! These 8 stocks rally up to 400% returns in 2026
-  The rally in defence stocks comes amid a sharp rise
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/d-streets-defence-darlings-these-8-stocks-rally-up-to-400-returns-in-2026/slideshow/137057726.cms
-
 - UP BJP Leader Calls For 'Reservation-Free India', Gets A Rahul Gandhi Warning - NDTV
   Up BJP Leader Calls For 'Reservation-Free
   🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxNMXdfenRKNXg4WWtTc3dCZ285VjlKQUgtWjZXQnNtOVlQQkgyRzRDMktNUG9qUHdURXJwZTFRUXM3RUM3eWpScFJrcVE4UXQ2WjhsQ29PVndMVWdRb2gtTnBfN2xieTNabTlxOWFVZmFOV1Y3cE5wY25GSWdHclRqWHZaTUlwX2s2aFgtWUE1bDFMZjdURXViOW5YM1lHQXpCa3lOVXFDcFZTVzZpQ1RwcFN4cDJnd9IBvgFBVV95cUxPR1NUT0RDaWY1bnpVMVk0VFVsSTJBbjZNQ295YlZORnpld3ZlM2d6QzhJOTFXTWxZZTRuVW1WNUFpQ2hlb1V1UTAxRXBKeVRhbzdxQU93ZW16YVFWN2NCWDJiLS1xRUg5czJnNWI4NVVUX0tMeGN1UHI3M1NMUTB4ckxRNWFaZlRteWVoVTVRRDV0RWpUSWhGVWRTaWVEZG8zUmVyQ21GNG5iQkhIRDhPV19DbkE0UG9pQXVEVHpB?oc=5
 
-- Armed forces tribunal denies bail to IAF officer convicted for ‘disobeying orders’ during Op Sindoor - The Times of India
-  Armed forces tribunal denies bail to IAF officer convicted for ‘disobe
-  🔗 https://news.google.com/rss/articles/CBMigwJBVV95cUxQN3FYTVlJUVRIWXROY1FGVmpMVjJrS3NnczJYYXdBVzcyX2lIMU5WM21XeHZqRTdGYXY5X19iQmVKUTQ2aHR4OFlqbUdXdHZ6eW53Y0pBbWxmcFZheXFXS3kzRUhJVkxIQ0c1UXRwdTAyZ3dWX0ZkeUx0cmd4b3dDQ2dtWGdyTEJHdGxDb0pwZTE3QUE2Vjl6b2FHUFFqVWtTdHl0blpjcEJ2RExkeDY5blR0a2VOUWo5V2NSZjM2bklqemxodjVqZDUzMEFoalYyTEhjcFIyZkx2Vk1FenhSWkVFWXhUU2czUHZBMEtkMS1lMVlQeVl5QlZRcDY3dUFEbWFF0gGIAkFVX3lxTFB3eUJVaXNvMFdQN0pPRVdwZ2FYaVhVeDlzM1NVWVJqay1UWlp1Nm44ekFzWHZNRDdFWS1qWkpvR0ZUSkRpRlpBanVFVUJGOWJHX0dVX0Jwa0VtczZ0OEU3ZXR4Yld1T0JYWXpkTjFhbVdwVXNwamhkajNHUk1TRFA4NU5SM2drc2U1TzJKWm9PbVc2MHRFc2tDYzRTZnBiWVc4S3c2WXp0UGl5UWlGRGZZb0xJUlZRbjNIbmdYX3dBQ3JCd01MTEVnanJmdzJNSDNRV3BiU1o2cHdCWDVKeUxWQXJmd0d4V0ZHWTNZYjVWdGJHaDJ4cGwzTUZNVzlRcEFQcW5qUEUxTw?oc=5
+- Shreyas Iyer's short-ball troubles in focus as India eye series sweep - Cricbuzz
+  Shreyas Iyer's short-ball
+  🔗 https://news.google.com/rss/articles/CBMigwJBVV95cUxPWTk1bEVJX0ZwaExNOE1mRG1fUlhBRGIwM0lCZGFWV3c5eUY2MFMyS0Q1OUl1WGNfN1d5Qi1RY2NyamZwa2lTZXF6R3FLU1o2Y2tzWURqS0RmM25FdC05OV9maGs0YTIxNVpLNWlTalVsVlY3Z2F4TEw3MlYzVi1xZXI4MG1oVTU5YWhBbndhYktYcURCRldaWlZ6Qldhck5rUVk5Q1RmcWVWRG4tT3daeFZxVW1ldWx6OHRhTEdja1VYT05TS0dqTzc4d0I0Mnp6Q0FtWGh2R29EMU9pWDY5TU1pVC16cEJfY1NScHhfLW1uNk94cm82Y2d0anFmRU9GSHdn?oc=5
 
-- Canadian government updates travel advisory for India - News On AIR
-  Canadian government updates travel advisory for India
-  🔗 https://news.google.com/rss/articles/CBMihgFBVV95cUxORk5mZjNWM05kMFA2SkFheFJqaE9zbEwyR3NUVFN3X3JwUmY2WEVzVzg2ZkNEMHJzQkoxRGlHVUs5QU9MeE90eEJoMExaV1lZSXVmbFJGZ2drR2FDZGNRLW5KRlBxeUpFaWRPdmp0eFVJVTRNb2hzM2xVMWozbDhmZWtSMTZuQQ?oc=5
+- Sheikh Hasina Return Live Updates: Hasina faces ‘immediate arrest’ if she returns to Bangladesh from India, Dhaka prosecutor says - The Indian Express
+  <ol><li><a href="https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZVhCLTRheS01am5VMm1hRWViNTR0cGJ5WlpoMTFyUEs0cUpqWHluNVhzZTE3RFJvNmZxbXJwc0ZDWmJpVklQZlFXaDVTdDFEZFZjYjdrRVRKZlp0VnZMVmxIRjlIdGM2OC
+  🔗 https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZVhCLTRheS01am5VMm1hRWViNTR0cGJ5WlpoMTFyUEs0cUpqWHluNVhzZTE3RFJvNmZxbXJwc0ZDWmJpVklQZlFXaDVTdDFEZFZjYjdrRVRKZlp0VnZMVmxIRjlIdGM2OC10SEQxOXl5OWg3VkFGV0ptSWdsa01GZWFTSE9hX180Z3pyb2hpT2J1RlhaZ0ptaWVUNzlFS29nakgxSGtUYmRaR3F5RUFKNk1XOE5mTG5fZFg0aUx0Mm9WUV9IclVURzBnLUtkV0NCWWtRYWRVM2U2S1JKdEluTGRhOXFvS2tkMEdURDYzekJmREEtQUVn0gH-AUFVX3lxTE00RnM3cXdUNVJ3d0g3aHVIX2tqNFVQSnFHV1NfRTFtNGpTdHhDZFBiWm1RZXZ5bkxnLU0xanFBeFR2UkEydXlGUm1LTW9DbHRPblVwWUV3bXhFRVFhNVhIejN2bk14Z3locmpVNXJfU0lnZlZYZlZiV0d4dXVBMlEyWlVlUUQ5ZkRXUjBtOFd5XzB4OVI4WEhDUFptb2stb2p2dkpuMWw4RW5jVVBRSVBWMDU1ZTc3OVpXejlYcGFvNlhmeHVGdkxIUUJuemRHM0lkWDJrSGhSRy0xT2lHeHl1V3Y3cjl4cHY2VkhYTERkTG5rTS1QekhqZ0ZVTkFB?oc=5
 
 - 2026: Protests, viral one-liners and cricket - what got India talking this year - BBC
   CNN.com has compiled a list of the top
   🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE40OTZ3TndleVZTMm12RGJodFNCNnYydmNVX29xVTZMNHR0WTZxcGZ1bndRNElfcHlFa0h2bjdjakI5OWIyaDQyRU1YTld2elkyeFNVVUlkWUtRblk?oc=5
 
-- Cyberattack disrupts BESCOM's solar rooftop services, FIR registered - Business Standard
-  Cyberattack disrupts BES
-  🔗 https://news.google.com/rss/articles/CBMizAFBVV95cUxQMGo1clhrd1kxNzVtVVVuR0YxWm5YS19xc1A0c2xFR1FhbGQ2RlNqWnZReUM2eEtVYzZaMGFTamJEZl9rLVpORlB3LWx2TGJYUFR5VnhEVVQyUWlFaWd4dWI0X2lwVkVCSGtjdlhudE5fYzJKNlVMUnN6ZFlHOURSN1o1S3NLSU1RR0ZjTkVNOEdOcHlqMHl0SVlUb3NuZGlHWkZFVDNZMzVWd2dpQ0xRQXBQejlMSDVjZkE0YkVZVWtIWXp5R2ZyVVpSdzXSAdIBQVVfeXFMTlpQam52RnQtUExYeTdvX3E2QW5HRGFkd0E0Y0Z4WGc1aXozR0JPSnVkRUZuNG9kb19CZ0lLbnJwaE0tWjNHdUJlbnppd2taRUlhRHE1MUs3VUw3SVFlY25TS0ZLQk5DaWUtUU5FcjlxeHJWQVhiMkxmVzNHUXR6Y0lBZ2dBZWlpalYzdkZ1QUNZZzZEWVN2NnJtWlpPTmRScmZodFc2bWlaUE90cFFwQ1EzeXMzSE9kNmNvZ01sODhkaXF4SndmUnUzY2hBek5nMVdB?oc=5
+- India news: Texas couple held over child sexual abuse - DW.com
+  India news: Texas couple held over
+  🔗 https://news.google.com/rss/articles/CBMikgFBVV95cUxNS1J0dFBEQzlXYWpUU3RfTGprckM2NE4wMWdKRF9pbGVHSXk0aFBOY1p6Qi0wWm03aFRIS3FRQTNfSHF6dTltMElZb2VJYUM0ZXQ2SXR3TG9QT3I5aTVtRHIxQVh6eER3MTgxWDFPZTRrRzRtZ053cDJlb3hBeTFfNk8ySFdseGtObFJqekp2N2dIUQ?oc=5
+
+- How AI Startups Are Turning Video Into Searchable, Actionable Data
+  The problem with CCTV is not recording what happens. It’s finding what you are looking for.
+  🔗 https://inc42.com/features/how-ai-startups-are-turning-video-into-searchable-actionable-data/
 
 - Ola’s Financial Troubles Are Coming Full Circle
   The Ola group’s problems were visible well before December 16, when the company made the headlines for a loan default.
@@ -176,49 +180,45 @@
   Most new-age tech stocks under Inc42’s coverage declined during the holiday-shortened week, mirroring weakness in the broader Indian equity market.
   🔗 https://inc42.com/buzz/new-age-tech-stocks-slide-this-week-prism-fibe-buck-the-trend/
 
-- Startup Profitability: Who Turned The Corner In 2026?
-  For years, Paytm and Meesho were among the best-known faces of India’s cash-burning startup economy. Both poured billions of investor&#82
-  🔗 https://inc42.com/features/startup-profitability-who-turned-the-corner-in-2026/
-
 - UP BJP Leader Calls For 'Reservation-Free India', Gets A Rahul Gandhi Warning - NDTV
   Up BJP Leader Calls For 'Reservation-Free
   🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxNMXdfenRKNXg4WWtTc3dCZ285VjlKQUgtWjZXQnNtOVlQQkgyRzRDMktNUG9qUHdURXJwZTFRUXM3RUM3eWpScFJrcVE4UXQ2WjhsQ29PVndMVWdRb2gtTnBfN2xieTNabTlxOWFVZmFOV1Y3cE5wY25GSWdHclRqWHZaTUlwX2s2aFgtWUE1bDFMZjdURXViOW5YM1lHQXpCa3lOVXFDcFZTVzZpQ1RwcFN4cDJnd9IBvgFBVV95cUxPR1NUT0RDaWY1bnpVMVk0VFVsSTJBbjZNQ295YlZORnpld3ZlM2d6QzhJOTFXTWxZZTRuVW1WNUFpQ2hlb1V1UTAxRXBKeVRhbzdxQU93ZW16YVFWN2NCWDJiLS1xRUg5czJnNWI4NVVUX0tMeGN1UHI3M1NMUTB4ckxRNWFaZlRteWVoVTVRRDV0RWpUSWhGVWRTaWVEZG8zUmVyQ21GNG5iQkhIRDhPV19DbkE0UG9pQXVEVHpB?oc=5
 
-- Armed forces tribunal denies bail to IAF officer convicted for ‘disobeying orders’ during Op Sindoor - The Times of India
-  Armed forces tribunal denies bail to IAF officer convicted for ‘disobe
-  🔗 https://news.google.com/rss/articles/CBMigwJBVV95cUxQN3FYTVlJUVRIWXROY1FGVmpMVjJrS3NnczJYYXdBVzcyX2lIMU5WM21XeHZqRTdGYXY5X19iQmVKUTQ2aHR4OFlqbUdXdHZ6eW53Y0pBbWxmcFZheXFXS3kzRUhJVkxIQ0c1UXRwdTAyZ3dWX0ZkeUx0cmd4b3dDQ2dtWGdyTEJHdGxDb0pwZTE3QUE2Vjl6b2FHUFFqVWtTdHl0blpjcEJ2RExkeDY5blR0a2VOUWo5V2NSZjM2bklqemxodjVqZDUzMEFoalYyTEhjcFIyZkx2Vk1FenhSWkVFWXhUU2czUHZBMEtkMS1lMVlQeVl5QlZRcDY3dUFEbWFF0gGIAkFVX3lxTFB3eUJVaXNvMFdQN0pPRVdwZ2FYaVhVeDlzM1NVWVJqay1UWlp1Nm44ekFzWHZNRDdFWS1qWkpvR0ZUSkRpRlpBanVFVUJGOWJHX0dVX0Jwa0VtczZ0OEU3ZXR4Yld1T0JYWXpkTjFhbVdwVXNwamhkajNHUk1TRFA4NU5SM2drc2U1TzJKWm9PbVc2MHRFc2tDYzRTZnBiWVc4S3c2WXp0UGl5UWlGRGZZb0xJUlZRbjNIbmdYX3dBQ3JCd01MTEVnanJmdzJNSDNRV3BiU1o2cHdCWDVKeUxWQXJmd0d4V0ZHWTNZYjVWdGJHaDJ4cGwzTUZNVzlRcEFQcW5qUEUxTw?oc=5
+- Shreyas Iyer's short-ball troubles in focus as India eye series sweep - Cricbuzz
+  Shreyas Iyer's short-ball
+  🔗 https://news.google.com/rss/articles/CBMigwJBVV95cUxPWTk1bEVJX0ZwaExNOE1mRG1fUlhBRGIwM0lCZGFWV3c5eUY2MFMyS0Q1OUl1WGNfN1d5Qi1RY2NyamZwa2lTZXF6R3FLU1o2Y2tzWURqS0RmM25FdC05OV9maGs0YTIxNVpLNWlTalVsVlY3Z2F4TEw3MlYzVi1xZXI4MG1oVTU5YWhBbndhYktYcURCRldaWlZ6Qldhck5rUVk5Q1RmcWVWRG4tT3daeFZxVW1ldWx6OHRhTEdja1VYT05TS0dqTzc4d0I0Mnp6Q0FtWGh2R29EMU9pWDY5TU1pVC16cEJfY1NScHhfLW1uNk94cm82Y2d0anFmRU9GSHdn?oc=5
 
-- Canadian government updates travel advisory for India - News On AIR
-  Canadian government updates travel advisory for India
-  🔗 https://news.google.com/rss/articles/CBMihgFBVV95cUxORk5mZjNWM05kMFA2SkFheFJqaE9zbEwyR3NUVFN3X3JwUmY2WEVzVzg2ZkNEMHJzQkoxRGlHVUs5QU9MeE90eEJoMExaV1lZSXVmbFJGZ2drR2FDZGNRLW5KRlBxeUpFaWRPdmp0eFVJVTRNb2hzM2xVMWozbDhmZWtSMTZuQQ?oc=5
+- Sheikh Hasina Return Live Updates: Hasina faces ‘immediate arrest’ if she returns to Bangladesh from India, Dhaka prosecutor says - The Indian Express
+  <ol><li><a href="https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZVhCLTRheS01am5VMm1hRWViNTR0cGJ5WlpoMTFyUEs0cUpqWHluNVhzZTE3RFJvNmZxbXJwc0ZDWmJpVklQZlFXaDVTdDFEZFZjYjdrRVRKZlp0VnZMVmxIRjlIdGM2OC
+  🔗 https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZVhCLTRheS01am5VMm1hRWViNTR0cGJ5WlpoMTFyUEs0cUpqWHluNVhzZTE3RFJvNmZxbXJwc0ZDWmJpVklQZlFXaDVTdDFEZFZjYjdrRVRKZlp0VnZMVmxIRjlIdGM2OC10SEQxOXl5OWg3VkFGV0ptSWdsa01GZWFTSE9hX180Z3pyb2hpT2J1RlhaZ0ptaWVUNzlFS29nakgxSGtUYmRaR3F5RUFKNk1XOE5mTG5fZFg0aUx0Mm9WUV9IclVURzBnLUtkV0NCWWtRYWRVM2U2S1JKdEluTGRhOXFvS2tkMEdURDYzekJmREEtQUVn0gH-AUFVX3lxTE00RnM3cXdUNVJ3d0g3aHVIX2tqNFVQSnFHV1NfRTFtNGpTdHhDZFBiWm1RZXZ5bkxnLU0xanFBeFR2UkEydXlGUm1LTW9DbHRPblVwWUV3bXhFRVFhNVhIejN2bk14Z3locmpVNXJfU0lnZlZYZlZiV0d4dXVBMlEyWlVlUUQ5ZkRXUjBtOFd5XzB4OVI4WEhDUFptb2stb2p2dkpuMWw4RW5jVVBRSVBWMDU1ZTc3OVpXejlYcGFvNlhmeHVGdkxIUUJuemRHM0lkWDJrSGhSRy0xT2lHeHl1V3Y3cjl4cHY2VkhYTERkTG5rTS1QekhqZ0ZVTkFB?oc=5
 
 - 2026: Protests, viral one-liners and cricket - what got India talking this year - BBC
   CNN.com has compiled a list of the top
   🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE40OTZ3TndleVZTMm12RGJodFNCNnYydmNVX29xVTZMNHR0WTZxcGZ1bndRNElfcHlFa0h2bjdjakI5OWIyaDQyRU1YTld2elkyeFNVVUlkWUtRblk?oc=5
 
-- Cyberattack disrupts BESCOM's solar rooftop services, FIR registered - Business Standard
-  Cyberattack disrupts BES
-  🔗 https://news.google.com/rss/articles/CBMizAFBVV95cUxQMGo1clhrd1kxNzVtVVVuR0YxWm5YS19xc1A0c2xFR1FhbGQ2RlNqWnZReUM2eEtVYzZaMGFTamJEZl9rLVpORlB3LWx2TGJYUFR5VnhEVVQyUWlFaWd4dWI0X2lwVkVCSGtjdlhudE5fYzJKNlVMUnN6ZFlHOURSN1o1S3NLSU1RR0ZjTkVNOEdOcHlqMHl0SVlUb3NuZGlHWkZFVDNZMzVWd2dpQ0xRQXBQejlMSDVjZkE0YkVZVWtIWXp5R2ZyVVpSdzXSAdIBQVVfeXFMTlpQam52RnQtUExYeTdvX3E2QW5HRGFkd0E0Y0Z4WGc1aXozR0JPSnVkRUZuNG9kb19CZ0lLbnJwaE0tWjNHdUJlbnppd2taRUlhRHE1MUs3VUw3SVFlY25TS0ZLQk5DaWUtUU5FcjlxeHJWQVhiMkxmVzNHUXR6Y0lBZ2dBZWlpalYzdkZ1QUNZZzZEWVN2NnJtWlpPTmRScmZodFc2bWlaUE90cFFwQ1EzeXMzSE9kNmNvZ01sODhkaXF4SndmUnUzY2hBek5nMVdB?oc=5
+- India news: Texas couple held over child sexual abuse - DW.com
+  India news: Texas couple held over
+  🔗 https://news.google.com/rss/articles/CBMikgFBVV95cUxNS1J0dFBEQzlXYWpUU3RfTGprckM2NE4wMWdKRF9pbGVHSXk0aFBOY1p6Qi0wWm03aFRIS3FRQTNfSHF6dTltMElZb2VJYUM0ZXQ2SXR3TG9QT3I5aTVtRHIxQVh6eER3MTgxWDFPZTRrRzRtZ053cDJlb3hBeTFfNk8ySFdseGtObFJqekp2N2dIUQ?oc=5
 
 - UP BJP Leader Calls For 'Reservation-Free India', Gets A Rahul Gandhi Warning - NDTV
   Up BJP Leader Calls For 'Reservation-Free
   🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxNMXdfenRKNXg4WWtTc3dCZ285VjlKQUgtWjZXQnNtOVlQQkgyRzRDMktNUG9qUHdURXJwZTFRUXM3RUM3eWpScFJrcVE4UXQ2WjhsQ29PVndMVWdRb2gtTnBfN2xieTNabTlxOWFVZmFOV1Y3cE5wY25GSWdHclRqWHZaTUlwX2s2aFgtWUE1bDFMZjdURXViOW5YM1lHQXpCa3lOVXFDcFZTVzZpQ1RwcFN4cDJnd9IBvgFBVV95cUxPR1NUT0RDaWY1bnpVMVk0VFVsSTJBbjZNQ295YlZORnpld3ZlM2d6QzhJOTFXTWxZZTRuVW1WNUFpQ2hlb1V1UTAxRXBKeVRhbzdxQU93ZW16YVFWN2NCWDJiLS1xRUg5czJnNWI4NVVUX0tMeGN1UHI3M1NMUTB4ckxRNWFaZlRteWVoVTVRRDV0RWpUSWhGVWRTaWVEZG8zUmVyQ21GNG5iQkhIRDhPV19DbkE0UG9pQXVEVHpB?oc=5
 
-- Armed forces tribunal denies bail to IAF officer convicted for ‘disobeying orders’ during Op Sindoor - The Times of India
-  Armed forces tribunal denies bail to IAF officer convicted for ‘disobe
-  🔗 https://news.google.com/rss/articles/CBMigwJBVV95cUxQN3FYTVlJUVRIWXROY1FGVmpMVjJrS3NnczJYYXdBVzcyX2lIMU5WM21XeHZqRTdGYXY5X19iQmVKUTQ2aHR4OFlqbUdXdHZ6eW53Y0pBbWxmcFZheXFXS3kzRUhJVkxIQ0c1UXRwdTAyZ3dWX0ZkeUx0cmd4b3dDQ2dtWGdyTEJHdGxDb0pwZTE3QUE2Vjl6b2FHUFFqVWtTdHl0blpjcEJ2RExkeDY5blR0a2VOUWo5V2NSZjM2bklqemxodjVqZDUzMEFoalYyTEhjcFIyZkx2Vk1FenhSWkVFWXhUU2czUHZBMEtkMS1lMVlQeVl5QlZRcDY3dUFEbWFF0gGIAkFVX3lxTFB3eUJVaXNvMFdQN0pPRVdwZ2FYaVhVeDlzM1NVWVJqay1UWlp1Nm44ekFzWHZNRDdFWS1qWkpvR0ZUSkRpRlpBanVFVUJGOWJHX0dVX0Jwa0VtczZ0OEU3ZXR4Yld1T0JYWXpkTjFhbVdwVXNwamhkajNHUk1TRFA4NU5SM2drc2U1TzJKWm9PbVc2MHRFc2tDYzRTZnBiWVc4S3c2WXp0UGl5UWlGRGZZb0xJUlZRbjNIbmdYX3dBQ3JCd01MTEVnanJmdzJNSDNRV3BiU1o2cHdCWDVKeUxWQXJmd0d4V0ZHWTNZYjVWdGJHaDJ4cGwzTUZNVzlRcEFQcW5qUEUxTw?oc=5
+- Shreyas Iyer's short-ball troubles in focus as India eye series sweep - Cricbuzz
+  Shreyas Iyer's short-ball
+  🔗 https://news.google.com/rss/articles/CBMigwJBVV95cUxPWTk1bEVJX0ZwaExNOE1mRG1fUlhBRGIwM0lCZGFWV3c5eUY2MFMyS0Q1OUl1WGNfN1d5Qi1RY2NyamZwa2lTZXF6R3FLU1o2Y2tzWURqS0RmM25FdC05OV9maGs0YTIxNVpLNWlTalVsVlY3Z2F4TEw3MlYzVi1xZXI4MG1oVTU5YWhBbndhYktYcURCRldaWlZ6Qldhck5rUVk5Q1RmcWVWRG4tT3daeFZxVW1ldWx6OHRhTEdja1VYT05TS0dqTzc4d0I0Mnp6Q0FtWGh2R29EMU9pWDY5TU1pVC16cEJfY1NScHhfLW1uNk94cm82Y2d0anFmRU9GSHdn?oc=5
 
-- Canadian government updates travel advisory for India - News On AIR
-  Canadian government updates travel advisory for India
-  🔗 https://news.google.com/rss/articles/CBMihgFBVV95cUxORk5mZjNWM05kMFA2SkFheFJqaE9zbEwyR3NUVFN3X3JwUmY2WEVzVzg2ZkNEMHJzQkoxRGlHVUs5QU9MeE90eEJoMExaV1lZSXVmbFJGZ2drR2FDZGNRLW5KRlBxeUpFaWRPdmp0eFVJVTRNb2hzM2xVMWozbDhmZWtSMTZuQQ?oc=5
+- Sheikh Hasina Return Live Updates: Hasina faces ‘immediate arrest’ if she returns to Bangladesh from India, Dhaka prosecutor says - The Indian Express
+  <ol><li><a href="https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZVhCLTRheS01am5VMm1hRWViNTR0cGJ5WlpoMTFyUEs0cUpqWHluNVhzZTE3RFJvNmZxbXJwc0ZDWmJpVklQZlFXaDVTdDFEZFZjYjdrRVRKZlp0VnZMVmxIRjlIdGM2OC
+  🔗 https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZVhCLTRheS01am5VMm1hRWViNTR0cGJ5WlpoMTFyUEs0cUpqWHluNVhzZTE3RFJvNmZxbXJwc0ZDWmJpVklQZlFXaDVTdDFEZFZjYjdrRVRKZlp0VnZMVmxIRjlIdGM2OC10SEQxOXl5OWg3VkFGV0ptSWdsa01GZWFTSE9hX180Z3pyb2hpT2J1RlhaZ0ptaWVUNzlFS29nakgxSGtUYmRaR3F5RUFKNk1XOE5mTG5fZFg0aUx0Mm9WUV9IclVURzBnLUtkV0NCWWtRYWRVM2U2S1JKdEluTGRhOXFvS2tkMEdURDYzekJmREEtQUVn0gH-AUFVX3lxTE00RnM3cXdUNVJ3d0g3aHVIX2tqNFVQSnFHV1NfRTFtNGpTdHhDZFBiWm1RZXZ5bkxnLU0xanFBeFR2UkEydXlGUm1LTW9DbHRPblVwWUV3bXhFRVFhNVhIejN2bk14Z3locmpVNXJfU0lnZlZYZlZiV0d4dXVBMlEyWlVlUUQ5ZkRXUjBtOFd5XzB4OVI4WEhDUFptb2stb2p2dkpuMWw4RW5jVVBRSVBWMDU1ZTc3OVpXejlYcGFvNlhmeHVGdkxIUUJuemRHM0lkWDJrSGhSRy0xT2lHeHl1V3Y3cjl4cHY2VkhYTERkTG5rTS1QekhqZ0ZVTkFB?oc=5
 
 - 2026: Protests, viral one-liners and cricket - what got India talking this year - BBC
   CNN.com has compiled a list of the top
   🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE40OTZ3TndleVZTMm12RGJodFNCNnYydmNVX29xVTZMNHR0WTZxcGZ1bndRNElfcHlFa0h2bjdjakI5OWIyaDQyRU1YTld2elkyeFNVVUlkWUtRblk?oc=5
 
-- Cyberattack disrupts BESCOM's solar rooftop services, FIR registered - Business Standard
-  Cyberattack disrupts BES
-  🔗 https://news.google.com/rss/articles/CBMizAFBVV95cUxQMGo1clhrd1kxNzVtVVVuR0YxWm5YS19xc1A0c2xFR1FhbGQ2RlNqWnZReUM2eEtVYzZaMGFTamJEZl9rLVpORlB3LWx2TGJYUFR5VnhEVVQyUWlFaWd4dWI0X2lwVkVCSGtjdlhudE5fYzJKNlVMUnN6ZFlHOURSN1o1S3NLSU1RR0ZjTkVNOEdOcHlqMHl0SVlUb3NuZGlHWkZFVDNZMzVWd2dpQ0xRQXBQejlMSDVjZkE0YkVZVWtIWXp5R2ZyVVpSdzXSAdIBQVVfeXFMTlpQam52RnQtUExYeTdvX3E2QW5HRGFkd0E0Y0Z4WGc1aXozR0JPSnVkRUZuNG9kb19CZ0lLbnJwaE0tWjNHdUJlbnppd2taRUlhRHE1MUs3VUw3SVFlY25TS0ZLQk5DaWUtUU5FcjlxeHJWQVhiMkxmVzNHUXR6Y0lBZ2dBZWlpalYzdkZ1QUNZZzZEWVN2NnJtWlpPTmRScmZodFc2bWlaUE90cFFwQ1EzeXMzSE9kNmNvZ01sODhkaXF4SndmUnUzY2hBek5nMVdB?oc=5
+- India news: Texas couple held over child sexual abuse - DW.com
+  India news: Texas couple held over
+  🔗 https://news.google.com/rss/articles/CBMikgFBVV95cUxNS1J0dFBEQzlXYWpUU3RfTGprckM2NE4wMWdKRF9pbGVHSXk0aFBOY1p6Qi0wWm03aFRIS3FRQTNfSHF6dTltMElZb2VJYUM0ZXQ2SXR3TG9QT3I5aTVtRHIxQVh6eER3MTgxWDFPZTRrRzRtZ053cDJlb3hBeTFfNk8ySFdseGtObFJqekp2N2dIUQ?oc=5
 
 - Buy HDFC Bank; target of Rs 1,850: ICICI Securities
   ICICI Securities is bullish on HDFC Bank has recommended buy rating on the stock with a target price of Rs 1,850.
@@ -249,4 +249,4 @@
   🔗 https://www.moneycontrol.com/news/technology/india-travel-trends-search-for-spiritual-destinations-surges-97-delhi-scores-highinquiries_17530161.html
 
 
-_Last updated: 2026-12-27 03:56:59 UTC_
+_Last updated: 2026-12-27 12:33:31 UTC_
