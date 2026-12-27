@@ -1,84 +1,76 @@
 # 📰 Daily News Summaries
 
-- After RJD rift, Bihar Congress looks to reclaim political ground with yatra
-  
-  🔗 https://indianexpress.com/article/india/bihar-congress-to-launch-yatra-after-january-15-over-delimitation-law-and-rjd-alliance-rift-11022921/
+- UP BJP Leader Calls For 'Reservation-Free India', Gets A Rahul Gandhi Warning - NDTV
+  Up BJP Leader Calls For 'Reservation-Free
+  🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxNMXdfenRKNXg4WWtTc3dCZ285VjlKQUgtWjZXQnNtOVlQQkgyRzRDMktNUG9qUHdURXJwZTFRUXM3RUM3eWpScFJrcVE4UXQ2WjhsQ29PVndMVWdRb2gtTnBfN2xieTNabTlxOWFVZmFOV1Y3cE5wY25GSWdHclRqWHZaTUlwX2s2aFgtWUE1bDFMZjdURXViOW5YM1lHQXpCa3lOVXFDcFZTVzZpQ1RwcFN4cDJnd9IBvgFBVV95cUxPR1NUT0RDaWY1bnpVMVk0VFVsSTJBbjZNQ295YlZORnpld3ZlM2d6QzhJOTFXTWxZZTRuVW1WNUFpQ2hlb1V1UTAxRXBKeVRhbzdxQU93ZW16YVFWN2NCWDJiLS1xRUg5czJnNWI4NVVUX0tMeGN1UHI3M1NMUTB4ckxRNWFaZlRteWVoVTVRRDV0RWpUSWhGVWRTaWVEZG8zUmVyQ21GNG5iQkhIRDhPV19DbkE0UG9pQXVEVHpB?oc=5
 
-- A hooch tragedy claimed 42 lives in Odisha. 25 days later, main accused nabbed in Ranchi
-  
-  🔗 https://indianexpress.com/article/india/odisha-hooch-tragedy-main-accused-arrested-ranchi-11022836/
+- Sheikh Hasina Return Live Updates: Hasina faces ‘immediate arrest’ if she returns to Bangladesh from India, Dhaka prosecutor says - The Indian Express
+  Sheikh Hasina faces ‘immediate arrest’ if she returns to Bangladesh from India
+  🔗 https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZVhCLTRheS01am5VMm1hRWViNTR0cGJ5WlpoMTFyUEs0cUpqWHluNVhzZTE3RFJvNmZxbXJwc0ZDWmJpVklQZlFXaDVTdDFEZFZjYjdrRVRKZlp0VnZMVmxIRjlIdGM2OC10SEQxOXl5OWg3VkFGV0ptSWdsa01GZWFTSE9hX180Z3pyb2hpT2J1RlhaZ0ptaWVUNzlFS29nakgxSGtUYmRaR3F5RUFKNk1XOE5mTG5fZFg0aUx0Mm9WUV9IclVURzBnLUtkV0NCWWtRYWRVM2U2S1JKdEluTGRhOXFvS2tkMEdURDYzekJmREEtQUVn0gH-AUFVX3lxTE00RnM3cXdUNVJ3d0g3aHVIX2tqNFVQSnFHV1NfRTFtNGpTdHhDZFBiWm1RZXZ5bkxnLU0xanFBeFR2UkEydXlGUm1LTW9DbHRPblVwWUV3bXhFRVFhNVhIejN2bk14Z3locmpVNXJfU0lnZlZYZlZiV0d4dXVBMlEyWlVlUUQ5ZkRXUjBtOFd5XzB4OVI4WEhDUFptb2stb2p2dkpuMWw4RW5jVVBRSVBWMDU1ZTc3OVpXejlYcGFvNlhmeHVGdkxIUUJuemRHM0lkWDJrSGhSRy0xT2lHeHl1V3Y3cjl4cHY2VkhYTERkTG5rTS1QekhqZ0ZVTkFB?oc=5
 
-- Border villages deserted after 1962 war are coming alive again: PM Modi
-  
-  🔗 https://indianexpress.com/article/india/mann-ki-baat-narendra-modi-border-villages-naxalism-trade-agreements-diaspora-11022774/
+- Sheikh Hasina to arrive in Kolkata on December 27, day ahead of planned return to Bangladesh - The Hindu
+  Sheikh Hasina to arrive in Kolkata on December 27, day
+  🔗 https://news.google.com/rss/articles/CBMixwFBVV95cUxPOG03WVZjT0JaWDR6OV9vQlBWbHNSa0s2cFpOa2FzQ1FPZ2JWQm5ncEJrNzBBNUE1cjhoY2xRMUpuajJEbmp2OG1vejNRSmxLc3Jsek1WSDRTS0FnSWV4cWVKXzRaVVRmTG1BODRhdlAzVmNSeG9MQ1g0dTlGVkVXVW1Ycjg4T0ctMmFyM3JwZzA1M3k0c3JnRmtORUxRMjVoRUxHalNHbjJkUFhUdDhqZjZ5cElsZlNWRFR3RjdoNDFQSHNFY09F0gHOAUFVX3lxTE9rcXZ6WXQ5cnNaUm1zSEpwODhjakh5bElPUWFPOURYMGZ6XzhGU2w0MGJhc3VPNkZtbU5EQ0U3RjZNeTdGSHRPSG9kbWF1ZUc5UTBVNVd6VFAzZWRnT19pV3YweXRHTkV0VXZXSEtxeWVxbndXV2dTNk9RRGExTHg1enpjSXJTemo5c2VzTGV4SUJ1VmREcWlRMGVXYnZRWnlGV1JWS2FRYnhxMzBibDk1UmNvcWZNR0Jxd05JRFRFVkpLTExqc2E3ZEZQeHVR?oc=5
 
-- Kashmir snowfall disrupts road, air traffic; Railways helps 25,000 passengers, announces special trains
-  
-  🔗 https://indianexpress.com/article/india/kashmir-snowfall-railways-special-trains-11000-passengers-11022760/
+- Bengal Will Provide Security For Sheikh Hasina Up To 'Zero Point' If She Comes: Suvendu Adhikari - NDTV
+  Bengal Will Provide Security For Sheikh Hasina Up To 'Zero
+  🔗 https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTDdjTWx6ZzNva0ZuS3NkNm9jV1VKbUdYVTZkRENGRi1hQVdJaG9SOXdrWGI3M0lGYVZVU1lkZ2htcnJSYmY4bFFWYllMRllCZERMRkVDbENfSW5IYWRuQ0h0QTU2TWVzN2xGaTBGRzVqZ3BfSGM1aGJPMkNUbTF1UTEwWVl5SzhxOUl0WWRuNFdDQWlrU2VCaDlrY0Q4dExqd1FLNDZTV001eFNyLVpuOS1YLXVxSlphTzdRRzVmcEx3RWJYT3gtRl90R0V3enZ0VGw4eFZ30gHeAUFVX3lxTE9HQ195Vmp0Z0ZpRm1LcWtrYy1jUmp6VEJjVjdqQmF2QUNoOFh1ZVNyNkhLZFYxck81cG5vVm9QY3lBM2FRbURxNksxMFZYNmIxU3UwenNaYThoQzVPdVY2NWhjRzQ5dXV2NERiNGZUYXNSaE9Kb0R4UDBIZ2FBTGRIVXB5UGtrZmtWS0x5VFhwSlVrMXhIWWg1cXJkZmN6WG1FTWJnRTNpcnZZUDVZbjZYRzhCVnlWSHZDcEkxTnozRlRXOVVQcGpDNEZQVkRHZzZ1U1lsd256eXk1eExyUQ?oc=5
 
-- After Assembly storming, Chhattisgarh government moves to address tribal discontent, offers action on 15 demands
-  
-  🔗 https://indianexpress.com/article/india/chhattisgarh-government-assembly-storming-tribal-discontent-11022624/
+- 2026: Protests, viral one-liners and cricket - what got India talking this year - BBC
+  CNN.com has compiled a list of the top
+  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE40OTZ3TndleVZTMm12RGJodFNCNnYydmNVX29xVTZMNHR0WTZxcGZ1bndRNElfcHlFa0h2bjdjakI5OWIyaDQyRU1YTld2elkyeFNVVUlkWUtRblk?oc=5
 
-- Asus Nvidia laptop, Logitech MX Keypad, Epson printer and Ledger Nano: 4 devices to boost productivity
-  
-  🔗 https://indianexpress.com/article/technology/gadgets/nvidia-laptop-logitech-mx-keypad-epson-printer-and-ledger-nano-4-devices-to-boost-productivity-11022818/
+- Japan Life Insurers Revamp Products in Battle for Savings
+  Rising interest rates and the growing popularity of tax-free investment accounts intensify competition for household savings.
+  🔗 https://www.livemint.com/companies/japan-life-insurers-revamp-products-in-battle-for-savings-11798406831229.html
 
-- What happens when you challenge AI chatbots’ medical advice? Key findings from study
-  
-  🔗 https://indianexpress.com/article/technology/artificial-intelligence/ai-chatbots-medical-advice-new-research-study-11022704/
+- Saraswat Bank’s digital channels, internet banking on hold amid cyber incident: How customers can keep accounts safe
+  Saraswat Bank temporarily suspended its digital banking services after a cyber incident on Sunday, December 27. The bank said the precautionary move did not affect customer
+  🔗 https://www.livemint.com/companies/news/saraswat-bank-s-digital-channels-internet-banking-on-hold-amid-cyber-incident-how-customers-can-keep-accounts-safe-11798393067353.html
 
-- Chirp Halo review: Can a wireless stimulator stand in for my therapy sessions?
-  
-  🔗 https://indianexpress.com/article/technology/tech-reviews/chirp-halo-review-wireless-muscle-stimulator-11022531/
+- Netflix pays nearly $4 billion for next two FIFA World Cups, but why are US lawmakers raising concerns?
+  Netflix has reportedly paid nearly $4 billion for US rights to the 2030 and 2034 FIFA World Cups. US lawmakers are concerned that millions of fans may need a paid subscription to
+  🔗 https://www.livemint.com/companies/news/netflix-pays-nearly-4-billion-for-next-two-fifa-world-cups-but-why-are-us-lawmakers-raising-concerns-11798392061062.html
 
-- South Korea says suspected AI hack exposes data of 860,000 travellers
-  
-  🔗 https://indianexpress.com/article/technology/tech-news-technology/south-korea-says-suspected-ai-hack-exposes-data-of-860000-travellers-11022521/
+- Inspire by Duolingo, Hyderabad CEO announces 12-days paid break for 100+ employees, wins internet: ‘Need to apply here’
+  Wizz CEO tells employees to ‘close laptop and go home’ as he announced paid leaves till January 4. He also said that
+  🔗 https://www.livemint.com/companies/news/inspire-by-duolingo-hyderabad-ceo-announces-12-days-paid-break-for-100-employees-wins-internet-need-to-apply-here-11798386567412.html
 
-- Coinbase says hackers exploited bug to steal corporate cash
-  
-  🔗 https://indianexpress.com/article/technology/tech-news-technology/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash-11022522/
+- Yes Bank to consider fundraising amid reports of SMFG plans to up stake
+  It could be through the issue of eligible securities of the bank, including equity shares or any equity-linked instruments.
+  🔗 https://www.livemint.com/companies/news/yes-bank-to-consider-fundraising-amid-reports-of-smfg-plans-to-up-stake-11798387140145.html
 
-- WeWork India secures  ₹464 crore Amgen contract for Hyderabad workspace: When will deal commence? Check tenure &amp; details
-  WeWork India signed a 31-month agreement with Amgen Technology to manage a 313,633-square-foot office at Hyderabad’s Phoenix Equinox. The
-  🔗 https://www.livemint.com/companies/news/wework-india-secures-464-crore-amgen-contract-for-hyderabad-workspace-when-will-deal-commence-check-tenure-deta-11798369543659.html
+- Not the US, Korea or Taiwan: Bulgaria's SOFIX surges 95% to become the world's best-performing stock index
+  Bulgaria’s SOFIX index surged about 95% in 2026. Euro adoption, improving market access, rising domestic participation, takeover deals and
+  🔗 https://www.livemint.com/market/stock-market-news/not-the-us-korea-or-taiwan-bulgarias-sofix-surges-95-to-become-the-worlds-best-performing-stock-index-11798384110484.html
 
-- AI Memory Race Heats Up as SK Hynix Starts HBM4E Output Early
-  The race to be the leader in the next-
-  🔗 https://www.livemint.com/companies/ai-memory-race-heats-up-as-sk-hynix-starts-hbm4e-output-early-11798373791743.html
+- US Stock Market: Fed minutes in focus as Wall Street bets on another rate hike in January; what should investors expect?
+  The Fed is expected to announce a rate hike in January 2027. Wall Street is
+  🔗 https://www.livemint.com/market/stock-market-news/us-stock-market-fed-minutes-in-focus-as-wall-street-bets-on-another-rate-hike-in-january-what-should-investors-expect-11798383398244.html
 
-- 17,000 jobs at risk? Realme faces backlash from Indian distributors over proposed shift in business model
-  Realme's proposed shift from super agents to regular distributors has triggered a row with Indian partners. AIMRA has flagged  ₹8,
-  🔗 https://www.livemint.com/companies/news/17000-jobs-at-risk-realme-faces-backlash-from-indian-distributors-over-proposed-shift-in-business-model-11798369536880.html
+- YES Bank stock in focus on Monday over fundraising plan: Board to meet soon to explore preferential allotment for funds
+  YES Bank shares have gained over 11 per cent in a month. The lender’s board will
+  🔗 https://www.livemint.com/market/stock-market-news/yes-bank-fundraising-plan-board-to-meet-soon-to-explore-preferential-allotment-other-routes-to-raise-funds-11798380224632.html
 
-- Who is Ranjana Raj? Prime Minister Narendra Modi talks about Patna startup founder in Mann Ki Baat
-  Prime Minister Narendra Modi highlighted Bihar entrepreneur Ranjana Raj on Mann Ki Baat. Her Being Electro startup turns discarded electronics into repair services and products.
-  🔗 https://www.livemint.com/companies/people/who-is-ranjana-raj-prime-minister-narendra-modi-talks-about-patna-startup-founder-in-mann-ki-baat-11798363264359.html
+- Wall St Week Ahead-Investors eye Fed minutes to close out volatile US stocks year
+  Investors eye Fed minutes to close out volatile US stocks year
+  🔗 https://www.livemint.com/market/wall-st-week-ahead-investors-eye-fed-minutes-to-close-out-volatile-us-stocks-year-11798380076788.html
 
-- Oracle's AI growth is strong, but can it overcome rising debt and negative cash flow?
-  Oracle’s AI and cloud businesses are growing, supported by major contracts and enterprise offerings
-  🔗 https://www.livemint.com/companies/news/oracles-ai-growth-is-strong-but-can-it-overcome-rising-debt-and-negative-cash-flow-11798344227707.html
+- IndusInd Bank shares jump 17% in 2026, set to end 2-year slump; what's driving recovery and how much upside ahead?
+  IndusInd Bank shares have rebounded 17.5% in 2026 after declines in 2024 and 2025. The bank returned to profit in the September quarter.
+  🔗 https://www.livemint.com/market/stock-market-news/indusind-bank-shares-jump-17-in-2026-set-to-end-2-year-slump-whats-driving-recovery-and-how-much-upside-ahead-11798374136677.html
 
-- Eternal stock in focus on Monday after hitting  ₹500 cr order milestone across Blinkit, Zomato, District on Christmas
-  Eternal shares will remain in focus on Monday, December 28, after it recorded net order value above  ₹500 crore across Blinkit,
-  🔗 https://www.livemint.com/market/stock-market-news/eternal-stock-in-focus-on-monday-after-hitting-rs-500-cr-order-milestone-across-blinkit-zomato-district-on-christmas-11798372157219.html
+- Vodafone UK suffers cyber attack just before Christmas: What happened to customer data and who is affected?
+  Vodafone UK says fewer than 25,000 customers were affected.
+  🔗 https://www.livemint.com/technology/vodafone-uk-suffers-cyber-attack-just-before-christmas-what-happened-to-customer-data-and-who-is-affected-11798390134115.html
 
-- Forecast 2027: MCX Gold rates on losing streak for 3rd week; down 31% from 2026 peak - What do technical indicators say?
-  Gold and silver extended their declines as a stronger US dollar and expectations of further Federal Reserve rate hikes pressured precious metals. Gold fell 0.6% on the
-  🔗 https://www.livemint.com/market/commodities/forecast-2027-mcx-gold-rates-on-losing-streak-for-3rd-week-down-31-from-2026-peak-what-do-technical-indicators-say-11798369968882.html
+- Elon Musk reveals Grok 4.8 upgrade and new 3.6T AI model, says training will take around 20 days
+  Elon Musk says Grok 4.8 will use a 1.8-trillion-parameter looped AI model. A beta is expected shortly after
+  🔗 https://www.livemint.com/technology/elon-musk-reveals-grok-4-8-upgrade-and-new-3-6t-ai-model-says-training-will-take-around-20-days-11798381880699.html
 
-- Indian Oil dividend record date this week: Maharatna PSU to reward investors - Check amount, timeline and other details
-  Indian Oil Corporation declared an interim dividend of  ₹3 per share for FY2026–27, with December 30, 2026, set as the record date.
-  🔗 https://www.livemint.com/market/stock-market-news/indian-oil-dividend-record-date-this-week-maharatna-psu-to-reward-investors-check-amount-timeline-and-other-details-11798366605668.html
-
-- What will move Indian stock markets this week? US Fed minutes, IIP data, crude oil prices among key triggers - List
-  US Fed minutes, India’s IIP data and crude oil prices will be in focus in the final trading week of 2026. FII flows and monthly auto
-  🔗 https://www.livemint.com/market/stock-market-news/stock-market-this-week-us-fed-minutes-iip-data-crude-oil-prices-among-key-triggers-for-final-week-of-2026-11798367769817.html
-
-- Vedanta Aluminium share buyback record date this week: Check price, premium, size, route, and other details
-  Vedanta Aluminium has announced a buyback of up to 8 crore shares at  ₹425 each. The tender offer record date is December 29, 2026.
-  🔗 https://www.livemint.com/market/stock-market-news/vedanta-aluminium-share-buyback-record-date-this-week-check-price-premium-size-route-and-other-details-11798368270937.html
+- WhatsApp quantum safe messaging: Could future hackers break into your private chats? Here’s Meta’s plan
+  WhatsApp is rolling out a new layer if quantum-resistant encryption to protect private messages from future cyber threats. The update initially covers individual chats on
+  🔗 https://www.livemint.com/technology/whatsapp-quantum-safe-messaging-could-future-hackers-break-into-your-private-chats-here-s-meta-s-plan-11798375825473.html
 
 - Discounts on Apple products: Vijay Sales offers for premium iPhones and MacBooks; check no-cost EMI options and more
   Vijay Sales is offering discounts of up to 10% on select iPhone 18 Pro and Pro Max models. MacBook discounts reach 15%, alongside instant discounts and no-cost EMI on
@@ -87,38 +79,6 @@
 - Meta’s €259 ( ₹25,768) smart glasses banned in the Netherlands: Why has a court called them a privacy risk?
   The ruling also restricts the use of recordings of Dutch residents to train Meta's AI models.
   🔗 https://www.livemint.com/technology/metas-259-25-768-smart-glasses-banned-in-the-netherlands-why-has-a-court-called-them-a-privacy-risk-11798299117746.html
-
-- Vivo V80 FE price, specifications: From 7,000mAh battery to ZEISS cameras, all specs you should know
-  Vivo has launched the V80 FE in India, with prices starting at  ₹52,999. The phone features a
-  🔗 https://www.livemint.com/technology/vivo-v80-fe-price-specifications-from-7-000mah-battery-to-zeiss-cameras-all-specs-you-should-know-11798290047916.html
-
-- Aadhaar, PAN, UPI leaks: How Nagpur tech firm’s NEXIVAULT works—and can it keep your data safe?
-  NEXIVAULT comes with 31 built-in detection rules that cover Aadhar numbers, PAN, IFSC codes, U
-  🔗 https://www.livemint.com/technology/tech-news/aadhaar-pan-upi-leaks-how-nagpur-tech-firm-s-nexivault-works-and-can-it-keep-your-data-safe-11798280400381.html
-
-- Banks face race to build AI-powered interfaces as 57% of customers open to third-party financial agents: McKinsey
-  57 per cent of customers willing to consider using third-party AI agents. Retail banks may have to transform their mobile applications into conversational AI platforms.
-  🔗 https://www.livemint.com/technology/banks-face-race-to-build-ai-powered-interfaces-as-57-of-customers-open-to-third-party-financial-agents-mckinsey-11798278940484.html
-
-- Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end - CNBC
-  CNBC: Stocks close higher in shortened session, fueling
-  🔗 https://news.google.com/rss/articles/CBMid0FVX3lxTE9NYk1EdTRmRU0tNXB5QXd6bkpHVFFydi1pR2Zkb2xvVXRIeVBNYUxXUU8zNkRYenhtaHBNdW1aSlJILXpEWlJqVm1iLU05NzI1WjhidDhmNXRNa3ZqTlQ3LXJFZ0RjcEt5WU5KejhzV1d3UDJNZ2pv0gF8QVVfeXFMTWhwN2hsQUZIR3BGeHJib3A2dWcwak0yV2pRM0hNMUpuc3ZIekE0LXhhTWJ6LVY1R0VCSlhKVXNGYkJrYmlLX2hUZTFOZzVmdlA5TGQyTUh1M2lhbTdaaGljN1hZM0FHYk9nX3hMZ29rZWRWQUFPdm5icFozeQ?oc=5
-
-- 104 housing markets where home prices are falling heading into 2027 - Fast Company
-  104 housing markets where home prices are falling heading into
-  🔗 https://news.google.com/rss/articles/CBMimgFBVV95cUxPbjBMaDU4THVESmJYSFZ1OEwzclY5emk0Sm12ZDVjc2lmMjRlZE5YN2dJdUY5dTZTOEFpU2F2WVoySVRBWW5jbWJjbFFrRkRFVnRucG9ZMFRvaU54Q0lQTnZpZ1RDc1JzZW1yYW5oY0QwVlpfRkg3ZENKNUZ5NEpudHdGWUx1S3ZseTFmRm1pWXUtUU9aUzd0eWln?oc=5
-
-- WSJ’s Take On the Year: Top Stocks & What Could Break Markets in 2027 - WSJ
-  &nbsp;&ngt;<font color="#
-  🔗 https://news.google.com/rss/articles/CBMi7AFBVV95cUxOSjlwWVg5bmh6X0FPby02TVZTenFta044WjFTOGxUVktQd1JiY1RPRzV2U184a0xXSFFHeFhrZjBJZ0YxbXZXcVFIOFFRM1U3QkNLY2MzaTJ5ZmlNNk9DWS13SzJKeWVsRXFZZWRFM3IyY3NPWFp2SDhtdDZLcW4xWHZ6UTI0M2daMVRzSVQ1SkpuSG5FbE1COW9KbWxzMHVwbEpuazhyNkRSRjEtTUdndEQwQUNuRUplRURnS2c1VTJDYTlJVkNjbzFDN09SX0l0M2JHTUVhTUxCaWtfaDRWeVVEU05Sam1iN1RQWg?oc=5
-
-- The best of Finshots 2026: Money, Markets, and everything in between - Finshots
-  The best of Finshots 2026:
-  🔗 https://news.google.com/rss/articles/CBMiekFVX3lxTE5KOGtQbzd5SWV0ay1lV2dCYnBnYzVyUk9pdUVrd0k0amVBZ3dHRlhma0dYb2JIWkxnMV94ODFZUDlvMlVHaWIzdXJFQzRaOFQ1N3hKOTctQ2s1a3pHemMyYkJ2NUxBYWxNNUNmajZvWG5LdFpXSTduRHF3?oc=5
-
-- Gold may rebound 40% to $5,000 in 2027 after sharp correction in 2026, say experts - BusinessLine
-  Gold may rebound 40% to $5,000 in 2027
-  🔗 https://news.google.com/rss/articles/CBMi4gFBVV95cUxPVG5kRW43S2doSmlWcWExLVNPcEZ4UkJabDRoZG04by1tNl8yZE9feVJzMTFMUnk0NGtLVV9ybXZZRFBQcDhxcXdPeTdhMnNnREZLNElld1ZsME1xVWhWa2RmczVjeTZYYzR2U0tOeWJ2cXZsVHU3Q2c5Y1llT25mdWRuNk4tZ1FJMWgzcEgzdTBrSTBRa1kycmZnVDVnR3JOUHYtYk1JZkxMT0RRdTB2VmhkRWFYQnItZ0lvMm95cG9wQ25EeUVrR3VQT29vY1EzSml3ZEh2T2JhMERYMWtJdlZn0gHoAUFVX3lxTE93SzFGQjByOG80Q0ZsSHZhc3VETGctbFQySTk2bVN3S2ZKX3B1RjBEbUNIdHFoOGRfcXN0bjlnbjdoVWp3Mzd0eXNDb1hSS0xTT0JWSE9SdVRRTmpwbUtjbEtQTFFQWTBtQXJwWnUxcW1kS0hCMnRBRXR3TkNWaHVQRzRDTVpLQkxxUE9NQlpUeFdTR3BlQXprRDJfNjB6TDRoOTFEQWVodk5URG5LOFloaGpUSkU4SVBaRWY3OFhmeWxmUjM2aTl6UTUzcjQyNUV1OS1lZUVtLWwzY2hIMTZidDNGc2xsSEY?oc=5
 
 - After a forgettable 2026 for Nifty, 10 ways investors could make money in 2027
   After a volatile 2026, Indian equities could find support from improving earnings, foreign investor inflows and attractive valuations in 2027. Brokerages share 10 investment strategies spanning largecaps, mid
@@ -144,21 +104,29 @@
   Up BJP Leader Calls For 'Reservation-Free
   🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxNMXdfenRKNXg4WWtTc3dCZ285VjlKQUgtWjZXQnNtOVlQQkgyRzRDMktNUG9qUHdURXJwZTFRUXM3RUM3eWpScFJrcVE4UXQ2WjhsQ29PVndMVWdRb2gtTnBfN2xieTNabTlxOWFVZmFOV1Y3cE5wY25GSWdHclRqWHZaTUlwX2s2aFgtWUE1bDFMZjdURXViOW5YM1lHQXpCa3lOVXFDcFZTVzZpQ1RwcFN4cDJnd9IBvgFBVV95cUxPR1NUT0RDaWY1bnpVMVk0VFVsSTJBbjZNQ295YlZORnpld3ZlM2d6QzhJOTFXTWxZZTRuVW1WNUFpQ2hlb1V1UTAxRXBKeVRhbzdxQU93ZW16YVFWN2NCWDJiLS1xRUg5czJnNWI4NVVUX0tMeGN1UHI3M1NMUTB4ckxRNWFaZlRteWVoVTVRRDV0RWpUSWhGVWRTaWVEZG8zUmVyQ21GNG5iQkhIRDhPV19DbkE0UG9pQXVEVHpB?oc=5
 
-- Shreyas Iyer's short-ball troubles in focus as India eye series sweep - Cricbuzz
-  Shreyas Iyer's short-ball
-  🔗 https://news.google.com/rss/articles/CBMigwJBVV95cUxPWTk1bEVJX0ZwaExNOE1mRG1fUlhBRGIwM0lCZGFWV3c5eUY2MFMyS0Q1OUl1WGNfN1d5Qi1RY2NyamZwa2lTZXF6R3FLU1o2Y2tzWURqS0RmM25FdC05OV9maGs0YTIxNVpLNWlTalVsVlY3Z2F4TEw3MlYzVi1xZXI4MG1oVTU5YWhBbndhYktYcURCRldaWlZ6Qldhck5rUVk5Q1RmcWVWRG4tT3daeFZxVW1ldWx6OHRhTEdja1VYT05TS0dqTzc4d0I0Mnp6Q0FtWGh2R29EMU9pWDY5TU1pVC16cEJfY1NScHhfLW1uNk94cm82Y2d0anFmRU9GSHdn?oc=5
-
 - Sheikh Hasina Return Live Updates: Hasina faces ‘immediate arrest’ if she returns to Bangladesh from India, Dhaka prosecutor says - The Indian Express
-  <ol><li><a href="https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZVhCLTRheS01am5VMm1hRWViNTR0cGJ5WlpoMTFyUEs0cUpqWHluNVhzZTE3RFJvNmZxbXJwc0ZDWmJpVklQZlFXaDVTdDFEZFZjYjdrRVRKZlp0VnZMVmxIRjlIdGM2OC
+  Sheikh Hasina faces ‘immediate arrest’ if she returns to Bangladesh from India
   🔗 https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZVhCLTRheS01am5VMm1hRWViNTR0cGJ5WlpoMTFyUEs0cUpqWHluNVhzZTE3RFJvNmZxbXJwc0ZDWmJpVklQZlFXaDVTdDFEZFZjYjdrRVRKZlp0VnZMVmxIRjlIdGM2OC10SEQxOXl5OWg3VkFGV0ptSWdsa01GZWFTSE9hX180Z3pyb2hpT2J1RlhaZ0ptaWVUNzlFS29nakgxSGtUYmRaR3F5RUFKNk1XOE5mTG5fZFg0aUx0Mm9WUV9IclVURzBnLUtkV0NCWWtRYWRVM2U2S1JKdEluTGRhOXFvS2tkMEdURDYzekJmREEtQUVn0gH-AUFVX3lxTE00RnM3cXdUNVJ3d0g3aHVIX2tqNFVQSnFHV1NfRTFtNGpTdHhDZFBiWm1RZXZ5bkxnLU0xanFBeFR2UkEydXlGUm1LTW9DbHRPblVwWUV3bXhFRVFhNVhIejN2bk14Z3locmpVNXJfU0lnZlZYZlZiV0d4dXVBMlEyWlVlUUQ5ZkRXUjBtOFd5XzB4OVI4WEhDUFptb2stb2p2dkpuMWw4RW5jVVBRSVBWMDU1ZTc3OVpXejlYcGFvNlhmeHVGdkxIUUJuemRHM0lkWDJrSGhSRy0xT2lHeHl1V3Y3cjl4cHY2VkhYTERkTG5rTS1QekhqZ0ZVTkFB?oc=5
+
+- Sheikh Hasina to arrive in Kolkata on December 27, day ahead of planned return to Bangladesh - The Hindu
+  Sheikh Hasina to arrive in Kolkata on December 27, day
+  🔗 https://news.google.com/rss/articles/CBMixwFBVV95cUxPOG03WVZjT0JaWDR6OV9vQlBWbHNSa0s2cFpOa2FzQ1FPZ2JWQm5ncEJrNzBBNUE1cjhoY2xRMUpuajJEbmp2OG1vejNRSmxLc3Jsek1WSDRTS0FnSWV4cWVKXzRaVVRmTG1BODRhdlAzVmNSeG9MQ1g0dTlGVkVXVW1Ycjg4T0ctMmFyM3JwZzA1M3k0c3JnRmtORUxRMjVoRUxHalNHbjJkUFhUdDhqZjZ5cElsZlNWRFR3RjdoNDFQSHNFY09F0gHOAUFVX3lxTE9rcXZ6WXQ5cnNaUm1zSEpwODhjakh5bElPUWFPOURYMGZ6XzhGU2w0MGJhc3VPNkZtbU5EQ0U3RjZNeTdGSHRPSG9kbWF1ZUc5UTBVNVd6VFAzZWRnT19pV3YweXRHTkV0VXZXSEtxeWVxbndXV2dTNk9RRGExTHg1enpjSXJTemo5c2VzTGV4SUJ1VmREcWlRMGVXYnZRWnlGV1JWS2FRYnhxMzBibDk1UmNvcWZNR0Jxd05JRFRFVkpLTExqc2E3ZEZQeHVR?oc=5
+
+- Bengal Will Provide Security For Sheikh Hasina Up To 'Zero Point' If She Comes: Suvendu Adhikari - NDTV
+  Bengal Will Provide Security For Sheikh Hasina Up To 'Zero
+  🔗 https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTDdjTWx6ZzNva0ZuS3NkNm9jV1VKbUdYVTZkRENGRi1hQVdJaG9SOXdrWGI3M0lGYVZVU1lkZ2htcnJSYmY4bFFWYllMRllCZERMRkVDbENfSW5IYWRuQ0h0QTU2TWVzN2xGaTBGRzVqZ3BfSGM1aGJPMkNUbTF1UTEwWVl5SzhxOUl0WWRuNFdDQWlrU2VCaDlrY0Q4dExqd1FLNDZTV001eFNyLVpuOS1YLXVxSlphTzdRRzVmcEx3RWJYT3gtRl90R0V3enZ0VGw4eFZ30gHeAUFVX3lxTE9HQ195Vmp0Z0ZpRm1LcWtrYy1jUmp6VEJjVjdqQmF2QUNoOFh1ZVNyNkhLZFYxck81cG5vVm9QY3lBM2FRbURxNksxMFZYNmIxU3UwenNaYThoQzVPdVY2NWhjRzQ5dXV2NERiNGZUYXNSaE9Kb0R4UDBIZ2FBTGRIVXB5UGtrZmtWS0x5VFhwSlVrMXhIWWg1cXJkZmN6WG1FTWJnRTNpcnZZUDVZbjZYRzhCVnlWSHZDcEkxTnozRlRXOVVQcGpDNEZQVkRHZzZ1U1lsd256eXk1eExyUQ?oc=5
 
 - 2026: Protests, viral one-liners and cricket - what got India talking this year - BBC
   CNN.com has compiled a list of the top
   🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE40OTZ3TndleVZTMm12RGJodFNCNnYydmNVX29xVTZMNHR0WTZxcGZ1bndRNElfcHlFa0h2bjdjakI5OWIyaDQyRU1YTld2elkyeFNVVUlkWUtRblk?oc=5
 
-- India news: Texas couple held over child sexual abuse - DW.com
-  India news: Texas couple held over
-  🔗 https://news.google.com/rss/articles/CBMikgFBVV95cUxNS1J0dFBEQzlXYWpUU3RfTGprckM2NE4wMWdKRF9pbGVHSXk0aFBOY1p6Qi0wWm03aFRIS3FRQTNfSHF6dTltMElZb2VJYUM0ZXQ2SXR3TG9QT3I5aTVtRHIxQVh6eER3MTgxWDFPZTRrRzRtZ053cDJlb3hBeTFfNk8ySFdseGtObFJqekp2N2dIUQ?oc=5
+- Indian Startup IPO Tracker 2026
+  Dalal Street emerged as a founder’s paradise in 2025. 18 Indian startups listing on the bourses.
+  🔗 https://inc42.com/features/indian-startup-ipo-tracker-2026/
+
+- Startup IPOs In 2027: A Bigger Pipeline, But A Higher Bar
+  Startup IPOs in 2027: A Bigger Pipeline, But A Higher Bar.
+  🔗 https://inc42.com/features/startup-ipos-in-2027-a-bigger-pipeline-but-a-higher-bar/
 
 - How AI Startups Are Turning Video Into Searchable, Actionable Data
   The problem with CCTV is not recording what happens. It’s finding what you are looking for.
@@ -172,53 +140,45 @@
   Jio Payments Bank has reportedly been hit by an alleged cyber fraud, involving an amount of ₹3.6 Cr. According to
   🔗 https://inc42.com/buzz/now-jio-payments-bank-hit-by-alleged-%e2%82%b93-6-cr-cyber-fraud-report/
 
-- India’s Enterprise AI Market Set To Grow 6.5X To $71 Bn By 2030
-  India&#039;s Enterprise AI Market Set To Grow 6.5X To $71 Bn By 2030.
-  🔗 https://inc42.com/features/indias-enterprise-ai-market-set-to-grow-6-5x-to-71-bn-by-2030/
-
-- New-Age Tech Stocks Slide This Week, PRISM & Fibe Buck The Trend
-  Most new-age tech stocks under Inc42’s coverage declined during the holiday-shortened week, mirroring weakness in the broader Indian equity market.
-  🔗 https://inc42.com/buzz/new-age-tech-stocks-slide-this-week-prism-fibe-buck-the-trend/
-
 - UP BJP Leader Calls For 'Reservation-Free India', Gets A Rahul Gandhi Warning - NDTV
   Up BJP Leader Calls For 'Reservation-Free
   🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxNMXdfenRKNXg4WWtTc3dCZ285VjlKQUgtWjZXQnNtOVlQQkgyRzRDMktNUG9qUHdURXJwZTFRUXM3RUM3eWpScFJrcVE4UXQ2WjhsQ29PVndMVWdRb2gtTnBfN2xieTNabTlxOWFVZmFOV1Y3cE5wY25GSWdHclRqWHZaTUlwX2s2aFgtWUE1bDFMZjdURXViOW5YM1lHQXpCa3lOVXFDcFZTVzZpQ1RwcFN4cDJnd9IBvgFBVV95cUxPR1NUT0RDaWY1bnpVMVk0VFVsSTJBbjZNQ295YlZORnpld3ZlM2d6QzhJOTFXTWxZZTRuVW1WNUFpQ2hlb1V1UTAxRXBKeVRhbzdxQU93ZW16YVFWN2NCWDJiLS1xRUg5czJnNWI4NVVUX0tMeGN1UHI3M1NMUTB4ckxRNWFaZlRteWVoVTVRRDV0RWpUSWhGVWRTaWVEZG8zUmVyQ21GNG5iQkhIRDhPV19DbkE0UG9pQXVEVHpB?oc=5
 
-- Shreyas Iyer's short-ball troubles in focus as India eye series sweep - Cricbuzz
-  Shreyas Iyer's short-ball
-  🔗 https://news.google.com/rss/articles/CBMigwJBVV95cUxPWTk1bEVJX0ZwaExNOE1mRG1fUlhBRGIwM0lCZGFWV3c5eUY2MFMyS0Q1OUl1WGNfN1d5Qi1RY2NyamZwa2lTZXF6R3FLU1o2Y2tzWURqS0RmM25FdC05OV9maGs0YTIxNVpLNWlTalVsVlY3Z2F4TEw3MlYzVi1xZXI4MG1oVTU5YWhBbndhYktYcURCRldaWlZ6Qldhck5rUVk5Q1RmcWVWRG4tT3daeFZxVW1ldWx6OHRhTEdja1VYT05TS0dqTzc4d0I0Mnp6Q0FtWGh2R29EMU9pWDY5TU1pVC16cEJfY1NScHhfLW1uNk94cm82Y2d0anFmRU9GSHdn?oc=5
-
 - Sheikh Hasina Return Live Updates: Hasina faces ‘immediate arrest’ if she returns to Bangladesh from India, Dhaka prosecutor says - The Indian Express
-  <ol><li><a href="https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZVhCLTRheS01am5VMm1hRWViNTR0cGJ5WlpoMTFyUEs0cUpqWHluNVhzZTE3RFJvNmZxbXJwc0ZDWmJpVklQZlFXaDVTdDFEZFZjYjdrRVRKZlp0VnZMVmxIRjlIdGM2OC
+  Sheikh Hasina faces ‘immediate arrest’ if she returns to Bangladesh from India
   🔗 https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZVhCLTRheS01am5VMm1hRWViNTR0cGJ5WlpoMTFyUEs0cUpqWHluNVhzZTE3RFJvNmZxbXJwc0ZDWmJpVklQZlFXaDVTdDFEZFZjYjdrRVRKZlp0VnZMVmxIRjlIdGM2OC10SEQxOXl5OWg3VkFGV0ptSWdsa01GZWFTSE9hX180Z3pyb2hpT2J1RlhaZ0ptaWVUNzlFS29nakgxSGtUYmRaR3F5RUFKNk1XOE5mTG5fZFg0aUx0Mm9WUV9IclVURzBnLUtkV0NCWWtRYWRVM2U2S1JKdEluTGRhOXFvS2tkMEdURDYzekJmREEtQUVn0gH-AUFVX3lxTE00RnM3cXdUNVJ3d0g3aHVIX2tqNFVQSnFHV1NfRTFtNGpTdHhDZFBiWm1RZXZ5bkxnLU0xanFBeFR2UkEydXlGUm1LTW9DbHRPblVwWUV3bXhFRVFhNVhIejN2bk14Z3locmpVNXJfU0lnZlZYZlZiV0d4dXVBMlEyWlVlUUQ5ZkRXUjBtOFd5XzB4OVI4WEhDUFptb2stb2p2dkpuMWw4RW5jVVBRSVBWMDU1ZTc3OVpXejlYcGFvNlhmeHVGdkxIUUJuemRHM0lkWDJrSGhSRy0xT2lHeHl1V3Y3cjl4cHY2VkhYTERkTG5rTS1QekhqZ0ZVTkFB?oc=5
+
+- Sheikh Hasina to arrive in Kolkata on December 27, day ahead of planned return to Bangladesh - The Hindu
+  Sheikh Hasina to arrive in Kolkata on December 27, day
+  🔗 https://news.google.com/rss/articles/CBMixwFBVV95cUxPOG03WVZjT0JaWDR6OV9vQlBWbHNSa0s2cFpOa2FzQ1FPZ2JWQm5ncEJrNzBBNUE1cjhoY2xRMUpuajJEbmp2OG1vejNRSmxLc3Jsek1WSDRTS0FnSWV4cWVKXzRaVVRmTG1BODRhdlAzVmNSeG9MQ1g0dTlGVkVXVW1Ycjg4T0ctMmFyM3JwZzA1M3k0c3JnRmtORUxRMjVoRUxHalNHbjJkUFhUdDhqZjZ5cElsZlNWRFR3RjdoNDFQSHNFY09F0gHOAUFVX3lxTE9rcXZ6WXQ5cnNaUm1zSEpwODhjakh5bElPUWFPOURYMGZ6XzhGU2w0MGJhc3VPNkZtbU5EQ0U3RjZNeTdGSHRPSG9kbWF1ZUc5UTBVNVd6VFAzZWRnT19pV3YweXRHTkV0VXZXSEtxeWVxbndXV2dTNk9RRGExTHg1enpjSXJTemo5c2VzTGV4SUJ1VmREcWlRMGVXYnZRWnlGV1JWS2FRYnhxMzBibDk1UmNvcWZNR0Jxd05JRFRFVkpLTExqc2E3ZEZQeHVR?oc=5
+
+- Bengal Will Provide Security For Sheikh Hasina Up To 'Zero Point' If She Comes: Suvendu Adhikari - NDTV
+  Bengal Will Provide Security For Sheikh Hasina Up To 'Zero
+  🔗 https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTDdjTWx6ZzNva0ZuS3NkNm9jV1VKbUdYVTZkRENGRi1hQVdJaG9SOXdrWGI3M0lGYVZVU1lkZ2htcnJSYmY4bFFWYllMRllCZERMRkVDbENfSW5IYWRuQ0h0QTU2TWVzN2xGaTBGRzVqZ3BfSGM1aGJPMkNUbTF1UTEwWVl5SzhxOUl0WWRuNFdDQWlrU2VCaDlrY0Q4dExqd1FLNDZTV001eFNyLVpuOS1YLXVxSlphTzdRRzVmcEx3RWJYT3gtRl90R0V3enZ0VGw4eFZ30gHeAUFVX3lxTE9HQ195Vmp0Z0ZpRm1LcWtrYy1jUmp6VEJjVjdqQmF2QUNoOFh1ZVNyNkhLZFYxck81cG5vVm9QY3lBM2FRbURxNksxMFZYNmIxU3UwenNaYThoQzVPdVY2NWhjRzQ5dXV2NERiNGZUYXNSaE9Kb0R4UDBIZ2FBTGRIVXB5UGtrZmtWS0x5VFhwSlVrMXhIWWg1cXJkZmN6WG1FTWJnRTNpcnZZUDVZbjZYRzhCVnlWSHZDcEkxTnozRlRXOVVQcGpDNEZQVkRHZzZ1U1lsd256eXk1eExyUQ?oc=5
 
 - 2026: Protests, viral one-liners and cricket - what got India talking this year - BBC
   CNN.com has compiled a list of the top
   🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE40OTZ3TndleVZTMm12RGJodFNCNnYydmNVX29xVTZMNHR0WTZxcGZ1bndRNElfcHlFa0h2bjdjakI5OWIyaDQyRU1YTld2elkyeFNVVUlkWUtRblk?oc=5
 
-- India news: Texas couple held over child sexual abuse - DW.com
-  India news: Texas couple held over
-  🔗 https://news.google.com/rss/articles/CBMikgFBVV95cUxNS1J0dFBEQzlXYWpUU3RfTGprckM2NE4wMWdKRF9pbGVHSXk0aFBOY1p6Qi0wWm03aFRIS3FRQTNfSHF6dTltMElZb2VJYUM0ZXQ2SXR3TG9QT3I5aTVtRHIxQVh6eER3MTgxWDFPZTRrRzRtZ053cDJlb3hBeTFfNk8ySFdseGtObFJqekp2N2dIUQ?oc=5
-
 - UP BJP Leader Calls For 'Reservation-Free India', Gets A Rahul Gandhi Warning - NDTV
   Up BJP Leader Calls For 'Reservation-Free
   🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxNMXdfenRKNXg4WWtTc3dCZ285VjlKQUgtWjZXQnNtOVlQQkgyRzRDMktNUG9qUHdURXJwZTFRUXM3RUM3eWpScFJrcVE4UXQ2WjhsQ29PVndMVWdRb2gtTnBfN2xieTNabTlxOWFVZmFOV1Y3cE5wY25GSWdHclRqWHZaTUlwX2s2aFgtWUE1bDFMZjdURXViOW5YM1lHQXpCa3lOVXFDcFZTVzZpQ1RwcFN4cDJnd9IBvgFBVV95cUxPR1NUT0RDaWY1bnpVMVk0VFVsSTJBbjZNQ295YlZORnpld3ZlM2d6QzhJOTFXTWxZZTRuVW1WNUFpQ2hlb1V1UTAxRXBKeVRhbzdxQU93ZW16YVFWN2NCWDJiLS1xRUg5czJnNWI4NVVUX0tMeGN1UHI3M1NMUTB4ckxRNWFaZlRteWVoVTVRRDV0RWpUSWhGVWRTaWVEZG8zUmVyQ21GNG5iQkhIRDhPV19DbkE0UG9pQXVEVHpB?oc=5
 
-- Shreyas Iyer's short-ball troubles in focus as India eye series sweep - Cricbuzz
-  Shreyas Iyer's short-ball
-  🔗 https://news.google.com/rss/articles/CBMigwJBVV95cUxPWTk1bEVJX0ZwaExNOE1mRG1fUlhBRGIwM0lCZGFWV3c5eUY2MFMyS0Q1OUl1WGNfN1d5Qi1RY2NyamZwa2lTZXF6R3FLU1o2Y2tzWURqS0RmM25FdC05OV9maGs0YTIxNVpLNWlTalVsVlY3Z2F4TEw3MlYzVi1xZXI4MG1oVTU5YWhBbndhYktYcURCRldaWlZ6Qldhck5rUVk5Q1RmcWVWRG4tT3daeFZxVW1ldWx6OHRhTEdja1VYT05TS0dqTzc4d0I0Mnp6Q0FtWGh2R29EMU9pWDY5TU1pVC16cEJfY1NScHhfLW1uNk94cm82Y2d0anFmRU9GSHdn?oc=5
-
 - Sheikh Hasina Return Live Updates: Hasina faces ‘immediate arrest’ if she returns to Bangladesh from India, Dhaka prosecutor says - The Indian Express
-  <ol><li><a href="https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZVhCLTRheS01am5VMm1hRWViNTR0cGJ5WlpoMTFyUEs0cUpqWHluNVhzZTE3RFJvNmZxbXJwc0ZDWmJpVklQZlFXaDVTdDFEZFZjYjdrRVRKZlp0VnZMVmxIRjlIdGM2OC
+  Sheikh Hasina faces ‘immediate arrest’ if she returns to Bangladesh from India
   🔗 https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZVhCLTRheS01am5VMm1hRWViNTR0cGJ5WlpoMTFyUEs0cUpqWHluNVhzZTE3RFJvNmZxbXJwc0ZDWmJpVklQZlFXaDVTdDFEZFZjYjdrRVRKZlp0VnZMVmxIRjlIdGM2OC10SEQxOXl5OWg3VkFGV0ptSWdsa01GZWFTSE9hX180Z3pyb2hpT2J1RlhaZ0ptaWVUNzlFS29nakgxSGtUYmRaR3F5RUFKNk1XOE5mTG5fZFg0aUx0Mm9WUV9IclVURzBnLUtkV0NCWWtRYWRVM2U2S1JKdEluTGRhOXFvS2tkMEdURDYzekJmREEtQUVn0gH-AUFVX3lxTE00RnM3cXdUNVJ3d0g3aHVIX2tqNFVQSnFHV1NfRTFtNGpTdHhDZFBiWm1RZXZ5bkxnLU0xanFBeFR2UkEydXlGUm1LTW9DbHRPblVwWUV3bXhFRVFhNVhIejN2bk14Z3locmpVNXJfU0lnZlZYZlZiV0d4dXVBMlEyWlVlUUQ5ZkRXUjBtOFd5XzB4OVI4WEhDUFptb2stb2p2dkpuMWw4RW5jVVBRSVBWMDU1ZTc3OVpXejlYcGFvNlhmeHVGdkxIUUJuemRHM0lkWDJrSGhSRy0xT2lHeHl1V3Y3cjl4cHY2VkhYTERkTG5rTS1QekhqZ0ZVTkFB?oc=5
+
+- Sheikh Hasina to arrive in Kolkata on December 27, day ahead of planned return to Bangladesh - The Hindu
+  Sheikh Hasina to arrive in Kolkata on December 27, day
+  🔗 https://news.google.com/rss/articles/CBMixwFBVV95cUxPOG03WVZjT0JaWDR6OV9vQlBWbHNSa0s2cFpOa2FzQ1FPZ2JWQm5ncEJrNzBBNUE1cjhoY2xRMUpuajJEbmp2OG1vejNRSmxLc3Jsek1WSDRTS0FnSWV4cWVKXzRaVVRmTG1BODRhdlAzVmNSeG9MQ1g0dTlGVkVXVW1Ycjg4T0ctMmFyM3JwZzA1M3k0c3JnRmtORUxRMjVoRUxHalNHbjJkUFhUdDhqZjZ5cElsZlNWRFR3RjdoNDFQSHNFY09F0gHOAUFVX3lxTE9rcXZ6WXQ5cnNaUm1zSEpwODhjakh5bElPUWFPOURYMGZ6XzhGU2w0MGJhc3VPNkZtbU5EQ0U3RjZNeTdGSHRPSG9kbWF1ZUc5UTBVNVd6VFAzZWRnT19pV3YweXRHTkV0VXZXSEtxeWVxbndXV2dTNk9RRGExTHg1enpjSXJTemo5c2VzTGV4SUJ1VmREcWlRMGVXYnZRWnlGV1JWS2FRYnhxMzBibDk1UmNvcWZNR0Jxd05JRFRFVkpLTExqc2E3ZEZQeHVR?oc=5
+
+- Bengal Will Provide Security For Sheikh Hasina Up To 'Zero Point' If She Comes: Suvendu Adhikari - NDTV
+  Bengal Will Provide Security For Sheikh Hasina Up To 'Zero
+  🔗 https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTDdjTWx6ZzNva0ZuS3NkNm9jV1VKbUdYVTZkRENGRi1hQVdJaG9SOXdrWGI3M0lGYVZVU1lkZ2htcnJSYmY4bFFWYllMRllCZERMRkVDbENfSW5IYWRuQ0h0QTU2TWVzN2xGaTBGRzVqZ3BfSGM1aGJPMkNUbTF1UTEwWVl5SzhxOUl0WWRuNFdDQWlrU2VCaDlrY0Q4dExqd1FLNDZTV001eFNyLVpuOS1YLXVxSlphTzdRRzVmcEx3RWJYT3gtRl90R0V3enZ0VGw4eFZ30gHeAUFVX3lxTE9HQ195Vmp0Z0ZpRm1LcWtrYy1jUmp6VEJjVjdqQmF2QUNoOFh1ZVNyNkhLZFYxck81cG5vVm9QY3lBM2FRbURxNksxMFZYNmIxU3UwenNaYThoQzVPdVY2NWhjRzQ5dXV2NERiNGZUYXNSaE9Kb0R4UDBIZ2FBTGRIVXB5UGtrZmtWS0x5VFhwSlVrMXhIWWg1cXJkZmN6WG1FTWJnRTNpcnZZUDVZbjZYRzhCVnlWSHZDcEkxTnozRlRXOVVQcGpDNEZQVkRHZzZ1U1lsd256eXk1eExyUQ?oc=5
 
 - 2026: Protests, viral one-liners and cricket - what got India talking this year - BBC
   CNN.com has compiled a list of the top
   🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE40OTZ3TndleVZTMm12RGJodFNCNnYydmNVX29xVTZMNHR0WTZxcGZ1bndRNElfcHlFa0h2bjdjakI5OWIyaDQyRU1YTld2elkyeFNVVUlkWUtRblk?oc=5
-
-- India news: Texas couple held over child sexual abuse - DW.com
-  India news: Texas couple held over
-  🔗 https://news.google.com/rss/articles/CBMikgFBVV95cUxNS1J0dFBEQzlXYWpUU3RfTGprckM2NE4wMWdKRF9pbGVHSXk0aFBOY1p6Qi0wWm03aFRIS3FRQTNfSHF6dTltMElZb2VJYUM0ZXQ2SXR3TG9QT3I5aTVtRHIxQVh6eER3MTgxWDFPZTRrRzRtZ053cDJlb3hBeTFfNk8ySFdseGtObFJqekp2N2dIUQ?oc=5
 
 - Buy HDFC Bank; target of Rs 1,850: ICICI Securities
   ICICI Securities is bullish on HDFC Bank has recommended buy rating on the stock with a target price of Rs 1,850.
@@ -249,4 +209,4 @@
   🔗 https://www.moneycontrol.com/news/technology/india-travel-trends-search-for-spiritual-destinations-surges-97-delhi-scores-highinquiries_17530161.html
 
 
-_Last updated: 2026-12-27 12:33:31 UTC_
+_Last updated: 2026-12-27 21:52:23 UTC_
