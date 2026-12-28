@@ -1,124 +1,148 @@
 # 📰 Daily News Summaries
 
-- UP BJP Leader Calls For 'Reservation-Free India', Gets A Rahul Gandhi Warning - NDTV
-  Up BJP Leader Calls For 'Reservation-Free
-  🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxNMXdfenRKNXg4WWtTc3dCZ285VjlKQUgtWjZXQnNtOVlQQkgyRzRDMktNUG9qUHdURXJwZTFRUXM3RUM3eWpScFJrcVE4UXQ2WjhsQ29PVndMVWdRb2gtTnBfN2xieTNabTlxOWFVZmFOV1Y3cE5wY25GSWdHclRqWHZaTUlwX2s2aFgtWUE1bDFMZjdURXViOW5YM1lHQXpCa3lOVXFDcFZTVzZpQ1RwcFN4cDJnd9IBvgFBVV95cUxPR1NUT0RDaWY1bnpVMVk0VFVsSTJBbjZNQ295YlZORnpld3ZlM2d6QzhJOTFXTWxZZTRuVW1WNUFpQ2hlb1V1UTAxRXBKeVRhbzdxQU93ZW16YVFWN2NCWDJiLS1xRUg5czJnNWI4NVVUX0tMeGN1UHI3M1NMUTB4ckxRNWFaZlRteWVoVTVRRDV0RWpUSWhGVWRTaWVEZG8zUmVyQ21GNG5iQkhIRDhPV19DbkE0UG9pQXVEVHpB?oc=5
+- All eyes on India-Bangladesh border as Sheikh Hasina plans to return home today - The Indian Express
+  <ol><li><a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxPS0E2ajhyWU9EWGFYRHd5UVpzeTk3OW95TzBDOUhJRHZHdVhQTFZYM3FRR2VUZk9XZDlyZDZhSjFaMFhDSUxLTHdNY3daMk9qTk1VdU8ta20zQlVlbEtCS093UzI2dEw0T2
+  🔗 https://news.google.com/rss/articles/CBMivAFBVV95cUxPS0E2ajhyWU9EWGFYRHd5UVpzeTk3OW95TzBDOUhJRHZHdVhQTFZYM3FRR2VUZk9XZDlyZDZhSjFaMFhDSUxLTHdNY3daMk9qTk1VdU8ta20zQlVlbEtCS093UzI2dEw0T2ZrVEZ5QzJTUkViY0syN0VXMjl6dVhZRkE4MURiRHgwN0J6R0Y1YVE5NkFSS2psUWdMZ1l2Tm9CcmU0eVV1Znc0cm9yVmUzUWdZWkxRLWcwTXh2MdIBwwFBVV95cUxPaWo2YllVVUIyZDZwamFiMjQ0R05waUFBRU5SaW1kWXBEOF9BSG9tS25RR0NJMlE1NUpGcnJ0T3E2WjR1eXk2LVBqX1BRN0JyME5qcVN3cmc3RG4za0pocXhhNndQMW1yWlRaNGhRRWszT0F2bmJGREdFc1hXeFR2V2RyX2I5WUFmQi1xQmFGV2wtNHNOYWVmNWwyQ0swLW9vc0ZxZ0wyNkRjNFpWSWtqd1IwbnFvRHVvd0JhbS1HWm5rLWM?oc=5
 
-- Sheikh Hasina Return Live Updates: Hasina faces ‘immediate arrest’ if she returns to Bangladesh from India, Dhaka prosecutor says - The Indian Express
-  Sheikh Hasina faces ‘immediate arrest’ if she returns to Bangladesh from India
-  🔗 https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZVhCLTRheS01am5VMm1hRWViNTR0cGJ5WlpoMTFyUEs0cUpqWHluNVhzZTE3RFJvNmZxbXJwc0ZDWmJpVklQZlFXaDVTdDFEZFZjYjdrRVRKZlp0VnZMVmxIRjlIdGM2OC10SEQxOXl5OWg3VkFGV0ptSWdsa01GZWFTSE9hX180Z3pyb2hpT2J1RlhaZ0ptaWVUNzlFS29nakgxSGtUYmRaR3F5RUFKNk1XOE5mTG5fZFg0aUx0Mm9WUV9IclVURzBnLUtkV0NCWWtRYWRVM2U2S1JKdEluTGRhOXFvS2tkMEdURDYzekJmREEtQUVn0gH-AUFVX3lxTE00RnM3cXdUNVJ3d0g3aHVIX2tqNFVQSnFHV1NfRTFtNGpTdHhDZFBiWm1RZXZ5bkxnLU0xanFBeFR2UkEydXlGUm1LTW9DbHRPblVwWUV3bXhFRVFhNVhIejN2bk14Z3locmpVNXJfU0lnZlZYZlZiV0d4dXVBMlEyWlVlUUQ5ZkRXUjBtOFd5XzB4OVI4WEhDUFptb2stb2p2dkpuMWw4RW5jVVBRSVBWMDU1ZTc3OVpXejlYcGFvNlhmeHVGdkxIUUJuemRHM0lkWDJrSGhSRy0xT2lHeHl1V3Y3cjl4cHY2VkhYTERkTG5rTS1QekhqZ0ZVTkFB?oc=5
+- Sooryavanshi, Siraj star as India complete 3-0 sweep of Sri Lanka, win 3rd T20I by 17 runs - DD News
+  Sooryavanshi, Siraj star as India complete 3-0 sweep
+  🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxQd0x2MXFsZm5Mcm5CaFVrVTJQLUZ6cWY1VTlseFNkXzlpTUUtTzRGbW1ENnI4MUp2UDg1RkNadzE5N29XSS1DX1Z4N2pxSTdNMExfNFJMcHFJbjcxTHoxOE9oSEpxZ25hMGFtX09XZ1FsVWFlSkExc2lwcFRYMHBRQ2lUdUs4TS1haXZCVEF4QXFmZFVUMVhuSFk2RnZQQmxLRURwem56ZmdwWC1ZX2E2ZUpJTjM?oc=5
 
-- Sheikh Hasina to arrive in Kolkata on December 27, day ahead of planned return to Bangladesh - The Hindu
-  Sheikh Hasina to arrive in Kolkata on December 27, day
-  🔗 https://news.google.com/rss/articles/CBMixwFBVV95cUxPOG03WVZjT0JaWDR6OV9vQlBWbHNSa0s2cFpOa2FzQ1FPZ2JWQm5ncEJrNzBBNUE1cjhoY2xRMUpuajJEbmp2OG1vejNRSmxLc3Jsek1WSDRTS0FnSWV4cWVKXzRaVVRmTG1BODRhdlAzVmNSeG9MQ1g0dTlGVkVXVW1Ycjg4T0ctMmFyM3JwZzA1M3k0c3JnRmtORUxRMjVoRUxHalNHbjJkUFhUdDhqZjZ5cElsZlNWRFR3RjdoNDFQSHNFY09F0gHOAUFVX3lxTE9rcXZ6WXQ5cnNaUm1zSEpwODhjakh5bElPUWFPOURYMGZ6XzhGU2w0MGJhc3VPNkZtbU5EQ0U3RjZNeTdGSHRPSG9kbWF1ZUc5UTBVNVd6VFAzZWRnT19pV3YweXRHTkV0VXZXSEtxeWVxbndXV2dTNk9RRGExTHg1enpjSXJTemo5c2VzTGV4SUJ1VmREcWlRMGVXYnZRWnlGV1JWS2FRYnhxMzBibDk1UmNvcWZNR0Jxd05JRFRFVkpLTExqc2E3ZEZQeHVR?oc=5
+- SBI, Axis, Bank Of India Among Banks Hit By Cyber Attacks: What's Going On? - NDTV
+  SBI, Axis, Bank Of India Among Banks Hit By
+  🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxNLWdrTTRlOHp2WWF5V0VDSkJqOC0tdDNBT3B0Y3ZLUzE4SG1qdmVCY25GYTdzQTUxU1FwV3oxbjJ4bmcza2ZoeUh3aU16U18zLUc0WTBianZRNE9NWUlYc0M3a3lMcF9DR09DNGtwc3luSUo4NTF1V2phMUZIdzYxNlNHQlhOaFZOUWF0LTZpMFEydGdNUWxlQUh1dXFldzQ4U1BQUG8tY3JzQmNkbWRTZkNzT3DSAbwBQVVfeXFMTXNiYTJGaGRhZnY1TzBqbjNrR1F6dGJIMU1RZm1FMEs0VlkxMXpVcC1ZYmNGdWxyYU9valRFSV9ZYjlydllwQnN1ei1SUlc4X1hYVGhWTjhBMzZLYldjWGg0U1V5YTUtSGhFU09zTk5mNEVUSVZTTGZnNkVtZ29uczdmUXZSNDJoYUhmdUlmSFo2VFpUb2t5bGJXRWF2NXNYNDI1TTRKQ0pmR192RWtWVGNEMjZEV1BKTndzLWY?oc=5
 
-- Bengal Will Provide Security For Sheikh Hasina Up To 'Zero Point' If She Comes: Suvendu Adhikari - NDTV
-  Bengal Will Provide Security For Sheikh Hasina Up To 'Zero
-  🔗 https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTDdjTWx6ZzNva0ZuS3NkNm9jV1VKbUdYVTZkRENGRi1hQVdJaG9SOXdrWGI3M0lGYVZVU1lkZ2htcnJSYmY4bFFWYllMRllCZERMRkVDbENfSW5IYWRuQ0h0QTU2TWVzN2xGaTBGRzVqZ3BfSGM1aGJPMkNUbTF1UTEwWVl5SzhxOUl0WWRuNFdDQWlrU2VCaDlrY0Q4dExqd1FLNDZTV001eFNyLVpuOS1YLXVxSlphTzdRRzVmcEx3RWJYT3gtRl90R0V3enZ0VGw4eFZ30gHeAUFVX3lxTE9HQ195Vmp0Z0ZpRm1LcWtrYy1jUmp6VEJjVjdqQmF2QUNoOFh1ZVNyNkhLZFYxck81cG5vVm9QY3lBM2FRbURxNksxMFZYNmIxU3UwenNaYThoQzVPdVY2NWhjRzQ5dXV2NERiNGZUYXNSaE9Kb0R4UDBIZ2FBTGRIVXB5UGtrZmtWS0x5VFhwSlVrMXhIWWg1cXJkZmN6WG1FTWJnRTNpcnZZUDVZbjZYRzhCVnlWSHZDcEkxTnozRlRXOVVQcGpDNEZQVkRHZzZ1U1lsd256eXk1eExyUQ?oc=5
+- Axis Bank reports cyber incident amid spate of attacks on Indian lenders - Business Standard
+  Axis Bank reports cyber incident amid spate of attacks on
+  🔗 https://news.google.com/rss/articles/CBMi2AFBVV95cUxNU3NfQlVQaENGQ2xWYXBfOHBoY3JYNnB6dW43eUtBenN2ZjluYlJzRThKQkktNjFxUGYwYk9QN1B4QUR6T0lSSFhjcU1wbkwyeHNxaFNFbEF3WldCNHpLLUxzNHVaTUx1aDhvNGs3SllaT2VmUkZWaWZtMFM2S1ZBOXE3Z0poZnZlWXAxUXRMY2VDOFBXVXl1ckJkYXFOWDJCRzJqUVlFS09yQmhfVHV1VlI4ZUJ4V2pTVUZpY3ItSGZtbDVTemt4UDg4Sm9vMnhobkxDYjBwb3rSAd4BQVVfeXFMTmd4UVhNanBWM3hJcGZ2bzV3bEI4emJwWEwxbHhnb3JudTNFYVRiYXFOMzhqdnNmbnAwTlJKV0pMQ0NIWlc3TmNVcjhndkg5WHBKZ3N5Y09HY0VmMktOM2RRSnRMMDgwX08wNXNpMlNvSXkwSmMyTGhrR3hWUmZlVnliNGpIeGY1T3ZuTEhsNjdkRXdKTHpPN3Jxc1JnVktidTFPcHJCZUpjTXBZNDVNaFZSSWUxWkEybzNrTVhkSW5YNGdhZ19YSEY5dktKZF9mRFhqcTZBbmFHYzlqTWh3?oc=5
 
-- 2026: Protests, viral one-liners and cricket - what got India talking this year - BBC
-  CNN.com has compiled a list of the top
-  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE40OTZ3TndleVZTMm12RGJodFNCNnYydmNVX29xVTZMNHR0WTZxcGZ1bndRNElfcHlFa0h2bjdjakI5OWIyaDQyRU1YTld2elkyeFNVVUlkWUtRblk?oc=5
+- UK's biggest telecom company Vodafone hit by cyberattack, around 25,000 people affected; company says: Ou - The Times of India
+  UK's biggest telecom company Vodafone hit by cyberattack, around 25
+  🔗 https://news.google.com/rss/articles/CBMivgJBVV95cUxOanl1QmNVWDF5TFkxT3NtaHRmV1h4bFZPOUJFVUJvUE5OaFJPQVl5NEY3dmFPOUFab3RUUzRmLXphTk1vV0JrRnVlbm5UaldmY0NqTFdZUTl3SEE2dEk2VlJKNmxINThoT2FkSmtGS3Q0WEZHWnpaWC1MYi1sckNXYlJQamQ0MkhJSzM0ekZhYTREemVCMUtlY1hObW9pY21aZXBwNHYydjVTM29qNnZBczF0UUhMQXVzNXhBQ0ZIV3BSTks2aVVBSFFKWDd0UXVTbG9VUWk3SVVpekd5aF9zWldhcHFqQnJGb2tDb0c3MFpiaUkzSEhhNE1mNDJ2dGwxdGtaY2dIcC1MWmFHTUQ3aUxoamxJYjNoMTF4X2w3WUJlbDhIZS01ckZUSTJRaEFBWXJhV3FzOGlTNTR0RVHSAcMCQVVfeXFMTXFhd2RDUm9XUkhJazFUUWhGOXZwWV95R1lzbmlrMVgzaF9Oc0JCSjdCRTVkUmNJMTBEZjV4dEtlRXhnOFFPM0NfdUUxM3RQWWNfMkFrN3B1OVJpQXhwbnlHdUV0Y1dka1pVVTcwYVlpSERvTWZVdTdYNGpmRFlVVUF5V0F6bnRjSEFta2x1ZWpIZjBjXzVNV3RsT2VDR1ZOaHpISTAtWTlqUXJFZE5ZTjZOMjI1SkpLMmRSek96dmdWQW53b0lNQ0VvOFJLeGlMeEFKQlI4djN1WDVaNkF5MjRRNmFfRjJ5TmRnckI5TkRkOVZSVG9WUjZtLUVVQUJvM2xXVHEwSzlCY2NRTm5IRXcwV25nUzVrQnNvbjFPd1lPdklNcXVkWTltYTl5T0VuTUlLX2lNX0tEU2NLMGFpUk1yUkk?oc=5
 
-- Japan Life Insurers Revamp Products in Battle for Savings
-  Rising interest rates and the growing popularity of tax-free investment accounts intensify competition for household savings.
-  🔗 https://www.livemint.com/companies/japan-life-insurers-revamp-products-in-battle-for-savings-11798406831229.html
+- If AI is so good, why is no one using it? | Eduardo Porter - The Guardian
+  If AI is so good, why is no one using it?
+  🔗 https://news.google.com/rss/articles/CBMiigFBVV95cUxOTTFjMzhDeDNoTnhPVmU3SlBiZWpEejc1MGFrQTI4dkszN0FoeHJHbEhLYUJBWFpaN1pmTEdreWNfVENKLWdhZE9Ta1NodkpZZlp0dnhycWRuN2dsREZlSm9ucWFNOGVuSUEzRGd3eXI4Tkp4ek15WTh0bl9SRlZ4THkwejJjX1BIRWc?oc=5
 
-- Saraswat Bank’s digital channels, internet banking on hold amid cyber incident: How customers can keep accounts safe
-  Saraswat Bank temporarily suspended its digital banking services after a cyber incident on Sunday, December 27. The bank said the precautionary move did not affect customer
-  🔗 https://www.livemint.com/companies/news/saraswat-bank-s-digital-channels-internet-banking-on-hold-amid-cyber-incident-how-customers-can-keep-accounts-safe-11798393067353.html
+- Multimodal AI is emerging as an important technology, says expert - The Hindu
+  Multimodal AI is emerging as an
+  🔗 https://news.google.com/rss/articles/CBMizgFBVV95cUxOaGpfZWVJbndSc294RkRkeDVJUVhpcEctdm9WVjRtSkozdXdKaVBSa01EMnhpeU9kNnJPSGEzckdBcGQwQ3pHc0hxXzVtWWEwY0MyYzdBUUFETEViM1FWcjFJeDVEMHV0cFNjclJfYm8tUEpZUnlNY3c5THhweHB1dkF2UERTVHFTQ3B3cG1YQnVhcGRtT2g1TVpyZGp2clF0SXBxUHB1SUU4U2ZxUXJmVDl5ZzF6QWVqWHY5cUgwcDZ3dnRTOV9uR3hQREJWUdIB1AFBVV95cUxQUkt0ajdwMHBWMVlKMDRFX0FhQkEyZ21sVVJGbjZpTzd5N3p2azQ1X0FCaUVDV3lWcmFubE1LUnJhTzBhbWtnOEdVRDRjRVU5bi03WnJBVzBaV3pWVTZxbG9xMFROMEVqZHllTGIycnJ6N2tqWU9SdkZVb1VGWkhxNW90UWg3UjVEUk51Ym5Wd3Y2aUZBRGlYS1JDLXQyd2N4a2JwX0swV2lETUlfa212dXRMWUZNN1V5MmtmVFhidE16YXJFeFR4aFpmaFVYUXpOOEF2TA?oc=5
 
-- Netflix pays nearly $4 billion for next two FIFA World Cups, but why are US lawmakers raising concerns?
-  Netflix has reportedly paid nearly $4 billion for US rights to the 2030 and 2034 FIFA World Cups. US lawmakers are concerned that millions of fans may need a paid subscription to
-  🔗 https://www.livemint.com/companies/news/netflix-pays-nearly-4-billion-for-next-two-fifa-world-cups-but-why-are-us-lawmakers-raising-concerns-11798392061062.html
+- 'Will AI leave people better off?': Satya Nadella questions technology's real-world impact - Moneycontrol.com
+  'Will AI leave people better off?': Sat
+  🔗 https://news.google.com/rss/articles/CBMi8wFBVV95cUxNb092SC0tajJ0cnVSTmdzOTBmNnNwUGw5Nk5lT2t1S3Y1S2J1MS1BR2p1WTV3T25HcHp6V1BucXNIOHl4YjhiaWxJUTlFYllPQTN0M1pkNVpsRUFobGZuaUtBbC1XNEJOazJCTnU1dkh1V0lSM3ctREJXTzhJdDRJMUIxNG8yYXhhdDMxUk55RERPSkRaOWhxajZRREl0QkFUaUtKejhtY1huX2hqN1dZeW1WNjIzR0pMSkJCSUcxUGoyeUJlZTRkLXdqSUUzTmxmZW13eXdMbENmVWZJRkdTb0xaNHFPaWdUeEphRzZneUNoblHSAfgBQVVfeXFMT1RBcEVsWUtyWTdBWDZtc3o0cGZvMUROX1lsWGtVX2NMRXRJNDB6V1VmT2k1LTFKQUQyNjdaWU95V3V3UUxmdFA3d1h0di1uOWxpc1hGZEFMdVpJcm1kZUpHQWN0bXFsaWJJWWc1aVNQdm5Ta0RzeGM0M1dEcnRpVF9fMVZyVHktSC1kN040UWFDeURpQlFxTTdTTllkcy1YNGtRbXRtakdvX1daSG56WkNIZWZEZ3Y1cTVxSUQ2TFVJRi1EcjlTbVFpcXBGZlpKYXJMOGdlNFZRWFhGNWNmY2dCQ1ZUUk1tZUZPOEotcHROdWZianVzX20?oc=5
 
-- Inspire by Duolingo, Hyderabad CEO announces 12-days paid break for 100+ employees, wins internet: ‘Need to apply here’
-  Wizz CEO tells employees to ‘close laptop and go home’ as he announced paid leaves till January 4. He also said that
-  🔗 https://www.livemint.com/companies/news/inspire-by-duolingo-hyderabad-ceo-announces-12-days-paid-break-for-100-employees-wins-internet-need-to-apply-here-11798386567412.html
+- The Most Innovative Tech Released in 2026 - Esquire
+  The Most Innovative Tech
+  🔗 https://news.google.com/rss/articles/CBMie0FVX3lxTFBIdlR5YUh1UFM5UHNsUlFFTm1VbnU3c196WU4zbWZtVUkyU1UxWTNHbXJPS2g0cFgyZjR3RVpJMDFTU1VWYzhVUkRISGs3WVpHU0VaQkVSc0txb0VTNGNsdGFubWkyeTZyQW9yYUltOHF1ajJvZW9KQTZxdw?oc=5
 
-- Yes Bank to consider fundraising amid reports of SMFG plans to up stake
-  It could be through the issue of eligible securities of the bank, including equity shares or any equity-linked instruments.
-  🔗 https://www.livemint.com/companies/news/yes-bank-to-consider-fundraising-amid-reports-of-smfg-plans-to-up-stake-11798387140145.html
+- The best of Finshots 2026: AI and technology - Finshots
+  The best of Finshots
+  🔗 https://news.google.com/rss/articles/CBMifEFVX3lxTE1VZXhnLWwydk1USE5fLXg3TU1IZ1Z0eHJ0WV9DakRicmI1U0xXdlZXRUcxTHM1WFFUbFNseG5aRVpYNTIzajdEY3pKTXpfUjZHelkyUUVoV2JobmxHdjdQOHlaNElwVjdsNW81X0E5QTd6YURUYWs1b05yLVU?oc=5
 
-- Not the US, Korea or Taiwan: Bulgaria's SOFIX surges 95% to become the world's best-performing stock index
-  Bulgaria’s SOFIX index surged about 95% in 2026. Euro adoption, improving market access, rising domestic participation, takeover deals and
-  🔗 https://www.livemint.com/market/stock-market-news/not-the-us-korea-or-taiwan-bulgarias-sofix-surges-95-to-become-the-worlds-best-performing-stock-index-11798384110484.html
+- Hexaware’s new CEO Vivek Jetley to get $2.4 million in first-year cash pay
+  Jetley's compensation includes a base salary of $1 million. He is also expected to receive a one-time signing bonus of $433,000.
+  🔗 https://www.livemint.com/companies/news/hexaware-new-ceo-vivek-jetley-salary-compensation-package-11798381477464.html
 
-- US Stock Market: Fed minutes in focus as Wall Street bets on another rate hike in January; what should investors expect?
-  The Fed is expected to announce a rate hike in January 2027. Wall Street is
-  🔗 https://www.livemint.com/market/stock-market-news/us-stock-market-fed-minutes-in-focus-as-wall-street-bets-on-another-rate-hike-in-january-what-should-investors-expect-11798383398244.html
+- SK Hynix announces production of eight-layer HBM4E chips, pushes against growing competition from Samsung, Micron
+  SK Hynix has begun mass production of its eight-layer HBM4E chips. Samsung narrows the competitive gap and Micron prepares to
+  🔗 https://www.livemint.com/companies/news/sk-hynix-announces-production-of-eight-layer-hbm4e-chips-pushes-against-growing-competition-from-samsung-micron-11798428382293.html
 
-- YES Bank stock in focus on Monday over fundraising plan: Board to meet soon to explore preferential allotment for funds
-  YES Bank shares have gained over 11 per cent in a month. The lender’s board will
-  🔗 https://www.livemint.com/market/stock-market-news/yes-bank-fundraising-plan-board-to-meet-soon-to-explore-preferential-allotment-other-routes-to-raise-funds-11798380224632.html
+- SMBC to raise Yes Bank stake above 51% — why Japan’s biggest banks are eyeing Indian lenders
+  Sumitomo Mitsui Banking Corporation plans to raise its stake in Yes Bank from 24.99% to 51%. The acquisition would make Yes Bank a subsidiary. Official announcement expected December 30.
+  🔗 https://www.livemint.com/companies/news/smbc-to-raise-yes-bank-stake-above-51-why-japan-s-biggest-banks-are-eyeing-indian-lenders-11798427881498.html
 
-- Wall St Week Ahead-Investors eye Fed minutes to close out volatile US stocks year
-  Investors eye Fed minutes to close out volatile US stocks year
-  🔗 https://www.livemint.com/market/wall-st-week-ahead-investors-eye-fed-minutes-to-close-out-volatile-us-stocks-year-11798380076788.html
+- JSW enters India’s passenger vehicle market with ambitious expansion plans
+  JSW Motors aims to sell one million passenger vehicles a year across its brands by 2030. Its commercial vehicle arm, JSW Greent
+  🔗 https://www.livemint.com/companies/news/jsw-motors-india-passenger-vehicle-market-sajjan-jindal-automobile-expansion-plans-11796923219935.html
 
-- IndusInd Bank shares jump 17% in 2026, set to end 2-year slump; what's driving recovery and how much upside ahead?
-  IndusInd Bank shares have rebounded 17.5% in 2026 after declines in 2024 and 2025. The bank returned to profit in the September quarter.
-  🔗 https://www.livemint.com/market/stock-market-news/indusind-bank-shares-jump-17-in-2026-set-to-end-2-year-slump-whats-driving-recovery-and-how-much-upside-ahead-11798374136677.html
+- Big Four brace for audit churn, AI-led consulting reset in 2027
+  Smaller rivals and private capital-backed firms could intensify competition. Growing pressure on businesses to demonstrate returns on AI investments. Rising demand for corporate restructuring and cyber resilience.
+  🔗 https://www.livemint.com/companies/news/big-four-audit-professional-services-firms-ai-led-consulting-reset-2027-11797428373403.html
 
-- Vodafone UK suffers cyber attack just before Christmas: What happened to customer data and who is affected?
-  Vodafone UK says fewer than 25,000 customers were affected.
-  🔗 https://www.livemint.com/technology/vodafone-uk-suffers-cyber-attack-just-before-christmas-what-happened-to-customer-data-and-who-is-affected-11798390134115.html
+- Asian Stocks Set for Cautious Start, Bitcoin Gains: Markets Wrap - Bloomberg.com
+  Asian Stocks Set for Cautious
+  🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxNR0htWE4zaGJ0V292a1pHTktOZG9zUXlHMEFqVmZMSlRIRTZ4Y2FBYUd4dllBWnJuWnFKXzdydGlRdldqVlhreTNWd1J2OVUxRzFoLWlxeHFHNTN1WEpaNTEtVmtOcDFBTHBzX0c2eWFhbU01RlpMeEd0My15b1pGVmpLb2VrRW0tUlROUDVLRnU1VFhyUlpsM0JaUEp5cHFFelNMbTFEUlFTTXpGLVFBTFhpYw?oc=5
 
-- Elon Musk reveals Grok 4.8 upgrade and new 3.6T AI model, says training will take around 20 days
-  Elon Musk says Grok 4.8 will use a 1.8-trillion-parameter looped AI model. A beta is expected shortly after
-  🔗 https://www.livemint.com/technology/elon-musk-reveals-grok-4-8-upgrade-and-new-3-6t-ai-model-says-training-will-take-around-20-days-11798381880699.html
+- The stock market's biggest 2027 trap could be hiding behind the S&P 500 rally - Yahoo Finance
+  The stock market's biggest 2027 trap could be hiding behind the
+  🔗 https://news.google.com/rss/articles/CBMizAFBVV95cUxNLUwwWTFYY25GV01nTzJ3OFViN0JGaHB4VjNTaFAyNGttcE5xcURDdWI1MjROcjhvNkVNSkZsaXJGTHZfTVh3UG9DMHZRWkVtYzFwbUtObFFnNV9LVjBDV2I1ZFlydVN6UmJiMUxUc2JNSEZLTVhRb1ZjcnBhOWRMa0xqeDBjaGlZaFp3VC14R2k1M3U0MlpzVUZFN2VQamhhUDg2Um1NT0dFWE9iQUFNQVYyYnFjTExBNGF6WUVmV3VHVEZVYjQxbW56X2Q?oc=5
 
-- WhatsApp quantum safe messaging: Could future hackers break into your private chats? Here’s Meta’s plan
-  WhatsApp is rolling out a new layer if quantum-resistant encryption to protect private messages from future cyber threats. The update initially covers individual chats on
-  🔗 https://www.livemint.com/technology/whatsapp-quantum-safe-messaging-could-future-hackers-break-into-your-private-chats-here-s-meta-s-plan-11798375825473.html
+- Bitcoin slips under $48,500 as Trump clears way for China chip curbs - CoinDesk
+  Bitcoin slips under $48,500 as Trump clears
+  🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxQcHR3c3ZPTHQ2eDhQbUYxN3ppTTIxRzJzUkNUR2NiUEsxeVBSWXltaDFrSE1vWS1uMVhjUmRYMUNKMUgxeVhMZ3k2MVlWdUZUY2U0SHpidWlxd0hNQlJxSzdtbGdqTFNJWkxrXy1ySTQyMDQ0eVdnRHFQUDdsY3dYdGZIZU1OenI4ekw3VzNkVldtT1lpdExYenQ5WERpMXVDUGFHV1A2Q1JuQVhfUUdxMWJ5eG0?oc=5
 
-- Discounts on Apple products: Vijay Sales offers for premium iPhones and MacBooks; check no-cost EMI options and more
-  Vijay Sales is offering discounts of up to 10% on select iPhone 18 Pro and Pro Max models. MacBook discounts reach 15%, alongside instant discounts and no-cost EMI on
-  🔗 https://www.livemint.com/technology/discounts-on-apple-products-vijay-sales-offers-for-premium-iphones-and-macbooks-check-no-cost-emi-options-and-more-11798356644328.html
+- Stock futures are slightly lower ahead of final trading week of 2026: Live updates - CNBC
+  Stock futures are slightly lower ahead of final trading week of 20
+  🔗 https://news.google.com/rss/articles/CBMid0FVX3lxTE1sNXB4djBvT1J1WDlVUGpjM3B0b0xYdC1HM0NNZ1NwWVN0eWxtaWU1d05jaktDcjZQWEJKYVdOTndMVmlZUUJIMUViM28yWXhwMnlNeElneXBJV2tfRms5MjgwWU1IaDRiUm1fVFRtX2Vja0Y3Vl9z0gF8QVVfeXFMUHVaN0xUNHpTU3dsMUR1NC16U3dja3JMNDN6OXktU20yMlMzS2lRNnB0c0ZicHQ1NXpLbF9lN0I4bTAyNVI4WEswaEN5bEpjd2ZfNlc2T0cxUW9DZ2k5TF9IbUkzcHJ1QkNUaG15bEtlRkZSNWx1clYzRDl0Mw?oc=5
 
-- Meta’s €259 ( ₹25,768) smart glasses banned in the Netherlands: Why has a court called them a privacy risk?
-  The ruling also restricts the use of recordings of Dutch residents to train Meta's AI models.
-  🔗 https://www.livemint.com/technology/metas-259-25-768-smart-glasses-banned-in-the-netherlands-why-has-a-court-called-them-a-privacy-risk-11798299117746.html
+- Why India Needs Mid-Career Upskilling in a Changing Labour Market - orfonline.org
+  Why India Needs Mid-Career Ups
+  🔗 https://news.google.com/rss/articles/CBMipwFBVV95cUxPTmpsWGlPNlo2ZDJiSnYxRk9BOVFKTzREd1RWbHZ3dXE5WURsRGhWdm9zTE95TjJWSHFPVmhSdU5VZ1dYRGo2N0VRcWJDNlR3U3JrZ1FrTFI2d0ZvcHRfUVlYaV9Cc2tnd3FZUWhsbG5CaGtiVjRJTk5RS0JtVl9oUVJGM3UxWmcxVlZsbF9VSUZ0MXlTUzhrR1lIUEdIQUFCS2ltRXBDVQ?oc=5
 
-- After a forgettable 2026 for Nifty, 10 ways investors could make money in 2027
-  After a volatile 2026, Indian equities could find support from improving earnings, foreign investor inflows and attractive valuations in 2027. Brokerages share 10 investment strategies spanning largecaps, mid
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/after-a-forgettable-2026-for-nifty-10-ways-investors-could-make-money-in-2027/slideshow/137078531.cms
+- Asian Stocks Set for Cautious Start, Bitcoin Gains: Markets Wrap - Bloomberg.com
+  Asian Stocks Set for Cautious
+  🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxNR0htWE4zaGJ0V292a1pHTktOZG9zUXlHMEFqVmZMSlRIRTZ4Y2FBYUd4dllBWnJuWnFKXzdydGlRdldqVlhreTNWd1J2OVUxRzFoLWlxeHFHNTN1WEpaNTEtVmtOcDFBTHBzX0c2eWFhbU01RlpMeEd0My15b1pGVmpLb2VrRW0tUlROUDVLRnU1VFhyUlpsM0JaUEp5cHFFelNMbTFEUlFTTXpGLVFBTFhpYw?oc=5
 
-- Flat market, wild year: The lesson 2026 offers for 2027
-  The Nifty is down just 2.3% in 2026, but investors have endured war, an oil shock, inflation and a sharp market recovery. SAMCO Group founder Jimeet Modi outlines four
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/flat-market-wild-year-the-lesson-2026-offers-for-2027/articleshow/137074927.cms
+- The stock market's biggest 2027 trap could be hiding behind the S&P 500 rally - Yahoo Finance
+  The stock market's biggest 2027 trap could be hiding behind the
+  🔗 https://news.google.com/rss/articles/CBMizAFBVV95cUxNLUwwWTFYY25GV01nTzJ3OFViN0JGaHB4VjNTaFAyNGttcE5xcURDdWI1MjROcjhvNkVNSkZsaXJGTHZfTVh3UG9DMHZRWkVtYzFwbUtObFFnNV9LVjBDV2I1ZFlydVN6UmJiMUxUc2JNSEZLTVhRb1ZjcnBhOWRMa0xqeDBjaGlZaFp3VC14R2k1M3U0MlpzVUZFN2VQamhhUDg2Um1NT0dFWE9iQUFNQVYyYnFjTExBNGF6WUVmV3VHVEZVYjQxbW56X2Q?oc=5
 
-- 4 penny stocks plunge up to 71% in six months. Do you own any?
-  Kalind, Motisons Jewellers, Pashupati Cotspin and Sadhana Nitro Chem feature among the worst performers in a screen of low-priced stocks.
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/4-penny-stocks-plunge-up-to-71-in-six-months-do-you-own-any/slideshow/137074900.cms
+- Bitcoin slips under $48,500 as Trump clears way for China chip curbs - CoinDesk
+  Bitcoin slips under $48,500 as Trump clears
+  🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxQcHR3c3ZPTHQ2eDhQbUYxN3ppTTIxRzJzUkNUR2NiUEsxeVBSWXltaDFrSE1vWS1uMVhjUmRYMUNKMUgxeVhMZ3k2MVlWdUZUY2U0SHpidWlxd0hNQlJxSzdtbGdqTFNJWkxrXy1ySTQyMDQ0eVdnRHFQUDdsY3dYdGZIZU1OenI4ekw3VzNkVldtT1lpdExYenQ5WERpMXVDUGFHV1A2Q1JuQVhfUUdxMWJ5eG0?oc=5
 
-- Multibaggers of 2026: 7 largecap stocks rally up to 286% in 1 year despite overall market weakness
-  Sensex and Nifty remain down over 3% in 2026. Seven large-cap stocks with market capitalisations above Rs 50,000 crore have delivered multibagger returns. Laurus Labs, A
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/multibaggers-of-2026-7-largecap-stocks-rally-up-to-286-in-1-year-despite-overall-market-weakness/slideshow/137074829.cms
+- Stock futures are slightly lower ahead of final trading week of 2026: Live updates - CNBC
+  Stock futures are slightly lower ahead of final trading week of 20
+  🔗 https://news.google.com/rss/articles/CBMid0FVX3lxTE1sNXB4djBvT1J1WDlVUGpjM3B0b0xYdC1HM0NNZ1NwWVN0eWxtaWU1d05jaktDcjZQWEJKYVdOTndMVmlZUUJIMUViM28yWXhwMnlNeElneXBJV2tfRms5MjgwWU1IaDRiUm1fVFRtX2Vja0Y3Vl9z0gF8QVVfeXFMUHVaN0xUNHpTU3dsMUR1NC16U3dja3JMNDN6OXktU20yMlMzS2lRNnB0c0ZicHQ1NXpLbF9lN0I4bTAyNVI4WEswaEN5bEpjd2ZfNlc2T0cxUW9DZ2k5TF9IbUkzcHJ1QkNUaG15bEtlRkZSNWx1clYzRDl0Mw?oc=5
 
-- Adani Beats Tata &amp; Reliance in 2026: What Went Right?
-  
-  🔗 https://economictimes.indiatimes.com/markets/stocks/adani-beats-tata-reliance-in-2026-what-went-right/videoshow/137062071.cms
+- Why India Needs Mid-Career Upskilling in a Changing Labour Market - orfonline.org
+  Why India Needs Mid-Career Ups
+  🔗 https://news.google.com/rss/articles/CBMipwFBVV95cUxPTmpsWGlPNlo2ZDJiSnYxRk9BOVFKTzREd1RWbHZ3dXE5WURsRGhWdm9zTE95TjJWSHFPVmhSdU5VZ1dYRGo2N0VRcWJDNlR3U3JrZ1FrTFI2d0ZvcHRfUVlYaV9Cc2tnd3FZUWhsbG5CaGtiVjRJTk5RS0JtVl9oUVJGM3UxWmcxVlZsbF9VSUZ0MXlTUzhrR1lIUEdIQUFCS2ltRXBDVQ?oc=5
 
-- UP BJP Leader Calls For 'Reservation-Free India', Gets A Rahul Gandhi Warning - NDTV
-  Up BJP Leader Calls For 'Reservation-Free
-  🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxNMXdfenRKNXg4WWtTc3dCZ285VjlKQUgtWjZXQnNtOVlQQkgyRzRDMktNUG9qUHdURXJwZTFRUXM3RUM3eWpScFJrcVE4UXQ2WjhsQ29PVndMVWdRb2gtTnBfN2xieTNabTlxOWFVZmFOV1Y3cE5wY25GSWdHclRqWHZaTUlwX2s2aFgtWUE1bDFMZjdURXViOW5YM1lHQXpCa3lOVXFDcFZTVzZpQ1RwcFN4cDJnd9IBvgFBVV95cUxPR1NUT0RDaWY1bnpVMVk0VFVsSTJBbjZNQ295YlZORnpld3ZlM2d6QzhJOTFXTWxZZTRuVW1WNUFpQ2hlb1V1UTAxRXBKeVRhbzdxQU93ZW16YVFWN2NCWDJiLS1xRUg5czJnNWI4NVVUX0tMeGN1UHI3M1NMUTB4ckxRNWFaZlRteWVoVTVRRDV0RWpUSWhGVWRTaWVEZG8zUmVyQ21GNG5iQkhIRDhPV19DbkE0UG9pQXVEVHpB?oc=5
+- Negative Breakout: These 6 stocks closed below their 200-DMAs
+  Six Nifty200 stocks closed below their respective 200-day moving averages (DMA) on December 24. The 200-DMA is a key indicator used by traders to assess a stock
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/negative-breakout-these-6-stocks-closed-below-their-200-dmas/slideshow/137095728.cms
 
-- Sheikh Hasina Return Live Updates: Hasina faces ‘immediate arrest’ if she returns to Bangladesh from India, Dhaka prosecutor says - The Indian Express
-  Sheikh Hasina faces ‘immediate arrest’ if she returns to Bangladesh from India
-  🔗 https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZVhCLTRheS01am5VMm1hRWViNTR0cGJ5WlpoMTFyUEs0cUpqWHluNVhzZTE3RFJvNmZxbXJwc0ZDWmJpVklQZlFXaDVTdDFEZFZjYjdrRVRKZlp0VnZMVmxIRjlIdGM2OC10SEQxOXl5OWg3VkFGV0ptSWdsa01GZWFTSE9hX180Z3pyb2hpT2J1RlhaZ0ptaWVUNzlFS29nakgxSGtUYmRaR3F5RUFKNk1XOE5mTG5fZFg0aUx0Mm9WUV9IclVURzBnLUtkV0NCWWtRYWRVM2U2S1JKdEluTGRhOXFvS2tkMEdURDYzekJmREEtQUVn0gH-AUFVX3lxTE00RnM3cXdUNVJ3d0g3aHVIX2tqNFVQSnFHV1NfRTFtNGpTdHhDZFBiWm1RZXZ5bkxnLU0xanFBeFR2UkEydXlGUm1LTW9DbHRPblVwWUV3bXhFRVFhNVhIejN2bk14Z3locmpVNXJfU0lnZlZYZlZiV0d4dXVBMlEyWlVlUUQ5ZkRXUjBtOFd5XzB4OVI4WEhDUFptb2stb2p2dkpuMWw4RW5jVVBRSVBWMDU1ZTc3OVpXejlYcGFvNlhmeHVGdkxIUUJuemRHM0lkWDJrSGhSRy0xT2lHeHl1V3Y3cjl4cHY2VkhYTERkTG5rTS1QekhqZ0ZVTkFB?oc=5
+- D-Street's decade-long winning run at risk as AI hedge fades
+  Indian equities fell in December, placing their decade-long winning streak at risk of ending this year. Concerns about software exporters, dollar strength and semiconductor recovery weakened sentiment after November’s market rally.
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/d-streets-decade-long-winning-run-at-risk-as-ai-hedge-fades/articleshow/137095047.cms
 
-- Sheikh Hasina to arrive in Kolkata on December 27, day ahead of planned return to Bangladesh - The Hindu
-  Sheikh Hasina to arrive in Kolkata on December 27, day
-  🔗 https://news.google.com/rss/articles/CBMixwFBVV95cUxPOG03WVZjT0JaWDR6OV9vQlBWbHNSa0s2cFpOa2FzQ1FPZ2JWQm5ncEJrNzBBNUE1cjhoY2xRMUpuajJEbmp2OG1vejNRSmxLc3Jsek1WSDRTS0FnSWV4cWVKXzRaVVRmTG1BODRhdlAzVmNSeG9MQ1g0dTlGVkVXVW1Ycjg4T0ctMmFyM3JwZzA1M3k0c3JnRmtORUxRMjVoRUxHalNHbjJkUFhUdDhqZjZ5cElsZlNWRFR3RjdoNDFQSHNFY09F0gHOAUFVX3lxTE9rcXZ6WXQ5cnNaUm1zSEpwODhjakh5bElPUWFPOURYMGZ6XzhGU2w0MGJhc3VPNkZtbU5EQ0U3RjZNeTdGSHRPSG9kbWF1ZUc5UTBVNVd6VFAzZWRnT19pV3YweXRHTkV0VXZXSEtxeWVxbndXV2dTNk9RRGExTHg1enpjSXJTemo5c2VzTGV4SUJ1VmREcWlRMGVXYnZRWnlGV1JWS2FRYnhxMzBibDk1UmNvcWZNR0Jxd05JRFRFVkpLTExqc2E3ZEZQeHVR?oc=5
+- Euro set for worst year since 2015; yen on intervention watch
+  The euro is headed for its worst annual fall against the dollar since 2015. Traders expected Fed hikes, while ECB officials were seen holding rates steady in February. The yen stayed near 162 per dollar.
+  🔗 https://economictimes.indiatimes.com/markets/forex/euro-set-for-worst-year-since-2015-yen-on-intervention-watch/articleshow/137094842.cms
 
-- Bengal Will Provide Security For Sheikh Hasina Up To 'Zero Point' If She Comes: Suvendu Adhikari - NDTV
-  Bengal Will Provide Security For Sheikh Hasina Up To 'Zero
-  🔗 https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTDdjTWx6ZzNva0ZuS3NkNm9jV1VKbUdYVTZkRENGRi1hQVdJaG9SOXdrWGI3M0lGYVZVU1lkZ2htcnJSYmY4bFFWYllMRllCZERMRkVDbENfSW5IYWRuQ0h0QTU2TWVzN2xGaTBGRzVqZ3BfSGM1aGJPMkNUbTF1UTEwWVl5SzhxOUl0WWRuNFdDQWlrU2VCaDlrY0Q4dExqd1FLNDZTV001eFNyLVpuOS1YLXVxSlphTzdRRzVmcEx3RWJYT3gtRl90R0V3enZ0VGw4eFZ30gHeAUFVX3lxTE9HQ195Vmp0Z0ZpRm1LcWtrYy1jUmp6VEJjVjdqQmF2QUNoOFh1ZVNyNkhLZFYxck81cG5vVm9QY3lBM2FRbURxNksxMFZYNmIxU3UwenNaYThoQzVPdVY2NWhjRzQ5dXV2NERiNGZUYXNSaE9Kb0R4UDBIZ2FBTGRIVXB5UGtrZmtWS0x5VFhwSlVrMXhIWWg1cXJkZmN6WG1FTWJnRTNpcnZZUDVZbjZYRzhCVnlWSHZDcEkxTnozRlRXOVVQcGpDNEZQVkRHZzZ1U1lsd256eXk1eExyUQ?oc=5
+- Rupee, bonds eye quiet end to tumultuous year; oil in focus
+  Rupee could trade between 92 and 93 this week as year-end activity slows. Bank dollar sales may limit losses, but oil prices and a stronger US dollar remain risks.
+  🔗 https://economictimes.indiatimes.com/markets/forex/rupee-bonds-eye-quiet-end-to-tumultuous-year-oil-in-focus/articleshow/137094760.cms
 
-- 2026: Protests, viral one-liners and cricket - what got India talking this year - BBC
-  CNN.com has compiled a list of the top
-  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE40OTZ3TndleVZTMm12RGJodFNCNnYydmNVX29xVTZMNHR0WTZxcGZ1bndRNElfcHlFa0h2bjdjakI5OWIyaDQyRU1YTld2elkyeFNVVUlkWUtRblk?oc=5
+- Gold slips as Fed rate-hike bets dampen appeal
+  Bullion fell for three weeks and was down over 16% this year, approaching its worst annual loss since 2013. Indian buyers stayed active as prices eased.
+  🔗 https://economictimes.indiatimes.com/markets/commodities/news/gold-slips-as-fed-rate-hike-bets-dampen-appeal/articleshow/137094790.cms
+
+- All eyes on India-Bangladesh border as Sheikh Hasina plans to return home today - The Indian Express
+  <ol><li><a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxPS0E2ajhyWU9EWGFYRHd5UVpzeTk3OW95TzBDOUhJRHZHdVhQTFZYM3FRR2VUZk9XZDlyZDZhSjFaMFhDSUxLTHdNY3daMk9qTk1VdU8ta20zQlVlbEtCS093UzI2dEw0T2
+  🔗 https://news.google.com/rss/articles/CBMivAFBVV95cUxPS0E2ajhyWU9EWGFYRHd5UVpzeTk3OW95TzBDOUhJRHZHdVhQTFZYM3FRR2VUZk9XZDlyZDZhSjFaMFhDSUxLTHdNY3daMk9qTk1VdU8ta20zQlVlbEtCS093UzI2dEw0T2ZrVEZ5QzJTUkViY0syN0VXMjl6dVhZRkE4MURiRHgwN0J6R0Y1YVE5NkFSS2psUWdMZ1l2Tm9CcmU0eVV1Znc0cm9yVmUzUWdZWkxRLWcwTXh2MdIBwwFBVV95cUxPaWo2YllVVUIyZDZwamFiMjQ0R05waUFBRU5SaW1kWXBEOF9BSG9tS25RR0NJMlE1NUpGcnJ0T3E2WjR1eXk2LVBqX1BRN0JyME5qcVN3cmc3RG4za0pocXhhNndQMW1yWlRaNGhRRWszT0F2bmJGREdFc1hXeFR2V2RyX2I5WUFmQi1xQmFGV2wtNHNOYWVmNWwyQ0swLW9vc0ZxZ0wyNkRjNFpWSWtqd1IwbnFvRHVvd0JhbS1HWm5rLWM?oc=5
+
+- Sooryavanshi, Siraj star as India complete 3-0 sweep of Sri Lanka, win 3rd T20I by 17 runs - DD News
+  Sooryavanshi, Siraj star as India complete 3-0 sweep
+  🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxQd0x2MXFsZm5Mcm5CaFVrVTJQLUZ6cWY1VTlseFNkXzlpTUUtTzRGbW1ENnI4MUp2UDg1RkNadzE5N29XSS1DX1Z4N2pxSTdNMExfNFJMcHFJbjcxTHoxOE9oSEpxZ25hMGFtX09XZ1FsVWFlSkExc2lwcFRYMHBRQ2lUdUs4TS1haXZCVEF4QXFmZFVUMVhuSFk2RnZQQmxLRURwem56ZmdwWC1ZX2E2ZUpJTjM?oc=5
+
+- SBI, Axis, Bank Of India Among Banks Hit By Cyber Attacks: What's Going On? - NDTV
+  SBI, Axis, Bank Of India Among Banks Hit By
+  🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxNLWdrTTRlOHp2WWF5V0VDSkJqOC0tdDNBT3B0Y3ZLUzE4SG1qdmVCY25GYTdzQTUxU1FwV3oxbjJ4bmcza2ZoeUh3aU16U18zLUc0WTBianZRNE9NWUlYc0M3a3lMcF9DR09DNGtwc3luSUo4NTF1V2phMUZIdzYxNlNHQlhOaFZOUWF0LTZpMFEydGdNUWxlQUh1dXFldzQ4U1BQUG8tY3JzQmNkbWRTZkNzT3DSAbwBQVVfeXFMTXNiYTJGaGRhZnY1TzBqbjNrR1F6dGJIMU1RZm1FMEs0VlkxMXpVcC1ZYmNGdWxyYU9valRFSV9ZYjlydllwQnN1ei1SUlc4X1hYVGhWTjhBMzZLYldjWGg0U1V5YTUtSGhFU09zTk5mNEVUSVZTTGZnNkVtZ29uczdmUXZSNDJoYUhmdUlmSFo2VFpUb2t5bGJXRWF2NXNYNDI1TTRKQ0pmR192RWtWVGNEMjZEV1BKTndzLWY?oc=5
+
+- Axis Bank reports cyber incident amid spate of attacks on Indian lenders - Business Standard
+  Axis Bank reports cyber incident amid spate of attacks on
+  🔗 https://news.google.com/rss/articles/CBMi2AFBVV95cUxNU3NfQlVQaENGQ2xWYXBfOHBoY3JYNnB6dW43eUtBenN2ZjluYlJzRThKQkktNjFxUGYwYk9QN1B4QUR6T0lSSFhjcU1wbkwyeHNxaFNFbEF3WldCNHpLLUxzNHVaTUx1aDhvNGs3SllaT2VmUkZWaWZtMFM2S1ZBOXE3Z0poZnZlWXAxUXRMY2VDOFBXVXl1ckJkYXFOWDJCRzJqUVlFS09yQmhfVHV1VlI4ZUJ4V2pTVUZpY3ItSGZtbDVTemt4UDg4Sm9vMnhobkxDYjBwb3rSAd4BQVVfeXFMTmd4UVhNanBWM3hJcGZ2bzV3bEI4emJwWEwxbHhnb3JudTNFYVRiYXFOMzhqdnNmbnAwTlJKV0pMQ0NIWlc3TmNVcjhndkg5WHBKZ3N5Y09HY0VmMktOM2RRSnRMMDgwX08wNXNpMlNvSXkwSmMyTGhrR3hWUmZlVnliNGpIeGY1T3ZuTEhsNjdkRXdKTHpPN3Jxc1JnVktidTFPcHJCZUpjTXBZNDVNaFZSSWUxWkEybzNrTVhkSW5YNGdhZ19YSEY5dktKZF9mRFhqcTZBbmFHYzlqTWh3?oc=5
+
+- UK's biggest telecom company Vodafone hit by cyberattack, around 25,000 people affected; company says: Ou - The Times of India
+  UK's biggest telecom company Vodafone hit by cyberattack, around 25
+  🔗 https://news.google.com/rss/articles/CBMivgJBVV95cUxOanl1QmNVWDF5TFkxT3NtaHRmV1h4bFZPOUJFVUJvUE5OaFJPQVl5NEY3dmFPOUFab3RUUzRmLXphTk1vV0JrRnVlbm5UaldmY0NqTFdZUTl3SEE2dEk2VlJKNmxINThoT2FkSmtGS3Q0WEZHWnpaWC1MYi1sckNXYlJQamQ0MkhJSzM0ekZhYTREemVCMUtlY1hObW9pY21aZXBwNHYydjVTM29qNnZBczF0UUhMQXVzNXhBQ0ZIV3BSTks2aVVBSFFKWDd0UXVTbG9VUWk3SVVpekd5aF9zWldhcHFqQnJGb2tDb0c3MFpiaUkzSEhhNE1mNDJ2dGwxdGtaY2dIcC1MWmFHTUQ3aUxoamxJYjNoMTF4X2w3WUJlbDhIZS01ckZUSTJRaEFBWXJhV3FzOGlTNTR0RVHSAcMCQVVfeXFMTXFhd2RDUm9XUkhJazFUUWhGOXZwWV95R1lzbmlrMVgzaF9Oc0JCSjdCRTVkUmNJMTBEZjV4dEtlRXhnOFFPM0NfdUUxM3RQWWNfMkFrN3B1OVJpQXhwbnlHdUV0Y1dka1pVVTcwYVlpSERvTWZVdTdYNGpmRFlVVUF5V0F6bnRjSEFta2x1ZWpIZjBjXzVNV3RsT2VDR1ZOaHpISTAtWTlqUXJFZE5ZTjZOMjI1SkpLMmRSek96dmdWQW53b0lNQ0VvOFJLeGlMeEFKQlI4djN1WDVaNkF5MjRRNmFfRjJ5TmRnckI5TkRkOVZSVG9WUjZtLUVVQUJvM2xXVHEwSzlCY2NRTm5IRXcwV25nUzVrQnNvbjFPd1lPdklNcXVkWTltYTl5T0VuTUlLX2lNX0tEU2NLMGFpUk1yUkk?oc=5
+
+- The Profit Report Card, India’s AI Epicentre & More…
+  Paytm and Meesho symbolised India’s cash-burning startup era. In 2026, both flipped the script.
+  🔗 https://inc42.com/buzz/the-profit-report-card-indias-ai-epicentre-more/
 
 - Indian Startup IPO Tracker 2026
   Dalal Street emerged as a founder’s paradise in 2025. 18 Indian startups listing on the bourses.
@@ -136,49 +160,25 @@
   The Ola group’s problems were visible well before December 16, when the company made the headlines for a loan default.
   🔗 https://inc42.com/features/ola-financial-troubles-are-coming-full-circle/
 
-- Now, Jio Payments Bank Hit By Alleged ₹3.6 Cr Cyber Fraud: Report
-  Jio Payments Bank has reportedly been hit by an alleged cyber fraud, involving an amount of ₹3.6 Cr. According to
-  🔗 https://inc42.com/buzz/now-jio-payments-bank-hit-by-alleged-%e2%82%b93-6-cr-cyber-fraud-report/
+- All eyes on India-Bangladesh border as Sheikh Hasina plans to return home today - The Indian Express
+  <ol><li><a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxPS0E2ajhyWU9EWGFYRHd5UVpzeTk3OW95TzBDOUhJRHZHdVhQTFZYM3FRR2VUZk9XZDlyZDZhSjFaMFhDSUxLTHdNY3daMk9qTk1VdU8ta20zQlVlbEtCS093UzI2dEw0T2
+  🔗 https://news.google.com/rss/articles/CBMivAFBVV95cUxPS0E2ajhyWU9EWGFYRHd5UVpzeTk3OW95TzBDOUhJRHZHdVhQTFZYM3FRR2VUZk9XZDlyZDZhSjFaMFhDSUxLTHdNY3daMk9qTk1VdU8ta20zQlVlbEtCS093UzI2dEw0T2ZrVEZ5QzJTUkViY0syN0VXMjl6dVhZRkE4MURiRHgwN0J6R0Y1YVE5NkFSS2psUWdMZ1l2Tm9CcmU0eVV1Znc0cm9yVmUzUWdZWkxRLWcwTXh2MdIBwwFBVV95cUxPaWo2YllVVUIyZDZwamFiMjQ0R05waUFBRU5SaW1kWXBEOF9BSG9tS25RR0NJMlE1NUpGcnJ0T3E2WjR1eXk2LVBqX1BRN0JyME5qcVN3cmc3RG4za0pocXhhNndQMW1yWlRaNGhRRWszT0F2bmJGREdFc1hXeFR2V2RyX2I5WUFmQi1xQmFGV2wtNHNOYWVmNWwyQ0swLW9vc0ZxZ0wyNkRjNFpWSWtqd1IwbnFvRHVvd0JhbS1HWm5rLWM?oc=5
 
-- UP BJP Leader Calls For 'Reservation-Free India', Gets A Rahul Gandhi Warning - NDTV
-  Up BJP Leader Calls For 'Reservation-Free
-  🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxNMXdfenRKNXg4WWtTc3dCZ285VjlKQUgtWjZXQnNtOVlQQkgyRzRDMktNUG9qUHdURXJwZTFRUXM3RUM3eWpScFJrcVE4UXQ2WjhsQ29PVndMVWdRb2gtTnBfN2xieTNabTlxOWFVZmFOV1Y3cE5wY25GSWdHclRqWHZaTUlwX2s2aFgtWUE1bDFMZjdURXViOW5YM1lHQXpCa3lOVXFDcFZTVzZpQ1RwcFN4cDJnd9IBvgFBVV95cUxPR1NUT0RDaWY1bnpVMVk0VFVsSTJBbjZNQ295YlZORnpld3ZlM2d6QzhJOTFXTWxZZTRuVW1WNUFpQ2hlb1V1UTAxRXBKeVRhbzdxQU93ZW16YVFWN2NCWDJiLS1xRUg5czJnNWI4NVVUX0tMeGN1UHI3M1NMUTB4ckxRNWFaZlRteWVoVTVRRDV0RWpUSWhGVWRTaWVEZG8zUmVyQ21GNG5iQkhIRDhPV19DbkE0UG9pQXVEVHpB?oc=5
+- Sooryavanshi, Siraj star as India complete 3-0 sweep of Sri Lanka, win 3rd T20I by 17 runs - DD News
+  Sooryavanshi, Siraj star as India complete 3-0 sweep
+  🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxQd0x2MXFsZm5Mcm5CaFVrVTJQLUZ6cWY1VTlseFNkXzlpTUUtTzRGbW1ENnI4MUp2UDg1RkNadzE5N29XSS1DX1Z4N2pxSTdNMExfNFJMcHFJbjcxTHoxOE9oSEpxZ25hMGFtX09XZ1FsVWFlSkExc2lwcFRYMHBRQ2lUdUs4TS1haXZCVEF4QXFmZFVUMVhuSFk2RnZQQmxLRURwem56ZmdwWC1ZX2E2ZUpJTjM?oc=5
 
-- Sheikh Hasina Return Live Updates: Hasina faces ‘immediate arrest’ if she returns to Bangladesh from India, Dhaka prosecutor says - The Indian Express
-  Sheikh Hasina faces ‘immediate arrest’ if she returns to Bangladesh from India
-  🔗 https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZVhCLTRheS01am5VMm1hRWViNTR0cGJ5WlpoMTFyUEs0cUpqWHluNVhzZTE3RFJvNmZxbXJwc0ZDWmJpVklQZlFXaDVTdDFEZFZjYjdrRVRKZlp0VnZMVmxIRjlIdGM2OC10SEQxOXl5OWg3VkFGV0ptSWdsa01GZWFTSE9hX180Z3pyb2hpT2J1RlhaZ0ptaWVUNzlFS29nakgxSGtUYmRaR3F5RUFKNk1XOE5mTG5fZFg0aUx0Mm9WUV9IclVURzBnLUtkV0NCWWtRYWRVM2U2S1JKdEluTGRhOXFvS2tkMEdURDYzekJmREEtQUVn0gH-AUFVX3lxTE00RnM3cXdUNVJ3d0g3aHVIX2tqNFVQSnFHV1NfRTFtNGpTdHhDZFBiWm1RZXZ5bkxnLU0xanFBeFR2UkEydXlGUm1LTW9DbHRPblVwWUV3bXhFRVFhNVhIejN2bk14Z3locmpVNXJfU0lnZlZYZlZiV0d4dXVBMlEyWlVlUUQ5ZkRXUjBtOFd5XzB4OVI4WEhDUFptb2stb2p2dkpuMWw4RW5jVVBRSVBWMDU1ZTc3OVpXejlYcGFvNlhmeHVGdkxIUUJuemRHM0lkWDJrSGhSRy0xT2lHeHl1V3Y3cjl4cHY2VkhYTERkTG5rTS1QekhqZ0ZVTkFB?oc=5
+- SBI, Axis, Bank Of India Among Banks Hit By Cyber Attacks: What's Going On? - NDTV
+  SBI, Axis, Bank Of India Among Banks Hit By
+  🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxNLWdrTTRlOHp2WWF5V0VDSkJqOC0tdDNBT3B0Y3ZLUzE4SG1qdmVCY25GYTdzQTUxU1FwV3oxbjJ4bmcza2ZoeUh3aU16U18zLUc0WTBianZRNE9NWUlYc0M3a3lMcF9DR09DNGtwc3luSUo4NTF1V2phMUZIdzYxNlNHQlhOaFZOUWF0LTZpMFEydGdNUWxlQUh1dXFldzQ4U1BQUG8tY3JzQmNkbWRTZkNzT3DSAbwBQVVfeXFMTXNiYTJGaGRhZnY1TzBqbjNrR1F6dGJIMU1RZm1FMEs0VlkxMXpVcC1ZYmNGdWxyYU9valRFSV9ZYjlydllwQnN1ei1SUlc4X1hYVGhWTjhBMzZLYldjWGg0U1V5YTUtSGhFU09zTk5mNEVUSVZTTGZnNkVtZ29uczdmUXZSNDJoYUhmdUlmSFo2VFpUb2t5bGJXRWF2NXNYNDI1TTRKQ0pmR192RWtWVGNEMjZEV1BKTndzLWY?oc=5
 
-- Sheikh Hasina to arrive in Kolkata on December 27, day ahead of planned return to Bangladesh - The Hindu
-  Sheikh Hasina to arrive in Kolkata on December 27, day
-  🔗 https://news.google.com/rss/articles/CBMixwFBVV95cUxPOG03WVZjT0JaWDR6OV9vQlBWbHNSa0s2cFpOa2FzQ1FPZ2JWQm5ncEJrNzBBNUE1cjhoY2xRMUpuajJEbmp2OG1vejNRSmxLc3Jsek1WSDRTS0FnSWV4cWVKXzRaVVRmTG1BODRhdlAzVmNSeG9MQ1g0dTlGVkVXVW1Ycjg4T0ctMmFyM3JwZzA1M3k0c3JnRmtORUxRMjVoRUxHalNHbjJkUFhUdDhqZjZ5cElsZlNWRFR3RjdoNDFQSHNFY09F0gHOAUFVX3lxTE9rcXZ6WXQ5cnNaUm1zSEpwODhjakh5bElPUWFPOURYMGZ6XzhGU2w0MGJhc3VPNkZtbU5EQ0U3RjZNeTdGSHRPSG9kbWF1ZUc5UTBVNVd6VFAzZWRnT19pV3YweXRHTkV0VXZXSEtxeWVxbndXV2dTNk9RRGExTHg1enpjSXJTemo5c2VzTGV4SUJ1VmREcWlRMGVXYnZRWnlGV1JWS2FRYnhxMzBibDk1UmNvcWZNR0Jxd05JRFRFVkpLTExqc2E3ZEZQeHVR?oc=5
+- Axis Bank reports cyber incident amid spate of attacks on Indian lenders - Business Standard
+  Axis Bank reports cyber incident amid spate of attacks on
+  🔗 https://news.google.com/rss/articles/CBMi2AFBVV95cUxNU3NfQlVQaENGQ2xWYXBfOHBoY3JYNnB6dW43eUtBenN2ZjluYlJzRThKQkktNjFxUGYwYk9QN1B4QUR6T0lSSFhjcU1wbkwyeHNxaFNFbEF3WldCNHpLLUxzNHVaTUx1aDhvNGs3SllaT2VmUkZWaWZtMFM2S1ZBOXE3Z0poZnZlWXAxUXRMY2VDOFBXVXl1ckJkYXFOWDJCRzJqUVlFS09yQmhfVHV1VlI4ZUJ4V2pTVUZpY3ItSGZtbDVTemt4UDg4Sm9vMnhobkxDYjBwb3rSAd4BQVVfeXFMTmd4UVhNanBWM3hJcGZ2bzV3bEI4emJwWEwxbHhnb3JudTNFYVRiYXFOMzhqdnNmbnAwTlJKV0pMQ0NIWlc3TmNVcjhndkg5WHBKZ3N5Y09HY0VmMktOM2RRSnRMMDgwX08wNXNpMlNvSXkwSmMyTGhrR3hWUmZlVnliNGpIeGY1T3ZuTEhsNjdkRXdKTHpPN3Jxc1JnVktidTFPcHJCZUpjTXBZNDVNaFZSSWUxWkEybzNrTVhkSW5YNGdhZ19YSEY5dktKZF9mRFhqcTZBbmFHYzlqTWh3?oc=5
 
-- Bengal Will Provide Security For Sheikh Hasina Up To 'Zero Point' If She Comes: Suvendu Adhikari - NDTV
-  Bengal Will Provide Security For Sheikh Hasina Up To 'Zero
-  🔗 https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTDdjTWx6ZzNva0ZuS3NkNm9jV1VKbUdYVTZkRENGRi1hQVdJaG9SOXdrWGI3M0lGYVZVU1lkZ2htcnJSYmY4bFFWYllMRllCZERMRkVDbENfSW5IYWRuQ0h0QTU2TWVzN2xGaTBGRzVqZ3BfSGM1aGJPMkNUbTF1UTEwWVl5SzhxOUl0WWRuNFdDQWlrU2VCaDlrY0Q4dExqd1FLNDZTV001eFNyLVpuOS1YLXVxSlphTzdRRzVmcEx3RWJYT3gtRl90R0V3enZ0VGw4eFZ30gHeAUFVX3lxTE9HQ195Vmp0Z0ZpRm1LcWtrYy1jUmp6VEJjVjdqQmF2QUNoOFh1ZVNyNkhLZFYxck81cG5vVm9QY3lBM2FRbURxNksxMFZYNmIxU3UwenNaYThoQzVPdVY2NWhjRzQ5dXV2NERiNGZUYXNSaE9Kb0R4UDBIZ2FBTGRIVXB5UGtrZmtWS0x5VFhwSlVrMXhIWWg1cXJkZmN6WG1FTWJnRTNpcnZZUDVZbjZYRzhCVnlWSHZDcEkxTnozRlRXOVVQcGpDNEZQVkRHZzZ1U1lsd256eXk1eExyUQ?oc=5
-
-- 2026: Protests, viral one-liners and cricket - what got India talking this year - BBC
-  CNN.com has compiled a list of the top
-  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE40OTZ3TndleVZTMm12RGJodFNCNnYydmNVX29xVTZMNHR0WTZxcGZ1bndRNElfcHlFa0h2bjdjakI5OWIyaDQyRU1YTld2elkyeFNVVUlkWUtRblk?oc=5
-
-- UP BJP Leader Calls For 'Reservation-Free India', Gets A Rahul Gandhi Warning - NDTV
-  Up BJP Leader Calls For 'Reservation-Free
-  🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxNMXdfenRKNXg4WWtTc3dCZ285VjlKQUgtWjZXQnNtOVlQQkgyRzRDMktNUG9qUHdURXJwZTFRUXM3RUM3eWpScFJrcVE4UXQ2WjhsQ29PVndMVWdRb2gtTnBfN2xieTNabTlxOWFVZmFOV1Y3cE5wY25GSWdHclRqWHZaTUlwX2s2aFgtWUE1bDFMZjdURXViOW5YM1lHQXpCa3lOVXFDcFZTVzZpQ1RwcFN4cDJnd9IBvgFBVV95cUxPR1NUT0RDaWY1bnpVMVk0VFVsSTJBbjZNQ295YlZORnpld3ZlM2d6QzhJOTFXTWxZZTRuVW1WNUFpQ2hlb1V1UTAxRXBKeVRhbzdxQU93ZW16YVFWN2NCWDJiLS1xRUg5czJnNWI4NVVUX0tMeGN1UHI3M1NMUTB4ckxRNWFaZlRteWVoVTVRRDV0RWpUSWhGVWRTaWVEZG8zUmVyQ21GNG5iQkhIRDhPV19DbkE0UG9pQXVEVHpB?oc=5
-
-- Sheikh Hasina Return Live Updates: Hasina faces ‘immediate arrest’ if she returns to Bangladesh from India, Dhaka prosecutor says - The Indian Express
-  Sheikh Hasina faces ‘immediate arrest’ if she returns to Bangladesh from India
-  🔗 https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZVhCLTRheS01am5VMm1hRWViNTR0cGJ5WlpoMTFyUEs0cUpqWHluNVhzZTE3RFJvNmZxbXJwc0ZDWmJpVklQZlFXaDVTdDFEZFZjYjdrRVRKZlp0VnZMVmxIRjlIdGM2OC10SEQxOXl5OWg3VkFGV0ptSWdsa01GZWFTSE9hX180Z3pyb2hpT2J1RlhaZ0ptaWVUNzlFS29nakgxSGtUYmRaR3F5RUFKNk1XOE5mTG5fZFg0aUx0Mm9WUV9IclVURzBnLUtkV0NCWWtRYWRVM2U2S1JKdEluTGRhOXFvS2tkMEdURDYzekJmREEtQUVn0gH-AUFVX3lxTE00RnM3cXdUNVJ3d0g3aHVIX2tqNFVQSnFHV1NfRTFtNGpTdHhDZFBiWm1RZXZ5bkxnLU0xanFBeFR2UkEydXlGUm1LTW9DbHRPblVwWUV3bXhFRVFhNVhIejN2bk14Z3locmpVNXJfU0lnZlZYZlZiV0d4dXVBMlEyWlVlUUQ5ZkRXUjBtOFd5XzB4OVI4WEhDUFptb2stb2p2dkpuMWw4RW5jVVBRSVBWMDU1ZTc3OVpXejlYcGFvNlhmeHVGdkxIUUJuemRHM0lkWDJrSGhSRy0xT2lHeHl1V3Y3cjl4cHY2VkhYTERkTG5rTS1QekhqZ0ZVTkFB?oc=5
-
-- Sheikh Hasina to arrive in Kolkata on December 27, day ahead of planned return to Bangladesh - The Hindu
-  Sheikh Hasina to arrive in Kolkata on December 27, day
-  🔗 https://news.google.com/rss/articles/CBMixwFBVV95cUxPOG03WVZjT0JaWDR6OV9vQlBWbHNSa0s2cFpOa2FzQ1FPZ2JWQm5ncEJrNzBBNUE1cjhoY2xRMUpuajJEbmp2OG1vejNRSmxLc3Jsek1WSDRTS0FnSWV4cWVKXzRaVVRmTG1BODRhdlAzVmNSeG9MQ1g0dTlGVkVXVW1Ycjg4T0ctMmFyM3JwZzA1M3k0c3JnRmtORUxRMjVoRUxHalNHbjJkUFhUdDhqZjZ5cElsZlNWRFR3RjdoNDFQSHNFY09F0gHOAUFVX3lxTE9rcXZ6WXQ5cnNaUm1zSEpwODhjakh5bElPUWFPOURYMGZ6XzhGU2w0MGJhc3VPNkZtbU5EQ0U3RjZNeTdGSHRPSG9kbWF1ZUc5UTBVNVd6VFAzZWRnT19pV3YweXRHTkV0VXZXSEtxeWVxbndXV2dTNk9RRGExTHg1enpjSXJTemo5c2VzTGV4SUJ1VmREcWlRMGVXYnZRWnlGV1JWS2FRYnhxMzBibDk1UmNvcWZNR0Jxd05JRFRFVkpLTExqc2E3ZEZQeHVR?oc=5
-
-- Bengal Will Provide Security For Sheikh Hasina Up To 'Zero Point' If She Comes: Suvendu Adhikari - NDTV
-  Bengal Will Provide Security For Sheikh Hasina Up To 'Zero
-  🔗 https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTDdjTWx6ZzNva0ZuS3NkNm9jV1VKbUdYVTZkRENGRi1hQVdJaG9SOXdrWGI3M0lGYVZVU1lkZ2htcnJSYmY4bFFWYllMRllCZERMRkVDbENfSW5IYWRuQ0h0QTU2TWVzN2xGaTBGRzVqZ3BfSGM1aGJPMkNUbTF1UTEwWVl5SzhxOUl0WWRuNFdDQWlrU2VCaDlrY0Q4dExqd1FLNDZTV001eFNyLVpuOS1YLXVxSlphTzdRRzVmcEx3RWJYT3gtRl90R0V3enZ0VGw4eFZ30gHeAUFVX3lxTE9HQ195Vmp0Z0ZpRm1LcWtrYy1jUmp6VEJjVjdqQmF2QUNoOFh1ZVNyNkhLZFYxck81cG5vVm9QY3lBM2FRbURxNksxMFZYNmIxU3UwenNaYThoQzVPdVY2NWhjRzQ5dXV2NERiNGZUYXNSaE9Kb0R4UDBIZ2FBTGRIVXB5UGtrZmtWS0x5VFhwSlVrMXhIWWg1cXJkZmN6WG1FTWJnRTNpcnZZUDVZbjZYRzhCVnlWSHZDcEkxTnozRlRXOVVQcGpDNEZQVkRHZzZ1U1lsd256eXk1eExyUQ?oc=5
-
-- 2026: Protests, viral one-liners and cricket - what got India talking this year - BBC
-  CNN.com has compiled a list of the top
-  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE40OTZ3TndleVZTMm12RGJodFNCNnYydmNVX29xVTZMNHR0WTZxcGZ1bndRNElfcHlFa0h2bjdjakI5OWIyaDQyRU1YTld2elkyeFNVVUlkWUtRblk?oc=5
+- UK's biggest telecom company Vodafone hit by cyberattack, around 25,000 people affected; company says: Ou - The Times of India
+  UK's biggest telecom company Vodafone hit by cyberattack, around 25
+  🔗 https://news.google.com/rss/articles/CBMivgJBVV95cUxOanl1QmNVWDF5TFkxT3NtaHRmV1h4bFZPOUJFVUJvUE5OaFJPQVl5NEY3dmFPOUFab3RUUzRmLXphTk1vV0JrRnVlbm5UaldmY0NqTFdZUTl3SEE2dEk2VlJKNmxINThoT2FkSmtGS3Q0WEZHWnpaWC1MYi1sckNXYlJQamQ0MkhJSzM0ekZhYTREemVCMUtlY1hObW9pY21aZXBwNHYydjVTM29qNnZBczF0UUhMQXVzNXhBQ0ZIV3BSTks2aVVBSFFKWDd0UXVTbG9VUWk3SVVpekd5aF9zWldhcHFqQnJGb2tDb0c3MFpiaUkzSEhhNE1mNDJ2dGwxdGtaY2dIcC1MWmFHTUQ3aUxoamxJYjNoMTF4X2w3WUJlbDhIZS01ckZUSTJRaEFBWXJhV3FzOGlTNTR0RVHSAcMCQVVfeXFMTXFhd2RDUm9XUkhJazFUUWhGOXZwWV95R1lzbmlrMVgzaF9Oc0JCSjdCRTVkUmNJMTBEZjV4dEtlRXhnOFFPM0NfdUUxM3RQWWNfMkFrN3B1OVJpQXhwbnlHdUV0Y1dka1pVVTcwYVlpSERvTWZVdTdYNGpmRFlVVUF5V0F6bnRjSEFta2x1ZWpIZjBjXzVNV3RsT2VDR1ZOaHpISTAtWTlqUXJFZE5ZTjZOMjI1SkpLMmRSek96dmdWQW53b0lNQ0VvOFJLeGlMeEFKQlI4djN1WDVaNkF5MjRRNmFfRjJ5TmRnckI5TkRkOVZSVG9WUjZtLUVVQUJvM2xXVHEwSzlCY2NRTm5IRXcwV25nUzVrQnNvbjFPd1lPdklNcXVkWTltYTl5T0VuTUlLX2lNX0tEU2NLMGFpUk1yUkk?oc=5
 
 - Buy HDFC Bank; target of Rs 1,850: ICICI Securities
   ICICI Securities is bullish on HDFC Bank has recommended buy rating on the stock with a target price of Rs 1,850.
@@ -209,4 +209,4 @@
   🔗 https://www.moneycontrol.com/news/technology/india-travel-trends-search-for-spiritual-destinations-surges-97-delhi-scores-highinquiries_17530161.html
 
 
-_Last updated: 2026-12-27 21:52:23 UTC_
+_Last updated: 2026-12-28 04:24:05 UTC_
