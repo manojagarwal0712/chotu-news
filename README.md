@@ -1,224 +1,224 @@
 # 📰 Daily News Summaries
 
-- Sheikh Hasina Return Live Updates: "Will Again Try To Go Back To My Country": Sheikh Hasina To Stay In India - NDTV
-  <ol><li><a href="https://news.google.com/rss/articles/CBMizgFBVV95cUxNc1BxM1g1dFF0cDVvZENEZ2Q5UUhtZjJXaVZYWHRRcy1YZkFzWnN0RlFDMU5rMThqSmZlbjBtMnBzQlVudmlycFlZR0FJQUJlSmFnMW9hTTBnbWhkWEgtcXZuVHRETGlxMz
-  🔗 https://news.google.com/rss/articles/CBMizgFBVV95cUxNc1BxM1g1dFF0cDVvZENEZ2Q5UUhtZjJXaVZYWHRRcy1YZkFzWnN0RlFDMU5rMThqSmZlbjBtMnBzQlVudmlycFlZR0FJQUJlSmFnMW9hTTBnbWhkWEgtcXZuVHRETGlxMzNiNm4xenUwV3FsQWZlNVN1OHBwdGJuTXp2TmJDTWxMTElCb0dpSXN1VGY3MG9lUUdDbElrbzQzNDB5R2xIalAwQVQ5SzE4MEFGUENoY1RkQzRnc3FXdjZVMjBJOG5ZZy13MnNwQdIB1gFBVV95cUxPVk16ZVVhSjFCUUs2YUNGZTVBNWdFM05jT3FJY0V5d1JrR1dYNUh0UUg4UWwxYXBJUXhBeWRnTDlidTFZdUlrYmFyelRPYmVaRGNWazlwd3JlLXZRV0ptbFVqVGk0MVpTVWpuVmZtRlJId0dQRnZWZmFYdzFZLVRrbGRSb2JPWkhaMFI5aGJzakM0dnVjNkkwUHNuZjhKc3Y0bmw1Q3kwN1NoM1BuYWNvN0lGT2VSSjNNYlEtLVZxQmVFbnNidWJ0bnc3YmVoU3lZS2ZTVC1R?oc=5
-
-- India's Housing Sales Are Falling. Is China Showing What Comes Next? - NDTV
-  India's Housing Sales Are Falling. Is China
-  🔗 https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaFNoNmFrRHJ3UVJaejFrVTZyTDhFQzRzQkNlU2FaN3BuS195TWN3STNSZ1Z1R3NYZGh1RUVLNHZkMG9iNkg4YXNlcGVzN1RIWElkN1ZpRU5RSmpoRk9SV3BhSVVUZEdYei12dkdkT0JuRXlVWmNiRHNyMWlZeHIwQkJzZVRpN2JCUEZzSlRxTU1YZU5Ed0JLNVpPbi16NDBKQUZDa2FXTHhqeFltUUZrd1JGSnhxUU9WMDNnUV9aLTJEZ9IBygFBVV95cUxONGpEUThPNjNadDUzajhFTUVpTU5teFNWUlYwbHZ1Rjh0NXZ3WS1pOU9ma0MwWXlYVk82ZEJkaTNOWk40dU1Ndm9raEVPel9jRDJEYm54WVdQLURKYnExOVJ2OHg1UTg1Z3NnUFlhc1VWX1h2ZEZSaUhpQmlkaFBjX1REa0x1TDJ1UHQ1RFZLM2hkMHF1alVxeWhweUVvc0cwQUlyQjB2WE5xakhUeUF3M1hjN3hiX1k3NGFoeElNUFpBb2tGT2FzZ0hB?oc=5
-
-- India calls for respect for sovereignty and territorial integrity, condemns terrorism in all its forms - News On AIR
-  India calls for respect for sovereignty and territorial integrity, condemns terrorism.
-  🔗 https://news.google.com/rss/articles/CBMipgFBVV95cUxQWVlKeE96VWJsdEZicXVtWl9uamJodXd5S1czejlJMkpJNTlOZW9pMlNmVkRabHBXTEZ4OFJDZ0xjVmN0M1F2X242OWwxbExMZ0hyWlFHdlhFMjNGcm53ZVQxMmM1cU1ZSnM5bkNueDZZT0kxdlNsNF85MlhFZHRMcmVDbmhFS20yTFczR0VHUXF0c3V3dUNtNC10N2xucUJaZjgyWVJB?oc=5
-
-- India Strongly Condemns Terrorist Attack in Chad, Calls for Concerted International Action - DD News
-  India Strongly Condemns Terrorist Attack in Chad
-  🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxQaG4zN29LRnNqUnR2MHdIVVo2VkUwdHJBMFYzbDdnaEdxTEFIcGhoOFdUZ2k0dHliNXltNmVKODhoWUhlTUVFaVF4YU5jb1hHRERtMGZGMDhVajV0cTNvNEpqWWgxN3NuSGo2QThNb1RNcGR3bTRHQnhoUGpvNWMwNTdrMHBYUjQzSHNUcXRDMjZTcU1NWW1HT2hmWmJ0NXUxVFU1MUhZbDYyT0FxTk1HZTN3WVJhZw?oc=5
-
-- Adalat AI, Nyaay AI: Indian courts have more than 50 million pending cases - can AI help? - BBC
-  Adalat AI, Nyaay AI: Indian courts have more than
-  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE02dnczQ081Zi1vOUJoVXdFZVRzTGRQWm9JNzRLc29lZG80amRBSlhhSkNKSDM5VmlmbnVKVGstaUE2M1drWm50NlViSmJlcVJZS0xlMm4wU21faE0?oc=5
-
-- If AI is so good, why is no one using it? | Eduardo Porter - The Guardian
-  If AI is so good, why is no one using it?
-  🔗 https://news.google.com/rss/articles/CBMiigFBVV95cUxOTTFjMzhDeDNoTnhPVmU3SlBiZWpEejc1MGFrQTI4dkszN0FoeHJHbEhLYUJBWFpaN1pmTEdreWNfVENKLWdhZE9Ta1NodkpZZlp0dnhycWRuN2dsREZlSm9ucWFNOGVuSUEzRGd3eXI4Tkp4ek15WTh0bl9SRlZ4THkwejJjX1BIRWc?oc=5
-
-- The Most Innovative Tech Released in 2026 - Esquire
-  The Most Innovative Tech
-  🔗 https://news.google.com/rss/articles/CBMie0FVX3lxTFBIdlR5YUh1UFM5UHNsUlFFTm1VbnU3c196WU4zbWZtVUkyU1UxWTNHbXJPS2g0cFgyZjR3RVpJMDFTU1VWYzhVUkRISGs3WVpHU0VaQkVSc0txb0VTNGNsdGFubWkyeTZyQW9yYUltOHF1ajJvZW9KQTZxdw?oc=5
-
-- Singapore becomes first country to charge Megaspeed in Nvidia chip scandal - BBC
-  Singapore becomes first country to charge Megas
-  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxY3ZyNURDQkdTbE9ZYU1aRWVvdXZRYkg1UjJ6ejJkSGxDYklzX3JYTmxib0FnV3JCc1VvakpOY2ROWnZ1dTZZMk9iZktTNFBSaGtpY19Sbk02OGM?oc=5
-
-- The best of Finshots 2026: AI and technology - Finshots
-  The best of Finshots
-  🔗 https://news.google.com/rss/articles/CBMifEFVX3lxTE1VZXhnLWwydk1USE5fLXg3TU1IZ1Z0eHJ0WV9DakRicmI1U0xXdlZXRUcxTHM1WFFUbFNseG5aRVpYNTIzajdEY3pKTXpfUjZHelkyUUVoV2JobmxHdjdQOHlaNElwVjdsNW81X0E5QTd6YURUYWs1b05yLVU?oc=5
-
-- CMO Chronicles: Newgen’s Runki Goswami on Brand, Trust and Making Technology Matter - Express Computer
-  Newgen's Runki Goswami on Brand
-  🔗 https://news.google.com/rss/articles/CBMizwFBVV95cUxQVzE0LVFGR0N3cVptOWpQV2wzN043MWppbmo2Zktfa0ZqREdyWk8tTldubHhLNXM4SVVZdWVGRDYtbWoxWWZ5dEVFTVZUMEJDTzRBc2lHSXVORmhuQ0ZUVUotX0U0RXQzWWtIQ243ZXdlSk5aRVdWU2ctLXVFUzRhcVMzSWp1YVRSeWxTUTZ1V0liME8zdXJpbWpCZUdRWGdsaUVEbFNQS0pqLTF1QllVR0ZaRTFMU1U4ai1LYS1FbDlsU1BsNHFqSkRDbk1iQzA?oc=5
-
-- ‘Absolutely unwarranted’: IIFL’s Nirmal Jain slams tax notice
-  IIFL Finance says it will not provision for a tax notice alleging borrowers’ cash repayments were split to evade the  ₹2 lakh limit. The company cites records for
-  🔗 https://www.livemint.com/companies/news/absolutely-unwarranted-iifl-nirmal-jain-slams-tax-notice-11798466269397.html
-
-- Nikhil Kamath raises ‘fake’ product concerns on Amazon, says consumers may prefer buying directly from brands
-  Independent brands with a personality, a story and a connection with consumers are increasingly gaining preference
-  🔗 https://www.livemint.com/companies/news/nikhil-kamath-raises-fake-product-concerns-on-amazon-says-consumers-may-prefer-buying-directly-from-brands-11798468925276.html
-
-- Tata Trusts given January 15 deadline to end feud as Tata Sons AGM, Chandrasekaran’s term and IPO hang in the balance
-  The deadline raises the stakes for Tata Sons as the internal tussle at the trusts leaves the holding
-  🔗 https://www.livemint.com/companies/news/tata-trusts-given-january-15-deadline-to-end-feud-as-tata-sons-agm-chandrasekaran-s-term-and-ipo-hang-in-balance-11798468484301.html
-
-- 'Time to bet on local again': Zerodha's Nikhil Kamath on why buyers may ditch Amazon, Flipkart for independent brands
-  Independent local brands could gain ground over Amazon and Flipkart as consumers seek
-  🔗 https://www.livemint.com/companies/news/time-to-bet-on-local-again-zerodhas-nikhil-kamath-on-why-buyers-may-ditch-amazon-flipkart-for-independent-brands-11798460578492.html
-
-- How YourNest is building an anti-hype deeptech portfolio around chips, energy and factories
-  YourNest plans to invest most of its  ₹1,500 crore fourth fund in chips, clean energy,
-  🔗 https://www.livemint.com/companies/how-yournest-is-building-an-anti-hype-deeptech-portfolio-around-chips-energy-and-factories-11798447880315.html
-
-- Share buyback: Vedanta Aluminium stock in focus, record date tomorrow; VAML gets Govt's 5-star export house status
-  Vedanta Aluminium Metal has fixed the share buyback price at  ₹425 apiece. The company will rep
-  🔗 https://www.livemint.com/market/stock-market-news/share-buyback-vedanta-aluminium-stock-in-focus-record-date-tomorrow-vaml-gets-govts-5-star-export-house-status-11798469013965.html
-
-- Indian Oil dividend 2026 record date soon: Check amount, stock returns, deadline to buy share for eligibility
-  Indian Oil Corporation set December 30, 2026, as the record date for its interim dividend of  ₹3 per share. Investors must buy shares
-  🔗 https://www.livemint.com/market/stock-market-news/indian-oil-dividend-2026-record-date-soon-check-amount-stock-returns-deadline-to-buy-share-for-eligibility-11798468592533.html
-
-- 1,600% rally in 6 years! Multibagger small-cap defence stock to be in focus after securing  ₹375-crore order
-  Premier Explosives received a  ₹375 crore Ministry of Defence order for countermeasures. The order adds to recent domestic and export
-  🔗 https://www.livemint.com/market/stock-market-news/1600-rally-in-6-years-multibagger-small-cap-defence-stock-to-be-in-focus-after-securing-rs-375-crore-order-11798465002765.html
-
-- How are billionaires playing the AI boom in 2027? UBS survey reveals where the super-rich are investing
-  The world's richest investors want a piece of the AI boom but are becoming cautious. Here's where billionaires
-  🔗 https://www.livemint.com/market/how-are-billionaires-playing-the-ai-boom-in-2027-ubs-survey-reveals-where-the-super-rich-are-investing-11798463198356.html
-
-- IRCTC dividend 2026: Railway PSU declares highest-ever payout of  ₹6 since stock split; record date, payment date fixed
-  IRCTC has fixed January 1, 2027 as the record date for dividend payment.
-  🔗 https://www.livemint.com/market/stock-market-news/irctc-dividend-2026-railway-psu-declares-highest-ever-payout-of-rs-6-since-stock-split-record-date-payment-date-fixed-11798462345464.html
-
-- CM Naidu unveils AI Living Labs to boost tech skills, innovation in Andhra
-   CM Naidu unveils AI Living
-  🔗 https://www.livemint.com/technology/cm-naidu-unveils-ai-living-labs-to-boost-tech-skills-innovation-in-andhra-11798469607731.html
-
-- Vivo Y32 5G launched in India with 8,000mAh battery, 120Hz display: Check price and specifications
-  Vivo Y32 5G has launched in India with an 8,000mAh battery, a Snapdragon 4 Gen 2 processor, a 120Hz display and a 50-megapixel primary
-  🔗 https://www.livemint.com/technology/gadgets/vivo-y32-5g-launched-in-india-with-8-000mah-battery-120hz-display-check-price-and-specifications-11798455749223.html
-
-- 2,355 GPS spoofing incidents reported by 6 UK airlines across Europe; is Russia behind the disruption?
-  GPS spoofing is a type of satellite interference in which false signals are sent to mislead an aircraft's navigation
-  🔗 https://www.livemint.com/technology/2355-gps-spoofing-incidents-reported-by-6-uk-airlines-across-europe-is-russia-behind-the-disruption-11798453631691.html
-
-- FM Nirmala Sitharaman warns of growing digital loan fraud, says AI and darknet are making it harder for govt to contain
-  Finance Minister Nirmala Sitharaman said the RBI has revoked the certificates of registration of eight non-banking financial companies.
-  🔗 https://www.livemint.com/technology/fm-nirmala-sitharaman-warns-of-growing-digital-loan-fraud-says-ai-and-darknet-are-making-it-harder-for-govt-to-contain-11798451843924.html
-
-- Global banks focusing tech resources on cyber defenses as AI fuels hacking threats
-  Global banks focusing tech resources on cyber defenses
-  🔗 https://www.livemint.com/technology/global-banks-focusing-tech-resources-on-cyber-defenses-as-ai-fuels-hacking-threats-11798455700679.html
-
-- Stock market today: Dow, S&P 500, Nasdaq slip following US strike on Cuba - Yahoo Finance
-  The Dow, S&amp;P 500, Nasdaq slip following US strike on Cuba. Semiconductor names extend losses.
-  🔗 https://news.google.com/rss/articles/CBMivgFBVV95cUxOTW40eXcxOEdQU3k3dnU0TUYwTWhxeW9VU25WdS1xTGx6RzBhNE5BNWM0cnNUNjVnRG1iSjh2Qy1SWE1ld0NGNTFhSjRkRFprYXdLYUJxRzNibGo0MVBKZHJPMjQ1UkJPdVZ5OHFfdWVDUFdRQWMyVkh3RUpiNlhuTW56MEZrMzBwazV4R3JUbmhGU1RVN2ZlVWRJR2hQcklVa0xURWU3bzNFYTdvdkI5Tnl4WHZaeTdHMnE5d3BR?oc=5
-
-- Market Open: December 28, 2026 - CNBC
-  Market Open:
-  🔗 https://news.google.com/rss/articles/CBMie0FVX3lxTE0zVlpxdlV2M0dwTGI4a3diOUJvUE9rN0YxS1BVX3VqOElkZkVNU3dxX200ZHVFajhZd25XdjZYT1hzRXhjWDhWeDlmZXhuSDcyWHFieGQxelJoVlc1bVg3VjlQTTdXRkg1d19GNlVteWNlTUJBU1BaRHljMA?oc=5
-
-- Gold’s volatile year wreaks havoc on India’s $100bn bullion loan market - Financial Times
-  Gold’s volatile year wreaks havoc on
-  🔗 https://news.google.com/rss/articles/CBMihAFBVV95cUxPVS1mMzliTXplZGY3T0VEUy1rMHBXbnB6OTVwM2JnaWQ0aHJNMWtRbUhqdDBNWEVNWmFuLUFYWVdheTlxRFdXUGNabmJ5eHNQWjZoUDh3ekxCazU1YUpRQ2dkMDdTSkZBazhmUXNxdkJRVFU4T3lpdU5BdFBNMFJFVEVtbXA?oc=5
-
-- Goldman CEO Told PE to Stop Blaming the Market and Sell Already - Bloomberg.com
-  Goldman CEO Told PE to Stop Blaming
-  🔗 https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVnlyZ0xLQnFmUzBtTEJNVGF6R3duNUxBUWlqcGp4ZDg1ZUFMMXhiRWFZQ1M2bl92bV95Ny0tdkJLLThlaElkemo0aDBZQnZlZXlPal82ZjBoU1lYcjJSSmJST1RTTFJ5Q0h4dVh5VHR5MmtnTTBwSlN1dVMxU2lRWFAydFpwRVNaS09mOTN4bUVLU1NMSnd4X3BOUnh3Y3c5NzBub2M2alBpU25GMS1EbFlMWWYtS3c2aW5NQm5mejF3dw?oc=5
-
-- 12 Predictions for Global Energy Markets in 2027 - Crude Oil Prices Today | OilPrice.com
-  12 Predictions for Global Energy Markets in 2027.
-  🔗 https://news.google.com/rss/articles/CBMinAFBVV95cUxNeDVHM1VzQkJRM18zN3ZoTGdaUDROZUF4Vlh3M3RiVTg0aWRaVmROYVVUZUdaZlFPSEMzMkQxWEQwZU9KbG1hUW9sTDNrRzVDS3JyYVBXbGRaMThSZHp2MU8tV3owV2JWanpiYnNZeWE0WmRUSUxjRmNIUE9BUlltUUZsMG5Ibm9NbXBELVFsX0lNdlR1MVdZb1dHOWfSAaIBQVVfeXFMT3Zxb19oczVXcjJLZTZNbkFWUW81TkVnSm83eXdvQ2tZaG5abTBVZVpPN1Z4Z2czY3c4WlM0bkV6VU9jRGc5cVhwRUkxNHNvZUp3ZDRQTWhqZEdoekVJUWo4dmdEdThKelhfUzdzWE8xU3pUcTZMVnJ2bVg3MzRlWXNTQVRpWUtWX3M0Ry1sY2pZby14dkxwOFhFckFsbnJzUEx3?oc=5
-
-- Contra funds: Smart contrarian bet or value trap? 6 things to know
-   Contra funds invest in stocks and sectors shunned by the market, betting on a recovery. Understand their strategy, risks
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/contra-funds-smart-contrarian-bet-or-value-trap-6-things-to-know/slideshow/137113921.cms
-
-- India bonds hemmed in by oil risks, cash crunch
-  The 2036 bond yield was 7.2736%, following a six-basis-point weekly rise in the 10-year yield. Investors awaited state borrowing and Treasury bill schedules amid supply concerns.
-  🔗 https://economictimes.indiatimes.com/markets/bonds/india-bonds-hemmed-in-by-oil-risks-cash-crunch/articleshow/137111981.cms
-
-- From Apple to Nvidia: How MagSeven companies fared in 2026
-  Apple led the Magnificent Seven stocks in 2026 with a nearly 28% gain. Nvidia was the biggest lagg
-  🔗 https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/from-apple-to-nvidia-how-magseven-companies-fared-in-2026/slideshow/137111954.cms
-
-- Dalal Street bets big on cybersecurity. But is the rally running ahead of reality?
+- Northeast Frontier Railway’s first crorepati ticket checker: Meet Harjyoti Baishya, who collected Rs 1.14 crore in fines
   
-  🔗 https://economictimes.indiatimes.com/markets/stocks/dalal-street-bets-big-on-cybersecurity-but-is-the-rally-running-ahead-of-reality/videoshow/137111732.cms
+  🔗 https://indianexpress.com/article/india/northeast-frontier-railway-first-crorepati-tte-harjyoti-baishya-11025880/
 
-- US Stock Market Live Updates: US stocks fall as China chip curbs hit semiconductor shares, Cuba tensions weigh
+- Militants from Myanmar may have killed seven Nagas, Manipur deputy CM says
   
-  🔗 https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-ai-trade-nvidia-china-chip-curbs-cuba-strike-december-28-2026/liveblog/137112103.cms
+  🔗 https://indianexpress.com/article/india/manipur-naga-killings-kamjong-ambush-losii-dikho-myanmar-border-assembly-elections-11025887/
 
-- Sheikh Hasina Return Live Updates: "Will Again Try To Go Back To My Country": Sheikh Hasina To Stay In India - NDTV
-  <ol><li><a href="https://news.google.com/rss/articles/CBMizgFBVV95cUxNc1BxM1g1dFF0cDVvZENEZ2Q5UUhtZjJXaVZYWHRRcy1YZkFzWnN0RlFDMU5rMThqSmZlbjBtMnBzQlVudmlycFlZR0FJQUJlSmFnMW9hTTBnbWhkWEgtcXZuVHRETGlxMz
-  🔗 https://news.google.com/rss/articles/CBMizgFBVV95cUxNc1BxM1g1dFF0cDVvZENEZ2Q5UUhtZjJXaVZYWHRRcy1YZkFzWnN0RlFDMU5rMThqSmZlbjBtMnBzQlVudmlycFlZR0FJQUJlSmFnMW9hTTBnbWhkWEgtcXZuVHRETGlxMzNiNm4xenUwV3FsQWZlNVN1OHBwdGJuTXp2TmJDTWxMTElCb0dpSXN1VGY3MG9lUUdDbElrbzQzNDB5R2xIalAwQVQ5SzE4MEFGUENoY1RkQzRnc3FXdjZVMjBJOG5ZZy13MnNwQdIB1gFBVV95cUxPVk16ZVVhSjFCUUs2YUNGZTVBNWdFM05jT3FJY0V5d1JrR1dYNUh0UUg4UWwxYXBJUXhBeWRnTDlidTFZdUlrYmFyelRPYmVaRGNWazlwd3JlLXZRV0ptbFVqVGk0MVpTVWpuVmZtRlJId0dQRnZWZmFYdzFZLVRrbGRSb2JPWkhaMFI5aGJzakM0dnVjNkkwUHNuZjhKc3Y0bmw1Q3kwN1NoM1BuYWNvN0lGT2VSSjNNYlEtLVZxQmVFbnNidWJ0bnc3YmVoU3lZS2ZTVC1R?oc=5
+- 23 killed as heavy snowfall disrupts life in J&K, Himachal Pradesh
+  
+  🔗 https://indianexpress.com/article/india/jammu-kashmir-himachal-pradesh-snowfall-deaths-sonamarg-avalanche-roads-blocked-11025719/
 
-- India's Housing Sales Are Falling. Is China Showing What Comes Next? - NDTV
-  India's Housing Sales Are Falling. Is China
-  🔗 https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaFNoNmFrRHJ3UVJaejFrVTZyTDhFQzRzQkNlU2FaN3BuS195TWN3STNSZ1Z1R3NYZGh1RUVLNHZkMG9iNkg4YXNlcGVzN1RIWElkN1ZpRU5RSmpoRk9SV3BhSVVUZEdYei12dkdkT0JuRXlVWmNiRHNyMWlZeHIwQkJzZVRpN2JCUEZzSlRxTU1YZU5Ed0JLNVpPbi16NDBKQUZDa2FXTHhqeFltUUZrd1JGSnhxUU9WMDNnUV9aLTJEZ9IBygFBVV95cUxONGpEUThPNjNadDUzajhFTUVpTU5teFNWUlYwbHZ1Rjh0NXZ3WS1pOU9ma0MwWXlYVk82ZEJkaTNOWk40dU1Ndm9raEVPel9jRDJEYm54WVdQLURKYnExOVJ2OHg1UTg1Z3NnUFlhc1VWX1h2ZEZSaUhpQmlkaFBjX1REa0x1TDJ1UHQ1RFZLM2hkMHF1alVxeWhweUVvc0cwQUlyQjB2WE5xakhUeUF3M1hjN3hiX1k3NGFoeElNUFpBb2tGT2FzZ0hB?oc=5
+- 13-storey hub, skywalk, upgraded subways: Howrah station area set for Rs 300-crore makeover
+  
+  🔗 https://indianexpress.com/article/india/howrah-station-area-makeover-skywalk-13-storey-hub-11025846/
 
-- India calls for respect for sovereignty and territorial integrity, condemns terrorism in all its forms - News On AIR
-  India calls for respect for sovereignty and territorial integrity, condemns terrorism.
-  🔗 https://news.google.com/rss/articles/CBMipgFBVV95cUxQWVlKeE96VWJsdEZicXVtWl9uamJodXd5S1czejlJMkpJNTlOZW9pMlNmVkRabHBXTEZ4OFJDZ0xjVmN0M1F2X242OWwxbExMZ0hyWlFHdlhFMjNGcm53ZVQxMmM1cU1ZSnM5bkNueDZZT0kxdlNsNF85MlhFZHRMcmVDbmhFS20yTFczR0VHUXF0c3V3dUNtNC10N2xucUJaZjgyWVJB?oc=5
+- From waiter to fireman, maverick IAS officer from Keralam now dons director’s hat
+  
+  🔗 https://indianexpress.com/article/india/ias-officer-asish-das-manipur-joint-secretary-malayalam-movie-knot-director-11025788/
 
-- India Strongly Condemns Terrorist Attack in Chad, Calls for Concerted International Action - DD News
-  India Strongly Condemns Terrorist Attack in Chad
-  🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxQaG4zN29LRnNqUnR2MHdIVVo2VkUwdHJBMFYzbDdnaEdxTEFIcGhoOFdUZ2k0dHliNXltNmVKODhoWUhlTUVFaVF4YU5jb1hHRERtMGZGMDhVajV0cTNvNEpqWWgxN3NuSGo2QThNb1RNcGR3bTRHQnhoUGpvNWMwNTdrMHBYUjQzSHNUcXRDMjZTcU1NWW1HT2hmWmJ0NXUxVFU1MUhZbDYyT0FxTk1HZTN3WVJhZw?oc=5
+- Amazon’s AI health assistant can be tricked into exposing own security flaws: Report
+  
+  🔗 https://indianexpress.com/article/technology/tech-news-technology/amazon-ai-health-agent-security-flaws-report-11025699/
 
-- Adalat AI, Nyaay AI: Indian courts have more than 50 million pending cases - can AI help? - BBC
-  Adalat AI, Nyaay AI: Indian courts have more than
-  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE02dnczQ081Zi1vOUJoVXdFZVRzTGRQWm9JNzRLc29lZG80amRBSlhhSkNKSDM5VmlmbnVKVGstaUE2M1drWm50NlViSmJlcVJZS0xlMm4wU21faE0?oc=5
+- Boon Airvana review: A ‘smart’ air purifier for compact urban homes
+  
+  🔗 https://indianexpress.com/article/technology/tech-reviews/boon-airvana-review-11025543/
 
-- [Update] MeitY Flags Meta’s Automated Takedowns, Seeks Corrective Action
-  The Ministry of Electronics and Information Technology (MeitY) has reportedly raised concerns with Meta.
-  🔗 https://inc42.com/buzz/update-meity-flags-metas-automated-takedowns-seeks-corrective-action/
+- How Anthropic secretly inspected Claude users’ devices, and why it disabled the tool
+  
+  🔗 https://indianexpress.com/article/technology/artificial-intelligence/what-is-anthropic-umber-finch-experiment-claude-user-privacy-11025282/
 
-- KleeNest Raises $2.4 Mn To Expand Homecare Portfolio
-  Gurugram-based startup KleeNest has raised $2.4 Mn (about ₹26 Cr) in a seed.
-  🔗 https://inc42.com/buzz/kleenest-raised-2-4-mn-to-expand-homecare-portfolio/
+- UK watchdog tells consumers not to share bank details with AI agents
+  
+  🔗 https://indianexpress.com/article/technology/tech-news-technology/uk-watchdog-tells-consumers-not-to-share-bank-details-with-ai-agents-11025029/
 
-- 2027 Startup Hiring Reset: From Headcount To Skill Count
-  India’s startup ecosystem enters 2027 with a curious paradox. According to Inc42 data, 54% of startup founders deployed AI to.
-  🔗 https://inc42.com/features/2027-startup-hiring-reset-from-headcount-to-skill-count/
+- Chinese banks to raise cybersecurity spending in 2027 as AI hacking fears mount
+  
+  🔗 https://indianexpress.com/article/technology/tech-news-technology/chinese-banks-to-raise-cybersecurity-spending-in-2027-as-ai-hacking-fears-mount-11025022/
 
-- Beyond WhatsApp: Can India Make Cross-App Messaging Work?
-  WhatsApp users in Europe can exchange messages with people on participating rival apps even without downloading these apps themselves.
-  🔗 https://inc42.com/buzz/beyond-whatsapp-can-india-make-cross-app-messaging-work/
+- Ola, Uber, Rapido must get bike taxi permits by January 31: What Maharashtra Govt directive means for operators, drivers
+  Under the reported January 31 deadline, companies that continue to operate without the necessary permissions could face criminal proceedings. Company owners responsible
+  🔗 https://www.livemint.com/companies/news/ola-uber-rapido-must-get-bike-taxi-permits-by-january-31-what-maharashtra-govt-directive-means-for-operators-drivers-11798542035683.html
 
-- UNMANND Nets $5 Mn To Expand Defence Tech Ecosystem
-  Bengaluru-based defence technology startup UNMANND has raised $5 Mn in a seed funding round led by Accel.
-  🔗 https://inc42.com/buzz/unmannd-nets-5-mn-to-further-build-its-defencetech-ecosystem/
+- Match Group’s India business revives as Tinder takes dating offline
+  Match Group’s India revenue surged 89% in FY26. Tinder and Hinge owner steps up marketing and explores offline
+  🔗 https://www.livemint.com/companies/company-results/match-group-s-india-business-revives-as-tinder-takes-dating-offline-11798514485927.html
 
-- Sheikh Hasina Return Live Updates: "Will Again Try To Go Back To My Country": Sheikh Hasina To Stay In India - NDTV
-  <ol><li><a href="https://news.google.com/rss/articles/CBMizgFBVV95cUxNc1BxM1g1dFF0cDVvZENEZ2Q5UUhtZjJXaVZYWHRRcy1YZkFzWnN0RlFDMU5rMThqSmZlbjBtMnBzQlVudmlycFlZR0FJQUJlSmFnMW9hTTBnbWhkWEgtcXZuVHRETGlxMz
-  🔗 https://news.google.com/rss/articles/CBMizgFBVV95cUxNc1BxM1g1dFF0cDVvZENEZ2Q5UUhtZjJXaVZYWHRRcy1YZkFzWnN0RlFDMU5rMThqSmZlbjBtMnBzQlVudmlycFlZR0FJQUJlSmFnMW9hTTBnbWhkWEgtcXZuVHRETGlxMzNiNm4xenUwV3FsQWZlNVN1OHBwdGJuTXp2TmJDTWxMTElCb0dpSXN1VGY3MG9lUUdDbElrbzQzNDB5R2xIalAwQVQ5SzE4MEFGUENoY1RkQzRnc3FXdjZVMjBJOG5ZZy13MnNwQdIB1gFBVV95cUxPVk16ZVVhSjFCUUs2YUNGZTVBNWdFM05jT3FJY0V5d1JrR1dYNUh0UUg4UWwxYXBJUXhBeWRnTDlidTFZdUlrYmFyelRPYmVaRGNWazlwd3JlLXZRV0ptbFVqVGk0MVpTVWpuVmZtRlJId0dQRnZWZmFYdzFZLVRrbGRSb2JPWkhaMFI5aGJzakM0dnVjNkkwUHNuZjhKc3Y0bmw1Q3kwN1NoM1BuYWNvN0lGT2VSSjNNYlEtLVZxQmVFbnNidWJ0bnc3YmVoU3lZS2ZTVC1R?oc=5
+- Dolby brings world's first standalone cinema to Hyderabad's Mythri Ranga: What audiences can expect - 726 seats &amp; more
+  Mythri Ranga Cinemas has opened a 726-seat Dolby Cinema in Jeedimetla, Hyderabad. Dolby and its partners
+  🔗 https://www.livemint.com/companies/news/dolby-brings-worlds-first-standalone-cinema-to-hyderabads-mythri-cinema-what-audiences-can-expect-726-seats-m-11798537503140.html
 
-- India's Housing Sales Are Falling. Is China Showing What Comes Next? - NDTV
-  India's Housing Sales Are Falling. Is China
-  🔗 https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaFNoNmFrRHJ3UVJaejFrVTZyTDhFQzRzQkNlU2FaN3BuS195TWN3STNSZ1Z1R3NYZGh1RUVLNHZkMG9iNkg4YXNlcGVzN1RIWElkN1ZpRU5RSmpoRk9SV3BhSVVUZEdYei12dkdkT0JuRXlVWmNiRHNyMWlZeHIwQkJzZVRpN2JCUEZzSlRxTU1YZU5Ed0JLNVpPbi16NDBKQUZDa2FXTHhqeFltUUZrd1JGSnhxUU9WMDNnUV9aLTJEZ9IBygFBVV95cUxONGpEUThPNjNadDUzajhFTUVpTU5teFNWUlYwbHZ1Rjh0NXZ3WS1pOU9ma0MwWXlYVk82ZEJkaTNOWk40dU1Ndm9raEVPel9jRDJEYm54WVdQLURKYnExOVJ2OHg1UTg1Z3NnUFlhc1VWX1h2ZEZSaUhpQmlkaFBjX1REa0x1TDJ1UHQ1RFZLM2hkMHF1alVxeWhweUVvc0cwQUlyQjB2WE5xakhUeUF3M1hjN3hiX1k3NGFoeElNUFpBb2tGT2FzZ0hB?oc=5
+- IBM’s relocation-or-exit move, Microsoft’s voluntary buyouts: What December 31 means for employees
+  The developments come against a backdrop of changing workforce requirements, tighter US immigration policies and efforts by technology companies.
+  🔗 https://www.livemint.com/companies/news/ibms-relocation-or-exit-move-microsoft-s-voluntary-buyouts-what-december-31-means-for-employees-11798538615540.html
 
-- India calls for respect for sovereignty and territorial integrity, condemns terrorism in all its forms - News On AIR
-  India calls for respect for sovereignty and territorial integrity, condemns terrorism.
-  🔗 https://news.google.com/rss/articles/CBMipgFBVV95cUxQWVlKeE96VWJsdEZicXVtWl9uamJodXd5S1czejlJMkpJNTlOZW9pMlNmVkRabHBXTEZ4OFJDZ0xjVmN0M1F2X242OWwxbExMZ0hyWlFHdlhFMjNGcm53ZVQxMmM1cU1ZSnM5bkNueDZZT0kxdlNsNF85MlhFZHRMcmVDbmhFS20yTFczR0VHUXF0c3V3dUNtNC10N2xucUJaZjgyWVJB?oc=5
+- Mint Explainer: Who is responsible for the Himalayas' growing plastic problem?
+  A waste and brand audit across more than 80 Himalayan locations found packaging linked to some of India’s biggest FMCG companies among the
+  🔗 https://www.livemint.com/companies/himalayan-plastic-waste-audit-pepsico-itc-fmcg-brands-11798518263872.html
 
-- India Strongly Condemns Terrorist Attack in Chad, Calls for Concerted International Action - DD News
-  India Strongly Condemns Terrorist Attack in Chad
-  🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxQaG4zN29LRnNqUnR2MHdIVVo2VkUwdHJBMFYzbDdnaEdxTEFIcGhoOFdUZ2k0dHliNXltNmVKODhoWUhlTUVFaVF4YU5jb1hHRERtMGZGMDhVajV0cTNvNEpqWWgxN3NuSGo2QThNb1RNcGR3bTRHQnhoUGpvNWMwNTdrMHBYUjQzSHNUcXRDMjZTcU1NWW1HT2hmWmJ0NXUxVFU1MUhZbDYyT0FxTk1HZTN3WVJhZw?oc=5
+- Invested in BSE shares at the start of 2026? Here's how much your investment would be worth now as stock surges 60%
+  BSE was the Nifty 100’s top performer, gaining 60% year to date. Strong derivatives market share, trading volumes, earnings
+  🔗 https://www.livemint.com/market/invested-in-bse-shares-at-the-start-of-2026-heres-how-much-your-investment-would-be-worth-now-as-stock-surges-60-11798552137618.html
 
-- Adalat AI, Nyaay AI: Indian courts have more than 50 million pending cases - can AI help? - BBC
-  Adalat AI, Nyaay AI: Indian courts have more than
-  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE02dnczQ081Zi1vOUJoVXdFZVRzTGRQWm9JNzRLc29lZG80amRBSlhhSkNKSDM5VmlmbnVKVGstaUE2M1drWm50NlViSmJlcVJZS0xlMm4wU21faE0?oc=5
+- US markets: Xerox shares fly 245% in 8 days, Eastman Kodak rises 45%; what's behind big jump? Can it last? Experts speak
+  Xerox shares have surged 245% in eight sessions, while Eastman Kodak has rallied 45% over past two weeks. What is driving the sharp rally in these
+  🔗 https://www.livemint.com/market/stock-market-news/why-xerox-shares-rally-245-in-8-days-eastman-kodak-stock-rises-45-experts-weigh-in-11798550508382.html
 
-- Sheikh Hasina Return Live Updates: "Will Again Try To Go Back To My Country": Sheikh Hasina To Stay In India - NDTV
-  <ol><li><a href="https://news.google.com/rss/articles/CBMizgFBVV95cUxNc1BxM1g1dFF0cDVvZENEZ2Q5UUhtZjJXaVZYWHRRcy1YZkFzWnN0RlFDMU5rMThqSmZlbjBtMnBzQlVudmlycFlZR0FJQUJlSmFnMW9hTTBnbWhkWEgtcXZuVHRETGlxMz
-  🔗 https://news.google.com/rss/articles/CBMizgFBVV95cUxNc1BxM1g1dFF0cDVvZENEZ2Q5UUhtZjJXaVZYWHRRcy1YZkFzWnN0RlFDMU5rMThqSmZlbjBtMnBzQlVudmlycFlZR0FJQUJlSmFnMW9hTTBnbWhkWEgtcXZuVHRETGlxMzNiNm4xenUwV3FsQWZlNVN1OHBwdGJuTXp2TmJDTWxMTElCb0dpSXN1VGY3MG9lUUdDbElrbzQzNDB5R2xIalAwQVQ5SzE4MEFGUENoY1RkQzRnc3FXdjZVMjBJOG5ZZy13MnNwQdIB1gFBVV95cUxPVk16ZVVhSjFCUUs2YUNGZTVBNWdFM05jT3FJY0V5d1JrR1dYNUh0UUg4UWwxYXBJUXhBeWRnTDlidTFZdUlrYmFyelRPYmVaRGNWazlwd3JlLXZRV0ptbFVqVGk0MVpTVWpuVmZtRlJId0dQRnZWZmFYdzFZLVRrbGRSb2JPWkhaMFI5aGJzakM0dnVjNkkwUHNuZjhKc3Y0bmw1Q3kwN1NoM1BuYWNvN0lGT2VSSjNNYlEtLVZxQmVFbnNidWJ0bnc3YmVoU3lZS2ZTVC1R?oc=5
+- Mukul Agrawal portfolio stock up 440% in 5 years, SBI Sec bullish on Daawat rice maker, LT Foods | Check target price
+   LT Foods shares fell 0.28% to  ₹409.95 on Tuesday, despite SBI Securities’ positive outlook
+  🔗 https://www.livemint.com/market/stock-market-news/mukul-agrawal-portfolio-stock-up-440-in-5-years-sbi-sec-bullish-on-daawat-rice-maker-lt-foods-check-target-price-11798549753937.html
 
-- India's Housing Sales Are Falling. Is China Showing What Comes Next? - NDTV
-  India's Housing Sales Are Falling. Is China
-  🔗 https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaFNoNmFrRHJ3UVJaejFrVTZyTDhFQzRzQkNlU2FaN3BuS195TWN3STNSZ1Z1R3NYZGh1RUVLNHZkMG9iNkg4YXNlcGVzN1RIWElkN1ZpRU5RSmpoRk9SV3BhSVVUZEdYei12dkdkT0JuRXlVWmNiRHNyMWlZeHIwQkJzZVRpN2JCUEZzSlRxTU1YZU5Ed0JLNVpPbi16NDBKQUZDa2FXTHhqeFltUUZrd1JGSnhxUU9WMDNnUV9aLTJEZ9IBygFBVV95cUxONGpEUThPNjNadDUzajhFTUVpTU5teFNWUlYwbHZ1Rjh0NXZ3WS1pOU9ma0MwWXlYVk82ZEJkaTNOWk40dU1Ndm9raEVPel9jRDJEYm54WVdQLURKYnExOVJ2OHg1UTg1Z3NnUFlhc1VWX1h2ZEZSaUhpQmlkaFBjX1REa0x1TDJ1UHQ1RFZLM2hkMHF1alVxeWhweUVvc0cwQUlyQjB2WE5xakhUeUF3M1hjN3hiX1k3NGFoeElNUFpBb2tGT2FzZ0hB?oc=5
+- Nifty 50 prediction for tomorrow, Wednesday, December 30: A break below this level could trigger more selling
+  Nifty 50 fell 116 points on Tuesday amid selling in banking and media stocks. Will the index hold above 25,000 or can bulls push it past 25,500?
+  🔗 https://www.livemint.com/market/stock-market-news/nifty-50-prediction-for-tomorrow-wednesday-december-30-a-break-below-this-level-could-trigger-more-selling-11798547462329.html
 
-- India calls for respect for sovereignty and territorial integrity, condemns terrorism in all its forms - News On AIR
-  India calls for respect for sovereignty and territorial integrity, condemns terrorism.
-  🔗 https://news.google.com/rss/articles/CBMipgFBVV95cUxQWVlKeE96VWJsdEZicXVtWl9uamJodXd5S1czejlJMkpJNTlOZW9pMlNmVkRabHBXTEZ4OFJDZ0xjVmN0M1F2X242OWwxbExMZ0hyWlFHdlhFMjNGcm53ZVQxMmM1cU1ZSnM5bkNueDZZT0kxdlNsNF85MlhFZHRMcmVDbmhFS20yTFczR0VHUXF0c3V3dUNtNC10N2xucUJaZjgyWVJB?oc=5
+- Vedanta Aluminium vs NALCO: Which stock could gain as experts see aluminium prices stabilising in 2027? Target price
+  Aditya Birla Money initiated coverage on NALCO and Vedanta Aluminium, forecasting a recovery in aluminium prices through 2027. It set targets of   ₹335 for NAL
+  🔗 https://www.livemint.com/market/stock-market-news/vedanta-aluminium-vs-nalco-which-stock-could-gain-as-experts-see-aluminium-prices-stabilising-in-2027-target-price-11798545042787.html
 
-- India Strongly Condemns Terrorist Attack in Chad, Calls for Concerted International Action - DD News
-  India Strongly Condemns Terrorist Attack in Chad
-  🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxQaG4zN29LRnNqUnR2MHdIVVo2VkUwdHJBMFYzbDdnaEdxTEFIcGhoOFdUZ2k0dHliNXltNmVKODhoWUhlTUVFaVF4YU5jb1hHRERtMGZGMDhVajV0cTNvNEpqWWgxN3NuSGo2QThNb1RNcGR3bTRHQnhoUGpvNWMwNTdrMHBYUjQzSHNUcXRDMjZTcU1NWW1HT2hmWmJ0NXUxVFU1MUhZbDYyT0FxTk1HZTN3WVJhZw?oc=5
+- AI to reach Indias small businesses in 2027 the way UPI did: Microsoft India President
+   AI to reach India's small businesses in 2027
+  🔗 https://www.livemint.com/technology/ai-to-reach-indias-small-businesses-in-2027-the-way-upi-did-microsoft-india-president-11798543810215.html
 
-- Adalat AI, Nyaay AI: Indian courts have more than 50 million pending cases - can AI help? - BBC
-  Adalat AI, Nyaay AI: Indian courts have more than
-  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE02dnczQ081Zi1vOUJoVXdFZVRzTGRQWm9JNzRLc29lZG80amRBSlhhSkNKSDM5VmlmbnVKVGstaUE2M1drWm50NlViSmJlcVJZS0xlMm4wU21faE0?oc=5
+- Xiaomi to launch Redmi A8 Pro in India on January 11, days after Xiaomi 18 Pro debut: What to expect
+  Xiaomi will launch the Redmi A8 Pro in India on January 11, 2027, just four days after the Xiaomi 18 Pro debut. The upcoming smartphone will feature a 50-megapixel primary camera, a Qualcomm
+  🔗 https://www.livemint.com/technology/gadgets/xiaomi-to-launch-redmi-a8-pro-in-india-on-january-11-days-after-xiaomi-18-pro-debut-what-to-expect-11798542035803.html
+
+- Samsung bets big on AI-powered homes in India: CEO JB Park charts roadmap ahead of CES 2027
+  Samsung says AI-powered products now account for the majority of its visual display and digital appliance sales in India. AI feature adoption
+  🔗 https://www.livemint.com/technology/samsung-bets-big-on-ai-powered-homes-in-india-ceo-jb-park-charts-roadmap-ahead-of-ces-2027-11798539270912.html
+
+- Cyber attacks on Bank of Maharashtra to Bandhan Bank: Is AI responsible for alarming rise in cases? Cyber experts opine
+  Indian banks face growing cyber risks as attacks target digital services. Experts call for real-time transaction monitoring, stronger security and better information sharing
+  🔗 https://www.livemint.com/technology/tech-news/cyber-attacks-on-bank-of-maharashtra-to-bandhan-bank-is-ai-responsible-for-alarming-rise-in-cases-cyber-experts-opine-11798533865863.html
+
+- Realme 17 Ultra design leaked ahead of India launch; detachable cooling fan and RGB lighting revealed
+  Realme 17 Ultra has a detachable fan case for cooler gaming. Realme unveils AceCool
+  🔗 https://www.livemint.com/technology/realme-17-ultra-design-leaked-ahead-of-india-launch-detachable-cooling-fan-and-rgb-lighting-revealed-11798531448259.html
+
+- S&P 500 futures are lower after major averages kick off final trading week of 2026 on a losing note: Live updates - CNBC
+  S&amp;P 500 futures are lower after major averages kick off final trading week of 20
+  🔗 https://news.google.com/rss/articles/CBMid0FVX3lxTE14X050a0ZkQWtzQWtvTGQxaVdpRE9JcEFtYkZ3dk81Y2xVc3h5Z3Mxb3MyWEpYTWtsekF4YW5RX3NKMlJuMWY0TmF6NWk2N0lwMFlHWnIxa3ljelZvYkdUTk9WTzZXdUJtVl9RR29lVl94S1U0anZz0gF8QVVfeXFMTmRkQ1VKcG5vYkZ6Q2h4aVZuY01tdllNalBfa2FyWE1YNXVod1pSOGgtN29VWm5kYzVNYzA4NjlLXzVUX01ZeWh6ZERZeXJDWjY2c093UGF1S3BzVmdMa3ViMERfODRrR05OSkVoRGIzX2FqOWk3dXdYMFJ6eg?oc=5
+
+- Treasuries Fall, Stocks Waver as Crude Oil Rises: Markets Wrap - Bloomberg.com
+  &nbsp;&n
+  🔗 https://news.google.com/rss/articles/CBMilAFBVV95cUxObW5ScWRHSXlYcDlyVkFCTzRERkNQYzlDeHJqa1o2U2dlTENfTWVoc1FINkxDVF81a0cyUktPTWZnTWdOM1pWVS1oUWo3dVd2VE1qaGlFdjRJSE0xdmh2ZzlrQ29VU3dHSXZEWTA5UnF4ZWxfcVBORDRHUjZIX196QzEwcVBUQ0cteUhuQmxheU53ODVH?oc=5
+
+- Stocks to Watch for December 30: RBL Bank, GE Shipping, IndiGo, IRFC, and more - CNBC TV18
+  " target="_blank">Stocks to Watch for December
+  🔗 https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQW1QLXJmbHdPaDhPNkZRQ0NsZEhWYWpJTmpwRmtoUV9DSWw1SGdZaExSNmN4bWFSVkhuRDhhRmJzam56WVVrODNrMTJwTXdXUVc2TnBwdktScGhmY0tQOTF6T3M3TFMyQmRsWmlmZTYzVVhpbHRMa0V1ci03QjZZRnhNcFktcTdBbmY3Wnc5cndnYnF1Wm92NXBDM2JXQmV6SmRVNTRlUTFoSUhFR3ZFbTAxS3FCZmxwWTl5Tk96VHdUZ9IBxwFBVV95cUxPdlJ4anppZExLUWpiQV9LWE00Z3pZNU04d2x6bmhRZDQyOXlmT1daQnBEaUtveTRLWGJmb0wxUUZmNG1TN21HNFBZaFRSRW9xZ2NIU3ZZU2VyYkkzOVdEZWdMbXRBUURpSGJTUEhKbmZqV3QydzFQTjk0MUJzT0hHNU5yZW5wakd2alhvX3lINmxnVFVpelBJUS04Z25wVTFIbDJlaWJYYVVLeEM5amdQelhtNktrTUlMRWFhb0xjRWQ5R0Zwd0Q0?oc=5
+
+- Stocks fall to start holiday-shortened week as tech names face pressure - CNBC
+  &nbsp;&ngt;
+  🔗 https://news.google.com/rss/articles/CBMid0FVX3lxTE1sNXB4djBvT1J1WDlVUGpjM3B0b0xYdC1HM0NNZ1NwWVN0eWxtaWU1d05jaktDcjZQWEJKYVdOTndMVmlZUUJIMUViM28yWXhwMnlNeElneXBJV2tfRms5MjgwWU1IaDRiUm1fVFRtX2Vja0Y3Vl9z0gF8QVVfeXFMUHVaN0xUNHpTU3dsMUR1NC16U3dja3JMNDN6OXktU20yMlMzS2lRNnB0c0ZicHQ1NXpLbF9lN0I4bTAyNVI4WEswaEN5bEpjd2ZfNlc2T0cxUW9DZ2k5TF9IbUkzcHJ1QkNUaG15bEtlRkZSNWx1clYzRDl0Mw?oc=5
+
+- The Pre-Market Rundown 2: December 29, 2026 - CNBC
+  The Pre-Market R
+  🔗 https://news.google.com/rss/articles/CBMijAFBVV95cUxORVZfZXNhRkF4eUJkQllIaDdCczRkNWJsV3VTb2l6RnNDZElHaHc1anM4NXFrZUVyNVZ4YVFwbXdWb0M2Y1hJOEpFb3RFYUF2TVdSODljWUlsSXJndTVpdjZ0djhBeUctbWMwSG9nTHladGhueDdmMUo1WkZPb0JHM0ZpeW5LM3F4akRpNw?oc=5
+
+- India bonds slide as US debt selloff compounds supply pain
+  The 2036 benchmark yield climbed nearly three basis points to 7.3025%, its highest level since December 4. Borrowing concerns grew after lawmakers were asked to approve an additional 1.1 trillion rupees in spending. Traders
+  🔗 https://economictimes.indiatimes.com/markets/bonds/india-bonds-slide-as-us-debt-selloff-compounds-supply-pain/articleshow/137142594.cms
+
+- US Stock Market live updates: US stock futures slip as AI concerns and Cuba tensions weigh, Treasury yields jump
+  
+  🔗 https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-us-stock-futures-meta-tesla-earnings-ai-stocks-nvidia-intel-amd-broadcom-chip-stocks-china-chip-export-curbs-cuba-us-strikes-geopolitical-tensions-treasury-yields-10-year-bond-yield-federal-reserve-interest-rates-fed-meeting-minutes-santa-claus-rally-wall-street-december-29-2026/liveblog/137141764.cms
+
+- NBFC stocks down up to 30% in 3 months! InCred sees up to 70% upside in these 9 stocks. Time to buy?
+  17 of 21 Nifty NBFC constituents fell up to 30% in three months. InCred Equ
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/nbfc-stocks-down-up-to-30-in-3-months-incred-sees-up-to-70-upside-in-these-9-stocks-time-to-buy/slideshow/137141461.cms
+
+- Ashok Leyland among 4 stocks hitting 52-week low; slipped up to 11% in a month
+  Four BSE 100 stocks, including Ashok Leyland, Coal India, Indus Towers and Tata Motors Passenger Vehicles
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/ashok-leyland-among-4-stocks-hitting-52-week-low-slipped-up-to-11-in-a-month/slideshow/137140162.cms
+
+- Rupee slides 2 paise to settle at 93.60 against US dollar
+  A stronger dollar and rising crude prices, amid Middle East tensions and the Cuba strike, weighed on the currency. Brent crude stood at USD 90.95 per barrel, and the dollar index reached 106.45.
+  🔗 https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-slides-2-paise-to-settle-at-93-60-against-us-dollar/articleshow/137137186.cms
+
+- Free Speech Collective report logs 3,221 free speech violations in India in 2026 - The News Minute
+  Free Speech Collective report logs 3,221 free speech violations in India
+  🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxPTVA2U1E5VWRlMndKbXd3SjlqcmNjSTBFR3FueWlNaXdFUDd5VmVYMkR6YWdLclF5U2stMGNVLXhsMUxwNExDa2MwMnZCN1RZWkxhSl9idDJpWm1La3RHME9CM3drUkUyQ09UU2JjazAxUS1qUU1tYS0xcF9jQVpqWXBQZnpVWmRmblcxMHZvaVJqM01maDdMUVZWMVNQVFhRM2d0Y0xVTlFmTHZCMEdvd0E4OUY?oc=5
+
+- MEA says Hasina’s bid to return voluntarily is ‘normal course to pursue’ amid Bangladesh's extradition request | India News - Hindustan Times
+  <ol><li><a href="https://news.google.com/rss/articles/CBMi_wFBVV95cUxQYVB2V0F3U0RDRFo1NU5PeEp1eGVLSjEzMmZTZEFQaW1sWTNKejZHRC1jR3B4eHN4UUZpRHZoSVRkWG1VT0tkbmd1cFZKYWVUT0NmeGZDWF9aLW9HTHNHVm9qQVdiTjRvTX
+  🔗 https://news.google.com/rss/articles/CBMi_wFBVV95cUxQYVB2V0F3U0RDRFo1NU5PeEp1eGVLSjEzMmZTZEFQaW1sWTNKejZHRC1jR3B4eHN4UUZpRHZoSVRkWG1VT0tkbmd1cFZKYWVUT0NmeGZDWF9aLW9HTHNHVm9qQVdiTjRvTXZiSTNXdWQ2QXRTZXVRMW40d2g2SUhSY3Nsc0R0ZnJGNmxjSmg3U05jcVhkaTQzMlFkSDhtRFhUT1BMTEpzdEt0blJlLWJJVW1TRjNKcW1DRFRpRHVpTlJEOWU3WFRDY0VnSGZ1a0lwR3hfck13M1EyRHJSRXNUa1VBS0JtMXd2ZkZmSHlUWTZoeEdQYWVleC04VDZlTU3SAYQCQVVfeXFMUDhhY1BRdXoyNmNVcmtFdFR1U2d0QWRESHUzV1ZqMXVTRXEtQml6bkdDWE5vZmlhSW9XalVFMnVrVk9nWHZkS0NQeXlFdEE3Y1pVeHhad2lybFB6VkR1U1JMSFhjRGpOdVV1MDVIZnFtNjRfZTBMeUZGeHFGTFhRaXUwT0JZbW00bE9tT2tpZTVsdXF2SUlGdlE5d2ZVamVwa2t6ZjFoa1J2NzYwYzVjdGNfS0pnc044dEpwbjROeldrTDh5d09TRldtWElYQUk2bUU4bEtuVmlwRGI0VFhBWThES21XOTdRdzlBR0JuODh3bk02eUxaeURjZUkyTmVoQk5PeXQ?oc=5
+
+- Sailor Killed In Drone Attack On Vessel Carrying 17 Indian Seafarers - NDTV
+  Sailor killed in Drone Attack On Vessel
+  🔗 https://news.google.com/rss/articles/CBMirgFBVV95cUxQMktnYVowZmxXRnBXUV9XOUE4bHN6ZlZDN3ByNnI4NHpEQzdibWh4anRUMTdYTEdkd2x6ZU9PUWhjOUhtZy1qQkJYTy1XbWRBU0x6b0xrVlpmZVlUOE5oMUYtelRaem5rWWZRSEJkMEduMFVTQVpZZzA3TXdHUVh4RG50NFpTa0JzcEVBeW1OTmw0MjkyYV83SmVIUFEwVGhGaWl1a0NFV2Jra19TSXfSAbYBQVVfeXFMTWxZUDdHSURyWWppaXNWWEcteVF4aFZwNk1ZY1VJVWprTDE3NnJsZ3FLdWtub0xGYm5LQ3B0NFJTTlJGcWNTbDZQT0dpV3d5RmExMHpsY0tWQlNUeU9QdUdUSHZXaXpjdU9PXzJWa2ZaR21aUlRhQVJpN3YxUGQ1enBiQmRvYjVfcnRvWm1OR2g2UVpFSW5GeGRnOHJrRnpLN3pwTXd1NVFralVhMEpiWTZ4cFZOdFE?oc=5
+
+- Indian seafarer killed in drone strike on Antigua and Barbuda-flagged vessel - The Hindu
+  Indian seafarer killed in drone strike on Antig
+  🔗 https://news.google.com/rss/articles/CBMi2gFBVV95cUxOM1A0blhneFRmaHNTLUNyOTlhV2pwUlE3cUpwSGF0Zm9wWm84YTZISlRKSVAwVTR5bm1MaDNXU0ZleERIdTFEM1dKUndKOEdLY3VQTHJFbUF1aFZ2OFRBdEJUeGxmZFpaVXQ1VV8yajdmMWZ3aDNDek1yOUlobkhCSV81aWZNMXR4ODJDNXBrMzhzRTRlY1RyWDk0UTg1WkgtR0U5TUJVZ1pyZ3JYTnVqbUN2UWVuaDV5Wm15LVhVQU9VcjRWWnlXQ0Z6M01zZkxtNFpKVnRzamR0UdIB4AFBVV95cUxNV3BoRkNOQVdjZy1MYlAwSUgxRHltSWlKTE9SVXhpdWMyNFhqRDFLZWppYnh4SjdCQWFTVHBjNENxeWlPSThSSHVHZ2VxUjZ1bFdkNWQ5ZS0yUjY1RmJwRzFoVUlpTjBGazFFWndWN2czcGlWVXc0b3c2S2pZel9mQnVnSGRZNXd6UEJhNlR6STFnRFA2OFY1a1FIQ0pWempRZ2NCcTQ0aVZQbFVpekJsckwxR0NES0xHX29tejNnUVpvQzdHTXIwOFFJUzVaUkM4SlV0SFVoRmE0bGJNY1JhYg?oc=5
+
+- Top news of the day December 29 2026 - The Hindu
+  The Hindu is a leading newspaper in
+  🔗 https://news.google.com/rss/articles/CBMijwFBVV95cUxPb1h3QzRJNG1jS3Bsc011S2h0N3hBZEFZdGQ3d0VMSjVOVUJCVG9rOFQwU3VLek53ZjE0OVlXT21xUHdQZmlaaDRzODZQT3FybDZPUm92SlJ6ZDlvOERiT2FOc2VZeGYtUWtsS1AwM1RFNnVXWjNrQVExOVhpSnM0NWdYXzlSQ3lsaVJxb25iVdIBlgFBVV95cUxNQkhRMmtqOGR4ZGl2YlpIa1NWUzBNTVZCWUdXNm1mdjhzUmNqSzFrLUNCbmJlM3ZPbW0xQUY0VjVtcFZVd2tEc1FyLUpRZXVqUXpaejUwbVMwSEJHc2F0c0dZbHdWN0g5X2xRLWdURHZVRzkzbHhBS09waWkzbDlhbGxJSm9iY3g4SkQwQUgweHptWm5nUXc?oc=5
+
+- FarEye Swings To The Black In Q1 FY27, Reports Profit Of ₹2.8 Cr
+  IPO-bound logistics company FarEye reported a consolidated net profit of ₹2.8 Cr in June 2026 quarter (Q1 FY
+  🔗 https://inc42.com/buzz/fareye-swings-to-the-black-in-q1-fy27-reports-profit-of-%e2%82%b92-8-cr/
+
+- Chiratae-Backed Minus Zero Winds Down After Five Years
+  Bengaluru-based autonomous driving startup Minus Zero winding down operations after five years.
+  🔗 https://inc42.com/buzz/chiratae-backed-minus-zero-winds-down-after-five-years/
+
+- Centre Says No Plans To Introduce Regulatory Framework For Cryptocurrency
+  The Centre does not plan to introduce a “comprehensive regulatory framework” for cryptocurrency exchanges and digital asset service providers.
+  🔗 https://inc42.com/buzz/centre-says-no-plans-to-introduce-regulatory-framework-for-cryptocurrency/
+
+- Microsoft-Backed FarEye Files DRHP For OFS-Only IPO
+  Noida-based logistics SaaS startup FarEye has filed its draft red herring prospectus with the SEBI.
+  🔗 https://inc42.com/buzz/microsoft-backed-fareye-files-drhp-for-ofs-only-ipo/
+
+- L&T Sets Sights On Gigawatt-Scale AI Facility With NVIDIA Backing
+  Larsen &#38; Toubro plans to establish a gigawatt-scale AI computing facility in India through its NVIDIA-backed subsidiary LTN Compute.
+  🔗 https://inc42.com/buzz/lt-sets-sights-on-gigawatt-scale-ai-facility-with-nvidia-backing/
+
+- Free Speech Collective report logs 3,221 free speech violations in India in 2026 - The News Minute
+  Free Speech Collective report logs 3,221 free speech violations in India
+  🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxPTVA2U1E5VWRlMndKbXd3SjlqcmNjSTBFR3FueWlNaXdFUDd5VmVYMkR6YWdLclF5U2stMGNVLXhsMUxwNExDa2MwMnZCN1RZWkxhSl9idDJpWm1La3RHME9CM3drUkUyQ09UU2JjazAxUS1qUU1tYS0xcF9jQVpqWXBQZnpVWmRmblcxMHZvaVJqM01maDdMUVZWMVNQVFhRM2d0Y0xVTlFmTHZCMEdvd0E4OUY?oc=5
+
+- MEA says Hasina’s bid to return voluntarily is ‘normal course to pursue’ amid Bangladesh's extradition request | India News - Hindustan Times
+  <ol><li><a href="https://news.google.com/rss/articles/CBMi_wFBVV95cUxQYVB2V0F3U0RDRFo1NU5PeEp1eGVLSjEzMmZTZEFQaW1sWTNKejZHRC1jR3B4eHN4UUZpRHZoSVRkWG1VT0tkbmd1cFZKYWVUT0NmeGZDWF9aLW9HTHNHVm9qQVdiTjRvTX
+  🔗 https://news.google.com/rss/articles/CBMi_wFBVV95cUxQYVB2V0F3U0RDRFo1NU5PeEp1eGVLSjEzMmZTZEFQaW1sWTNKejZHRC1jR3B4eHN4UUZpRHZoSVRkWG1VT0tkbmd1cFZKYWVUT0NmeGZDWF9aLW9HTHNHVm9qQVdiTjRvTXZiSTNXdWQ2QXRTZXVRMW40d2g2SUhSY3Nsc0R0ZnJGNmxjSmg3U05jcVhkaTQzMlFkSDhtRFhUT1BMTEpzdEt0blJlLWJJVW1TRjNKcW1DRFRpRHVpTlJEOWU3WFRDY0VnSGZ1a0lwR3hfck13M1EyRHJSRXNUa1VBS0JtMXd2ZkZmSHlUWTZoeEdQYWVleC04VDZlTU3SAYQCQVVfeXFMUDhhY1BRdXoyNmNVcmtFdFR1U2d0QWRESHUzV1ZqMXVTRXEtQml6bkdDWE5vZmlhSW9XalVFMnVrVk9nWHZkS0NQeXlFdEE3Y1pVeHhad2lybFB6VkR1U1JMSFhjRGpOdVV1MDVIZnFtNjRfZTBMeUZGeHFGTFhRaXUwT0JZbW00bE9tT2tpZTVsdXF2SUlGdlE5d2ZVamVwa2t6ZjFoa1J2NzYwYzVjdGNfS0pnc044dEpwbjROeldrTDh5d09TRldtWElYQUk2bUU4bEtuVmlwRGI0VFhBWThES21XOTdRdzlBR0JuODh3bk02eUxaeURjZUkyTmVoQk5PeXQ?oc=5
+
+- Sailor Killed In Drone Attack On Vessel Carrying 17 Indian Seafarers - NDTV
+  Sailor killed in Drone Attack On Vessel
+  🔗 https://news.google.com/rss/articles/CBMirgFBVV95cUxQMktnYVowZmxXRnBXUV9XOUE4bHN6ZlZDN3ByNnI4NHpEQzdibWh4anRUMTdYTEdkd2x6ZU9PUWhjOUhtZy1qQkJYTy1XbWRBU0x6b0xrVlpmZVlUOE5oMUYtelRaem5rWWZRSEJkMEduMFVTQVpZZzA3TXdHUVh4RG50NFpTa0JzcEVBeW1OTmw0MjkyYV83SmVIUFEwVGhGaWl1a0NFV2Jra19TSXfSAbYBQVVfeXFMTWxZUDdHSURyWWppaXNWWEcteVF4aFZwNk1ZY1VJVWprTDE3NnJsZ3FLdWtub0xGYm5LQ3B0NFJTTlJGcWNTbDZQT0dpV3d5RmExMHpsY0tWQlNUeU9QdUdUSHZXaXpjdU9PXzJWa2ZaR21aUlRhQVJpN3YxUGQ1enBiQmRvYjVfcnRvWm1OR2g2UVpFSW5GeGRnOHJrRnpLN3pwTXd1NVFralVhMEpiWTZ4cFZOdFE?oc=5
+
+- Indian seafarer killed in drone strike on Antigua and Barbuda-flagged vessel - The Hindu
+  Indian seafarer killed in drone strike on Antig
+  🔗 https://news.google.com/rss/articles/CBMi2gFBVV95cUxOM1A0blhneFRmaHNTLUNyOTlhV2pwUlE3cUpwSGF0Zm9wWm84YTZISlRKSVAwVTR5bm1MaDNXU0ZleERIdTFEM1dKUndKOEdLY3VQTHJFbUF1aFZ2OFRBdEJUeGxmZFpaVXQ1VV8yajdmMWZ3aDNDek1yOUlobkhCSV81aWZNMXR4ODJDNXBrMzhzRTRlY1RyWDk0UTg1WkgtR0U5TUJVZ1pyZ3JYTnVqbUN2UWVuaDV5Wm15LVhVQU9VcjRWWnlXQ0Z6M01zZkxtNFpKVnRzamR0UdIB4AFBVV95cUxNV3BoRkNOQVdjZy1MYlAwSUgxRHltSWlKTE9SVXhpdWMyNFhqRDFLZWppYnh4SjdCQWFTVHBjNENxeWlPSThSSHVHZ2VxUjZ1bFdkNWQ5ZS0yUjY1RmJwRzFoVUlpTjBGazFFWndWN2czcGlWVXc0b3c2S2pZel9mQnVnSGRZNXd6UEJhNlR6STFnRFA2OFY1a1FIQ0pWempRZ2NCcTQ0aVZQbFVpekJsckwxR0NES0xHX29tejNnUVpvQzdHTXIwOFFJUzVaUkM4SlV0SFVoRmE0bGJNY1JhYg?oc=5
+
+- Top news of the day December 29 2026 - The Hindu
+  The Hindu is a leading newspaper in
+  🔗 https://news.google.com/rss/articles/CBMijwFBVV95cUxPb1h3QzRJNG1jS3Bsc011S2h0N3hBZEFZdGQ3d0VMSjVOVUJCVG9rOFQwU3VLek53ZjE0OVlXT21xUHdQZmlaaDRzODZQT3FybDZPUm92SlJ6ZDlvOERiT2FOc2VZeGYtUWtsS1AwM1RFNnVXWjNrQVExOVhpSnM0NWdYXzlSQ3lsaVJxb25iVdIBlgFBVV95cUxNQkhRMmtqOGR4ZGl2YlpIa1NWUzBNTVZCWUdXNm1mdjhzUmNqSzFrLUNCbmJlM3ZPbW0xQUY0VjVtcFZVd2tEc1FyLUpRZXVqUXpaejUwbVMwSEJHc2F0c0dZbHdWN0g5X2xRLWdURHZVRzkzbHhBS09waWkzbDlhbGxJSm9iY3g4SkQwQUgweHptWm5nUXc?oc=5
+
+- Free Speech Collective report logs 3,221 free speech violations in India in 2026 - The News Minute
+  Free Speech Collective report logs 3,221 free speech violations in India
+  🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxPTVA2U1E5VWRlMndKbXd3SjlqcmNjSTBFR3FueWlNaXdFUDd5VmVYMkR6YWdLclF5U2stMGNVLXhsMUxwNExDa2MwMnZCN1RZWkxhSl9idDJpWm1La3RHME9CM3drUkUyQ09UU2JjazAxUS1qUU1tYS0xcF9jQVpqWXBQZnpVWmRmblcxMHZvaVJqM01maDdMUVZWMVNQVFhRM2d0Y0xVTlFmTHZCMEdvd0E4OUY?oc=5
+
+- MEA says Hasina’s bid to return voluntarily is ‘normal course to pursue’ amid Bangladesh's extradition request | India News - Hindustan Times
+  <ol><li><a href="https://news.google.com/rss/articles/CBMi_wFBVV95cUxQYVB2V0F3U0RDRFo1NU5PeEp1eGVLSjEzMmZTZEFQaW1sWTNKejZHRC1jR3B4eHN4UUZpRHZoSVRkWG1VT0tkbmd1cFZKYWVUT0NmeGZDWF9aLW9HTHNHVm9qQVdiTjRvTX
+  🔗 https://news.google.com/rss/articles/CBMi_wFBVV95cUxQYVB2V0F3U0RDRFo1NU5PeEp1eGVLSjEzMmZTZEFQaW1sWTNKejZHRC1jR3B4eHN4UUZpRHZoSVRkWG1VT0tkbmd1cFZKYWVUT0NmeGZDWF9aLW9HTHNHVm9qQVdiTjRvTXZiSTNXdWQ2QXRTZXVRMW40d2g2SUhSY3Nsc0R0ZnJGNmxjSmg3U05jcVhkaTQzMlFkSDhtRFhUT1BMTEpzdEt0blJlLWJJVW1TRjNKcW1DRFRpRHVpTlJEOWU3WFRDY0VnSGZ1a0lwR3hfck13M1EyRHJSRXNUa1VBS0JtMXd2ZkZmSHlUWTZoeEdQYWVleC04VDZlTU3SAYQCQVVfeXFMUDhhY1BRdXoyNmNVcmtFdFR1U2d0QWRESHUzV1ZqMXVTRXEtQml6bkdDWE5vZmlhSW9XalVFMnVrVk9nWHZkS0NQeXlFdEE3Y1pVeHhad2lybFB6VkR1U1JMSFhjRGpOdVV1MDVIZnFtNjRfZTBMeUZGeHFGTFhRaXUwT0JZbW00bE9tT2tpZTVsdXF2SUlGdlE5d2ZVamVwa2t6ZjFoa1J2NzYwYzVjdGNfS0pnc044dEpwbjROeldrTDh5d09TRldtWElYQUk2bUU4bEtuVmlwRGI0VFhBWThES21XOTdRdzlBR0JuODh3bk02eUxaeURjZUkyTmVoQk5PeXQ?oc=5
+
+- Sailor Killed In Drone Attack On Vessel Carrying 17 Indian Seafarers - NDTV
+  Sailor killed in Drone Attack On Vessel
+  🔗 https://news.google.com/rss/articles/CBMirgFBVV95cUxQMktnYVowZmxXRnBXUV9XOUE4bHN6ZlZDN3ByNnI4NHpEQzdibWh4anRUMTdYTEdkd2x6ZU9PUWhjOUhtZy1qQkJYTy1XbWRBU0x6b0xrVlpmZVlUOE5oMUYtelRaem5rWWZRSEJkMEduMFVTQVpZZzA3TXdHUVh4RG50NFpTa0JzcEVBeW1OTmw0MjkyYV83SmVIUFEwVGhGaWl1a0NFV2Jra19TSXfSAbYBQVVfeXFMTWxZUDdHSURyWWppaXNWWEcteVF4aFZwNk1ZY1VJVWprTDE3NnJsZ3FLdWtub0xGYm5LQ3B0NFJTTlJGcWNTbDZQT0dpV3d5RmExMHpsY0tWQlNUeU9QdUdUSHZXaXpjdU9PXzJWa2ZaR21aUlRhQVJpN3YxUGQ1enBiQmRvYjVfcnRvWm1OR2g2UVpFSW5GeGRnOHJrRnpLN3pwTXd1NVFralVhMEpiWTZ4cFZOdFE?oc=5
+
+- Indian seafarer killed in drone strike on Antigua and Barbuda-flagged vessel - The Hindu
+  Indian seafarer killed in drone strike on Antig
+  🔗 https://news.google.com/rss/articles/CBMi2gFBVV95cUxOM1A0blhneFRmaHNTLUNyOTlhV2pwUlE3cUpwSGF0Zm9wWm84YTZISlRKSVAwVTR5bm1MaDNXU0ZleERIdTFEM1dKUndKOEdLY3VQTHJFbUF1aFZ2OFRBdEJUeGxmZFpaVXQ1VV8yajdmMWZ3aDNDek1yOUlobkhCSV81aWZNMXR4ODJDNXBrMzhzRTRlY1RyWDk0UTg1WkgtR0U5TUJVZ1pyZ3JYTnVqbUN2UWVuaDV5Wm15LVhVQU9VcjRWWnlXQ0Z6M01zZkxtNFpKVnRzamR0UdIB4AFBVV95cUxNV3BoRkNOQVdjZy1MYlAwSUgxRHltSWlKTE9SVXhpdWMyNFhqRDFLZWppYnh4SjdCQWFTVHBjNENxeWlPSThSSHVHZ2VxUjZ1bFdkNWQ5ZS0yUjY1RmJwRzFoVUlpTjBGazFFWndWN2czcGlWVXc0b3c2S2pZel9mQnVnSGRZNXd6UEJhNlR6STFnRFA2OFY1a1FIQ0pWempRZ2NCcTQ0aVZQbFVpekJsckwxR0NES0xHX29tejNnUVpvQzdHTXIwOFFJUzVaUkM4SlV0SFVoRmE0bGJNY1JhYg?oc=5
+
+- Top news of the day December 29 2026 - The Hindu
+  The Hindu is a leading newspaper in
+  🔗 https://news.google.com/rss/articles/CBMijwFBVV95cUxPb1h3QzRJNG1jS3Bsc011S2h0N3hBZEFZdGQ3d0VMSjVOVUJCVG9rOFQwU3VLek53ZjE0OVlXT21xUHdQZmlaaDRzODZQT3FybDZPUm92SlJ6ZDlvOERiT2FOc2VZeGYtUWtsS1AwM1RFNnVXWjNrQVExOVhpSnM0NWdYXzlSQ3lsaVJxb25iVdIBlgFBVV95cUxNQkhRMmtqOGR4ZGl2YlpIa1NWUzBNTVZCWUdXNm1mdjhzUmNqSzFrLUNCbmJlM3ZPbW0xQUY0VjVtcFZVd2tEc1FyLUpRZXVqUXpaejUwbVMwSEJHc2F0c0dZbHdWN0g5X2xRLWdURHZVRzkzbHhBS09waWkzbDlhbGxJSm9iY3g4SkQwQUgweHptWm5nUXc?oc=5
 
 - Buy HDFC Bank; target of Rs 1,850: ICICI Securities
   ICICI Securities is bullish on HDFC Bank has recommended buy rating on the stock with a target price of Rs 1,850.
@@ -249,4 +249,4 @@
   🔗 https://www.moneycontrol.com/news/technology/india-travel-trends-search-for-spiritual-destinations-surges-97-delhi-scores-highinquiries_17530161.html
 
 
-_Last updated: 2026-12-28 15:26:50 UTC_
+_Last updated: 2026-12-29 14:27:38 UTC_
