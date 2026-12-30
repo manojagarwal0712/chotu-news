@@ -1,84 +1,88 @@
 # 📰 Daily News Summaries
 
-- India's Housing Sales Are Falling. Is China Showing What Comes Next? - NDTV
-  India's Housing Sales Are Falling. Is China
-  🔗 https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaFNoNmFrRHJ3UVJaejFrVTZyTDhFQzRzQkNlU2FaN3BuS195TWN3STNSZ1Z1R3NYZGh1RUVLNHZkMG9iNkg4YXNlcGVzN1RIWElkN1ZpRU5RSmpoRk9SV3BhSVVUZEdYei12dkdkT0JuRXlVWmNiRHNyMWlZeHIwQkJzZVRpN2JCUEZzSlRxTU1YZU5Ed0JLNVpPbi16NDBKQUZDa2FXTHhqeFltUUZrd1JGSnhxUU9WMDNnUV9aLTJEZ9IBygFBVV95cUxONGpEUThPNjNadDUzajhFTUVpTU5teFNWUlYwbHZ1Rjh0NXZ3WS1pOU9ma0MwWXlYVk82ZEJkaTNOWk40dU1Ndm9raEVPel9jRDJEYm54WVdQLURKYnExOVJ2OHg1UTg1Z3NnUFlhc1VWX1h2ZEZSaUhpQmlkaFBjX1REa0x1TDJ1UHQ1RFZLM2hkMHF1alVxeWhweUVvc0cwQUlyQjB2WE5xakhUeUF3M1hjN3hiX1k3NGFoeElNUFpBb2tGT2FzZ0hB?oc=5
+- Maldives President Aide Says India Denied Entry, Centre Is 'Looking Into It' - NDTV
+  Maldives President Aide Says India Denied
+  🔗 https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNGZ3UFplM1hZQ1JFTlNrQUU0Q3pjYXQ5Q1Y1ZmxIVmROOGZvUkg3LXFEYUNPUWNSMEJON01NNjI2dEhvaXV3UEdHUlAxamk0QnZoN0xZNWJWaXhGV2RqckN5T29xUi1YbnB0cXdIX1VJNnN1NGFweXJzREF2WUxzd2xnZVFNSUNGZThRbF81ekpXSXRodk5UWUFDcVFXX25HYTVScWNvX0FOcS04VlQ0akxPa2x1bDlTVHRYRHgwQnpxdlFrM3oxaFZ2TEppajVNVHhiREtB0gHeAUFVX3lxTFA2NjBuUTFOQjJYd0d0QTVrc1RoX3RYX3NjNFg5RGY4aUFkb2hqN0UtcFJSQUZWWHBIRnQwSjdxTjJvcGFaLW1hYXRXTWZZRGU5MS16UWE1ckNUTlYtd2VjX0NEY0ZJVzVJaWN0b0QtM0l5MlZBdnFwc1ZSNU5Bb2dfd1I4cUdwa2NSQS13Ul91QVZwTGxiaklGd0ZsdUQtbFdzN1M1VUNKRERaZWRDWkhQWjFMWHdzQWtEbWduSEstTE5lYVlMTkswSGE2NWRaT0hsMnNsY080MmxyVUw2QQ?oc=5
 
-- Grand Duke and Duchess of Luxembourg to make maiden state visit to India from Jan 6-11 - The Hindu
-  Grand Duke and Duchess of Luxembourg to make maiden state visit to India from Jan
-  🔗 https://news.google.com/rss/articles/CBMi4wFBVV95cUxPOVVtdzItMmppdDMzbWRfeEVIaHJEeXpabS1POWJKRVVUeVdISFJYcExTb2hVcl8wWTlCMHozdERyaDBuZE5GemxHaWFCUUdiMXJ6elo4SS0xS3RFcUNBLS1WTXIzZUlRa2dsM016NFVQZFJuX2trM1J5YXZpakVhYk9QNFBNSmx1WDl1V1p5T3ZOUVk0azZvd3QwRUYtbUkwajFUVGlEMVg1NUJSNWhMbUUzTzRBR1k2SUpSUlFPeWl3X3MweTdYem9USmI0OV9oOFdUVVNqQ3NoQ2JMN1Fma1hfQdIB6gFBVV95cUxOS1IwLWFGTFZkencwUDVEeG00Z0I3OFBiSlAwR2hlbnE4d2VDLXZYNXRjVTAxUDBJUDdpTmx2SmZJUEU3dmRxc05BSHlaVDdVa3k4ZU1mZUIxS3NSSm5samtzUUVjUXlONldNYW5YNUhzTWpkdl9ZNVRYV1hMdTJmdUlvZjJib1RYSkJvbHBhdlRURmJzRHZ6YnVaRFBHZTRJWWR3UGdPdHpndG14WmVQcjVTSWZVTmhpbkhzZGNkMkx5SEpqZTlNdzYzc19ZYUQzaVA4a3M1LTRKeUVwS0N1dHU2QktYejJmeFE?oc=5
+- India Denies Entry To Maldivian President's Senior Aide - Rediff.com
+  India Denies Entry To Mald
+  🔗 https://news.google.com/rss/articles/CBMiqwFBVV95cUxNM0NXdWxfcmNCb2VQd3Bnek5CZkpOMm1FMDNyNTl5QzZ3NGFjTldHSVQwTHRTMnpVTWFONmlfX1oxWDM0ZURZOVRpODhPa1R0cGdkMjM1RXNESVROcURyM0dLaHNLUmFXR2tyMVBvd2ZvWmhwVmJ1b184NkVBUnNuZVB2ako0WUM1NWRCNWVYOHROVnV2ZDdjdTF2ZmtrX0dCY0tibk9PRWF0OG_SAa4BQVVfeXFMT2dvaWZ1T1Qwa2hCSVNiZXVybGxibG9UZlFRNDFSZWEzUWd0cWQ4RmZKYUQ4eWN6NDktc1FIR3l2RHpWakRyX2QyaFlDcGFiMkkwTWFXWFRKOEp3N21XbmpUWmJJYUg2aC1qOXcxS0J3cWF1d0ZET2xrSlZwejlmX2VPNmM2VTRQVHhXWHNWczJJclZIVktSYndJU3hsenpGa0ltNTJIbGZIbjYzYWpR?oc=5
 
-- J&K secures second position among India’s leading wool-producing states & UTs - News On AIR
-  J&amp;K secures second position among India
-  🔗 https://news.google.com/rss/articles/CBMioAFBVV95cUxQbVpUZ0JZVXBnZlFMaHFwa3d4V1pGWXJDTmhmOW5mOXNmRU1RdUpwVHpLa0VhV3NaYm4yMUhsN0dvdGtrbWhJSXdaRW5DSHdpSmZDbVpqUGlWaUljV05pSm9mb2xpZTVMcXRwX3I3QmtjdlNkRDFnMk5sWTNtRkpMQ012QnZzYXZWSlVRaUNrSDBIZDhobTk0N2NkWlNxRndK?oc=5
+- Maldivian presidential aide denied entry to India; MEA says govt looking into the matter | India News - Hindustan Times
+  Maldivian presidential aide denied entry to India; MEA says govt
+  🔗 https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWFV0c0FrTFFUb3NTa29MR1FHQ092T1ZxZnNZZ3BVaGVsRVV3RFhSRXB1RjFBdWVFenlUblUxenEtSHhGQUhHNEJNYzVPb1ZPN2xoR1ZiQnB4TjZmeFg5Z3ZkZDFnWlFDMm9xb3N5WXdEVkxYYUlLUmtFNk1tU2drbWl2TGFyU3UwRGJMLVU0T2lRSm8tOTNaZGdTNGlNanBDbjNPNUI1UnV5cjJRc1NqZkhQd3pXVHhHQ2xLTUdrUFVoTDFsay1JZFU2VjhhSW5KNFV0TWJCa3hzWjRPWkU3MkVleEHSAeoBQVVfeXFMUGtnbWVvRGR1cFoyLXctaVpLbTVfcnVzaEdiZ2VuZUZoUTU5UzhwRnhLNzhhLVpFYnBzUk5yc3VDUU9qTHRxUW9FV2ZlNzRwQ09yWjFjSTBiSUd5ZVZVQnE0c3Z2WldoZFpUR083WkwwWllmd2FOSm03VXkxT2dYSEFRT2x1UDVJWElEWmNEbnNQdFFpVU5wLWVQTXcwLWRKdTZERHFKSEE2aVR6WnNNVE5QU1ZnVU1ORnV5WmVEdXpuU2pXM1RzZ0s2MGk5V01HUmFtS1BYcnVTYk9qM0RFUE9GTUVUV0Y5cXp3?oc=5
 
-- India issues advisory for nationals in Bangladesh to remain vigilant - News On AIR
-  <ol><li><a href="https://news.google.com/rss/articles/CBMi3AFBVV95cUxQOFQ3Z3Rubks0WV9raEJwaUNOUE9YbllnTFVOSl9OTDBYcVVVRDdWWmtmcW5qV010d2lLeFJNSmkxMVBnd1dGc0dzaERGSVFCVjhkc1VnbEgtdl9Ba05kREowM0VfM3RNYk
-  🔗 https://news.google.com/rss/articles/CBMi3AFBVV95cUxQOFQ3Z3Rubks0WV9raEJwaUNOUE9YbllnTFVOSl9OTDBYcVVVRDdWWmtmcW5qV010d2lLeFJNSmkxMVBnd1dGc0dzaERGSVFCVjhkc1VnbEgtdl9Ba05kREowM0VfM3RNYkdtVVFrX29kRjduN1pOWHNyV1lseUZvcXlibGtBWV9FQWhURFVtbGtiTjFCTUtuMHJkSzh4LV9YR0FFcHkyaDJGc0pFaUJvOFFOQ3M2dVZnRmlhX1lUdFV1N281Uk5mM09pTGJ4dlJEZXpXalR3MUhoOGxV?oc=5
+- Will the amended anti-doping law change India’s fight against doping? | Explained - The Hindu
+  Will the amended anti-doping law change India�
+  🔗 https://news.google.com/rss/articles/CBMi0gFBVV95cUxPb1JiSUF3eWszd0RkMWx5dHpxbVVzS0NnUnJSelZ6SnRNaldES19UUzBmVkdGWFdwbnl5V3NDZDZzQkZnZnpYN2ZaeUx1a29RLU1BQ3JGalhfaUFvM29YY3ZubGtQOUFycUtpak9SekY4RFU5eTVxTUh3bFR1bF96SDdURW4wTmVCS3VRTlVvRTlUTjA1UVFUMXJsZ3dKZzZISlBMUEktcEVIV3lvYTJNM1VIaXRKRFctOGsxQ3dzdncyMWNFNU8xMDF4T0FsbG84MXfSAdgBQVVfeXFMUFpGdUJyWDdnNjdSRGtBd2didnpVc0xfU1dNeFhoUjFLNmtwUi04aTR2bmRSTE0yRFlPdEVUWHF3N0JLSFJNZUFNTVRsaFlvZ3hYakR2a2NlTjhvTVFVZ3NIUHFBeHFpYVZqWXlJa2NKRVNtNUJVWFJxcVVHWmhnbHdSRmswZGdMZl80bTdMb2tJajBGLVpocUxMQm05eFNaR2hWVTVvQi1XQmRKenp6cFBWWUdZVzktMFdQeW5nUnItRmREQzRxWVpvUHVmYkp5RTFqeVF0OWlS?oc=5
 
-- Civil society leaders among 7 Naga men killed in Manipur ambush - The Indian Express
-  Civil society leaders among 7 Naga men killed in Manip
-  🔗 https://news.google.com/rss/articles/CBMivgFBVV95cUxQR043RmVKbFhHZFJFRVc2RUhBZi1NelhWVGpScTZaLVRZUElDZTk2VGFMWVozMlNodXMycWlnSlEzS2pkX1NQYmFPWTFPa0I4cGlQR3FiRnhISHVaRnF5aFd6NkVEVVdNbG95elJURU9YWEszWjZUNHk3QzZiejk3anpwb2ZybGFhTGZ0VlpYR3NTNTB5R2FHTWJPRlJ5UENGTjdJMjQ2WWhlQWpyX3RWRWprdF9DYjY0dEJKU2Rn0gHEAUFVX3lxTE5sbTZfRXRNMkM0X1JTbUZUTUlHZEdTd1JxRFdacnJGR3FfNmFmdXg3ZXFUcnlILTRoS0JRUkU2aG9WUk5XeG05cnplQ0MwM0ZZaElaQktYdWl1R284NWd5YWpWcnhwbXhVWkxJYXBHUXJsMGV1MTI3VTZJMVI1Qm9vNEJNcWVUU2dpR3lwUDhyMEFkbUhTdGRqY01CaE11XzRabDBuTlJnMVlkdzBnWjd3WkVGbHV1Mmh4ajJ5LWM1YWpfams?oc=5
-
-- Rajya Sabha passes Railways (Amendment) Bill, 2026 to facilitate new technology transportation systems and enhance passenger safety | Akashvani News - News On AIR
-  Rajya Sabha passes Railways (Amendment) Bill, 2026 to facilitate new technology transportation
-  🔗 https://news.google.com/rss/articles/CBMiyAFBVV95cUxNN1FUdHZUcmhkTHF5b2d6Q3dBR0w4dHg4Z0pZem56Zk91TGVFNElJUWVqY0l0RmJfd2x3dEV2VGNxWVZTdk9BY0Y3RmlyVF9Ib1JuOGo3d1BDdUxwMDJvTjQ4UHhmQnQwQV9tTnQ4VVJCUDV2akNVMndQbGRRRjN3STVGMjIwRnZ6M2xXMGdqeUdqdzNhUGRGZnJ6Y1lkcWxTMDBWTnBuMmNqSVllWGpDWkRZZFlGeEJyTHR6aTdhUTJLTmpuZWVabQ?oc=5
+- Rs 10 Crore Fixed Deposit, Rs 8 Lakh Bank Balance: How India's Rich Manage Money - NDTV
+  " target="_blank">Rs 10 Crore Fixed Deposit
+  🔗 https://news.google.com/rss/articles/CBMiugFBVV95cUxPeHRSbGZWREZySnZ6YnJZUGoybmcyN21FQW5iTExlUHB6Ym5HYnY5bDRoRUprOUZsUXZveFhiLWQxYlpZazVTWkZvSUc1MzQ3aWQ2STNnQy1UdE1HUno5cTdmOWUzQzZEeGlOWU4tUzdwN0M0bUpxU2RhVnRiMHIyaXpYNHJtNndBcy1RQV9tc2RjQkRQZUctV3NPaHJBNE1FTzFOMEdnVWZpNFNXTWtlckhDYTRaTXlwcVHSAcIBQVVfeXFMUC1mZUE0NjFjanN4SHphaWZJTjcyemVLNHV4dXpaSC1CV3FOX0l2RlBReVNHRUpKN1p5UU5fU3U4c3Y2T2ItRmI3UHhUdzlWdjltc0hHNVlYeldfeWZrTEdsUDd2RWx1QWN2clB3ZnhlR0FGNXA5LTlaUWFMNkxsNlVlR1NEOEQ4dVkxZTgzd3NsRk1zdHpCemQzSkp1aVpqN1Y4T2dzVEUtbFhURDc5TWgwQlRYekxCRjZheUgxVDhnTUE?oc=5
 
 - Technology helps detect possible ‘Jerdon’s Courser’ call after nearly two decades - The Hindu
   Technology helps detect possible ‘Jerdon’
   🔗 https://news.google.com/rss/articles/CBMi5wFBVV95cUxOREJ2WnVvdUx4Mzl1QVpuend6YmFKNlZiTnkzUzhYWW1vZ21mOEZJekRsV2FwTlo0Z1FyRUYtMUlocGMwMnFoT0JweThrbjREOUtITXZnTXJrRWhBSjNUV0kyX1JPUEo3SVA4MXNsQlpGMWQ5SVZXQm9VZVVqZmtHbEhzSDJWdWJfZV9WLVFkT3AwU0duX0l0d01JSFBNWlQ2bmJna1VzRE9VaV9zYVhXTXJpM3BwVmxfMnppb093Ym1HWG43TjA4c3lLT09iZ3NvTERzVW5XdEs1V1Z0bzFlMXVzZkRkMGPSAe4BQVVfeXFMTUNGRXlmM0hiamMtanlCUkJ5SEhmQ3JUYng5X2N0cms4N0ZoYVg3R0NNUGRmN2hpbmY0WWRQdk1yRXlQRVVaSjlyNHlLMHotTVNCUzBoOWlQOE1BSVFidlRuejlXd0o3YkJmck9QNTAtYW5FblJhWXh0bVpQbVNkRHpSRmtQUlVQQVczdHhqa05Bd2s1NDNMZkUyVXlNLWk3THVBWjBrMUdjVkVKMFFaVG41QWQ1R0xyT1dudVdFSjV1S0FKUU9GRTRqVGw1d0RFTkxWR2tXOVFlNm9yUnZrRHhZQ3hCbFhLVG9taXlZZw?oc=5
 
+- Rajya Sabha passes Railways (Amendment) Bill, 2026 to facilitate new technology transportation systems and enhance passenger safety | Akashvani News - News On AIR
+  Rajya Sabha passes Railways (Amendment) Bill, 2026 to facilitate new technology transportation
+  🔗 https://news.google.com/rss/articles/CBMiyAFBVV95cUxNN1FUdHZUcmhkTHF5b2d6Q3dBR0w4dHg4Z0pZem56Zk91TGVFNElJUWVqY0l0RmJfd2x3dEV2VGNxWVZTdk9BY0Y3RmlyVF9Ib1JuOGo3d1BDdUxwMDJvTjQ4UHhmQnQwQV9tTnQ4VVJCUDV2akNVMndQbGRRRjN3STVGMjIwRnZ6M2xXMGdqeUdqdzNhUGRGZnJ6Y1lkcWxTMDBWTnBuMmNqSVllWGpDWkRZZFlGeEJyTHR6aTdhUTJLTmpuZWVabQ?oc=5
+
 - Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety - The New York Times
   Musk, Altman, Zuckerberg and Others to Testify in
   🔗 https://news.google.com/rss/articles/CBMilwFBVV95cUxQRF9JZHV3Y3lSTk00dlU0ZllXUDRYT2czSnRjaVhKeHJacHFMVFlpLU4tUVdxVUxJV1dQdmIyTFBaYWVYM1RNMmlQOGtUcHlJOTNGZ01TMWZXdEJxYzZwMUdha0VRUEZDZkVYX204endNZHBzRnJ6YVoydnVYLW1wbVF0UkJaVVlLSXpPaGFVV3lFeFUtR3Nj?oc=5
 
-- Singapore becomes first country to charge Megaspeed in Nvidia chip scandal - BBC
-  Singapore becomes first country to charge Megas
-  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxY3ZyNURDQkdTbE9ZYU1aRWVvdXZRYkg1UjJ6ejJkSGxDYklzX3JYTmxib0FnV3JCc1VvakpOY2ROWnZ1dTZZMk9iZktTNFBSaGtpY19Sbk02OGM?oc=5
+- India's Surgical Robotics Sector Sees New Push With Indigenous Technology - NDTV
+  India's Surgical Robotics Sector Sees
+  🔗 https://news.google.com/rss/articles/CBMitwFBVV95cUxQMllhMUxrYlNmOTY3MUpTRVI1MG0tbTRNZ2VBbExLclRfZW1nZ0d2QXhGdDlPWUY1M1g4OHJsVHVaT242YjRwM3BPbHd6Y1MtYUZZUEFPU1N0Vk9rNEZaWVA2Ry0xY01vM0Z5bWdscm9meG1SSlNXZ2JJdXctMFpXTkRDb3AtT0RnVFA1N3pVbnk2Nk1PdEVJQ2U1eUlQb1h6dGJ6NVVBOG1TMjkxbndsMXV6eFpNSXfSAb8BQVVfeXFMT202UERYdmRQYmFCanNabVptZ01yMlBaU1FuSk8yUjlfODZHVEFaNWxpcVU5SG54OXRlSXhlSURqOHFkcm9oZEtzeUZWOGlSLUpZZGZPRkMyNFFCUkJCN1FjZkFjMGRxcU01aEpTVTZ4NkdCX1hWdTRHdjBfQ0hMeVMwbDVkT1BGWm5od1FkaFh5YTJuOGJZNHRLeU1yeHc1U2JjdnBXREhIZ1NHaGctOGtKTjhjb0xvVzBOQ3B5WXc?oc=5
 
-- Path in AI Technologies Wins Best Technology Proposal Award at DRDO’s IRDE for Intelligent EO/IR Imaging Sensors - TheWire.in
-  Path in AI Technologies Wins Best Technology Proposal Award at DRDO’
-  🔗 https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcURrWE0wQ1FPOFhxTGtWZ3J4dUhIeXZJVThlUHhPMHpfYnJVRkpYdEpTUTliYzdoR040cXIycTlCcU9kTWdPRVI1eUpoejVySEJxN09xdTVoYXJMYlhCOVlZUW5LeW13MTBXbFo2RG9IRkpMUzR6VjNSaEFEd3hBdDlwSTlyUTFwa1UteTNvTlRYRWFRcWZZTl9rZ1dReFhRNXVWT2JQMjBUajg2NExEMWp5SUUwSlFURGhRbGNteXZHazE4ZkxHTXh5bVlGU0hNTE1VbWtzdFh6TW9ORmN0UV9xaTTSAeoBQVVfeXFMUFFQVzY5dmxxUFpSQlhKM1Z1OWtvYUZzbl9BMnFyYXR2RG9jcU9PRmItU0lIdFhleVFvWllBcEZhcE1xR0pIb3l1clNLZjd5NEdWUmRLNWZ5R3NUcFFxZy1xcnRGcmc0azdSTUhRV3Z0N2tfM0V4eFZObHpGLTJXQlNCNGp6d3h2YWwxYlZzNElBa210c2FuT1QxajBRZ3huNUFGckgxbHo1TDI0dXEtU1F4QTJ2eVJBWnN3VDBZNW94d0pCellHdGRmUS1UaWY0eUF3YzNMQTVSSWM0U0ttaWFROVdGVDZJbk1n?oc=5
+- The future of AI: a technology for all, not a privilege for a select few - Global Times
+  The future of AI: a technology for all, not a privilege for
+  🔗 https://news.google.com/rss/articles/CBMiYkFVX3lxTE1yZ21NdGJ5VzBUeE9KWUptUHgtMjlMeHJPT1hlOWh4NVhyZ0d0WTRaY0RNeE9mZllRN2FRSkpzUnoyd1doSU5SRUpwaGJ6NzFnYjBsRWtRbVFkU3dnNnFzRVdn?oc=5
 
-- Chile Seeks to Ease Pollution Fears as Anglo HQ Is Evacuated
-  Chile's government seeks to ease concerns over the continued contamination of a river by an Anglo American Plc copper mine.
-  🔗 https://www.livemint.com/companies/chile-seeks-to-ease-pollution-fears-as-anglo-hq-is-evacuated-11798585036533.html
+- Bengaluru-based deeptech startup Minus Zero to wind down operations after five years, announces co-founder: Here’s why
+  Minus Zero is shutting down after five years of developing self-driving technology for Indian roads. Co-founder Gagandeep Reehal
+  🔗 https://www.livemint.com/companies/news/bengalurubased-deeptech-startup-minus-zero-to-wind-down-operations-after-five-years-announces-co-founder-here-s-why-11798601067784.html
 
-- Will businesses risk losing ITC over RCM lapses from Jan 2027? Experts explain potential e-invoicing compliance gaps
-  The GST Network has introduced two new reporting categories. The facility was made available in the sandbox environment from December 15 to 31, 2026.
-  🔗 https://www.livemint.com/companies/news/will-businesses-risk-losing-itc-over-rcm-lapses-from-jan-2027-experts-explain-potential-e-invoicing-compliance-gaps-11798568661764.html
+- FBI to investigate as Google says hacker stole software code from recently released AI models
+  A hacker stole code from Google's Gemini 4 Hydrogen and Gemini 4 Carbon models after breaching a cloud testing environment. It raises fresh concerns about espionage
+  🔗 https://www.livemint.com/companies/news/fbi-to-investigate-as-google-says-hacker-stole-software-code-from-recently-released-ai-models-11798598159619.html
 
-- Google says hacker stole code of two Gemini AI models in data breach
-  Google says hacker stole code of two Gemini
-  🔗 https://www.livemint.com/companies/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach-11798570446119.html
+- Air India's  ₹60 crore CEO deal fits a Tata pattern: big pay, big losses at unlisted companies
+  Mint analysis found that Tata Group’s 46 CEOs received  ₹529 crore in FY26. 10 of its 18 private companies posted losses.
+  🔗 https://www.livemint.com/companies/tatagroupceopayfy26airindiatewoldegebremariamjlrchandrasekaran-11798533859845.html
 
-- Reliance's new strategy leader has 21 years of Army experience: Who is Colonel Ashutosh Sharma?
-   Colonel Ashutosh Sharma's move to Reliance marks a transition from military leadership and defence technology to corporate strategy. He brings together
-  🔗 https://www.livemint.com/companies/people/reliances-new-strategy-leader-has-21-years-of-army-experience-who-is-colonel-ashutosh-sharma-11798554896853.html
+- Elon Musk, Mark Zuckerberg, Sam Altman among tech CEOs to testify before Democrat-controlled Congress on AI
+  The CEOs of OpenAI, Anthropic, Google, Meta and SpaceX will testify before a Democratic-controlled US House committee on February 9, 2027.
+  🔗 https://www.livemint.com/companies/news/elon-musk-mark-zuckerberg-sam-altman-among-tech-ceos-to-testify-before-democrat-controlled-congress-on-ai-11798593810361.html
 
-- Three extensions, no take-off: SpiceJet flights grounded till 21 January
-  The airline has pushed back its restart deadline for a third time as funding remains elusive. unpaid salaries, vendor dues
-  🔗 https://www.livemint.com/companies/news/three-extensions-no-take-off-spicejet-flights-grounded-till-21-january-11798555998688.html
+- Johnson &amp; Johnson moves ahead with $5.5 billion talc settlement: What it means for cancer claimants | Explained
+  Johnson &amp;amp; Johnson is moving ahead with a $5.5 billion settlement. The company plans to make an initial $3 billion payment in the first
+  🔗 https://www.livemint.com/companies/news/johnson-johnson-moves-ahead-with-5-5-billion-talc-settlement-what-it-means-for-cancer-claimants-explained-11798593149296.html
 
-- Tech Rally Lifts Emerging-Market Stocks as Chip Concerns Ease
-  Emerging-market stocks bounce back from Monday's losses, led by technology shares. Concern
-  🔗 https://www.livemint.com/market/tech-rally-lifts-emerging-market-stocks-as-chip-concerns-ease-11798581362507.html
+- Sandisk shares have crashed 70% from their peak | Is it time to buy the dip?
+  Sandisk shares have fallen nearly 70% from their June high. Concerns about declining N
+  🔗 https://www.livemint.com/market/stock-market-news/sandisk-shares-have-crashed-70-from-their-peak-is-it-time-to-buy-the-dip-11798603410314.html
 
-- Oil Dips Below $90 in Quiet Holiday Trading With Focus on Hormuz
-  Oil dipped below $90 a barrel as attacks on ships continued in the Strait of Hormuz
-  🔗 https://www.livemint.com/market/oil-dips-below-90-in-quiet-holiday-trading-with-focus-on-hormuz-11798579331271.html
+- IRFC GST notice tax demand cut to  ₹50,000 from  ₹397 crore; stock rises 3%: Buy, sell or hold before Budget 2027?
+  IRFC share price surged 3% as the railway company's GST notice tax demand was slashed. Experts have recommended staying away from IRFC and other railways
+  🔗 https://www.livemint.com/market/stock-market-news/irfc-gst-notice-tax-demand-cut-to-rs-50-000-from-rs-397-crore-stock-rises-3-buy-sell-or-hold-before-budget-2027-11798604684174.html
 
-- Dollar reaches 22-month high as Fed minutes loom
-  Dollar reaches 22-
-  🔗 https://www.livemint.com/market/dollar-reaches-22-month-high-as-fed-minutes-loom-11798572737309.html
+- Why are Physicswallah shares rising today? Edutech stock jumps 4% after key acquisition | Check details, stock returns
+   Physicswallah shares rose as much as 4% after the company agreed to acquire up to a 65.86% stake in SmartSchool Education. The deal is expected to expand PW’s
+  🔗 https://www.livemint.com/market/stock-market-news/why-are-physicswallah-shares-rising-today-edutech-stock-jumps-4-after-key-acquisition-check-details-stock-returns-11798603732568.html
 
-- US 10-year yield highest in nearly a month, 7-year-note auction sees lukewarm demand
-  TREASURIES-US 10-year
-  🔗 https://www.livemint.com/market/us-10-year-yield-highest-in-nearly-a-month-7-year-note-auction-sees-lukewarm-demand-11798569218318.html
+- Jio Financial Services shares: 10% dip in one month! Reliance Group stock jumps after this IRDAI approval; buy or wait?
+  Jio Financial Services share price today opened with an upside gap at  ₹202.50 and touched an intrad
+  🔗 https://www.livemint.com/market/stock-market-news/jio-financial-services-shares-10-dip-in-one-month-reliance-group-stock-jumps-after-this-irdai-approval-buy-or-wait-11798602703763.html
 
-- US Markets Today: Nvidia shares struggle to stage year-end rebound, down 24% in 2026; what's weighing on the chip stock?
-  Nvidia shares were flat on December 29 and are down about 24% in 2026. Higher Treasury yields, uncertainty over US-China chip restrictions and doubts about AI spending returns
-  🔗 https://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-shares-struggle-to-stage-year-end-rebound-down-24-in-2026-whats-weighing-on-the-chip-stock-11798556064935.html
+- Dixon Tech share price crashes to lower circuit after scrapping HKC JV; shares down 12% in a week | Is more pain ahead?
+  Dixon Technologies shares fell 10% after it mutually terminated a proposed JV with HKC Overseas. The company cited unfulfilled conditions unlikely to be met by the Dec 2026
+  🔗 https://www.livemint.com/market/stock-market-news/dixon-tech-share-price-crashes-to-lower-circuit-after-scrapping-hkc-jv-shares-down-12-in-a-week-is-more-pain-ahead-11798603100701.html
+
+- AI could surpass human capabilities by end-2027: Microsoft AI CEO Mustafa Suleyman warns
+  Artificial intelligence could become more capable than humans by the end of 2027. Microsoft AI CEO Mustafa Suleyman calls for greater global cooperation to ensure the technology remains safe.
+  🔗 https://www.livemint.com/technology/ai-could-surpass-human-capabilities-by-end-2027-microsoft-ai-ceo-mustafa-suleyman-warns-11798599792280.html
 
 - How China’s machinery export curbs threaten India’s smartphone manufacturing ambitions: What it means for Dixon, Lava
   China's curbs on machinery exports and Chinese engineers threaten to disrupt India’s smartphone manufacturing. Equipment shortages could delay production and expansion plans.
@@ -96,69 +100,69 @@
    AI to reach India's small businesses in 2027
   🔗 https://www.livemint.com/technology/ai-to-reach-indias-small-businesses-in-2027-the-way-upi-did-microsoft-india-president-11798543810215.html
 
-- Xiaomi to launch Redmi A8 Pro in India on January 11, days after Xiaomi 18 Pro debut: What to expect
-  Xiaomi will launch the Redmi A8 Pro in India on January 11, 2027, just four days after the Xiaomi 18 Pro debut. The upcoming smartphone will feature a 50-megapixel primary camera, a Qualcomm
-  🔗 https://www.livemint.com/technology/gadgets/xiaomi-to-launch-redmi-a8-pro-in-india-on-january-11-days-after-xiaomi-18-pro-debut-what-to-expect-11798542035803.html
-
-- S&P 500 books back-to-back losses as long-dated Treasury yields climb - CNBC
-  P 500 books back-to-back
-  🔗 https://news.google.com/rss/articles/CBMid0FVX3lxTE14X050a0ZkQWtzQWtvTGQxaVdpRE9JcEFtYkZ3dk81Y2xVc3h5Z3Mxb3MyWEpYTWtsekF4YW5RX3NKMlJuMWY0TmF6NWk2N0lwMFlHWnIxa3ljelZvYkdUTk9WTzZXdUJtVl9RR29lVl94S1U0anZz0gF8QVVfeXFMTmRkQ1VKcG5vYkZ6Q2h4aVZuY01tdllNalBfa2FyWE1YNXVod1pSOGgtN29VWm5kYzVNYzA4NjlLXzVUX01ZeWh6ZERZeXJDWjY2c093UGF1S3BzVmdMa3ViMERfODRrR05OSkVoRGIzX2FqOWk3dXdYMFJ6eg?oc=5
-
 - Stocks Churn, Bonds Fall in Run-Up to Fed Minutes: Markets Wrap - Bloomberg.com
   Stocks Churn, Bonds Fall in Run
   🔗 https://news.google.com/rss/articles/CBMilAFBVV95cUxObW5ScWRHSXlYcDlyVkFCTzRERkNQYzlDeHJqa1o2U2dlTENfTWVoc1FINkxDVF81a0cyUktPTWZnTWdOM1pWVS1oUWo3dVd2VE1qaGlFdjRJSE0xdmh2ZzlrQ29VU3dHSXZEWTA5UnF4ZWxfcVBORDRHUjZIX196QzEwcVBUQ0cteUhuQmxheU53ODVH?oc=5
 
-- Stock Market Today: S&P 500 and Nasdaq close lower, Dow dips as yields rise and further AI scrutiny looms; S&P 500 sees bearish ‘death cross’ pattern - MarketWatch
-  S&amp;P 500 sees bearish ‘death cross’ pattern. Dow dips as yields rise and further
-  🔗 https://news.google.com/rss/articles/CBMivAFBVV95cUxNUmRpQnJyREduOUhFU3hBSVNUajVJREI1UDAwRHVjLVlPYWx4emw3ZHpldl85bnhoM3pRUEt2R09YUno4OThPRjZnSklrMllmbDlqTDJYVHFtSlpPTUdNSEJKOXlIYzdxcUdYdTIwaElpWFdTS2wyY2JrSFBTcVFqRnYtc1NGZ1V0NU1GTk1SZkl3M0xnMDJJV0FGMmVYeXlRSU5iRXRsWjhsTll6S2lZbnhZS2ZjUm5nbmlSUw?oc=5
+- Stock market today: Dow, S&P 500, Nasdaq decline as Micron leads chip stocks lower, Treasury yields rise - Yahoo Finance
+  Micron leads chip stocks lower, Treasury yields rise. Dow, S&amp
+  🔗 https://news.google.com/rss/articles/CBMirwFBVV95cUxNQUF3SG5HWlZKNnQyZTNzRUIwemhSZEtJdHN3SHdCSDR5djA3WEZwM1lKVVNHQzFDQzlCdTBRNTJ6OFdXRE5ySmhrV3draGY1YTFBcVVpQVpzT3RJZFF1U2ZWSndRNnJTM1FOSFNVcVBSUjgxMk1McXBoUUFyUmt3MmJqM0lSWGxEa1U3YVVKNFoxZ28xZFBTWENSWmR3UmthNklCbFFfc3ZPSXRzOVJZ?oc=5
 
-- Asian Stocks Set to Drop as AI Concerns Resurface: Markets Wrap - Bloomberg.com
-  Asian Stocks Set to Drop as AI Concern
-  🔗 https://news.google.com/rss/articles/CBMilAFBVV95cUxOTEhrNWZPcVU2VkNFTW5kZzRHMkcxd084cjRPRUlxREFEdXRTdTVkam02d0E1eFVieDVRX0RGbDBTQkRUeGJBcDZFSUNNT0pqc1g3VTJ1YzNyNHVyRERlbTVYcTRfY1d1VFhLVjJjNW5iSUxEeFhlSXZISkJtU3BLSV9JYUZsZVpLcU44VFlIY1c2NlNI?oc=5
+- Stock futures flat as Santa rally wavers, traders brace for Fed minutes: Live updates - CNBC
+  Stock futures flat as Santa rally wavers, traders brace for
+  🔗 https://news.google.com/rss/articles/CBMid0FVX3lxTE5wRFlpMDN5Q0ZJX250ODVUa3hIV0ZMTzNPMU1neGFVMXJrNG5WWVZ2ejBIN2I0cXBmbmpRTjhtc2JNQ18xNmxDbXkyRlk3VGRLbDk4MW0wdlVQcG9zazhCbFNTeUp1RFJPckZYcWE5NW1FSm52a2Zr0gF8QVVfeXFMTVpIREVQYXhDYlBYeU52dEZER2x2c0VvYjU4SkZnUDhUYVhrWVZmaHJDYUU4cmF6UWd4dVRSR0U5VHhNNmhLZXVuN0N0RkZydHpqb0xsSDJpa1MwMjF3UnkzenRmLWt3T01USlpIUkdIQTJieEJjMTlvcmdoVg?oc=5
 
-- What rising rates could mean for the AI trade and for markets in 2027 - CNBC
-  What rising rates could mean for the AI trade and for markets
-  🔗 https://news.google.com/rss/articles/CBMisgFBVV95cUxQVDF2enFFN0xCeTh1NVBoTVFSZzhiUlBWcmZzZVlJQzlaakE4ME9QQ3ctTnR0QWR6LWY5VFFzWTJnX0ZZU2dScXA1V0N6N3NxcUstTDExU3p4MXN6dFNvaDU4TllvLXRSWEJqY0pfbWNPSU82M2RwSzJCVGRvcktESnRLQkxvTmx0UG5NLTRjZDJQMlV2a0V0V09UbDNjZGhlbmtLM3Vsb3p1RHNlazdic0hB?oc=5
+- Zerodha warns investors about whatsApp and Telegram stock market scams; asks users to turn on this WhatsApp setting - The Times of India
+  Zerodha warns investors about whatsApp and Telegram stock market scams; asks users to turn
+  🔗 https://news.google.com/rss/articles/CBMiowJBVV95cUxPN2IzdEFtVUFEVWtaajBFRzhnZWprV0ttV0tadnJ5VXZoUzRoS0J2REx6TFc5eFlBRkRPUFJrb013MmdPVkx5cWZoZGxtZ0I5Wm1vMmFJY0l4V0p4b2FWUGdVbDY4U2RlWVhOMEFSaHJFbFVqVV9yS1k4REQ0V1h4aHVVWXRtRU5SdWhDc1Vva3daUE9kWmVWRnR2eGxzNk1jalgtRGpaMGF3eGVSdGFGdGM4RmEtT1pobUtjeUZicFBtVElGOWFhNGZidWpTT0dHamNwd3lHNzcwZ2lXMEpQWXdjaUlYREI0OGZzaERUcF9ScEt4Z3BqZjNiUGlyZFdzVlFwdS1ZbUl3OHN4UUZ2YkVJMi1PVGhCdTFsWE14UUFRczA?oc=5
 
-- Market Trading Guide: Motilal Oswal among 4 stocks to buy on Wednesday for strong returns
-  Motilal Oswal, Fortis Healthcare, ICICI Lombard and Allied Blenders feature among four
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-motilal-oswal-among-4-stocks-to-buy-on-wednesday-for-strong-returns/slideshow/137145366.cms
+- Will the stock market crash at last in 2027? - The Economist
+  Will the stock market crash at last in
+  🔗 https://news.google.com/rss/articles/CBMipAFBVV95cUxPbXIyMEFoTzVMOTZWQzRMLUVqVGRZU3hKY18xZWJFQUhrenRKc0lIaUlmMnplUllCcTVDTUpGWE1oUVpLVlBmMnlHb3o3eFgtLVpMRTM0OW9QU3ZZSzM3d3YxTW5Ub2poRVZzZ1VNRFNSd2VYZktFUldtOHhLdFN5elhyb3BzMHhKNkMtNllWc0piQnpiY2hCbFFURGlPRGlGOXpzQg?oc=5
 
-- 8 remarkable trades in global markets in 2026
-  Global markets witnessed extraordinary trades in 2026 as geopolitical conflicts, inflation and the AI boom reshaped investment trends. From South Korea's spectacular stock rally and oil trading windfalls to prediction-market bets, Turkey's market rout
-  🔗 https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/8-remarkable-trades-in-global-markets-in-2026/slideshow/137145147.cms
+- HEG Advanced Materials among 5 stocks closing below VWAP. Do you own any?
+  Five Nifty500 stocks closed more than 2% below their VWAP on December 29, according to Stock
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/heg-advanced-materials-among-5-stocks-closing-below-vwap-do-you-own-any/slideshow/137157698.cms
 
-- Brokerages' choice: Kotak Neo, Motilal Oswal, ICICI Direct pick 15 stocks for 2027
-  Five leading brokerages have picked 15 stocks for 2027, with potential upside ranging from 21% to
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/brokerages-choice-kotak-neo-motilal-oswal-icici-direct-pick-15-stocks-for-2027/slideshow/137144621.cms
+- ​Stocks to buy in 2027: Motilal Oswal raises earnings estimates for BSE, NSE, 2 other capital market stocks. Check target prices
+  Motilal Oswal lifted earnings estimates for four capital-market stocks as trading activity rebounded after Sebi’s closing-auction changes. The brokerage noted an 86% rise in average daily options-premium turnover,
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-in-2027-motilal-oswal-raises-earnings-estimates-for-bse-nse-2-other-capital-market-stocks-check-target-prices/slideshow/137157584.cms
 
-- Sebi tightens advertising rules for online bond platforms, mandates warning that fixed returns are not guaranteed
-  From April 8, 2027, SEBI will require online bond platforms to warn investors that fixed debt returns are not guaranteed. Promotions must disclose issuer, maturity, credit-rating, interest-rate and yield details.
-  🔗 https://economictimes.indiatimes.com/markets/bonds/sebi-tightens-advertising-rules-for-online-bond-platforms-mandates-warning-that-fixed-returns-are-not-guaranteed/articleshow/137143899.cms
+- HUDCO among 6 stocks showing RSI Trending Up
+  Six Nifty500 stocks gained over 3% and featured in the RSI Trending Up scan on December 30. The scan identifies stocks whose Relative Strength Index (RSI
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/hudco-among-6-stocks-showing-rsi-trending-up/slideshow/137157556.cms
 
-- India bonds slide as US debt selloff compounds supply pain
-  The 2036 benchmark yield climbed nearly three basis points to 7.3025%, its highest level since December 4. Borrowing concerns grew after lawmakers were asked to approve an additional 1.1 trillion rupees in spending. Traders
-  🔗 https://economictimes.indiatimes.com/markets/bonds/india-bonds-slide-as-us-debt-selloff-compounds-supply-pain/articleshow/137142594.cms
+- ET Markets Poll: How high can Nifty go in 2027? Here's what 16 experts expect
+  Nine of 16 participants predict Nifty50 returns of 10–15%, while others see gains above 15%. Ten expect large-cap stocks to outperform, though six disagree or are unsure.
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/et-markets-poll-how-high-can-nifty-go-in-2027-heres-what-16-experts-expect/slideshow/137157268.cms
 
-- India's Housing Sales Are Falling. Is China Showing What Comes Next? - NDTV
-  India's Housing Sales Are Falling. Is China
-  🔗 https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaFNoNmFrRHJ3UVJaejFrVTZyTDhFQzRzQkNlU2FaN3BuS195TWN3STNSZ1Z1R3NYZGh1RUVLNHZkMG9iNkg4YXNlcGVzN1RIWElkN1ZpRU5RSmpoRk9SV3BhSVVUZEdYei12dkdkT0JuRXlVWmNiRHNyMWlZeHIwQkJzZVRpN2JCUEZzSlRxTU1YZU5Ed0JLNVpPbi16NDBKQUZDa2FXTHhqeFltUUZrd1JGSnhxUU9WMDNnUV9aLTJEZ9IBygFBVV95cUxONGpEUThPNjNadDUzajhFTUVpTU5teFNWUlYwbHZ1Rjh0NXZ3WS1pOU9ma0MwWXlYVk82ZEJkaTNOWk40dU1Ndm9raEVPel9jRDJEYm54WVdQLURKYnExOVJ2OHg1UTg1Z3NnUFlhc1VWX1h2ZEZSaUhpQmlkaFBjX1REa0x1TDJ1UHQ1RFZLM2hkMHF1alVxeWhweUVvc0cwQUlyQjB2WE5xakhUeUF3M1hjN3hiX1k3NGFoeElNUFpBb2tGT2FzZ0hB?oc=5
+- Negative Breakout: These 7 stocks closed below their 200-DMAs
+  Seven Nifty200 stocks closed below their 200-day moving averages (DMA) on December 29. Trading below the 200 DMA is generally considered a negative
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/negative-breakout-these-7-stocks-closed-below-their-200-dmas/slideshow/137157033.cms
 
-- Grand Duke and Duchess of Luxembourg to make maiden state visit to India from Jan 6-11 - The Hindu
-  Grand Duke and Duchess of Luxembourg to make maiden state visit to India from Jan
-  🔗 https://news.google.com/rss/articles/CBMi4wFBVV95cUxPOVVtdzItMmppdDMzbWRfeEVIaHJEeXpabS1POWJKRVVUeVdISFJYcExTb2hVcl8wWTlCMHozdERyaDBuZE5GemxHaWFCUUdiMXJ6elo4SS0xS3RFcUNBLS1WTXIzZUlRa2dsM016NFVQZFJuX2trM1J5YXZpakVhYk9QNFBNSmx1WDl1V1p5T3ZOUVk0azZvd3QwRUYtbUkwajFUVGlEMVg1NUJSNWhMbUUzTzRBR1k2SUpSUlFPeWl3X3MweTdYem9USmI0OV9oOFdUVVNqQ3NoQ2JMN1Fma1hfQdIB6gFBVV95cUxOS1IwLWFGTFZkencwUDVEeG00Z0I3OFBiSlAwR2hlbnE4d2VDLXZYNXRjVTAxUDBJUDdpTmx2SmZJUEU3dmRxc05BSHlaVDdVa3k4ZU1mZUIxS3NSSm5samtzUUVjUXlONldNYW5YNUhzTWpkdl9ZNVRYV1hMdTJmdUlvZjJib1RYSkJvbHBhdlRURmJzRHZ6YnVaRFBHZTRJWWR3UGdPdHpndG14WmVQcjVTSWZVTmhpbkhzZGNkMkx5SEpqZTlNdzYzc19ZYUQzaVA4a3M1LTRKeUVwS0N1dHU2QktYejJmeFE?oc=5
+- Maldives President Aide Says India Denied Entry, Centre Is 'Looking Into It' - NDTV
+  Maldives President Aide Says India Denied
+  🔗 https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNGZ3UFplM1hZQ1JFTlNrQUU0Q3pjYXQ5Q1Y1ZmxIVmROOGZvUkg3LXFEYUNPUWNSMEJON01NNjI2dEhvaXV3UEdHUlAxamk0QnZoN0xZNWJWaXhGV2RqckN5T29xUi1YbnB0cXdIX1VJNnN1NGFweXJzREF2WUxzd2xnZVFNSUNGZThRbF81ekpXSXRodk5UWUFDcVFXX25HYTVScWNvX0FOcS04VlQ0akxPa2x1bDlTVHRYRHgwQnpxdlFrM3oxaFZ2TEppajVNVHhiREtB0gHeAUFVX3lxTFA2NjBuUTFOQjJYd0d0QTVrc1RoX3RYX3NjNFg5RGY4aUFkb2hqN0UtcFJSQUZWWHBIRnQwSjdxTjJvcGFaLW1hYXRXTWZZRGU5MS16UWE1ckNUTlYtd2VjX0NEY0ZJVzVJaWN0b0QtM0l5MlZBdnFwc1ZSNU5Bb2dfd1I4cUdwa2NSQS13Ul91QVZwTGxiaklGd0ZsdUQtbFdzN1M1VUNKRERaZWRDWkhQWjFMWHdzQWtEbWduSEstTE5lYVlMTkswSGE2NWRaT0hsMnNsY080MmxyVUw2QQ?oc=5
 
-- J&K secures second position among India’s leading wool-producing states & UTs - News On AIR
-  J&amp;K secures second position among India
-  🔗 https://news.google.com/rss/articles/CBMioAFBVV95cUxQbVpUZ0JZVXBnZlFMaHFwa3d4V1pGWXJDTmhmOW5mOXNmRU1RdUpwVHpLa0VhV3NaYm4yMUhsN0dvdGtrbWhJSXdaRW5DSHdpSmZDbVpqUGlWaUljV05pSm9mb2xpZTVMcXRwX3I3QmtjdlNkRDFnMk5sWTNtRkpMQ012QnZzYXZWSlVRaUNrSDBIZDhobTk0N2NkWlNxRndK?oc=5
+- India Denies Entry To Maldivian President's Senior Aide - Rediff.com
+  India Denies Entry To Mald
+  🔗 https://news.google.com/rss/articles/CBMiqwFBVV95cUxNM0NXdWxfcmNCb2VQd3Bnek5CZkpOMm1FMDNyNTl5QzZ3NGFjTldHSVQwTHRTMnpVTWFONmlfX1oxWDM0ZURZOVRpODhPa1R0cGdkMjM1RXNESVROcURyM0dLaHNLUmFXR2tyMVBvd2ZvWmhwVmJ1b184NkVBUnNuZVB2ako0WUM1NWRCNWVYOHROVnV2ZDdjdTF2ZmtrX0dCY0tibk9PRWF0OG_SAa4BQVVfeXFMT2dvaWZ1T1Qwa2hCSVNiZXVybGxibG9UZlFRNDFSZWEzUWd0cWQ4RmZKYUQ4eWN6NDktc1FIR3l2RHpWakRyX2QyaFlDcGFiMkkwTWFXWFRKOEp3N21XbmpUWmJJYUg2aC1qOXcxS0J3cWF1d0ZET2xrSlZwejlmX2VPNmM2VTRQVHhXWHNWczJJclZIVktSYndJU3hsenpGa0ltNTJIbGZIbjYzYWpR?oc=5
 
-- India issues advisory for nationals in Bangladesh to remain vigilant - News On AIR
-  <ol><li><a href="https://news.google.com/rss/articles/CBMi3AFBVV95cUxQOFQ3Z3Rubks0WV9raEJwaUNOUE9YbllnTFVOSl9OTDBYcVVVRDdWWmtmcW5qV010d2lLeFJNSmkxMVBnd1dGc0dzaERGSVFCVjhkc1VnbEgtdl9Ba05kREowM0VfM3RNYk
-  🔗 https://news.google.com/rss/articles/CBMi3AFBVV95cUxQOFQ3Z3Rubks0WV9raEJwaUNOUE9YbllnTFVOSl9OTDBYcVVVRDdWWmtmcW5qV010d2lLeFJNSmkxMVBnd1dGc0dzaERGSVFCVjhkc1VnbEgtdl9Ba05kREowM0VfM3RNYkdtVVFrX29kRjduN1pOWHNyV1lseUZvcXlibGtBWV9FQWhURFVtbGtiTjFCTUtuMHJkSzh4LV9YR0FFcHkyaDJGc0pFaUJvOFFOQ3M2dVZnRmlhX1lUdFV1N281Uk5mM09pTGJ4dlJEZXpXalR3MUhoOGxV?oc=5
+- Maldivian presidential aide denied entry to India; MEA says govt looking into the matter | India News - Hindustan Times
+  Maldivian presidential aide denied entry to India; MEA says govt
+  🔗 https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWFV0c0FrTFFUb3NTa29MR1FHQ092T1ZxZnNZZ3BVaGVsRVV3RFhSRXB1RjFBdWVFenlUblUxenEtSHhGQUhHNEJNYzVPb1ZPN2xoR1ZiQnB4TjZmeFg5Z3ZkZDFnWlFDMm9xb3N5WXdEVkxYYUlLUmtFNk1tU2drbWl2TGFyU3UwRGJMLVU0T2lRSm8tOTNaZGdTNGlNanBDbjNPNUI1UnV5cjJRc1NqZkhQd3pXVHhHQ2xLTUdrUFVoTDFsay1JZFU2VjhhSW5KNFV0TWJCa3hzWjRPWkU3MkVleEHSAeoBQVVfeXFMUGtnbWVvRGR1cFoyLXctaVpLbTVfcnVzaEdiZ2VuZUZoUTU5UzhwRnhLNzhhLVpFYnBzUk5yc3VDUU9qTHRxUW9FV2ZlNzRwQ09yWjFjSTBiSUd5ZVZVQnE0c3Z2WldoZFpUR083WkwwWllmd2FOSm03VXkxT2dYSEFRT2x1UDVJWElEWmNEbnNQdFFpVU5wLWVQTXcwLWRKdTZERHFKSEE2aVR6WnNNVE5QU1ZnVU1ORnV5WmVEdXpuU2pXM1RzZ0s2MGk5V01HUmFtS1BYcnVTYk9qM0RFUE9GTUVUV0Y5cXp3?oc=5
 
-- Civil society leaders among 7 Naga men killed in Manipur ambush - The Indian Express
-  Civil society leaders among 7 Naga men killed in Manip
-  🔗 https://news.google.com/rss/articles/CBMivgFBVV95cUxQR043RmVKbFhHZFJFRVc2RUhBZi1NelhWVGpScTZaLVRZUElDZTk2VGFMWVozMlNodXMycWlnSlEzS2pkX1NQYmFPWTFPa0I4cGlQR3FiRnhISHVaRnF5aFd6NkVEVVdNbG95elJURU9YWEszWjZUNHk3QzZiejk3anpwb2ZybGFhTGZ0VlpYR3NTNTB5R2FHTWJPRlJ5UENGTjdJMjQ2WWhlQWpyX3RWRWprdF9DYjY0dEJKU2Rn0gHEAUFVX3lxTE5sbTZfRXRNMkM0X1JTbUZUTUlHZEdTd1JxRFdacnJGR3FfNmFmdXg3ZXFUcnlILTRoS0JRUkU2aG9WUk5XeG05cnplQ0MwM0ZZaElaQktYdWl1R284NWd5YWpWcnhwbXhVWkxJYXBHUXJsMGV1MTI3VTZJMVI1Qm9vNEJNcWVUU2dpR3lwUDhyMEFkbUhTdGRqY01CaE11XzRabDBuTlJnMVlkdzBnWjd3WkVGbHV1Mmh4ajJ5LWM1YWpfams?oc=5
+- Will the amended anti-doping law change India’s fight against doping? | Explained - The Hindu
+  Will the amended anti-doping law change India�
+  🔗 https://news.google.com/rss/articles/CBMi0gFBVV95cUxPb1JiSUF3eWszd0RkMWx5dHpxbVVzS0NnUnJSelZ6SnRNaldES19UUzBmVkdGWFdwbnl5V3NDZDZzQkZnZnpYN2ZaeUx1a29RLU1BQ3JGalhfaUFvM29YY3ZubGtQOUFycUtpak9SekY4RFU5eTVxTUh3bFR1bF96SDdURW4wTmVCS3VRTlVvRTlUTjA1UVFUMXJsZ3dKZzZISlBMUEktcEVIV3lvYTJNM1VIaXRKRFctOGsxQ3dzdncyMWNFNU8xMDF4T0FsbG84MXfSAdgBQVVfeXFMUFpGdUJyWDdnNjdSRGtBd2didnpVc0xfU1dNeFhoUjFLNmtwUi04aTR2bmRSTE0yRFlPdEVUWHF3N0JLSFJNZUFNTVRsaFlvZ3hYakR2a2NlTjhvTVFVZ3NIUHFBeHFpYVZqWXlJa2NKRVNtNUJVWFJxcVVHWmhnbHdSRmswZGdMZl80bTdMb2tJajBGLVpocUxMQm05eFNaR2hWVTVvQi1XQmRKenp6cFBWWUdZVzktMFdQeW5nUnItRmREQzRxWVpvUHVmYkp5RTFqeVF0OWlS?oc=5
+
+- Rs 10 Crore Fixed Deposit, Rs 8 Lakh Bank Balance: How India's Rich Manage Money - NDTV
+  " target="_blank">Rs 10 Crore Fixed Deposit
+  🔗 https://news.google.com/rss/articles/CBMiugFBVV95cUxPeHRSbGZWREZySnZ6YnJZUGoybmcyN21FQW5iTExlUHB6Ym5HYnY5bDRoRUprOUZsUXZveFhiLWQxYlpZazVTWkZvSUc1MzQ3aWQ2STNnQy1UdE1HUno5cTdmOWUzQzZEeGlOWU4tUzdwN0M0bUpxU2RhVnRiMHIyaXpYNHJtNndBcy1RQV9tc2RjQkRQZUctV3NPaHJBNE1FTzFOMEdnVWZpNFNXTWtlckhDYTRaTXlwcVHSAcIBQVVfeXFMUC1mZUE0NjFjanN4SHphaWZJTjcyemVLNHV4dXpaSC1CV3FOX0l2RlBReVNHRUpKN1p5UU5fU3U4c3Y2T2ItRmI3UHhUdzlWdjltc0hHNVlYeldfeWZrTEdsUDd2RWx1QWN2clB3ZnhlR0FGNXA5LTlaUWFMNkxsNlVlR1NEOEQ4dVkxZTgzd3NsRk1zdHpCemQzSkp1aVpqN1Y4T2dzVEUtbFhURDc5TWgwQlRYekxCRjZheUgxVDhnTUE?oc=5
+
+- End Of The Road For Minus Zero, FarEye Files DRHP & More
+  Another Startup Bites The Dust. It is the end of the road for Minus Zero.
+  🔗 https://inc42.com/buzz/end-of-the-road-for-minus-zero-fareye-files-drhp-more/
 
 - How Newtral Is Using AI To End Manufacturers’ Compliance Woes
   For manufacturers and exporters, compliance is rapidly evolving from a corporate governance priority to a business-critical requirement.
@@ -176,49 +180,45 @@
   Jio Allianz, a joint venture (JV) between Jio Financial Services (JFS) and German insurance major AllianZ, has received approval from IRDAI.
   🔗 https://inc42.com/buzz/jio-allianz-gets-irdai-nod-to-enter-indias-general-insurance-market/
 
-- Telangana Extends EV Road Tax Exemption By A Year
-  The Telangana government has extended its full waiver on electric vehicles.
-  🔗 https://inc42.com/buzz/telangana-extends-ev-road-tax-exemption-by-a-year/
+- Maldives President Aide Says India Denied Entry, Centre Is 'Looking Into It' - NDTV
+  Maldives President Aide Says India Denied
+  🔗 https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNGZ3UFplM1hZQ1JFTlNrQUU0Q3pjYXQ5Q1Y1ZmxIVmROOGZvUkg3LXFEYUNPUWNSMEJON01NNjI2dEhvaXV3UEdHUlAxamk0QnZoN0xZNWJWaXhGV2RqckN5T29xUi1YbnB0cXdIX1VJNnN1NGFweXJzREF2WUxzd2xnZVFNSUNGZThRbF81ekpXSXRodk5UWUFDcVFXX25HYTVScWNvX0FOcS04VlQ0akxPa2x1bDlTVHRYRHgwQnpxdlFrM3oxaFZ2TEppajVNVHhiREtB0gHeAUFVX3lxTFA2NjBuUTFOQjJYd0d0QTVrc1RoX3RYX3NjNFg5RGY4aUFkb2hqN0UtcFJSQUZWWHBIRnQwSjdxTjJvcGFaLW1hYXRXTWZZRGU5MS16UWE1ckNUTlYtd2VjX0NEY0ZJVzVJaWN0b0QtM0l5MlZBdnFwc1ZSNU5Bb2dfd1I4cUdwa2NSQS13Ul91QVZwTGxiaklGd0ZsdUQtbFdzN1M1VUNKRERaZWRDWkhQWjFMWHdzQWtEbWduSEstTE5lYVlMTkswSGE2NWRaT0hsMnNsY080MmxyVUw2QQ?oc=5
 
-- India's Housing Sales Are Falling. Is China Showing What Comes Next? - NDTV
-  India's Housing Sales Are Falling. Is China
-  🔗 https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaFNoNmFrRHJ3UVJaejFrVTZyTDhFQzRzQkNlU2FaN3BuS195TWN3STNSZ1Z1R3NYZGh1RUVLNHZkMG9iNkg4YXNlcGVzN1RIWElkN1ZpRU5RSmpoRk9SV3BhSVVUZEdYei12dkdkT0JuRXlVWmNiRHNyMWlZeHIwQkJzZVRpN2JCUEZzSlRxTU1YZU5Ed0JLNVpPbi16NDBKQUZDa2FXTHhqeFltUUZrd1JGSnhxUU9WMDNnUV9aLTJEZ9IBygFBVV95cUxONGpEUThPNjNadDUzajhFTUVpTU5teFNWUlYwbHZ1Rjh0NXZ3WS1pOU9ma0MwWXlYVk82ZEJkaTNOWk40dU1Ndm9raEVPel9jRDJEYm54WVdQLURKYnExOVJ2OHg1UTg1Z3NnUFlhc1VWX1h2ZEZSaUhpQmlkaFBjX1REa0x1TDJ1UHQ1RFZLM2hkMHF1alVxeWhweUVvc0cwQUlyQjB2WE5xakhUeUF3M1hjN3hiX1k3NGFoeElNUFpBb2tGT2FzZ0hB?oc=5
+- India Denies Entry To Maldivian President's Senior Aide - Rediff.com
+  India Denies Entry To Mald
+  🔗 https://news.google.com/rss/articles/CBMiqwFBVV95cUxNM0NXdWxfcmNCb2VQd3Bnek5CZkpOMm1FMDNyNTl5QzZ3NGFjTldHSVQwTHRTMnpVTWFONmlfX1oxWDM0ZURZOVRpODhPa1R0cGdkMjM1RXNESVROcURyM0dLaHNLUmFXR2tyMVBvd2ZvWmhwVmJ1b184NkVBUnNuZVB2ako0WUM1NWRCNWVYOHROVnV2ZDdjdTF2ZmtrX0dCY0tibk9PRWF0OG_SAa4BQVVfeXFMT2dvaWZ1T1Qwa2hCSVNiZXVybGxibG9UZlFRNDFSZWEzUWd0cWQ4RmZKYUQ4eWN6NDktc1FIR3l2RHpWakRyX2QyaFlDcGFiMkkwTWFXWFRKOEp3N21XbmpUWmJJYUg2aC1qOXcxS0J3cWF1d0ZET2xrSlZwejlmX2VPNmM2VTRQVHhXWHNWczJJclZIVktSYndJU3hsenpGa0ltNTJIbGZIbjYzYWpR?oc=5
 
-- Grand Duke and Duchess of Luxembourg to make maiden state visit to India from Jan 6-11 - The Hindu
-  Grand Duke and Duchess of Luxembourg to make maiden state visit to India from Jan
-  🔗 https://news.google.com/rss/articles/CBMi4wFBVV95cUxPOVVtdzItMmppdDMzbWRfeEVIaHJEeXpabS1POWJKRVVUeVdISFJYcExTb2hVcl8wWTlCMHozdERyaDBuZE5GemxHaWFCUUdiMXJ6elo4SS0xS3RFcUNBLS1WTXIzZUlRa2dsM016NFVQZFJuX2trM1J5YXZpakVhYk9QNFBNSmx1WDl1V1p5T3ZOUVk0azZvd3QwRUYtbUkwajFUVGlEMVg1NUJSNWhMbUUzTzRBR1k2SUpSUlFPeWl3X3MweTdYem9USmI0OV9oOFdUVVNqQ3NoQ2JMN1Fma1hfQdIB6gFBVV95cUxOS1IwLWFGTFZkencwUDVEeG00Z0I3OFBiSlAwR2hlbnE4d2VDLXZYNXRjVTAxUDBJUDdpTmx2SmZJUEU3dmRxc05BSHlaVDdVa3k4ZU1mZUIxS3NSSm5samtzUUVjUXlONldNYW5YNUhzTWpkdl9ZNVRYV1hMdTJmdUlvZjJib1RYSkJvbHBhdlRURmJzRHZ6YnVaRFBHZTRJWWR3UGdPdHpndG14WmVQcjVTSWZVTmhpbkhzZGNkMkx5SEpqZTlNdzYzc19ZYUQzaVA4a3M1LTRKeUVwS0N1dHU2QktYejJmeFE?oc=5
+- Maldivian presidential aide denied entry to India; MEA says govt looking into the matter | India News - Hindustan Times
+  Maldivian presidential aide denied entry to India; MEA says govt
+  🔗 https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWFV0c0FrTFFUb3NTa29MR1FHQ092T1ZxZnNZZ3BVaGVsRVV3RFhSRXB1RjFBdWVFenlUblUxenEtSHhGQUhHNEJNYzVPb1ZPN2xoR1ZiQnB4TjZmeFg5Z3ZkZDFnWlFDMm9xb3N5WXdEVkxYYUlLUmtFNk1tU2drbWl2TGFyU3UwRGJMLVU0T2lRSm8tOTNaZGdTNGlNanBDbjNPNUI1UnV5cjJRc1NqZkhQd3pXVHhHQ2xLTUdrUFVoTDFsay1JZFU2VjhhSW5KNFV0TWJCa3hzWjRPWkU3MkVleEHSAeoBQVVfeXFMUGtnbWVvRGR1cFoyLXctaVpLbTVfcnVzaEdiZ2VuZUZoUTU5UzhwRnhLNzhhLVpFYnBzUk5yc3VDUU9qTHRxUW9FV2ZlNzRwQ09yWjFjSTBiSUd5ZVZVQnE0c3Z2WldoZFpUR083WkwwWllmd2FOSm03VXkxT2dYSEFRT2x1UDVJWElEWmNEbnNQdFFpVU5wLWVQTXcwLWRKdTZERHFKSEE2aVR6WnNNVE5QU1ZnVU1ORnV5WmVEdXpuU2pXM1RzZ0s2MGk5V01HUmFtS1BYcnVTYk9qM0RFUE9GTUVUV0Y5cXp3?oc=5
 
-- J&K secures second position among India’s leading wool-producing states & UTs - News On AIR
-  J&amp;K secures second position among India
-  🔗 https://news.google.com/rss/articles/CBMioAFBVV95cUxQbVpUZ0JZVXBnZlFMaHFwa3d4V1pGWXJDTmhmOW5mOXNmRU1RdUpwVHpLa0VhV3NaYm4yMUhsN0dvdGtrbWhJSXdaRW5DSHdpSmZDbVpqUGlWaUljV05pSm9mb2xpZTVMcXRwX3I3QmtjdlNkRDFnMk5sWTNtRkpMQ012QnZzYXZWSlVRaUNrSDBIZDhobTk0N2NkWlNxRndK?oc=5
+- Will the amended anti-doping law change India’s fight against doping? | Explained - The Hindu
+  Will the amended anti-doping law change India�
+  🔗 https://news.google.com/rss/articles/CBMi0gFBVV95cUxPb1JiSUF3eWszd0RkMWx5dHpxbVVzS0NnUnJSelZ6SnRNaldES19UUzBmVkdGWFdwbnl5V3NDZDZzQkZnZnpYN2ZaeUx1a29RLU1BQ3JGalhfaUFvM29YY3ZubGtQOUFycUtpak9SekY4RFU5eTVxTUh3bFR1bF96SDdURW4wTmVCS3VRTlVvRTlUTjA1UVFUMXJsZ3dKZzZISlBMUEktcEVIV3lvYTJNM1VIaXRKRFctOGsxQ3dzdncyMWNFNU8xMDF4T0FsbG84MXfSAdgBQVVfeXFMUFpGdUJyWDdnNjdSRGtBd2didnpVc0xfU1dNeFhoUjFLNmtwUi04aTR2bmRSTE0yRFlPdEVUWHF3N0JLSFJNZUFNTVRsaFlvZ3hYakR2a2NlTjhvTVFVZ3NIUHFBeHFpYVZqWXlJa2NKRVNtNUJVWFJxcVVHWmhnbHdSRmswZGdMZl80bTdMb2tJajBGLVpocUxMQm05eFNaR2hWVTVvQi1XQmRKenp6cFBWWUdZVzktMFdQeW5nUnItRmREQzRxWVpvUHVmYkp5RTFqeVF0OWlS?oc=5
 
-- India issues advisory for nationals in Bangladesh to remain vigilant - News On AIR
-  <ol><li><a href="https://news.google.com/rss/articles/CBMi3AFBVV95cUxQOFQ3Z3Rubks0WV9raEJwaUNOUE9YbllnTFVOSl9OTDBYcVVVRDdWWmtmcW5qV010d2lLeFJNSmkxMVBnd1dGc0dzaERGSVFCVjhkc1VnbEgtdl9Ba05kREowM0VfM3RNYk
-  🔗 https://news.google.com/rss/articles/CBMi3AFBVV95cUxQOFQ3Z3Rubks0WV9raEJwaUNOUE9YbllnTFVOSl9OTDBYcVVVRDdWWmtmcW5qV010d2lLeFJNSmkxMVBnd1dGc0dzaERGSVFCVjhkc1VnbEgtdl9Ba05kREowM0VfM3RNYkdtVVFrX29kRjduN1pOWHNyV1lseUZvcXlibGtBWV9FQWhURFVtbGtiTjFCTUtuMHJkSzh4LV9YR0FFcHkyaDJGc0pFaUJvOFFOQ3M2dVZnRmlhX1lUdFV1N281Uk5mM09pTGJ4dlJEZXpXalR3MUhoOGxV?oc=5
+- Rs 10 Crore Fixed Deposit, Rs 8 Lakh Bank Balance: How India's Rich Manage Money - NDTV
+  " target="_blank">Rs 10 Crore Fixed Deposit
+  🔗 https://news.google.com/rss/articles/CBMiugFBVV95cUxPeHRSbGZWREZySnZ6YnJZUGoybmcyN21FQW5iTExlUHB6Ym5HYnY5bDRoRUprOUZsUXZveFhiLWQxYlpZazVTWkZvSUc1MzQ3aWQ2STNnQy1UdE1HUno5cTdmOWUzQzZEeGlOWU4tUzdwN0M0bUpxU2RhVnRiMHIyaXpYNHJtNndBcy1RQV9tc2RjQkRQZUctV3NPaHJBNE1FTzFOMEdnVWZpNFNXTWtlckhDYTRaTXlwcVHSAcIBQVVfeXFMUC1mZUE0NjFjanN4SHphaWZJTjcyemVLNHV4dXpaSC1CV3FOX0l2RlBReVNHRUpKN1p5UU5fU3U4c3Y2T2ItRmI3UHhUdzlWdjltc0hHNVlYeldfeWZrTEdsUDd2RWx1QWN2clB3ZnhlR0FGNXA5LTlaUWFMNkxsNlVlR1NEOEQ4dVkxZTgzd3NsRk1zdHpCemQzSkp1aVpqN1Y4T2dzVEUtbFhURDc5TWgwQlRYekxCRjZheUgxVDhnTUE?oc=5
 
-- Civil society leaders among 7 Naga men killed in Manipur ambush - The Indian Express
-  Civil society leaders among 7 Naga men killed in Manip
-  🔗 https://news.google.com/rss/articles/CBMivgFBVV95cUxQR043RmVKbFhHZFJFRVc2RUhBZi1NelhWVGpScTZaLVRZUElDZTk2VGFMWVozMlNodXMycWlnSlEzS2pkX1NQYmFPWTFPa0I4cGlQR3FiRnhISHVaRnF5aFd6NkVEVVdNbG95elJURU9YWEszWjZUNHk3QzZiejk3anpwb2ZybGFhTGZ0VlpYR3NTNTB5R2FHTWJPRlJ5UENGTjdJMjQ2WWhlQWpyX3RWRWprdF9DYjY0dEJKU2Rn0gHEAUFVX3lxTE5sbTZfRXRNMkM0X1JTbUZUTUlHZEdTd1JxRFdacnJGR3FfNmFmdXg3ZXFUcnlILTRoS0JRUkU2aG9WUk5XeG05cnplQ0MwM0ZZaElaQktYdWl1R284NWd5YWpWcnhwbXhVWkxJYXBHUXJsMGV1MTI3VTZJMVI1Qm9vNEJNcWVUU2dpR3lwUDhyMEFkbUhTdGRqY01CaE11XzRabDBuTlJnMVlkdzBnWjd3WkVGbHV1Mmh4ajJ5LWM1YWpfams?oc=5
+- Maldives President Aide Says India Denied Entry, Centre Is 'Looking Into It' - NDTV
+  Maldives President Aide Says India Denied
+  🔗 https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNGZ3UFplM1hZQ1JFTlNrQUU0Q3pjYXQ5Q1Y1ZmxIVmROOGZvUkg3LXFEYUNPUWNSMEJON01NNjI2dEhvaXV3UEdHUlAxamk0QnZoN0xZNWJWaXhGV2RqckN5T29xUi1YbnB0cXdIX1VJNnN1NGFweXJzREF2WUxzd2xnZVFNSUNGZThRbF81ekpXSXRodk5UWUFDcVFXX25HYTVScWNvX0FOcS04VlQ0akxPa2x1bDlTVHRYRHgwQnpxdlFrM3oxaFZ2TEppajVNVHhiREtB0gHeAUFVX3lxTFA2NjBuUTFOQjJYd0d0QTVrc1RoX3RYX3NjNFg5RGY4aUFkb2hqN0UtcFJSQUZWWHBIRnQwSjdxTjJvcGFaLW1hYXRXTWZZRGU5MS16UWE1ckNUTlYtd2VjX0NEY0ZJVzVJaWN0b0QtM0l5MlZBdnFwc1ZSNU5Bb2dfd1I4cUdwa2NSQS13Ul91QVZwTGxiaklGd0ZsdUQtbFdzN1M1VUNKRERaZWRDWkhQWjFMWHdzQWtEbWduSEstTE5lYVlMTkswSGE2NWRaT0hsMnNsY080MmxyVUw2QQ?oc=5
 
-- India's Housing Sales Are Falling. Is China Showing What Comes Next? - NDTV
-  India's Housing Sales Are Falling. Is China
-  🔗 https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaFNoNmFrRHJ3UVJaejFrVTZyTDhFQzRzQkNlU2FaN3BuS195TWN3STNSZ1Z1R3NYZGh1RUVLNHZkMG9iNkg4YXNlcGVzN1RIWElkN1ZpRU5RSmpoRk9SV3BhSVVUZEdYei12dkdkT0JuRXlVWmNiRHNyMWlZeHIwQkJzZVRpN2JCUEZzSlRxTU1YZU5Ed0JLNVpPbi16NDBKQUZDa2FXTHhqeFltUUZrd1JGSnhxUU9WMDNnUV9aLTJEZ9IBygFBVV95cUxONGpEUThPNjNadDUzajhFTUVpTU5teFNWUlYwbHZ1Rjh0NXZ3WS1pOU9ma0MwWXlYVk82ZEJkaTNOWk40dU1Ndm9raEVPel9jRDJEYm54WVdQLURKYnExOVJ2OHg1UTg1Z3NnUFlhc1VWX1h2ZEZSaUhpQmlkaFBjX1REa0x1TDJ1UHQ1RFZLM2hkMHF1alVxeWhweUVvc0cwQUlyQjB2WE5xakhUeUF3M1hjN3hiX1k3NGFoeElNUFpBb2tGT2FzZ0hB?oc=5
+- India Denies Entry To Maldivian President's Senior Aide - Rediff.com
+  India Denies Entry To Mald
+  🔗 https://news.google.com/rss/articles/CBMiqwFBVV95cUxNM0NXdWxfcmNCb2VQd3Bnek5CZkpOMm1FMDNyNTl5QzZ3NGFjTldHSVQwTHRTMnpVTWFONmlfX1oxWDM0ZURZOVRpODhPa1R0cGdkMjM1RXNESVROcURyM0dLaHNLUmFXR2tyMVBvd2ZvWmhwVmJ1b184NkVBUnNuZVB2ako0WUM1NWRCNWVYOHROVnV2ZDdjdTF2ZmtrX0dCY0tibk9PRWF0OG_SAa4BQVVfeXFMT2dvaWZ1T1Qwa2hCSVNiZXVybGxibG9UZlFRNDFSZWEzUWd0cWQ4RmZKYUQ4eWN6NDktc1FIR3l2RHpWakRyX2QyaFlDcGFiMkkwTWFXWFRKOEp3N21XbmpUWmJJYUg2aC1qOXcxS0J3cWF1d0ZET2xrSlZwejlmX2VPNmM2VTRQVHhXWHNWczJJclZIVktSYndJU3hsenpGa0ltNTJIbGZIbjYzYWpR?oc=5
 
-- Grand Duke and Duchess of Luxembourg to make maiden state visit to India from Jan 6-11 - The Hindu
-  Grand Duke and Duchess of Luxembourg to make maiden state visit to India from Jan
-  🔗 https://news.google.com/rss/articles/CBMi4wFBVV95cUxPOVVtdzItMmppdDMzbWRfeEVIaHJEeXpabS1POWJKRVVUeVdISFJYcExTb2hVcl8wWTlCMHozdERyaDBuZE5GemxHaWFCUUdiMXJ6elo4SS0xS3RFcUNBLS1WTXIzZUlRa2dsM016NFVQZFJuX2trM1J5YXZpakVhYk9QNFBNSmx1WDl1V1p5T3ZOUVk0azZvd3QwRUYtbUkwajFUVGlEMVg1NUJSNWhMbUUzTzRBR1k2SUpSUlFPeWl3X3MweTdYem9USmI0OV9oOFdUVVNqQ3NoQ2JMN1Fma1hfQdIB6gFBVV95cUxOS1IwLWFGTFZkencwUDVEeG00Z0I3OFBiSlAwR2hlbnE4d2VDLXZYNXRjVTAxUDBJUDdpTmx2SmZJUEU3dmRxc05BSHlaVDdVa3k4ZU1mZUIxS3NSSm5samtzUUVjUXlONldNYW5YNUhzTWpkdl9ZNVRYV1hMdTJmdUlvZjJib1RYSkJvbHBhdlRURmJzRHZ6YnVaRFBHZTRJWWR3UGdPdHpndG14WmVQcjVTSWZVTmhpbkhzZGNkMkx5SEpqZTlNdzYzc19ZYUQzaVA4a3M1LTRKeUVwS0N1dHU2QktYejJmeFE?oc=5
+- Maldivian presidential aide denied entry to India; MEA says govt looking into the matter | India News - Hindustan Times
+  Maldivian presidential aide denied entry to India; MEA says govt
+  🔗 https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWFV0c0FrTFFUb3NTa29MR1FHQ092T1ZxZnNZZ3BVaGVsRVV3RFhSRXB1RjFBdWVFenlUblUxenEtSHhGQUhHNEJNYzVPb1ZPN2xoR1ZiQnB4TjZmeFg5Z3ZkZDFnWlFDMm9xb3N5WXdEVkxYYUlLUmtFNk1tU2drbWl2TGFyU3UwRGJMLVU0T2lRSm8tOTNaZGdTNGlNanBDbjNPNUI1UnV5cjJRc1NqZkhQd3pXVHhHQ2xLTUdrUFVoTDFsay1JZFU2VjhhSW5KNFV0TWJCa3hzWjRPWkU3MkVleEHSAeoBQVVfeXFMUGtnbWVvRGR1cFoyLXctaVpLbTVfcnVzaEdiZ2VuZUZoUTU5UzhwRnhLNzhhLVpFYnBzUk5yc3VDUU9qTHRxUW9FV2ZlNzRwQ09yWjFjSTBiSUd5ZVZVQnE0c3Z2WldoZFpUR083WkwwWllmd2FOSm03VXkxT2dYSEFRT2x1UDVJWElEWmNEbnNQdFFpVU5wLWVQTXcwLWRKdTZERHFKSEE2aVR6WnNNVE5QU1ZnVU1ORnV5WmVEdXpuU2pXM1RzZ0s2MGk5V01HUmFtS1BYcnVTYk9qM0RFUE9GTUVUV0Y5cXp3?oc=5
 
-- J&K secures second position among India’s leading wool-producing states & UTs - News On AIR
-  J&amp;K secures second position among India
-  🔗 https://news.google.com/rss/articles/CBMioAFBVV95cUxQbVpUZ0JZVXBnZlFMaHFwa3d4V1pGWXJDTmhmOW5mOXNmRU1RdUpwVHpLa0VhV3NaYm4yMUhsN0dvdGtrbWhJSXdaRW5DSHdpSmZDbVpqUGlWaUljV05pSm9mb2xpZTVMcXRwX3I3QmtjdlNkRDFnMk5sWTNtRkpMQ012QnZzYXZWSlVRaUNrSDBIZDhobTk0N2NkWlNxRndK?oc=5
+- Will the amended anti-doping law change India’s fight against doping? | Explained - The Hindu
+  Will the amended anti-doping law change India�
+  🔗 https://news.google.com/rss/articles/CBMi0gFBVV95cUxPb1JiSUF3eWszd0RkMWx5dHpxbVVzS0NnUnJSelZ6SnRNaldES19UUzBmVkdGWFdwbnl5V3NDZDZzQkZnZnpYN2ZaeUx1a29RLU1BQ3JGalhfaUFvM29YY3ZubGtQOUFycUtpak9SekY4RFU5eTVxTUh3bFR1bF96SDdURW4wTmVCS3VRTlVvRTlUTjA1UVFUMXJsZ3dKZzZISlBMUEktcEVIV3lvYTJNM1VIaXRKRFctOGsxQ3dzdncyMWNFNU8xMDF4T0FsbG84MXfSAdgBQVVfeXFMUFpGdUJyWDdnNjdSRGtBd2didnpVc0xfU1dNeFhoUjFLNmtwUi04aTR2bmRSTE0yRFlPdEVUWHF3N0JLSFJNZUFNTVRsaFlvZ3hYakR2a2NlTjhvTVFVZ3NIUHFBeHFpYVZqWXlJa2NKRVNtNUJVWFJxcVVHWmhnbHdSRmswZGdMZl80bTdMb2tJajBGLVpocUxMQm05eFNaR2hWVTVvQi1XQmRKenp6cFBWWUdZVzktMFdQeW5nUnItRmREQzRxWVpvUHVmYkp5RTFqeVF0OWlS?oc=5
 
-- India issues advisory for nationals in Bangladesh to remain vigilant - News On AIR
-  <ol><li><a href="https://news.google.com/rss/articles/CBMi3AFBVV95cUxQOFQ3Z3Rubks0WV9raEJwaUNOUE9YbllnTFVOSl9OTDBYcVVVRDdWWmtmcW5qV010d2lLeFJNSmkxMVBnd1dGc0dzaERGSVFCVjhkc1VnbEgtdl9Ba05kREowM0VfM3RNYk
-  🔗 https://news.google.com/rss/articles/CBMi3AFBVV95cUxQOFQ3Z3Rubks0WV9raEJwaUNOUE9YbllnTFVOSl9OTDBYcVVVRDdWWmtmcW5qV010d2lLeFJNSmkxMVBnd1dGc0dzaERGSVFCVjhkc1VnbEgtdl9Ba05kREowM0VfM3RNYkdtVVFrX29kRjduN1pOWHNyV1lseUZvcXlibGtBWV9FQWhURFVtbGtiTjFCTUtuMHJkSzh4LV9YR0FFcHkyaDJGc0pFaUJvOFFOQ3M2dVZnRmlhX1lUdFV1N281Uk5mM09pTGJ4dlJEZXpXalR3MUhoOGxV?oc=5
-
-- Civil society leaders among 7 Naga men killed in Manipur ambush - The Indian Express
-  Civil society leaders among 7 Naga men killed in Manip
-  🔗 https://news.google.com/rss/articles/CBMivgFBVV95cUxQR043RmVKbFhHZFJFRVc2RUhBZi1NelhWVGpScTZaLVRZUElDZTk2VGFMWVozMlNodXMycWlnSlEzS2pkX1NQYmFPWTFPa0I4cGlQR3FiRnhISHVaRnF5aFd6NkVEVVdNbG95elJURU9YWEszWjZUNHk3QzZiejk3anpwb2ZybGFhTGZ0VlpYR3NTNTB5R2FHTWJPRlJ5UENGTjdJMjQ2WWhlQWpyX3RWRWprdF9DYjY0dEJKU2Rn0gHEAUFVX3lxTE5sbTZfRXRNMkM0X1JTbUZUTUlHZEdTd1JxRFdacnJGR3FfNmFmdXg3ZXFUcnlILTRoS0JRUkU2aG9WUk5XeG05cnplQ0MwM0ZZaElaQktYdWl1R284NWd5YWpWcnhwbXhVWkxJYXBHUXJsMGV1MTI3VTZJMVI1Qm9vNEJNcWVUU2dpR3lwUDhyMEFkbUhTdGRqY01CaE11XzRabDBuTlJnMVlkdzBnWjd3WkVGbHV1Mmh4ajJ5LWM1YWpfams?oc=5
+- Rs 10 Crore Fixed Deposit, Rs 8 Lakh Bank Balance: How India's Rich Manage Money - NDTV
+  " target="_blank">Rs 10 Crore Fixed Deposit
+  🔗 https://news.google.com/rss/articles/CBMiugFBVV95cUxPeHRSbGZWREZySnZ6YnJZUGoybmcyN21FQW5iTExlUHB6Ym5HYnY5bDRoRUprOUZsUXZveFhiLWQxYlpZazVTWkZvSUc1MzQ3aWQ2STNnQy1UdE1HUno5cTdmOWUzQzZEeGlOWU4tUzdwN0M0bUpxU2RhVnRiMHIyaXpYNHJtNndBcy1RQV9tc2RjQkRQZUctV3NPaHJBNE1FTzFOMEdnVWZpNFNXTWtlckhDYTRaTXlwcVHSAcIBQVVfeXFMUC1mZUE0NjFjanN4SHphaWZJTjcyemVLNHV4dXpaSC1CV3FOX0l2RlBReVNHRUpKN1p5UU5fU3U4c3Y2T2ItRmI3UHhUdzlWdjltc0hHNVlYeldfeWZrTEdsUDd2RWx1QWN2clB3ZnhlR0FGNXA5LTlaUWFMNkxsNlVlR1NEOEQ4dVkxZTgzd3NsRk1zdHpCemQzSkp1aVpqN1Y4T2dzVEUtbFhURDc5TWgwQlRYekxCRjZheUgxVDhnTUE?oc=5
 
 - Buy HDFC Bank; target of Rs 1,850: ICICI Securities
   ICICI Securities is bullish on HDFC Bank has recommended buy rating on the stock with a target price of Rs 1,850.
@@ -249,4 +249,4 @@
   🔗 https://www.moneycontrol.com/news/technology/india-travel-trends-search-for-spiritual-destinations-surges-97-delhi-scores-highinquiries_17530161.html
 
 
-_Last updated: 2026-12-29 23:03:16 UTC_
+_Last updated: 2026-12-30 04:41:25 UTC_
