@@ -1,204 +1,224 @@
 # 📰 Daily News Summaries
 
-- PM Modi shares recap of 2026, highlighting India’s key achievements of the year and setting tone for a bigger 2027 - News On AIR
-  PM Modi shares recap of 2026, highlighting India’s key achievements of the year and setting
-  🔗 https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNWp3VDVfMEZwdU5iYk16TXQ4NVd2OWc4dkhzRm9SSGFKek9KSU9vdU1uR1NEM3IwSkhnMFNwY3Rwam5KMEpxNmZDQWV1bTFvQmh0R2tpSzNpTUlfT1JWcDlnbXNSbEd3dkQ4Y2RmeldQWWZKa2dwMlRsVGVRaEM5QW9yeXByU0lPUERIelJON1FHakE5X1p0ZVdXTng0MTJvTXpsU2JTZU16T0tEb0Q3ZDdJclRNRXVWeXJ5N1dPYmE4VDZhWmQwTGN3RUpvQ0hOSHZZZQ?oc=5
+- India News Live Updates, 31 December 2026: Delhi Metro extends services till 1 am on New Year’s Eve - The Indian Express
+  India News Live Updates, 31 December 2026: Delhi Metro extends services till 1 am on
+  🔗 https://news.google.com/rss/articles/CBMitgJBVV95cUxQUUpPMU1Fczh5NjBlSEdxRG1iZk5QOVEtRmw5Zm1yNEdneHd6OUJQSVQ3cFI1TmNidjYwclVIXzRHcnNjbVRuelNmUlJkWkJHaTlub1VTOUxkZ0o0c3ZxNkJzVGhkZ3dRTS1rUG0wSXhaZjB6MzVLVEdwLW5JWWdlQ3J1SHRka3lGYlhXdW9ZQmRiV2c4SkJVU1ZaM2k4bjd6akdlbkpQRWV0RS1iTEJGVkhsVlVjTkQ0NnVia3ZIWlVWRGdXSmVtSTJHWTVDY2Z0a3lWMHdJNUl0Wi1IeGpydDdWS3RkVHBZbzcydmNjejd0UHdaS2pVMERDbEwzZFZSMmFpVzM1TUh1S3MtX1c1bFV2TDFueF9qQ2EtM21fZ19SdUMyWXdRNWpGQmtHaGxrNmJxbDRR0gG8AkFVX3lxTE9PYzg3RnQxTjZUQ21KNWNzUjZkcmFza3kzTVY5TDdsUWFZQ0htYWFuZzZFWmFqX2JkQkptMkFGd2FDV1pJaFRYUzZRMlh6dDdPTHRYbFBZS3MwdGdsRE9QMmVvMzktVkdrazlzc1ItVjFqaVdQaHpYQ2tfRkpmWElSbllFY2Z1QUFnNXJoSU9xUVRGMlNkbzQ4bGVxdG10RDdWRWdUWkRmVmtmOE90dXZVQnhIakFSV2dybkFYRktsbUs5LTVqMFZQWV9Bdm9YOTM4LU5XNjB3cjB0eDd6Wlk5VUpzbjFpMlkxdUszSEN3eDJwaDVTdUcxd3Nyb21QU1loQ2lwd25SQnJOeDJ2TnhqaVhpWlVGTGY0NDlieXRlX1hpVjJabl9qMjhobEUwNnNqSGdvbWJXT21reDk?oc=5
 
-- China's Dam, Pak Backing Undercut PM Modi Visit Gains: Pentagon Report - NDTV
-  China's Dam, Pak Backing Undercut
-  🔗 https://news.google.com/rss/articles/CBMisgFBVV95cUxNUVJLVzdFOExHMnpEUWhycF9mcDFCcFo2SWY1MXVRSjZ1NEJrejdyazJRN3BWZXNOejQ0TlNNdlVCTUhLRVFqSXZRLVJ2Y25CVmltQ2ZOSkV6SmY2T1E2d3BHeHV1U1AzSHFVeEljWU1sUFJlRGZmWHhlOUtLNXBTVmV0SFR1QXZ2N2VuQ1hIMEhUWTdGeXJFQ2ZhVW5WdFE4eEE1aTJBUllKeHViR1YwQnF30gG6AUFVX3lxTE9zaFpiMHJnMndMVzVjU2VmRm1US21paFliTkpSNVJua3R4cnVjdkhrTm5PX1N5UnhpeXpMRml4b0dsMS1MV0R2MnNKREhhdV90UG51cVhGaHRqMWYyaElqZzRHcjRQbDVuYmxvRGZVa2VZTmtYb3hnamdwekpxLWp4VjA0aVFNLTBXOXlnWUEycnJmTWprUGhSSHp1Zm55NTJfRHd0UG9IMGFXRXZyTXhyM1p0bWZGb2RaZw?oc=5
+- Maldives President's 'Anti-India' Aide Denied Entry, Centre 'Looking Into It' - NDTV
+  Maldives President's 'Anti-
+  🔗 https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNGZ3UFplM1hZQ1JFTlNrQUU0Q3pjYXQ5Q1Y1ZmxIVmROOGZvUkg3LXFEYUNPUWNSMEJON01NNjI2dEhvaXV3UEdHUlAxamk0QnZoN0xZNWJWaXhGV2RqckN5T29xUi1YbnB0cXdIX1VJNnN1NGFweXJzREF2WUxzd2xnZVFNSUNGZThRbF81ekpXSXRodk5UWUFDcVFXX25HYTVScWNvX0FOcS04VlQ0akxPa2x1bDlTVHRYRHgwQnpxdlFrM3oxaFZ2TEppajVNVHhiREtB0gHeAUFVX3lxTFA2NjBuUTFOQjJYd0d0QTVrc1RoX3RYX3NjNFg5RGY4aUFkb2hqN0UtcFJSQUZWWHBIRnQwSjdxTjJvcGFaLW1hYXRXTWZZRGU5MS16UWE1ckNUTlYtd2VjX0NEY0ZJVzVJaWN0b0QtM0l5MlZBdnFwc1ZSNU5Bb2dfd1I4cUdwa2NSQS13Ul91QVZwTGxiaklGd0ZsdUQtbFdzN1M1VUNKRERaZWRDWkhQWjFMWHdzQWtEbWduSEstTE5lYVlMTkswSGE2NWRaT0hsMnNsY080MmxyVUw2QQ?oc=5
 
-- PM Modi asks ministers to inform people about benefits of India’s recent trade deals - The Indian Express
-  PM Modi asks ministers to inform people about benefits of India’s
-  🔗 https://news.google.com/rss/articles/CBMizgFBVV95cUxPTjBlMkRxZDRIczBJc3VEOGFHaWNaTVAzVXNJb2RYT25vTUZwNUlweUt6QXRXdDJWYmktcURTaG5LQzFJWFdsZGhLYXRja2Z6cmtndzhpR0dCbHJVZXZSdVVKcXhBUFV5cjNGcnJ3RFRZVVl6S3ZoZF93eXRvX200RmpwNDJJZ3h2MC1POF84d2NCeFN4X0toZ3NyblhSUnVRWWtPRFlwMTFzNGpTTVctc0g4M1FJczc4bzFXYnR6eEg5aXdRZnpDMjVrZTRqUdIB1AFBVV95cUxQM0xLMW5DNDJ6QW1HQTN1clFXajNhNjRaX2ZqZzVBWlJFNTFxVF91OEpRemFxMWcwWW1QWHA1NmlSNmhoc21udW1iMGVoMHY0dGY4eVI3X0VKbjBqWFBwTVpDTmhyb2RXVngwRXZEYmwzM2poYktVaVZnazJlMENBN0gtbnY4MTBQeV9LLVhpbGRYY284YVJ5Zzh1QlB4MGFsOXpScjRCMERiUWhhWTJxbkVveHJEWnVZVEpmR01YZVptelR4Y1VtLU5yakYyRXJYUUlQNg?oc=5
+- Maharashtra, Gujarat, UP account for over 63% of D-PNG connections pan-India - BusinessLine
+  Maharashtra, Gujarat, UP account for
+  🔗 https://news.google.com/rss/articles/CBMi3AFBVV95cUxQd09HbHVobzJwRUMtZWJRSWtQTFliSTlMQmxXUUg4TllwcDBmUVBfczlGTmh5SzZ0ZFJ1SXExdDgyWkx6R18xdXEzMjUxQTVzQmJOWFdIeVpaZDhpY1VWVm96andFSnZ6eUdHZFpKYTA1R29INDhNZWtOcU5LNkQ5ald1eFJYc1NTcG5LMm5HRy02Z3lQNW5ZSkZMVzBzVEU1Z1NkdHlrcUxmcHZNblZFSFNKRDZxYVY5Tk9FdHJtRXktdENvejc5UnBJaXdGUUhxbTIxbk50QThmRWtV0gHjAUFVX3lxTE1mVnFiN3U2Q2RhS3hma2pVMjh2YUVxY0Q0a0JrMlQ3dWJ0VVFvNjlUUXNTSUFnTENNMW5hUFlMX2doU2lIc25wdVpJeFhodGVBUUlvUnNzZWg3Z0xJUzQ0c2RLby1qSFpOSUh3VTY0VnUzakFza2JKaHBMR1NOM3NGVWhQY2t3ZmVkOUpvalFTUEgzRVY0ZHJHak1HS3R1blRialZSMmd3YWQtTDdJS1NYaEdkbm1sSjlVRmxfeXFwbmMxUXJPNUk0LWtBeTdITXNibFdkUk1IZ05CZDhGWkl0a1Vz?oc=5
 
-- Closure of Neutrino Observatory project: What India has lost, as China races ahead - The Indian Express
-  The Indian Express reports on closure of Neutrino Observatory project
-  🔗 https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNDdtXzdBUnFlODVCY3N5STdpMFZlVVVzMjlxYVYwTk9LMGFOaGtKZjdqYm9QcEM4aHlzUGExZFlnel9WSWZySVMteHJyQnJTWTR1MEF0a1FCcm5yZFgtamJwN2hrWDV0RDN2U0szYTd3cGZIZHV4cXFTcXU4T3hOMzJEOTV5OEs5YjF3NHh1b1lrT00wZlJGNzJjWFZpM1NkZDBWZVQ1OU84R2NWcUhFWWoya0NjREVlNDM3TndYbTNpa0x2cERuWTVuc2VvUzBr0gHXAUFVX3lxTE5OWTRiZkViSmdlUEdkU0FBOTNCQ1lmd0xFSVZxLXNpT3R6U3pQYXNjTG5KQzNrdkRPOXpWNjY0Z2NTMlRXYm9jUmNXVGF1U3M1UmVhWDBaR0ZYT0JTeHNuUUJ0aG05a1ZPYXNybFl5eTJsVkU4WFJuOGxhRjJvVHp5UWhiREd3Z1B0Qi1mNTVEeWRiNUhrMnY5eU5NV2hCcDhnS3A4SFdwYnNDSG5LZXlzWG1YM1Rud3hERTF4aDV5NmJaOWpYUGNiaHB1bHZPLUZHV3o2OFlR?oc=5
+- Protests rock Indian city over ‘AI-generated exam paper’ - Al Jazeera
+  &nbsp; &nbsp
+  🔗 https://news.google.com/rss/articles/CBMiogFBVV95cUxOY1FIdW1uU3NRc2xTM1p5dWhVVFVLbVhVQ1dGdng0N2hTaWxlRU9DM3dZR0xlOVhnR0lUV2tiZ09yVHpGUTN1OUdZeDk3SExaLWVmQi1hUU5NZVN6OHNwTnlNZnYtOVdMWW9fWHQ4THEwdFFJYXYxekI4N2JJZmtjSFZ5NUtBVUxPWnZnd25pRm9CTUVBM0tzZEM3c05BczhBZXfSAacBQVVfeXFMUFVHS2s3NUx2eEZJbzlHazFPa3U2Rng3bmdHWFlBVXNjTDRMMWpVY1F6ZWc0OTlTVlZXVjdjTjRaa1NUeXVpLW9STlU5RW5NRkx4aXo0SnFyY2tSLThjaHRQMUZ1cWpTWjFpZFlraWhlZmtFM2dBTDVyRlpRQUlTMUVjZmIzc3hYRDdoanlhczNMYUdnRGNvZVpIWmZGRWdJNGV3UmhtUTA?oc=5
 
-- India Rejects Bangladesh’s ‘Baseless Allegations’ Over Hasina’s Attempt to Return - DD News
-  India Rejects Bangladesh’s �
-  🔗 https://news.google.com/rss/articles/CBMipgFBVV95cUxNWldhSGREZ1BaanhEUGxSQkJsbTM2azZlZkxkclFkcDBISDRwMExPVG9hNGUxM01xdTBZb3BUcTBHM19vX2REdFFob0pxelBWNGhqdXNKTm1WdTU2SGwzelAwZUxCbW9KbmRjMUpaVVhfQkZlcEJ2OTJLZ19fd3duSWRkbGlwYllZQ1pja3g1RFFoQkQyUWpNb2Y4VUw1eUYtb1o2Nlhn?oc=5
+- The 'quiet' Indian films that made a mark in 2026 - BBC
+  The 'quiet' Indian films that made
+  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE42dkp3aFBhY1dnWUdQbHFybmhmeFVQc2JhN05xSnFEbXJFLTNjYjk4Q2hxUW9Lbno4U0dsN2xCQ1FMUm1KRFRZb2tmdkdEVjcyVkFuYVpscVNmbXM?oc=5
 
-- PowerAmerica and DoE award $21 million to advance wide bandgap technology - ET Datacenters
-  PowerAmerica and DoE award $21 million to
-  🔗 https://news.google.com/rss/articles/CBMisAJBVV95cUxPSDluc0xQSlF3U1JRdmxXcEtmcTdOVl81N3U4V2dKVWt0Ym5saWpDd29sZXREWmExRjdLaTlXX09PTW9ZdGV4YXVMRzI5b0NNRHNuOVBoYXVHOXVYX0JKYTNiZE00TVVjNWVqS3V1SXVCdk9LU0RYMU1aN0UyMk0wT3lrTDJVcDVRY2oxVXJ5WnVvZnFKUmlULVozWDlwdVR2TU1rVEUyX2tNR2FwdEp4U2h4OVJUdWdmcE0xRjhqa2p5RnVJOEd1QlVVR3llejVDMTg4RmdMaUQ1YmpINWd0WFRaUjZiOE1LWWRxMDU2U3U3eFg4VDFLZkxndVVQNWtHTUQ1ODhKS293cTdzTXBRZlVMZldKaFlEam1KdzRIYkRsNVZXdVlHb1FOYTlhWDFi0gH6AUFVX3lxTE1lbXcteHZHT010WjlRTjd1elhEMlJEWEFvS28yY2UzelgzZU9xUlhVdllVSFIxdGI1UGU4NXlobFpNeV9KZDVuRk9WM0pJS2hSUVJ1QXh0emVVV25vTTRJb1pqVWVkcktBWHlRTTg0SVJwOFFVMUIxaFl2OXRhV3pLWVQ4Mm1DQ1pzN3gwck1lV1gtc0NvWlVZSnNCXzRBNVZPalJXZFFSZmxrVkpsMHNPdFlERDRpNDlqVmd3d1RtZkROUkdBV3V1SnRyVXlIVUxIYUpnVkFMV3JSLWtFY0VCWW5GclQzd2xDdnBsRllpUm5KdmYyZ0xPaVE?oc=5
+- Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety - The New York Times
+  Musk, Altman, Zuckerberg and Others to Testify in
+  🔗 https://news.google.com/rss/articles/CBMilwFBVV95cUxQRF9JZHV3Y3lSTk00dlU0ZllXUDRYT2czSnRjaVhKeHJacHFMVFlpLU4tUVdxVUxJV1dQdmIyTFBaYWVYM1RNMmlQOGtUcHlJOTNGZ01TMWZXdEJxYzZwMUdha0VRUEZDZkVYX204endNZHBzRnJ6YVoydnVYLW1wbVF0UkJaVVlLSXpPaGFVV3lFeFUtR3Nj?oc=5
 
-- 4 trends that will shape India’s technology and policy landscape in 2027 - ThePrint
-  4 trends that will shape India’s technology
-  🔗 https://news.google.com/rss/articles/CBMiigFBVV95cUxNNzZCM2dmZFcwNGRJeGlBTjFVVF9SSXJZbkJVYmdpMmVQMHZkUV9PMk1xZHRpQVdrSVFVVkY5ZTJqTHViMl9HdEZ6eTNwQmlTN3ZrQ3dOdldncUFPWW9VM3BjaW4wbTJldlFkNy0yMDBMU3lIbTZhYUNrNUlNeE5Yb3dVQmM5VENTbHfSAY8BQVVfeXFMTkhhWHlrYzlsRHRJVEtsS01fZjUtY0xmVURHc0RRMlpJYTFEY3ZhM3JKdll1VlZ1bDlqTGFNc09zX0xNclRxaGdwOG5zSWEzZHNGWllGSm5KTmNLUXhHOXB1cF8wbHV2MGVCS2JGQmM4d2cteTRvNXRNVkJELVJRaURfX2IwTHJHZXNpNmZLcVE?oc=5
+- Lenskart introduces OWNDAYS Japan’s Honeycomb lens technology in India - FoneArena.com
+  Lenskart introduces OWNDAY
+  🔗 https://news.google.com/rss/articles/CBMifEFVX3lxTE5mb1pKdVYzcXJmcUJ0Rkk1QTVpek4yVEV2b0RTTlRMT2ZENTVISTZFTTJFOXE2UHp3NTIxX0hRYmJBM0RneVI4TFVFcC1vUUxvMUtaai1XQUl1VEIyYlVhVFV0VG5QRW5CVzZlbkJIbU1KcGQ1X2hXZlUyOTbSAYIBQVVfeXFMTlVSRElGUlY4U2NVVmMtVWdweElndFQtcFNOMW5adHZ6cm11R0Vya0VwRUphTVhyb1g4UXRwcVBrbm5SV2lLTXlCMWw1OUl6ZVgyQWpOWGRlaGt4N2V2SHJrbW9WWFBtNUtDRGNTMmNWMnB0SEx1SlJscC1wcjBRQWwzUQ?oc=5
 
-- How Elon Musk Copied Anthropic’s A.I. and Got Caught - The New York Times
-  The New York Times reports that Elon Musk copied an
-  🔗 https://news.google.com/rss/articles/CBMikAFBVV95cUxPTHo3ZEZ5dGFTVEI4Vy04RlozYVltcTlqUW9Da0p1TnBpVUw3TldYb3VhTzc0bEdQaWYzNy1CZmNGZHJoczJNclNkbGk5OExScXJTZ0J6LXZlYmVRdGR3SFplOHZaWXZRSy12NTVLdDBTWl8xbU4zb2t0YVh5ajctS3NwejRoSDhFa3RPT1Q2blM?oc=5
+- Lenskart Introduces Honeycomb Lens Technology from OWNDAYS Japan in India - TheWire.in
+  Lenskart Introduces Honeycomb Lens
+  🔗 https://news.google.com/rss/articles/CBMisgFBVV95cUxNekd2aE8xcE83RFh5dTUtV2IwRzV1TVZXMXV5LThyWEJFN1drUjlLWmdhREFhcVNZUGVROHdxaDUyYjhoMDQ1Rmd4U2EwVG5fYnFQU3F2LXZBVUVUZDQ5WWtVUlVWbGxyaU1uQXpzLTJHUzh2NEtLUFVONm0xa19MX0pfR1N0bTgzR0lPUl9OUzBFNlJRUWhJQ0VvMWl5eHBfNFV1Z3hNaUtVM1RyWGQyRVdR0gG3AUFVX3lxTE1lbHJLNE02bUt3NmhsQVRETGZiV1lDNGp5azBIbHQyMGJuRHhLRlhwNzVzYnhFZzdXbWw2WGZycFdaczlRTWpfSWpmYVBWalFNU0JnSnYyd1RPRk95NkFlUEtPeDRkMEpZZXJoSHBUNGluVWZELVhjR1d3c0U0cGV5RFFyZmFTZkRTYy1RcDJ4YTR5RG9CRkczT2dpeUZDdXBad1Q5X0pEYzV0amxCbVNyTFlhRDAwYw?oc=5
 
-- Google says hackers stole code from Gemini AI models - Al Jazeera
-  Google says hackers stole code from Gemini AI
-  🔗 https://news.google.com/rss/articles/CBMingFBVV95cUxPV1kxbGtxWVZDTm1mMUJGb2lOTmkxTjBHODRRYUlnN0VnUVJZZWMzUUNnQ0MybGZrVXcwWXZHN3NMOXctVE85dmIwNjJCREwyLXNFNkR6bWNBazQzNy1hcXhkSWRFN3VMbUZ1c3pmNjFwbU9DZDVHLWxHU2tZVFNkTG53VjMzdVhlUEdrekxKYmdiZ0tONEN6a2RCaW5EZ9IBowFBVV95cUxNZ1VUSWhoSmdzRkVKLWVVb3QtcjZ4bXdBSnVUNENKdExqZTAyTnA4ai0wM0lYNXVtYmlfUXQxR25LUHIzSERqSURaNnpNdC0yVGlSamJKenNMOE1LSFJwT1g5LXlJX3hONVIwaHFjeUQ2MjF0Y19oM1RoeS13SDA0aXhCTFV4X0VOREp6dTIxU0ZlTXpzejFVanN5WTZibkFjVUZ3?oc=5
+- Lenskart launches OWNDAYS Japan’s honeycomb lens technology in India, prices start at Rs 5,000 - The Times of India
+  Lenskart launches OWNDAYS Japan’s honeycomb lens
+  🔗 https://news.google.com/rss/articles/CBMihAJBVV95cUxNeTMtcDlVV25Od1QyTzZpZG8tcEZkblVQdGJxZWJKWkt3RzZxSU5PMjd2Ym5pTHJLOVZablhBUTdRVUdsV2RqQVZTb2E3M0thNHdKSVZSR0V3NkdHSlNoVFd0aktjb2JCVGdqV3hkcllwdkJqWXEwdkJZU1Z2RHlCamtzS2JuaTYxekM0bndCNzhYam8zbl9nMktIUm93MmY4cXNEb29MMkxXVDNldEpDNnNobWRPUGNnVjBUMXd1M3Z3d2NzbDIzc2FBTTN5d0FyUktULWRWQ3VSbThhMFdIeUprYkhyWVBJWXNMaFdyeUt1NWJOZk9CUlBWUU9SQnBjVl9wWtIBigJBVV95cUxQZ1RJcUUtMjUybmppRjQzQjNYYWJEbjBNZ2xnZk5hUGtLMVhySWxvNUlfaUxteU1IQTVKU05ieHYzclF3N19WUFpybnR6OHZUU29NVXRGSzd0SHJVOFJoeXEwTTBXOTVmN1Y0TVpjdlBSVEY4LTI2QTQ1cXBmeGNQcU1hM3dJOW81OUVxS1k0azBpZUlFaXNMb21UZV9ObDg2ZU0zeFdQZ0JwQl90aVljY3FBSmpYT0tVVUxMQ282YzZQenlfZDAyMVRiVGFITW1aMmRJS2JGUnlzSU8tbGx3dFIxOEJJcmxJOG9Hak53eW84dV9BQXZmYTVTb2xpTjMwUk85Z0Jpd095dw?oc=5
 
-- Delhi government conducts scientific survey of roads using 3D mapping technology - The Hindu
-  Delhi government conducts scientific survey of roads using 3
-  🔗 https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVi02WVAycXlpWnhfZGFFc0FFaV9oME5PLUxrNVRCUS12MklVVVRMTG9IR25UN3Z2cHhxazhVZHp2RUdWN0V0YmtuRmx4QjFsSnlwLVdWV2pfTkItS084OWdxMGQtYlVCQkVseHBqdUdteG5YZ0c5R1E2M2hCRzJ1dkh1NmdRa0kxei1nVjRYaFB2UzhTZjJkQTYwa0IxRUZuRi1mSkU3WlEwcG1jaTlya3dNQ1BIY1VEN1JvRTlaYVJoWS1DcmFSTk1jMzdoQXlUblY2RVhRd0hvRFXSAeIBQVVfeXFMTTVsZ1ZiZ0o1Rml0Wk00cnRDekpGZ2xjVHFGYUpxSk52dGYyaF9nRDdlNGRWSUgxVDZnZXZPSGd4eDJhM2lvbHpKbzNzbVVnb1E5Q29zcFlZRzM1VVFNc1ZseG55eEs1cFFZVEl3MEV5dlNWSGt3TnRoenNXb2lKNlRkMXpiRkkyYmxHWm1WSVRXRUpxMEJYZUQ3UEdNR2pWSTBsMTIxc0pEOWRmTnhCa2c2cjVkNDRCcS1PanBhenJONjFNZVY4NHRiOEVvX3ZkbjRpYmxvS0I1MTVBUEtkSmpGQQ?oc=5
+- Why 2027 demands more than technology adoption - People Matters - HR News
+  Why 2027 demands more than technology adoption.
+  🔗 https://news.google.com/rss/articles/CBMirwFBVV95cUxNUXJoX1RwWl8zejhjNmFPRi1DcFE3VDNEa1dnTlh3NDNBMlpibEg4dnpLRDZ4RHN0a0ZCZElkemw4VzRRSTR1bWotdVRPNDh6SEdJQkdfMlFfV29sTGdkRVdXTmVoSVBNdlVqNlJNa2x3dVhSWXctZFhudHR3akV6MGE3TWw2WWx2NTdiaEZzVHRfRmxDQk5HaWhQYlp5TmtKQ2ZXb21VNVlFR2gtT0Fz?oc=5
 
-- Zoho data breach: Customer names, emails, phone numbers and subscription details may be exposed
-  Hackers compromised two employees' accounts through a social engineering attack. Customers' contact details, invoices,
-  🔗 https://www.livemint.com/companies/zoho-data-breach-customer-names-emails-phone-numbers-and-subscription-details-may-be-exposed-11798685752851.html
+- JioStar to sell seven TV channels to Rahul Johri-led consortium under CCI mandate – Which are they?
+  A consortium led by former BCCI CEO Rahul Johri has reportedly agreed to acquire seven JioStar channels. The reported sale follows divestment conditions tied to the Reliance-Disney media merger
+  🔗 https://www.livemint.com/companies/news/jiostar-to-sell-seven-tv-channels-to-rahul-johri-led-consortium-under-cci-mandate-says-report-which-are-they-11798717517535.html
 
-- Home Centre targets double-digit growth, bets on store expansion and local sourcing
-  The retailer plans to add 8-10 stores next year and double domestic sourcing over the next two years. CEO Jayanti Ganguly says compact furniture, customization and a
-  🔗 https://www.livemint.com/companies/home-centre-targets-double-digit-growth-bets-on-store-expansion-and-local-sourcing-11798628192511.html
+- New YouTube monetisation rules from January 2027: How creators can earn money as view and subscriber targets rise
+  YouTube is raising the bar for advertising revenue sharing in 2027. This will make it harder for new creators to monetise their content.
+  🔗 https://www.livemint.com/companies/news/new-youtube-monetisation-rules-from-january-2027-how-creators-can-earn-money-as-view-and-subscriber-targets-rise-11798717252957.html
 
-- Anglo American establishes $100 million fund for those directly affected by toxic spills in Chile
-  Anglo American establishes $100 million fund for those
-  🔗 https://www.livemint.com/companies/anglo-american-establishes-100-million-fund-for-those-directly-affected-by-toxic-spills-in-chile-11798655923717.html
+- Meet Mira Kulkarni, who started Forest Essentials with  ₹2 lakh at 45; her brand now acquired by Estée Lauder
+  Mira Kulkarni's brand initially offered handmade candles and soaps. In March 2026, Estée Lauder took
+  🔗 https://www.livemint.com/companies/people/meet-mira-kulkarni-who-started-forest-essentials-with-rs-2-lakh-at-45-now-acquired-by-est-e-lauder-11798713069509.html
 
-- Anthropic Pulls Hidden Tracking Code After User Backlash
-  Anthropic PBC disabled a previously undisclosed tool in its Claude desktop app that collected information
-  🔗 https://www.livemint.com/companies/anthropic-pulls-hidden-tracking-code-after-user-backlash-11798655802834.html
+- Zydus inks deal with Formycon to launch cancer drug Keytruda biosimilar in 21 European markets
+  Formycon and Zydus entered into an exclusive licensing agreement for
+  🔗 https://www.livemint.com/companies/news/zydus-inks-deal-to-launch-keytruda-biosimilar-in-21-european-markets-11798713048954.html
 
-- Exclusive-Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says
-  Exclusive-Anthropic saw unsuccessful hacking
-  🔗 https://www.livemint.com/companies/exclusiveanthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says-11798655746989.html
+- Inside Tata Group's  ₹687 crore CEO salary bill
+  Tata Administrative Services alumni occupy just five of 46 CEO roles. Some of the group’s highest-paid executives
+  🔗 https://www.livemint.com/companies/news/inside-tata-groups-ceo-salary-bill-11798707130401.html
 
-- Why is Yes Bank share price falling today? Stock takes U-turn, crashes 6% after 16% rally in 2 weeks - Check key reasons
-  Yes Bank shares fell as much as 6% in Thursday trading, despite gaining nearly 17% Yes over the previous two weeks. The decline followed board approval of a deal under which Japan’s SMBC could invest up to
-  🔗 https://www.livemint.com/market/stock-market-news/why-is-yes-bank-share-price-falling-today-stock-takes-u-turn-crashes-6-after-16-rally-in-2-weeks-check-key-reasons-11798690560527.html
+- IKIO Technologies shares rally nearly 11% on heavy volumes: What's driving the LED lighting stock?
+  IKIO Technologies shares rose 8.01% to  ₹167.80 on December 31, 2026. Company reported Q2 FY27
+  🔗 https://www.livemint.com/market/stock-market-news/ikio-technologies-shares-rally-nearly-11-on-heavy-volumes-whats-driving-the-led-lighting-stock-11798718315606.html
 
-- Vedanta shares rise 5% as Anil Agarwal's group targets  ₹4.70 lakh crore revenue in 2 years: Buy, sell or hold?
-  Vedanta has set a target of achieving $50 billion in revenue and $20 billion in profit within two years. Vedanta was demerged into 5 separate listed companies in June 2026.
-  🔗 https://www.livemint.com/market/stock-market-news/vedanta-shares-rise-5-as-anil-agarwals-group-targets-rs-4-70-lakh-crore-revenue-in-2-years-buy-sell-or-hold-11798690912801.html
+- Gold price outlook 2027: Is a recovery possible amid hawkish US Fed signals, or should investors brace for more losses?
+  The primary concern for gold investors heading into 2027 is the Federal Reserve's monetary policy. Expectations of additional rate increases, persistent inflation and a stronger
+  🔗 https://www.livemint.com/market/commodities/gold-price-outlook-2027-is-a-recovery-possible-amid-hawkish-us-fed-signals-or-should-investors-brace-for-more-losses-11798719138082.html
 
-- NALCO shares: Down 9% in one month! Navratna PSU stock jumps 5% despite Trump's tariff jolt; here's why
-  Navratna PSU stock opened with an upside gap at  ₹279.10 and touched an intraday high of 
-  🔗 https://www.livemint.com/market/stock-market-news/nalco-shares-down-9-in-one-month-navratna-psu-stock-jumps-5-despite-trumps-tariff-jolt-heres-why-11798689545441.html
+- Gold, silver price outlook 2027: Precious metals eye $4,500 as weaker dollar and Fed policy offer support
+  Gold could climb beyond $4,500 an ounce in 2027. Silver may outperform, as changing Fed
+  🔗 https://www.livemint.com/market/commodities/gold-silver-price-outlook-2027-precious-metals-eye-4-500-as-weaker-dollar-and-fed-policy-offer-support-11798717974425.html
 
-- Hindustan Copper share price jumps nearly 10% after Trump imposes tariffs on copper imports; MCX copper futures surge 9%
-  US President Donald Trump announced a 15% tariff on refined copper imports from January 1, 2027. Hindustan Copper share price surged nearly 10%
-  🔗 https://www.livemint.com/market/stock-market-news/hindustan-copper-share-price-jumps-nearly-10-after-trump-imposes-tariffs-on-copper-imports-mcx-copper-futures-surge-9-11798690139074.html
+- Stock Market 2026 Returns: Sensex, Nifty fall over 3% each; check top 10 gainers and losers
+  The BSE Sensex declined 3.6% to close the year at 82,253.23. The Nifty 50% slipped 3.33% to
+  🔗 https://www.livemint.com/market/stock-market-news/stock-market-2026-returns-sensex-nifty-fall-over-3-each-check-top-10-gainers-and-losers-11798720051365.html
 
-- End of a streak: decoding 2026’s markets in 5 charts
-  War, oil and foreign outflows snapped the market’s decade-long winning streak in 2026. Now, with flows returning,
-  🔗 https://www.livemint.com/market/stock-market-news/end-of-a-streak-decoding-2026-markets-in-5-charts-11798684523313.html
+- CUPID shares crash:  ₹28,550 crore gone in a month! 5 lessons for investors after a multibagger rally
+  In one month, the healthcare stock has fallen around 50%, eroding nearly 
+  🔗 https://www.livemint.com/market/stock-market-news/cupid-shares-crash-rs-28-550-crore-gone-in-a-month-5-lessons-for-investors-after-a-multibagger-rally-11798708028299.html
 
-- US urges faster shift to quantum-safe encryption after AI advances raise security concerns
-  The US government has called on businesses and government agencies to speed up the replacement of older encryption systems. Recent advances by artificial intelligence research laboratories could weaken some of the methods currently used to
-  🔗 https://www.livemint.com/technology/us-urges-faster-shift-to-quantum-safe-encryption-after-ai-advances-raise-security-concerns-11798685314298.html
+- Dutch banks face big increase in cyber incidents, central bank says
+  Dutch banks face big increase in
+  🔗 https://www.livemint.com/technology/dutch-banks-face-big-increase-in-cyber-incidents-central-bank-says-11798721539105.html
 
-- Apple reportedly approves Samsung's next-gen OLED technology for iPhone 20 Pro: What's new in M17 display?
-  Samsung Display is reportedly replacing conventional green phosphorescent materials with
-  🔗 https://www.livemint.com/technology/apple-reportedly-approves-samsungs-next-gen-oled-technology-for-iphone-20-pro-whats-new-in-m17-display-11798646944933.html
+- Cyberattack scare in Italy: Brunello Cucinelli investigates data theft, CSE suspends digital services over holiday
+  Italian luxury brand Brunello Cucinelli has received a ransom demand from hackers over allegedly stolen corporate
+  🔗 https://www.livemint.com/technology/tech-news/cyberattack-scare-in-italy-brunello-cucinelli-investigates-data-theft-cse-suspends-digital-services-over-holiday-11798715078788.html
 
-- Google cyberattack: Gemini 4 Hydrogen, Gemini 4 Carbon AI code stolen in hack; why are experts alarmed?
-  Google says a hacker accessed a cloud-testing environment and stole code linked to its Gemini AI models. The company says it found no evidence that model weights
-  🔗 https://www.livemint.com/technology/google-cyberattack-gemini-4-hydrogen-gemini-4-carbon-ai-code-stolen-in-hack-why-are-experts-alarmed-11798636429212.html
+- Lenskart’s Japanese Honeycomb Lens technology explained: How the  ₹5,000 anti-glare lenses work
+  Lenskart has launched OWNDAYS Japan's Honeycomb Lens Technology in India. Nanoscale coating designed to
+  🔗 https://www.livemint.com/technology/lenskarts-japanese-honeycomb-lens-technology-explained-how-the-rs-5-000-anti-glare-lenses-work-11798712523939.html
 
-- iPhone 18 Pro, foldable iPhone Duo get massive price cuts at Vijay Sales Apple Days sale: Check bank offers and savings
-  Vijay Sales is offering discounts on several other Apple products during its Apple Days Sale.
-  🔗 https://www.livemint.com/technology/iphone-18-pro-foldable-iphone-duo-get-massive-price-cuts-at-vijay-sales-apple-days-sale-check-bank-offers-and-savings-11798633254486.html
+- AI to reshape Indias tech, GCC landscape in 2027 as focus shifts from experimentation to business outcomes: Industry leaders
+  Artificial intelligence (AI) is expected to reshape India's technology industry and global capability centre (GCC) landscape in 2027. Businesses move beyond experimentation towards large-
+  🔗 https://www.livemint.com/technology/ai-to-reshape-indias-tech-gcc-landscape-in-2027-as-focus-shifts-from-experimentation-to-business-outcomes-industry-leaders-11798699595827.html
 
-- Mint Explainer | Will SIM binding make messaging apps safer?
-   Mandatory SIM binding will link messaging accounts in India to an active registered SIM. Aimed to curb scams and improve offender
-  🔗 https://www.livemint.com/technology/will-sim-binding-make-your-smartphone-safer-11798629005042.html
+- Samsung Galaxy S27 series launch date leaked; S27 Pro, S27 Ultra and two more models expected
+  Samsung could unveil the Galaxy S27 series at its Galaxy Unpacked event on February 17, 2027.
+  🔗 https://www.livemint.com/technology/samsung-galaxy-s27-series-launch-date-leaked-galaxy-s27-pro-s27-ultra-and-two-more-models-expected-11798699286269.html
 
-- Dow drops nearly 500 points as tech weakness drags market to a third losing day - CNBC
-  Stock futures are flat into final trading day of 2026: Live updates. Dow drops nearly 500 points as tech weakness drags market to a third losing day.
-  🔗 https://news.google.com/rss/articles/CBMid0FVX3lxTE5wRFlpMDN5Q0ZJX250ODVUa3hIV0ZMTzNPMU1neGFVMXJrNG5WWVZ2ejBIN2I0cXBmbmpRTjhtc2JNQ18xNmxDbXkyRlk3VGRLbDk4MW0wdlVQcG9zazhCbFNTeUp1RFJPckZYcWE5NW1FSm52a2Zr0gF8QVVfeXFMTVpIREVQYXhDYlBYeU52dEZER2x2c0VvYjU4SkZnUDhUYVhrWVZmaHJDYUU4cmF6UWd4dVRSR0U5VHhNNmhLZXVuN0N0RkZydHpqb0xsSDJpa1MwMjF3UnkzenRmLWt3T01USlpIUkdIQTJieEJjMTlvcmdoVg?oc=5
+- Stock Market Today: Trump Drives Markets With Oil and Copper Jump - WSJ
+  The Dow drops nearly 500 points as tech weakness drags market to a third losing day. Concerns about Fed's inflation fight and rising oil prices push up Treasury yields.
+  🔗 https://news.google.com/rss/articles/CBMihwFBVV95cUxNcUFaeWkzNHh1cHlpOXFOb2RNMVJBU0xWRmpXeVlOY0FZdXVMQ2ZwYlJzc1lIMkhLZEFxR2tKNDFqZTlOYjRKR3htNXpmam4xenFqVHhjN3dnV2lTaHgwamN5UC1PQmpGTkVfRU4zNGlhMTNVQkh2WFJOOE1sTnpxQTRDdFZIVVE?oc=5
 
-- Trump signs legislation to ban Chinese cars from US market - BBC
-  Trump signs legislation to ban Chinese cars from
-  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PU3NQcWVpbVF0a3E2RkFWZjF2M1hqX1BNYlczRi0wejdwWFhZMEs3cUFVSFBRQmNqSnItbWtMN3l3MDkxNC1rblJTVFZDcVlDTlRRYXhkZFJvV2M?oc=5
+- Stocks to Watch for January 1: Cupid, HDFC Life Insurance, Axis Bank and more - CNBC TV18
+  Stocks to Watch for January 1: Cupid, HDFC
+  🔗 https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMEFwLVVsOEwyWFdoRGE2TmFiR3QwM0plR1VsUmpUVWdpM1EtbnNvWkRKSlhfc2FVTVVOeG1kODEyMHRjRjFZd2dmOVdrQXVmMGcwMFBfZFlfMlp5QUctaWZlSUtRbS1SQUlvakd6WnVSYXdzd0VFdFZhaEc0STJvVUdvQTR5RkNzQ2JIWTd5NHp3Z3pSQkNaV2FUV01nakpKVTFfbHF1S2NWS25nZFl4TU5sYUxkZ2ZnRG9MYVF3N2w3dVMwS281Tlh1VDlLUXJ4YTBNeUZn0gHbAUFVX3lxTE80NnNHd2ZOUzV1dzJwZU01STNXMXBzRTBRMUNScGVBbmw5Y2pUZFFjdHZvRWdFU0RJZ21RcWdmQml2Q2g2YXQzWWlOc09qY1llVFhPQXU5M2tCYXd2RFo4TllUdnRwR3hzUGhGeXNjSXdfWEk4X0JrTnJQXzdTUHRhSWhBREVfVGJjTlYzdFgzVlZFdFZxOUIzVjBzRkxKNTE2R1drS3JqWjZMakhldndZVU9SMmNUSFlnTWNxOXp3aXN6SHp2YnM1cTVlcjlXVzZzY2w4QV9obFZqcw?oc=5
 
-- China state investment firms pledge to help stabilise stock market - Reuters
-  China state investment firms pledge to help stabil
-  🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxPT29JRmhxUlMtOEx5bUlMMkxyTmhRTjNhRVlPc2VHUnZibEV6cHg3REh2OENIN0JSMWtUZDl3dEk1YWpCODJaV05HZnNVNlVSS3ZqOTZVSjJUaTJKYUp1d2xCMGNqMW5UaVBmVTRzUE9JRzVrTHNldWc2VTFwNmpQRTFZQmRMbVdpeEJKZ1dhSklDa2M5cGFuT2hGLW54cW5EWjBOZFdoRmZLZG1MQlJxUDZsZEM?oc=5
+- FTSE 100 equals its best annual streak ever; oil price jumps 5% as Trump ‘weighs fresh attacks on Iran’ - business live - The Guardian
+  FTSE 100 equals its best annual streak ever; oil price jumps 5% as Trump ‘we
+  🔗 https://news.google.com/rss/articles/CBMi0wFBVV95cUxOa2dTem1EeENRT0JwSzdaelU5THUzUFRjTHVnbmtUNnplVnFuX2kzWmtXRndlQk5qNHFZZnNPU0M5TVhMNHN1di0xSHg0OGJFUl9JVndRSVNtRUNQcWdNU2E0bnhXemRRRDk2djhNLTg1MURxeVVQRUZyNXBrcFREd3dOZ0NoMXFwWHRNR0VYQ3RIdW00SlVJYk0zTHljbnEyOHZOTS13RjRxakhyc1FGRTlRV2tCRWJua2lpS3pfRUhUbFN0azFtM3dUOFBfc0o1UlIw?oc=5
+
+- Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the Day - Yahoo Finance
+  Nvidia lost the stock market crown. History says that usually ends in a rebound.
+  🔗 https://news.google.com/rss/articles/CBMi5wFBVV95cUxQdElwTi0tYlFDSElLVHdmSDhUX0ExTlRFakRIa3BCdG1TdkwzWkw2aFJmS0dFOEUwcWNSUHZVYVowLUIxc2ZOWjV1S1ZnSmVJNkozd09FUkNyd0dNN2k0ZHJBNFFTU0RWb3VYd2ZaS2JaVVFNS3NXX0ZidWtFVDdNbXpyVXJ5N21nVlVXMV93bjQ4Ri15MTdNY3FGa2VaRE5UN1B6QWpsSHlSd041WVlGQl9nT2dGU2ppVVN0Wm0xS1NxV1Y5NVVGRnY5U09jNjNRQUhqQ2NqckFGUVpXM3h0bWNoTVl6V00?oc=5
 
 - Which stock markets did best in 2026? - The Economist
   Which stock markets did best in
   🔗 https://news.google.com/rss/articles/CBMimwFBVV95cUxOZlBqdmJtcDhrUVdRZHdCa1JYY1dHcm1vVldlY0MtdmI5cUxkQ1MzMzNoV2ZCUlF5NGk1MnFmY2NBbjRtM3VRbTZrNUhlbHdZTXcxUzRZZlRoclVuazg4dlZtREtfUEpaX3hDMDYyTS00a18zbDNmMExyN2NaSEYtTUFKQkVDaUg1aG1RWFNoSEVPaGZRYUd4SThKSQ?oc=5
 
-- Sensex Today | Stock Market LIVE Updates: Nifty gives up early gains; Polycab surges 10% - CNBC TV18
-  <ol><li><a href="https://news.google.com/rss/articles/CBMiiAJBVV95cUxQYkNUTVVBVVBqeW5VZjRWYUVOZ25RbmNrZmFNVDdJOFIzbi1wZFUtdEJ5TXFjS25rci00M0V2dDBqTXMwQkRIWXZhYk1sZDFNOXJabHA2SmdoTHJVM1ZleG5YWUR4cGJhdm
-  🔗 https://news.google.com/rss/articles/CBMiiAJBVV95cUxQYkNUTVVBVVBqeW5VZjRWYUVOZ25RbmNrZmFNVDdJOFIzbi1wZFUtdEJ5TXFjS25rci00M0V2dDBqTXMwQkRIWXZhYk1sZDFNOXJabHA2SmdoTHJVM1ZleG5YWUR4cGJhdmVPWEgyQmpVdkZ6eTF3YkVoN2pzd3VxMG9jTzJ3bnpNajFmdXZiODI2WDd6VlBobkpkNmt3MnNuMjBKdEd1enFNU2l1UGk2QXdEczEwVExCQzVOQWZRUW1aaEdoTHpNWm1WYzcyLVc4aHFVZ3EyNUQzRGxBLUJIcktGMkFNbGdTSzlYczVhOFAtZ3JDcmdNYXVFR1RXX0UwM0lpbDgwYmbSAY4CQVVfeXFMTTZhVFpGS0x1N0dUYUZmTmtVNl82MXk3UGN1enFpajZRQUxzOHFKd2oxSnFHVk1CZmlDQ05MenRZTmxYaHRUdWE1ck5nZVRTYVR3ZW1CVVhmRmxPZ2VRUzJDMDU3anlsM3hGSlM1MEZhbnFJR2E5RHp4RExkbGhoRzFiUkxBX09UWW50eGFaVXlOYnBEYmEtbUtCVnhZREVlYW54MmJ4QzY3X0dJb0JxSkdnVGFzdFVVTTlOWUlYUWZJbDdDVm1tcEtsME9iRTJRekZyV3dzZkJJN3dkaW1BWDEyMTFWd05RRU5odGZnOVU2THhHTWFsQ1dZcXByMHJhSHpHMEFhcDFuSHNRVVJR?oc=5
+- Indian bonds suffer worst year since 2022 on oil shock, rate hikes
+  Indian bonds posted their worst performance in four years in 2026. Oil surged 47% on fears of conflict involving Iran. RBI raised rates by 75 basis points in the final quarter.
+  🔗 https://economictimes.indiatimes.com/markets/bonds/indian-bonds-suffer-worst-year-since-2022-on-oil-shock-rate-hikes/articleshow/137201377.cms
 
-- Rupee falls 14 paise to 93.85 against US dollar in early trade
-  The rupee weakened 14 paise to 93.85 against the dollar in Thursday morning trade. The dollar index was at 106.98, while Brent crude climbed 3.23% to USD 87.04 a barrel.
-  🔗 https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-14-paise-to-93-85-against-us-dollar-in-early-trade/articleshow/137187895.cms
+- US Stock Market live: US stocks head for weakest year since 2022 as AI concerns and rate hikes weigh
+  
+  🔗 https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-wall-street-nvidia-ai-stocks-semiconductor-stocks-copper-stocks-oil-prices-brent-crude-fed-rate-hikes-interest-rates-treasury-yields-us-iran-tensions-stock-market-today-31st-december-2026/liveblog/137201510.cms
 
-- Patanjali Foods among 4 stocks close crossing below VWAP. Do you own any?
-  Four Nifty500 stocks closed more than 3% below their VWAP on December 30. Patanjali Foods showed the widest gap at about 4.9%. BLS International Services, Manappuram Finance and II
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/patanjali-foods-among-4-stocks-close-crossing-below-vwap-do-you-own-any/slideshow/137187873.cms
+- Smallcap mutual funds rule 2026 return charts. Check top 5 performers
+  Smallcap mutual funds topped equity category returns in 2026, averaging 11.4%. TRUSTMF Small Cap Fund
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/smallcap-mutual-funds-rule-2026-return-charts-check-top-5-performers/slideshow/137201362.cms
 
-- Paytm among 5 stocks flashing White Marubozu signal
-  The pattern is commonly studied in technical analysis as an indicator of price momentum. The pattern is represented by a long white (or green) candlestick with no upper shadow and little or no lower shadow.
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/paytm-among-5-stocks-flashing-white-marubozu-signal/slideshow/137187815.cms
+- Aegis Logistics among 8 stocks hitting 52-week highs; stock rallies up to 29% in a month
+  Eight BSE 500 stocks touched fresh 52-week highs on Thursday. Aegis Logistics, Force Motors and
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/aegis-logistics-among-8-stocks-hitting-52-week-highs-stock-rallies-up-to-29-in-a-month/slideshow/137200901.cms
 
-- NTPC Green Energy plans second debt sale for FY27 in January, bankers say
-  NTPC Green Energy plans to raise around 30 billion rupees through a 10-year bond sale in January. The renewable energy subsidiary has secured commitments from long-only investors but has not commented publicly.
-  🔗 https://economictimes.indiatimes.com/markets/bonds/ntpc-green-energy-plans-second-debt-sale-for-fy27-in-january-bankers-say/articleshow/137187540.cms
+- SEBI notifies eight-year tenure cap for depository MDs, tighter gold and silver ETF storage norms
+  The Securities and Exchange Board of India (SEBI) has notified revised governance norms for depositories, capping the tenure of managing directors at eight years in a single institution. Stricter rules for the physical
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/sebi-notifies-eight-year-tenure-cap-for-depository-mds-tighter-gold-and-silver-etf-storage-norms/articleshow/137199444.cms
 
-- Lenskart among 6 stocks flashing RSI Trending Up signal
-  “RSI trending up” means the Relative Strength Index
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/lenskart-among-6-stocks-flashing-rsi-trending-up-signal/slideshow/137187554.cms
+- India News Live Updates, 31 December 2026: Delhi Metro extends services till 1 am on New Year’s Eve - The Indian Express
+  India News Live Updates, 31 December 2026: Delhi Metro extends services till 1 am on
+  🔗 https://news.google.com/rss/articles/CBMitgJBVV95cUxQUUpPMU1Fczh5NjBlSEdxRG1iZk5QOVEtRmw5Zm1yNEdneHd6OUJQSVQ3cFI1TmNidjYwclVIXzRHcnNjbVRuelNmUlJkWkJHaTlub1VTOUxkZ0o0c3ZxNkJzVGhkZ3dRTS1rUG0wSXhaZjB6MzVLVEdwLW5JWWdlQ3J1SHRka3lGYlhXdW9ZQmRiV2c4SkJVU1ZaM2k4bjd6akdlbkpQRWV0RS1iTEJGVkhsVlVjTkQ0NnVia3ZIWlVWRGdXSmVtSTJHWTVDY2Z0a3lWMHdJNUl0Wi1IeGpydDdWS3RkVHBZbzcydmNjejd0UHdaS2pVMERDbEwzZFZSMmFpVzM1TUh1S3MtX1c1bFV2TDFueF9qQ2EtM21fZ19SdUMyWXdRNWpGQmtHaGxrNmJxbDRR0gG8AkFVX3lxTE9PYzg3RnQxTjZUQ21KNWNzUjZkcmFza3kzTVY5TDdsUWFZQ0htYWFuZzZFWmFqX2JkQkptMkFGd2FDV1pJaFRYUzZRMlh6dDdPTHRYbFBZS3MwdGdsRE9QMmVvMzktVkdrazlzc1ItVjFqaVdQaHpYQ2tfRkpmWElSbllFY2Z1QUFnNXJoSU9xUVRGMlNkbzQ4bGVxdG10RDdWRWdUWkRmVmtmOE90dXZVQnhIakFSV2dybkFYRktsbUs5LTVqMFZQWV9Bdm9YOTM4LU5XNjB3cjB0eDd6Wlk5VUpzbjFpMlkxdUszSEN3eDJwaDVTdUcxd3Nyb21QU1loQ2lwd25SQnJOeDJ2TnhqaVhpWlVGTGY0NDlieXRlX1hpVjJabl9qMjhobEUwNnNqSGdvbWJXT21reDk?oc=5
 
-- PM Modi shares recap of 2026, highlighting India’s key achievements of the year and setting tone for a bigger 2027 - News On AIR
-  PM Modi shares recap of 2026, highlighting India’s key achievements of the year and setting
-  🔗 https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNWp3VDVfMEZwdU5iYk16TXQ4NVd2OWc4dkhzRm9SSGFKek9KSU9vdU1uR1NEM3IwSkhnMFNwY3Rwam5KMEpxNmZDQWV1bTFvQmh0R2tpSzNpTUlfT1JWcDlnbXNSbEd3dkQ4Y2RmeldQWWZKa2dwMlRsVGVRaEM5QW9yeXByU0lPUERIelJON1FHakE5X1p0ZVdXTng0MTJvTXpsU2JTZU16T0tEb0Q3ZDdJclRNRXVWeXJ5N1dPYmE4VDZhWmQwTGN3RUpvQ0hOSHZZZQ?oc=5
+- Maldives President's 'Anti-India' Aide Denied Entry, Centre 'Looking Into It' - NDTV
+  Maldives President's 'Anti-
+  🔗 https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNGZ3UFplM1hZQ1JFTlNrQUU0Q3pjYXQ5Q1Y1ZmxIVmROOGZvUkg3LXFEYUNPUWNSMEJON01NNjI2dEhvaXV3UEdHUlAxamk0QnZoN0xZNWJWaXhGV2RqckN5T29xUi1YbnB0cXdIX1VJNnN1NGFweXJzREF2WUxzd2xnZVFNSUNGZThRbF81ekpXSXRodk5UWUFDcVFXX25HYTVScWNvX0FOcS04VlQ0akxPa2x1bDlTVHRYRHgwQnpxdlFrM3oxaFZ2TEppajVNVHhiREtB0gHeAUFVX3lxTFA2NjBuUTFOQjJYd0d0QTVrc1RoX3RYX3NjNFg5RGY4aUFkb2hqN0UtcFJSQUZWWHBIRnQwSjdxTjJvcGFaLW1hYXRXTWZZRGU5MS16UWE1ckNUTlYtd2VjX0NEY0ZJVzVJaWN0b0QtM0l5MlZBdnFwc1ZSNU5Bb2dfd1I4cUdwa2NSQS13Ul91QVZwTGxiaklGd0ZsdUQtbFdzN1M1VUNKRERaZWRDWkhQWjFMWHdzQWtEbWduSEstTE5lYVlMTkswSGE2NWRaT0hsMnNsY080MmxyVUw2QQ?oc=5
 
-- China's Dam, Pak Backing Undercut PM Modi Visit Gains: Pentagon Report - NDTV
-  China's Dam, Pak Backing Undercut
-  🔗 https://news.google.com/rss/articles/CBMisgFBVV95cUxNUVJLVzdFOExHMnpEUWhycF9mcDFCcFo2SWY1MXVRSjZ1NEJrejdyazJRN3BWZXNOejQ0TlNNdlVCTUhLRVFqSXZRLVJ2Y25CVmltQ2ZOSkV6SmY2T1E2d3BHeHV1U1AzSHFVeEljWU1sUFJlRGZmWHhlOUtLNXBTVmV0SFR1QXZ2N2VuQ1hIMEhUWTdGeXJFQ2ZhVW5WdFE4eEE1aTJBUllKeHViR1YwQnF30gG6AUFVX3lxTE9zaFpiMHJnMndMVzVjU2VmRm1US21paFliTkpSNVJua3R4cnVjdkhrTm5PX1N5UnhpeXpMRml4b0dsMS1MV0R2MnNKREhhdV90UG51cVhGaHRqMWYyaElqZzRHcjRQbDVuYmxvRGZVa2VZTmtYb3hnamdwekpxLWp4VjA0aVFNLTBXOXlnWUEycnJmTWprUGhSSHp1Zm55NTJfRHd0UG9IMGFXRXZyTXhyM1p0bWZGb2RaZw?oc=5
+- Maharashtra, Gujarat, UP account for over 63% of D-PNG connections pan-India - BusinessLine
+  Maharashtra, Gujarat, UP account for
+  🔗 https://news.google.com/rss/articles/CBMi3AFBVV95cUxQd09HbHVobzJwRUMtZWJRSWtQTFliSTlMQmxXUUg4TllwcDBmUVBfczlGTmh5SzZ0ZFJ1SXExdDgyWkx6R18xdXEzMjUxQTVzQmJOWFdIeVpaZDhpY1VWVm96andFSnZ6eUdHZFpKYTA1R29INDhNZWtOcU5LNkQ5ald1eFJYc1NTcG5LMm5HRy02Z3lQNW5ZSkZMVzBzVEU1Z1NkdHlrcUxmcHZNblZFSFNKRDZxYVY5Tk9FdHJtRXktdENvejc5UnBJaXdGUUhxbTIxbk50QThmRWtV0gHjAUFVX3lxTE1mVnFiN3U2Q2RhS3hma2pVMjh2YUVxY0Q0a0JrMlQ3dWJ0VVFvNjlUUXNTSUFnTENNMW5hUFlMX2doU2lIc25wdVpJeFhodGVBUUlvUnNzZWg3Z0xJUzQ0c2RLby1qSFpOSUh3VTY0VnUzakFza2JKaHBMR1NOM3NGVWhQY2t3ZmVkOUpvalFTUEgzRVY0ZHJHak1HS3R1blRialZSMmd3YWQtTDdJS1NYaEdkbm1sSjlVRmxfeXFwbmMxUXJPNUk0LWtBeTdITXNibFdkUk1IZ05CZDhGWkl0a1Vz?oc=5
 
-- PM Modi asks ministers to inform people about benefits of India’s recent trade deals - The Indian Express
-  PM Modi asks ministers to inform people about benefits of India’s
-  🔗 https://news.google.com/rss/articles/CBMizgFBVV95cUxPTjBlMkRxZDRIczBJc3VEOGFHaWNaTVAzVXNJb2RYT25vTUZwNUlweUt6QXRXdDJWYmktcURTaG5LQzFJWFdsZGhLYXRja2Z6cmtndzhpR0dCbHJVZXZSdVVKcXhBUFV5cjNGcnJ3RFRZVVl6S3ZoZF93eXRvX200RmpwNDJJZ3h2MC1POF84d2NCeFN4X0toZ3NyblhSUnVRWWtPRFlwMTFzNGpTTVctc0g4M1FJczc4bzFXYnR6eEg5aXdRZnpDMjVrZTRqUdIB1AFBVV95cUxQM0xLMW5DNDJ6QW1HQTN1clFXajNhNjRaX2ZqZzVBWlJFNTFxVF91OEpRemFxMWcwWW1QWHA1NmlSNmhoc21udW1iMGVoMHY0dGY4eVI3X0VKbjBqWFBwTVpDTmhyb2RXVngwRXZEYmwzM2poYktVaVZnazJlMENBN0gtbnY4MTBQeV9LLVhpbGRYY284YVJ5Zzh1QlB4MGFsOXpScjRCMERiUWhhWTJxbkVveHJEWnVZVEpmR01YZVptelR4Y1VtLU5yakYyRXJYUUlQNg?oc=5
+- Protests rock Indian city over ‘AI-generated exam paper’ - Al Jazeera
+  &nbsp; &nbsp
+  🔗 https://news.google.com/rss/articles/CBMiogFBVV95cUxOY1FIdW1uU3NRc2xTM1p5dWhVVFVLbVhVQ1dGdng0N2hTaWxlRU9DM3dZR0xlOVhnR0lUV2tiZ09yVHpGUTN1OUdZeDk3SExaLWVmQi1hUU5NZVN6OHNwTnlNZnYtOVdMWW9fWHQ4THEwdFFJYXYxekI4N2JJZmtjSFZ5NUtBVUxPWnZnd25pRm9CTUVBM0tzZEM3c05BczhBZXfSAacBQVVfeXFMUFVHS2s3NUx2eEZJbzlHazFPa3U2Rng3bmdHWFlBVXNjTDRMMWpVY1F6ZWc0OTlTVlZXVjdjTjRaa1NUeXVpLW9STlU5RW5NRkx4aXo0SnFyY2tSLThjaHRQMUZ1cWpTWjFpZFlraWhlZmtFM2dBTDVyRlpRQUlTMUVjZmIzc3hYRDdoanlhczNMYUdnRGNvZVpIWmZGRWdJNGV3UmhtUTA?oc=5
 
-- Closure of Neutrino Observatory project: What India has lost, as China races ahead - The Indian Express
-  The Indian Express reports on closure of Neutrino Observatory project
-  🔗 https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNDdtXzdBUnFlODVCY3N5STdpMFZlVVVzMjlxYVYwTk9LMGFOaGtKZjdqYm9QcEM4aHlzUGExZFlnel9WSWZySVMteHJyQnJTWTR1MEF0a1FCcm5yZFgtamJwN2hrWDV0RDN2U0szYTd3cGZIZHV4cXFTcXU4T3hOMzJEOTV5OEs5YjF3NHh1b1lrT00wZlJGNzJjWFZpM1NkZDBWZVQ1OU84R2NWcUhFWWoya0NjREVlNDM3TndYbTNpa0x2cERuWTVuc2VvUzBr0gHXAUFVX3lxTE5OWTRiZkViSmdlUEdkU0FBOTNCQ1lmd0xFSVZxLXNpT3R6U3pQYXNjTG5KQzNrdkRPOXpWNjY0Z2NTMlRXYm9jUmNXVGF1U3M1UmVhWDBaR0ZYT0JTeHNuUUJ0aG05a1ZPYXNybFl5eTJsVkU4WFJuOGxhRjJvVHp5UWhiREd3Z1B0Qi1mNTVEeWRiNUhrMnY5eU5NV2hCcDhnS3A4SFdwYnNDSG5LZXlzWG1YM1Rud3hERTF4aDV5NmJaOWpYUGNiaHB1bHZPLUZHV3o2OFlR?oc=5
+- The 'quiet' Indian films that made a mark in 2026 - BBC
+  The 'quiet' Indian films that made
+  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE42dkp3aFBhY1dnWUdQbHFybmhmeFVQc2JhN05xSnFEbXJFLTNjYjk4Q2hxUW9Lbno4U0dsN2xCQ1FMUm1KRFRZb2tmdkdEVjcyVkFuYVpscVNmbXM?oc=5
 
-- India Rejects Bangladesh’s ‘Baseless Allegations’ Over Hasina’s Attempt to Return - DD News
-  India Rejects Bangladesh’s �
-  🔗 https://news.google.com/rss/articles/CBMipgFBVV95cUxNWldhSGREZ1BaanhEUGxSQkJsbTM2azZlZkxkclFkcDBISDRwMExPVG9hNGUxM01xdTBZb3BUcTBHM19vX2REdFFob0pxelBWNGhqdXNKTm1WdTU2SGwzelAwZUxCbW9KbmRjMUpaVVhfQkZlcEJ2OTJLZ19fd3duSWRkbGlwYllZQ1pja3g1RFFoQkQyUWpNb2Y4VUw1eUYtb1o2Nlhn?oc=5
+- Beyond The Big Three: Hyderabad Bucks Startup Funding Slowdown In 2026
+  Hyderabad pulled ahead of India’s other emerging startup hubs in 2026, recording growth in both funding and deal activity.
+  🔗 https://inc42.com/buzz/beyond-the-big-three-hyderabad-bucks-startup-funding-slowdown-in-2026/
 
-- Bengaluru Retains Startup Funding Crown In 2026, Mumbai Leads IPOs
-  Bengaluru retained its position as India’s most-funded startup hub in 2026. Nearly half of the capital raised during
-  🔗 https://inc42.com/buzz/bengaluru-retains-startup-funding-crown-in-2026-mumbai-leads-ipos/
+- Electric Two-Wheeler Registrations Fall 21% In Dec, Ola Electric Slips To Eighth Spot
+  Ola Electric slipped to eighth spot in electric two-wheeler (E2W) registrations in December from sixth in November.
+  🔗 https://inc42.com/buzz/electric-two-wheeler-registrations-fall-21-in-dec-ola-electric-slips-to-eighth-spot/
 
-- CoinSwitch’s ₹47,000 Cr Cross-Border Crypto Transactions Under ED Radar
-  The Enforcement Directorate (ED) has flagged cross-border cryptocurrency transactions, worth ₹47,000 Cr, linked to Bitcipher Labs LLP, the parent entity.
-  🔗 https://inc42.com/buzz/coinswitchs-%e2%82%b947000-cr-cross-border-crypto-transactions-under-ed-radar/
+- 2026 In 10 Charts: The Year AI Took Over Everything
+  Back in 2021, an Indian startup needed little more than an app, users and a growth chart to land.
+  🔗 https://inc42.com/features/2026-in-10-charts-the-year-ai-took-over-everything/
 
-- Fintech, AI Corner Nearly 40% Of India’s Startup Funding In 2026
-  India’s fintech sector retained its funding crown in 2026, but AI came close to taking it. Fintech startups raised $2.24&#8230;
-  🔗 https://inc42.com/startups/fintech-ai-corner-nearly-40-of-indias-startup-funding-in-2026/
+- Fitch Upgrades OYO Parent PRISM’s Rating On Debt Repayment Plan
+  Fitch Ratings has upgraded OYO parent Oravel Stays’ long-term issuer default ratings to ‘B+’
+  🔗 https://inc42.com/buzz/fitch-upgrades-oyo-parent-prisms-rating-on-debt-repayment-plan/
 
-- Can India Make AI Companies Answer For Their Systems’ Mistakes?
-  An AI assistant that gets an order’s delivery status wrong may inconvenience a customer. One that processes a refund incorrectly may also inconvenience a
-  🔗 https://inc42.com/features/can-india-make-ai-companies-answer-for-their-systems-mistakes/
+- Ecommerce Tops Startup Deal Count But Funding Drops 18% YoY In 2026
+  India’s ecommerce startups raised $1.53 Bn across 238 deals in 2026 through December 20.
+  🔗 https://inc42.com/buzz/ecommerce-tops-startup-deal-count-but-funding-drops-18-yoy-in-2026/
 
-- Will India’s 2026 Startup M&A Revival Carry Into 2027?
-  After two years of subdued activity, mergers and acquisitions (M&#38;As) in the Indian startup ecosystem picked up pace in 2026.
-  🔗 https://inc42.com/buzz/will-indias-2026-startup-ma-revival-carry-into-2027/
+- India News Live Updates, 31 December 2026: Delhi Metro extends services till 1 am on New Year’s Eve - The Indian Express
+  India News Live Updates, 31 December 2026: Delhi Metro extends services till 1 am on
+  🔗 https://news.google.com/rss/articles/CBMitgJBVV95cUxQUUpPMU1Fczh5NjBlSEdxRG1iZk5QOVEtRmw5Zm1yNEdneHd6OUJQSVQ3cFI1TmNidjYwclVIXzRHcnNjbVRuelNmUlJkWkJHaTlub1VTOUxkZ0o0c3ZxNkJzVGhkZ3dRTS1rUG0wSXhaZjB6MzVLVEdwLW5JWWdlQ3J1SHRka3lGYlhXdW9ZQmRiV2c4SkJVU1ZaM2k4bjd6akdlbkpQRWV0RS1iTEJGVkhsVlVjTkQ0NnVia3ZIWlVWRGdXSmVtSTJHWTVDY2Z0a3lWMHdJNUl0Wi1IeGpydDdWS3RkVHBZbzcydmNjejd0UHdaS2pVMERDbEwzZFZSMmFpVzM1TUh1S3MtX1c1bFV2TDFueF9qQ2EtM21fZ19SdUMyWXdRNWpGQmtHaGxrNmJxbDRR0gG8AkFVX3lxTE9PYzg3RnQxTjZUQ21KNWNzUjZkcmFza3kzTVY5TDdsUWFZQ0htYWFuZzZFWmFqX2JkQkptMkFGd2FDV1pJaFRYUzZRMlh6dDdPTHRYbFBZS3MwdGdsRE9QMmVvMzktVkdrazlzc1ItVjFqaVdQaHpYQ2tfRkpmWElSbllFY2Z1QUFnNXJoSU9xUVRGMlNkbzQ4bGVxdG10RDdWRWdUWkRmVmtmOE90dXZVQnhIakFSV2dybkFYRktsbUs5LTVqMFZQWV9Bdm9YOTM4LU5XNjB3cjB0eDd6Wlk5VUpzbjFpMlkxdUszSEN3eDJwaDVTdUcxd3Nyb21QU1loQ2lwd25SQnJOeDJ2TnhqaVhpWlVGTGY0NDlieXRlX1hpVjJabl9qMjhobEUwNnNqSGdvbWJXT21reDk?oc=5
 
-- China's Dam, Pak Backing Undercut PM Modi Visit Gains: Pentagon Report - NDTV
-  China's Dam, Pak Backing Undercut
-  🔗 https://news.google.com/rss/articles/CBMisgFBVV95cUxNUVJLVzdFOExHMnpEUWhycF9mcDFCcFo2SWY1MXVRSjZ1NEJrejdyazJRN3BWZXNOejQ0TlNNdlVCTUhLRVFqSXZRLVJ2Y25CVmltQ2ZOSkV6SmY2T1E2d3BHeHV1U1AzSHFVeEljWU1sUFJlRGZmWHhlOUtLNXBTVmV0SFR1QXZ2N2VuQ1hIMEhUWTdGeXJFQ2ZhVW5WdFE4eEE1aTJBUllKeHViR1YwQnF30gG6AUFVX3lxTE9zaFpiMHJnMndMVzVjU2VmRm1US21paFliTkpSNVJua3R4cnVjdkhrTm5PX1N5UnhpeXpMRml4b0dsMS1MV0R2MnNKREhhdV90UG51cVhGaHRqMWYyaElqZzRHcjRQbDVuYmxvRGZVa2VZTmtYb3hnamdwekpxLWp4VjA0aVFNLTBXOXlnWUEycnJmTWprUGhSSHp1Zm55NTJfRHd0UG9IMGFXRXZyTXhyM1p0bWZGb2RaZw?oc=5
+- Maldives President's 'Anti-India' Aide Denied Entry, Centre 'Looking Into It' - NDTV
+  Maldives President's 'Anti-
+  🔗 https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNGZ3UFplM1hZQ1JFTlNrQUU0Q3pjYXQ5Q1Y1ZmxIVmROOGZvUkg3LXFEYUNPUWNSMEJON01NNjI2dEhvaXV3UEdHUlAxamk0QnZoN0xZNWJWaXhGV2RqckN5T29xUi1YbnB0cXdIX1VJNnN1NGFweXJzREF2WUxzd2xnZVFNSUNGZThRbF81ekpXSXRodk5UWUFDcVFXX25HYTVScWNvX0FOcS04VlQ0akxPa2x1bDlTVHRYRHgwQnpxdlFrM3oxaFZ2TEppajVNVHhiREtB0gHeAUFVX3lxTFA2NjBuUTFOQjJYd0d0QTVrc1RoX3RYX3NjNFg5RGY4aUFkb2hqN0UtcFJSQUZWWHBIRnQwSjdxTjJvcGFaLW1hYXRXTWZZRGU5MS16UWE1ckNUTlYtd2VjX0NEY0ZJVzVJaWN0b0QtM0l5MlZBdnFwc1ZSNU5Bb2dfd1I4cUdwa2NSQS13Ul91QVZwTGxiaklGd0ZsdUQtbFdzN1M1VUNKRERaZWRDWkhQWjFMWHdzQWtEbWduSEstTE5lYVlMTkswSGE2NWRaT0hsMnNsY080MmxyVUw2QQ?oc=5
 
-- Closure of Neutrino Observatory project: What India has lost, as China races ahead - The Indian Express
-  The Indian Express reports on closure of Neutrino Observatory project
-  🔗 https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNDdtXzdBUnFlODVCY3N5STdpMFZlVVVzMjlxYVYwTk9LMGFOaGtKZjdqYm9QcEM4aHlzUGExZFlnel9WSWZySVMteHJyQnJTWTR1MEF0a1FCcm5yZFgtamJwN2hrWDV0RDN2U0szYTd3cGZIZHV4cXFTcXU4T3hOMzJEOTV5OEs5YjF3NHh1b1lrT00wZlJGNzJjWFZpM1NkZDBWZVQ1OU84R2NWcUhFWWoya0NjREVlNDM3TndYbTNpa0x2cERuWTVuc2VvUzBr0gHXAUFVX3lxTE5OWTRiZkViSmdlUEdkU0FBOTNCQ1lmd0xFSVZxLXNpT3R6U3pQYXNjTG5KQzNrdkRPOXpWNjY0Z2NTMlRXYm9jUmNXVGF1U3M1UmVhWDBaR0ZYT0JTeHNuUUJ0aG05a1ZPYXNybFl5eTJsVkU4WFJuOGxhRjJvVHp5UWhiREd3Z1B0Qi1mNTVEeWRiNUhrMnY5eU5NV2hCcDhnS3A4SFdwYnNDSG5LZXlzWG1YM1Rud3hERTF4aDV5NmJaOWpYUGNiaHB1bHZPLUZHV3o2OFlR?oc=5
+- Maharashtra, Gujarat, UP account for over 63% of D-PNG connections pan-India - BusinessLine
+  Maharashtra, Gujarat, UP account for
+  🔗 https://news.google.com/rss/articles/CBMi3AFBVV95cUxQd09HbHVobzJwRUMtZWJRSWtQTFliSTlMQmxXUUg4TllwcDBmUVBfczlGTmh5SzZ0ZFJ1SXExdDgyWkx6R18xdXEzMjUxQTVzQmJOWFdIeVpaZDhpY1VWVm96andFSnZ6eUdHZFpKYTA1R29INDhNZWtOcU5LNkQ5ald1eFJYc1NTcG5LMm5HRy02Z3lQNW5ZSkZMVzBzVEU1Z1NkdHlrcUxmcHZNblZFSFNKRDZxYVY5Tk9FdHJtRXktdENvejc5UnBJaXdGUUhxbTIxbk50QThmRWtV0gHjAUFVX3lxTE1mVnFiN3U2Q2RhS3hma2pVMjh2YUVxY0Q0a0JrMlQ3dWJ0VVFvNjlUUXNTSUFnTENNMW5hUFlMX2doU2lIc25wdVpJeFhodGVBUUlvUnNzZWg3Z0xJUzQ0c2RLby1qSFpOSUh3VTY0VnUzakFza2JKaHBMR1NOM3NGVWhQY2t3ZmVkOUpvalFTUEgzRVY0ZHJHak1HS3R1blRialZSMmd3YWQtTDdJS1NYaEdkbm1sSjlVRmxfeXFwbmMxUXJPNUk0LWtBeTdITXNibFdkUk1IZ05CZDhGWkl0a1Vz?oc=5
 
-- India Rejects Bangladesh’s ‘Baseless Allegations’ Over Hasina’s Attempt to Return - DD News
-  India Rejects Bangladesh’s �
-  🔗 https://news.google.com/rss/articles/CBMipgFBVV95cUxNWldhSGREZ1BaanhEUGxSQkJsbTM2azZlZkxkclFkcDBISDRwMExPVG9hNGUxM01xdTBZb3BUcTBHM19vX2REdFFob0pxelBWNGhqdXNKTm1WdTU2SGwzelAwZUxCbW9KbmRjMUpaVVhfQkZlcEJ2OTJLZ19fd3duSWRkbGlwYllZQ1pja3g1RFFoQkQyUWpNb2Y4VUw1eUYtb1o2Nlhn?oc=5
+- Protests rock Indian city over ‘AI-generated exam paper’ - Al Jazeera
+  &nbsp; &nbsp
+  🔗 https://news.google.com/rss/articles/CBMiogFBVV95cUxOY1FIdW1uU3NRc2xTM1p5dWhVVFVLbVhVQ1dGdng0N2hTaWxlRU9DM3dZR0xlOVhnR0lUV2tiZ09yVHpGUTN1OUdZeDk3SExaLWVmQi1hUU5NZVN6OHNwTnlNZnYtOVdMWW9fWHQ4THEwdFFJYXYxekI4N2JJZmtjSFZ5NUtBVUxPWnZnd25pRm9CTUVBM0tzZEM3c05BczhBZXfSAacBQVVfeXFMUFVHS2s3NUx2eEZJbzlHazFPa3U2Rng3bmdHWFlBVXNjTDRMMWpVY1F6ZWc0OTlTVlZXVjdjTjRaa1NUeXVpLW9STlU5RW5NRkx4aXo0SnFyY2tSLThjaHRQMUZ1cWpTWjFpZFlraWhlZmtFM2dBTDVyRlpRQUlTMUVjZmIzc3hYRDdoanlhczNMYUdnRGNvZVpIWmZGRWdJNGV3UmhtUTA?oc=5
 
-- 'Tarique Rahman May Have To Go' - Rediff.com
-  'Tarique Rahman
-  🔗 https://news.google.com/rss/articles/CBMihwFBVV95cUxOR2JuQWNPNFZZZDZHTWhtWVp0SE42Y2hxSnFfNjFEYU5CdHBDUXFqYkhzb2dpX0ZaTUx5TE5JZFZWZHdkcndKM1Y1aHdRbWNPTHBuYjZhdWNNYVotSDlLTkFEdjFpUzdzU3dlN3ZIUklIMEd4N1NZQjhtbkJDeUZDaUxGNnJ1TFk?oc=5
+- The 'quiet' Indian films that made a mark in 2026 - BBC
+  The 'quiet' Indian films that made
+  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE42dkp3aFBhY1dnWUdQbHFybmhmeFVQc2JhN05xSnFEbXJFLTNjYjk4Q2hxUW9Lbno4U0dsN2xCQ1FMUm1KRFRZb2tmdkdEVjcyVkFuYVpscVNmbXM?oc=5
 
-- Important For India To Keep Sheikh Hasina Safe: Shashi Tharoor To NDTV - NDTV
-  Shashi Tharoor to take over NDTV
-  🔗 https://news.google.com/rss/articles/CBMixgFBVV95cUxNM1c3c1JwUlpSelZ0Y0QyR2x1TDlBTThwajFzRTYtMi0ybS1CN2wzck9EbnVlRW5hWWJ1RElrRHVVTU9YMXVfcHdtYV9Cd0hyWWtfS1pROUY2MjMxdmx1UDNvc3FHcndTTGNtQmw5LWNmQ3ZneG5Ia0ZoSEV3LTFEQ2pFTW80UDZyV1BGVFYtRnduMFZNT0w3eXlKbldNblgzOVIwUFBrZ0d4M0g4aHd4UW1wMUhFYXVTMmNfb19EejJtODhrVGfSAc4BQVVfeXFMTXlWdS1SeXhoLXlENVE0d2xxSmFOZzIxY2k2UGNZbG9FVDBUR1hFNnAzdjd3NnFaYUROa1JaaE41TlJndzNqTE9EdHRyYUpqS09KeEdkU3NwajRwX05ETGhCcGttMlp0cThIRWxjTVZsejBCSGNOVzE1YTQtQld6TktSWGdFRGlIOFZnYk5reUxvTGgwdF95c1AzUWZJWnQ2eUV3a1RvdmZMLTZvVXlpaUNBbEdKZzJIUTBIMXgwT0FySnJnTHVGZk5yZUR4UFE?oc=5
+- India News Live Updates, 31 December 2026: Delhi Metro extends services till 1 am on New Year’s Eve - The Indian Express
+  India News Live Updates, 31 December 2026: Delhi Metro extends services till 1 am on
+  🔗 https://news.google.com/rss/articles/CBMitgJBVV95cUxQUUpPMU1Fczh5NjBlSEdxRG1iZk5QOVEtRmw5Zm1yNEdneHd6OUJQSVQ3cFI1TmNidjYwclVIXzRHcnNjbVRuelNmUlJkWkJHaTlub1VTOUxkZ0o0c3ZxNkJzVGhkZ3dRTS1rUG0wSXhaZjB6MzVLVEdwLW5JWWdlQ3J1SHRka3lGYlhXdW9ZQmRiV2c4SkJVU1ZaM2k4bjd6akdlbkpQRWV0RS1iTEJGVkhsVlVjTkQ0NnVia3ZIWlVWRGdXSmVtSTJHWTVDY2Z0a3lWMHdJNUl0Wi1IeGpydDdWS3RkVHBZbzcydmNjejd0UHdaS2pVMERDbEwzZFZSMmFpVzM1TUh1S3MtX1c1bFV2TDFueF9qQ2EtM21fZ19SdUMyWXdRNWpGQmtHaGxrNmJxbDRR0gG8AkFVX3lxTE9PYzg3RnQxTjZUQ21KNWNzUjZkcmFza3kzTVY5TDdsUWFZQ0htYWFuZzZFWmFqX2JkQkptMkFGd2FDV1pJaFRYUzZRMlh6dDdPTHRYbFBZS3MwdGdsRE9QMmVvMzktVkdrazlzc1ItVjFqaVdQaHpYQ2tfRkpmWElSbllFY2Z1QUFnNXJoSU9xUVRGMlNkbzQ4bGVxdG10RDdWRWdUWkRmVmtmOE90dXZVQnhIakFSV2dybkFYRktsbUs5LTVqMFZQWV9Bdm9YOTM4LU5XNjB3cjB0eDd6Wlk5VUpzbjFpMlkxdUszSEN3eDJwaDVTdUcxd3Nyb21QU1loQ2lwd25SQnJOeDJ2TnhqaVhpWlVGTGY0NDlieXRlX1hpVjJabl9qMjhobEUwNnNqSGdvbWJXT21reDk?oc=5
+
+- Maldives President's 'Anti-India' Aide Denied Entry, Centre 'Looking Into It' - NDTV
+  Maldives President's 'Anti-
+  🔗 https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNGZ3UFplM1hZQ1JFTlNrQUU0Q3pjYXQ5Q1Y1ZmxIVmROOGZvUkg3LXFEYUNPUWNSMEJON01NNjI2dEhvaXV3UEdHUlAxamk0QnZoN0xZNWJWaXhGV2RqckN5T29xUi1YbnB0cXdIX1VJNnN1NGFweXJzREF2WUxzd2xnZVFNSUNGZThRbF81ekpXSXRodk5UWUFDcVFXX25HYTVScWNvX0FOcS04VlQ0akxPa2x1bDlTVHRYRHgwQnpxdlFrM3oxaFZ2TEppajVNVHhiREtB0gHeAUFVX3lxTFA2NjBuUTFOQjJYd0d0QTVrc1RoX3RYX3NjNFg5RGY4aUFkb2hqN0UtcFJSQUZWWHBIRnQwSjdxTjJvcGFaLW1hYXRXTWZZRGU5MS16UWE1ckNUTlYtd2VjX0NEY0ZJVzVJaWN0b0QtM0l5MlZBdnFwc1ZSNU5Bb2dfd1I4cUdwa2NSQS13Ul91QVZwTGxiaklGd0ZsdUQtbFdzN1M1VUNKRERaZWRDWkhQWjFMWHdzQWtEbWduSEstTE5lYVlMTkswSGE2NWRaT0hsMnNsY080MmxyVUw2QQ?oc=5
+
+- Maharashtra, Gujarat, UP account for over 63% of D-PNG connections pan-India - BusinessLine
+  Maharashtra, Gujarat, UP account for
+  🔗 https://news.google.com/rss/articles/CBMi3AFBVV95cUxQd09HbHVobzJwRUMtZWJRSWtQTFliSTlMQmxXUUg4TllwcDBmUVBfczlGTmh5SzZ0ZFJ1SXExdDgyWkx6R18xdXEzMjUxQTVzQmJOWFdIeVpaZDhpY1VWVm96andFSnZ6eUdHZFpKYTA1R29INDhNZWtOcU5LNkQ5ald1eFJYc1NTcG5LMm5HRy02Z3lQNW5ZSkZMVzBzVEU1Z1NkdHlrcUxmcHZNblZFSFNKRDZxYVY5Tk9FdHJtRXktdENvejc5UnBJaXdGUUhxbTIxbk50QThmRWtV0gHjAUFVX3lxTE1mVnFiN3U2Q2RhS3hma2pVMjh2YUVxY0Q0a0JrMlQ3dWJ0VVFvNjlUUXNTSUFnTENNMW5hUFlMX2doU2lIc25wdVpJeFhodGVBUUlvUnNzZWg3Z0xJUzQ0c2RLby1qSFpOSUh3VTY0VnUzakFza2JKaHBMR1NOM3NGVWhQY2t3ZmVkOUpvalFTUEgzRVY0ZHJHak1HS3R1blRialZSMmd3YWQtTDdJS1NYaEdkbm1sSjlVRmxfeXFwbmMxUXJPNUk0LWtBeTdITXNibFdkUk1IZ05CZDhGWkl0a1Vz?oc=5
+
+- Protests rock Indian city over ‘AI-generated exam paper’ - Al Jazeera
+  &nbsp; &nbsp
+  🔗 https://news.google.com/rss/articles/CBMiogFBVV95cUxOY1FIdW1uU3NRc2xTM1p5dWhVVFVLbVhVQ1dGdng0N2hTaWxlRU9DM3dZR0xlOVhnR0lUV2tiZ09yVHpGUTN1OUdZeDk3SExaLWVmQi1hUU5NZVN6OHNwTnlNZnYtOVdMWW9fWHQ4THEwdFFJYXYxekI4N2JJZmtjSFZ5NUtBVUxPWnZnd25pRm9CTUVBM0tzZEM3c05BczhBZXfSAacBQVVfeXFMUFVHS2s3NUx2eEZJbzlHazFPa3U2Rng3bmdHWFlBVXNjTDRMMWpVY1F6ZWc0OTlTVlZXVjdjTjRaa1NUeXVpLW9STlU5RW5NRkx4aXo0SnFyY2tSLThjaHRQMUZ1cWpTWjFpZFlraWhlZmtFM2dBTDVyRlpRQUlTMUVjZmIzc3hYRDdoanlhczNMYUdnRGNvZVpIWmZGRWdJNGV3UmhtUTA?oc=5
+
+- The 'quiet' Indian films that made a mark in 2026 - BBC
+  The 'quiet' Indian films that made
+  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE42dkp3aFBhY1dnWUdQbHFybmhmeFVQc2JhN05xSnFEbXJFLTNjYjk4Q2hxUW9Lbno4U0dsN2xCQ1FMUm1KRFRZb2tmdkdEVjcyVkFuYVpscVNmbXM?oc=5
 
 - Buy HDFC Bank; target of Rs 1,850: ICICI Securities
   ICICI Securities is bullish on HDFC Bank has recommended buy rating on the stock with a target price of Rs 1,850.
@@ -229,4 +249,4 @@
   🔗 https://www.moneycontrol.com/news/technology/india-travel-trends-search-for-spiritual-destinations-surges-97-delhi-scores-highinquiries_17530161.html
 
 
-_Last updated: 2026-12-31 04:46:56 UTC_
+_Last updated: 2026-12-31 13:51:49 UTC_
