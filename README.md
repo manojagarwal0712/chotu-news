@@ -1,44 +1,84 @@
 # 📰 Daily News Summaries
 
-- India Ends Boarding Pass Stamping At Immigration: What Changes For Flyers? - NDTV
-  India Ends Boarding Pass Stamping At Immigration
-  🔗 https://news.google.com/rss/articles/CBMirgFBVV95cUxNRGttNFV5Qy1LZTJtVDRyR0lsdTlPRDJkN1BUOUtUNXRpV2VwampUaE1wR0tqVThFOU1KeTRRdU8xWTFXeExSemlJY0g3azNyelBudGJLRzk3MFl3ODNmSnhkVHQ1RWNYcmVKRlZDMU9iT3U0c1JoMGtERWlLRVBnaGpTbkJNRVNNX0FLMUVsVkNBTTFLMm02TURtbFBzemNWZzNZX2lEUGtGLWwtbWfSAbYBQVVfeXFMT1R3Sk1aQ2RxcEN0eU5MZmJ0d3R1a2gxMV9NUURWLWoxb1BURXBmV09xRE16b1d0V190ekxYY3llZC1SWlJJaGViNHN1eUlmaUwxMEx5a1BxRkRjRVZCSU45Z3pqRWhES2I0cEhmdWc2cFRuM0VFNm10Y3hHd3RsOFRiR2lPeS1aekJqUzZteDV6N2M5clYwVC1LUWdCRE02REZnMkhpTWctbVowek5jaGZiU3p1SWc?oc=5
+- Iran war escalation: Air India, IndiGo warn of flight delays, cancellations
+  
+  🔗 https://indianexpress.com/article/india/iran-war-air-india-indigo-flight-delays-cancellations-passenger-advisory-11030223/
 
-- ‘Stop picking fights with India’: Why Maldives President Muizzu is facing backlash - The Indian Express
-  Maldives President Muizzu is facing backlash over his
-  🔗 https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZTVvZmk3NDJJZHVmZzZvZk1RbDZGZnliX3paSEFTUXB4ZlY5dlRCZjdic3J3Y0k0THJqTWxHQ1NWeGxWZ3kyMDVURFhmV3hBLVBjYzc1U0tfYWkwU0FRN21LU0I1R2tkQlJxM1pNWXVMWUEyZHYzQTg2MkZiQXdxX0Q5T0pNZFRUTUZaQzJOVVhmMnl1VEJodUhGOEM1V1dnSW4wX1hQWVFjSW9BUTdUUGFHZUxncXRWekNDNmFwYjRTV1BsSTRvNHBxVUllZDlRandKMThZSUVhcmc5MnB0ZGY3OGTSAesBQVVfeXFMTzRFUFM5Um45TzdVdFNmNW9KMTVFLXhVZ3hZbk0ya0tpQmlIU2V5Q2RyM2gtTUJZTVpWMUpxaUhOR1JJN0djOHB2RXNld25qbXh1Z3UyZ2JLV1JDTWdVLUZ3OUFUc0M5aS1FbmtuSHkxWFBTV2YzMEVEMHJZWmVjNEZ2aU82c1NleC1SaEgxVW5FSG5UOGxzNWZMM3hrSk1uNTNNY1lyalpMeTE0VnJzRzJXb0FjY1N6bWt3NDg3Wk1NZDRQYzN4NDRLSnh2ZEMxblluRGJ1N2JXcW43LVZNNHFaMm9ucC1NeGp5Zw?oc=5
+- Were avalanche barriers delayed in Gurez village? Dozens of deaths later, a probe
+  
+  🔗 https://indianexpress.com/article/india/were-avalanche-barriers-delayed-in-gurez-village-dozens-of-deaths-later-a-probe-11030000/
 
-- Maldives has important place in India’s Neighbourhood First policy: MEA - The Hindu
-  Maldives has important place in India�
-  🔗 https://news.google.com/rss/articles/CBMixwFBVV95cUxORkVMWUdIazVPcmIxdklpdkw1amp1V21IN0FtTklHRHpfY3l5YWwxQTlvTHF3TEhuc0JoNjU0M0JQUkhlVUxnaWF0RGtQbC1mbEN5NFd4MWdxd0cwcG1uTTd1RW5QMmdmcjBTb0ZmUjVHVlF0X2dJeWlxQmw4WXpqWVJKU1RGVkV5TzlNRjhOU0plZ1FhNUtWa2ZMaDV6R3hJQTJCMnVUc1N1bGhYMW1SVUIwblhGMWRZbnAtOXV4WUY3d0NMN3lZ0gHOAUFVX3lxTE5Nb1k2MUFCdmFWRUdYbEZ0UFVmbmJxNFFRQ2xUNnRxUVBqazgybFNoVmJmb3NQUVUzT3R0UmRBYzZJek1YdF9HeE5yWk40SzFMOHk1TGlaRkNQT2dmbTVERTFzYmFEUWk4SWJ1RW9aRUxDcFMyRDNlSTFWZXlna212ZWwzd3pIRzdlNDMwRldFN1ZEdmxpMThTYXZnVXNlTE5WVjVMOUZPUDhyc3VvbXo2eEg4WkZ6NkdWSDRnZlR4VExGdXQ5STFreWhGNkxn?oc=5
+- ‘Avoid unnecessary travel’: IMD snowfall forecast for next 3 days
+  
+  🔗 https://indianexpress.com/article/india/avoid-unnecessary-travel-imd-snowfall-forecast-for-next-3-days-11030055/
 
-- "Not In People's Interest": Ex-Maldives President Slams Muizzu's India Remarks - NDTV
-  "Not In People's Interest": Ex
-  🔗 https://news.google.com/rss/articles/CBMi6gFBVV95cUxQNkxyUnZrRkltelkxUDRSN3lMUzBYejZGZ1ZYU3p3M1NVSHBsYTJJd1VLZ3Qya2RCMnAtSkswTVNFYTlxUHFkaEpzSjd4NkhNeTAwRFMxN0o4cDkyNXJIYUVzSGd3bXJRdzBYR2VJTXVLU3JDanhfN1g5UERBb0JkSzRTOWFuN2ZwWVhmMlBqVDM4NXctWWRkQ1RsYi01SUp6czUyeTFtNE1IMURMN19KVGxwRV9ILWUyNzdKb0U5OEhGTEZEMEhlbkZpZVNZbEpNQ0tOM1lndHk0VWtNWnh1MkpaUUt1QVpKTGfSAfIBQVVfeXFMTmg1WmlfbnNLSDlfM3l3ZFc2VjllVGExT2V6eG9McTVHZU9idDBxeHZ3VHMxNXBxSWRTNDFLblFYc1NhVGo4VktyRVNJZzVqVy1WVjVEQWdwTnBIcjd3UjZ6TnY4Tnp2NVNfZzFodC1JS1B0YlNHUk44UzZSU3dFbGprUE9MeXJsejItd0ZXQjdJa0I1emlFVlNkS1h0LTFZeWtjX0JfRG4zMWdnbzBfRmpONXloWTktM1gtVXVzTnlsWFlGYzM3Q1hmYXZDY0FIWklvSVVvdE1zSl80OUFfNkNWaVRjR3VvUU1BaERaX3Y2RFE?oc=5
+- Five cubs born at MP’s Kuno National Park, country’s cheetah population rises to 68
+  
+  🔗 https://indianexpress.com/article/india/five-cubs-born-at-mps-kuno-national-park-countrys-cheetah-population-rises-to-68-11030057/
 
-- India brings Iron and Steel Sector under Carbon Credit Trading Scheme to accelerate decarbonisation of most emission intensive Industries - News On AIR
-  India brings Iron and Steel Sector under Carbon Credit Trading Scheme to accelerate decarbonisation of most emission
-  🔗 https://news.google.com/rss/articles/CBMi9gFBVV95cUxONWN6ZWpsTXhLVkRoSHE4Uk9mbWhoTnJUNHZWM1pLelNWb0wwcjZyMXAwTmhJUjc2WkFFM3JZSFZmeld1UTBRZE9wQ2JGOXEwdXlFWEczRVlHNlozaWlkVlFBRW15NUhwX3hvVFU0WGx5T3NqdGdTUEdkR1JPZjY1SkpzaThOR0FBZmg0SFZOVGZ6VFNlRHFzcUV5a1JNQm1ONFZIWXBlLU55V3ZFT0V4N3k2YVhVVTYxZHJCVU5hc0lqSnpiYlpVSXo0RHhRNE5lY0lXT3JkUHp4MkNGdGdCb2VGSW9UVGxHTlFzYjJPbnBqck9nN0E?oc=5
+- Govt notifies simplified regulatory framework to enhance ‘ease of doing business’ in TV, radio-broadcasting sector
+  
+  🔗 https://indianexpress.com/article/india/govt-notifies-simplified-regulatory-framework-to-enhance-ease-of-doing-business-in-tv-radio-broadcasting-sector-11030059/
 
-- Explained: How Polycab, KEI and RR Kabel could face margin pressure as Trump’s 15% copper tariff sends prices soaring
-  Trump’s 15% copper tariff has triggered a global price rally. Higher prices could boost revenue realisations and distributor restocking. Rising input costs, margin pressure and weaker
-  🔗 https://www.livemint.com/market/explained-how-polycab-kei-and-rr-kabel-could-face-margin-pressure-as-trump-s-15-copper-tariff-sends-prices-soaring-11798817586086.html
+- Anthropic to audit data practices, vendor ties after privacy incidents
+  
+  🔗 https://indianexpress.com/article/technology/artificial-intelligence/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents-11030125/
 
-- Avenue Supermarts Q3 results: DMart to declare December quarter earnings on January 9; stock down 41% from peak
-  Avenue Supermarts will consider its Q3FY27 results on January 9, 2027. The company reported Q2 profit growth of 8.5% and revenue growth of 17.8%.
-  🔗 https://www.livemint.com/market/stock-market-news/avenue-supermarts-q3-results-dmart-to-declare-december-quarter-earnings-on-january-9-stock-down-41-from-peak-11798818257078.html
+- Which cryptographic algorithms could advanced AI crack first? US agency flags key risks
+  
+  🔗 https://indianexpress.com/article/technology/tech-news-technology/us-nsa-cryptographic-algorithms-at-risk-future-ai-11028606/
 
-- Upcoming IPOs in 2027: Royal Chain, Shreejikrupa Project get SEBI nod to raise  ₹1,500 cr; key details of both issues
-  SEBI has issued observations allowing jewellery maker Royal Chain and infrastructure firm Shreejikrupa Project to proceed with IPOs worth a combined
-  🔗 https://www.livemint.com/market/stock-market-news/upcoming-ipos-in-2027-royal-chain-shreejikrupa-project-get-sebi-nod-to-raise-rs-1-500-cr-key-details-of-both-issues-11798813955925.html
+- What Makes a Smartphone Processor Matter? Understanding the Technology Behind the POCO C85x 5G
+  
+  🔗 https://indianexpress.com/article/technology/sponsored/what-makes-a-smartphone-processor-matter-understanding-the-technology-behind-the-poco-c85x-5g-11028505/
 
-- IRCON International shares to be in focus as JV bags  ₹920 crore Gujarat Metro order; stock down 71% from peak
-   IRCON shares drew attention after its 51%-owned joint venture with Patel Infra Engineering secured a  ₹919.62 crore Ahmedabad Metro construction contract. The stock has
-  🔗 https://www.livemint.com/market/stock-market-news/ircon-international-shares-to-be-in-focus-as-jv-bags-rs-920-crore-gujarat-metro-order-stock-down-71-from-peak-11798810682808.html
+- Google and Anthropic targeted in cyber attacks: Why AI model weights, other IP are at risk
+  
+  🔗 https://indianexpress.com/article/technology/artificial-intelligence/google-gemini-4-breach-anthropic-cyberattack-ai-espionage-11028178/
 
-- Stock market outlook 2027: Where to invest? Experts favour capex, defence, industrials and select consumption stocks
-  Indian equities enter 2027 with domestic growth, infrastructure spending and corporate earnings offering support. Global rates, oil
-  🔗 https://www.livemint.com/market/stock-market-news/stock-market-outlook-2027-where-to-invest-experts-favour-capex-defence-industrials-and-select-consumption-stocks-11798805146628.html
+- Judge rejects Google, Meta, TikTok bid to block California youth social media law
+  
+  🔗 https://indianexpress.com/article/technology/tech-news-technology/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law-11027888/
+
+- BYD logs weakest sales growth in 6 years as China EV price war intensifies, overseas expansion slows
+   BYD’s global sales rose just a little in 2026, reaching
+  🔗 https://www.livemint.com/companies/news/byd-logs-weakest-sales-growth-in-6-years-as-china-ev-price-war-intensifies-overseas-expansion-slows-11798858131955.html
+
+- Mumbai brothers eye  ₹1,000 crore revenue, IPO by expanding their fashion business that has stayed profitable every year
+  Brothers Amar and Raghav Pawar founded Mumbai-
+  🔗 https://www.livemint.com/companies/mumbai-brothers-eye-1-000-crore-revenue-ipo-by-expanding-their-fashion-business-that-has-stayed-profitable-every-year-11798859103169.html
+
+- Cash-strapped SpiceJet delays June quarterly results to January 30 amid mounting challenges
+  SpiceJet has pushed its June quarter results deadline to January 30, 2027. The delay comes amid mounting financial woes, flight cancellations and
+  🔗 https://www.livemint.com/companies/news/cashstrapped-spicejet-delays-june-quarterly-results-to-january-30-amid-mounting-challenges-11798856723186.html
+
+- Cupid says FY27 revenue could exceed  ₹880 crore guidance, PAT to beat  ₹275 crore target
+  Cupid shares fell as much as 26% after the stock joined India’s derivatives market. The decline followed a roughly 126-
+  🔗 https://www.livemint.com/companies/news/cupid-says-fy27-revenue-could-exceed-880-crore-guidance-pat-to-beat-275-crore-target-11798851944549.html
+
+- Adani bets  ₹2.5 lakh cr on nuclear energy, commits $100 bn to AI data centres in 5-pronged expansion: Details here
+  Adani Group Chairman Gautam Adani outlined an ambitious expansion into five strategic sectors. Adani Group
+  🔗 https://www.livemint.com/companies/news/adani-bets-rs-2-5-lakh-cr-on-nuclear-energy-commits-100-bn-to-ai-data-centres-in-5-pronged-expansion-details-here-11798852253577.html
+
+- Bitcoin’s 2027 comeback: What could revive crypto markets after a bruising year | Experts flag 3 triggers to watch for
+  Crypto’s 2027 recovery may depend on interest-rate expectations, Bitcoin regaining key price thresholds, and credible upgrades to counter quantum and
+  🔗 https://www.livemint.com/market/cryptocurrency/bitcoins-2027-comeback-what-could-revive-crypto-markets-after-a-bruising-year-experts-flag-3-triggers-to-watch-for-11798860746958.html
+
+- Urban Co, Eternal shares: Top 2 stocks to buy on Mon; check expected returns, stop loss, target price by Chandan Taparia
+  Nifty 50, Sensex edged lower as Brent crude jumped 7% above $90 a barrel amid heightened Iran war tensions. Analyst Chandan Taparia recommended Urban Company and Eternal, with targets of
+  🔗 https://www.livemint.com/market/stock-market-news/urban-co-eternal-shares-top-2-stocks-to-buy-on-mon-check-expected-returns-stop-loss-target-price-by-chandan-taparia-11798860709607.html
+
+- Bitcoin Stalls Below $50,000 as Geopolitical Tensions Escalate
+  Bitcoin drops below $50,000 on Monday after US airstrike on military sites in Cuba.
+  🔗 https://www.livemint.com/market/bitcoin-stalls-below-50-000-as-geopolitical-tensions-escalate-11798858351525.html
+
+- The Iran war reignites. Markets face a rocky start to 2027.
+  Investors have already begun pricing in the
+  🔗 https://www.livemint.com/market/stock-market-news/the-iran-war-reignites-markets-face-a-rocky-start-to-2027-11798855097578.html
+
+- Five defence stocks to watch ahead of Budget 2027
+  Last year, defence stocks fell across the board as the Budget delivered a smaller-than-expected increase in spending. What will this year bring?
+  🔗 https://www.livemint.com/market/stock-market-news/defence-stocks-india-defence-stocks-budget-2027-11798806985236.html
 
 - AI-driven cyber threats, DPDP compliance deadline to accelerate Indias cybersecurity spending in 2027
   Rising artificial intelligence-driven cyber threats and the approaching May 2027 deadline for compliance with India's data protection rules are expected to accelerate cybersecurity spending.
@@ -60,25 +100,69 @@
   CERT-In has flagged critical vulnerabilities in Adobe Photoshop, Experience Manager and DNG SDK. Microsoft Windows SMB
   🔗 https://www.livemint.com/technology/tech-news/certin-flags-critical-adobe-photoshop-flaws-and-windows-security-bug-warns-of-data-theft-and-hacker-attacks-11798799425404.html
 
+- Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6% - CNBC
+  Stocks end 2026 on 4-day losing streak, cutting S
+  🔗 https://news.google.com/rss/articles/CBMid0FVX3lxTE8wVEFBeTRRTjBtc0dGbE41VVBQM1JGUWFNTGVScmNyQ3hnTlZPclA5TmpGSzVCQi1Ub0JQMldCZEVuMVBMUkh1WjA2UUpTNDhYRGxxYjVDWXZ1Z0VBVjdTSk5pbmpzRVpDelFOdlJwQ0x4cjF3VkdF0gF8QVVfeXFMT0c5ajZKYWhLR2NZN0xvaG9uZ1V3ZnBrdkhDOTFLaWp5UDU4STdzcmJTcDJvbXM4M2hkT2Z2TUFFUVlYS1ZhNUtJTVBwRldXN2VndlNhNTBMTmhySXVRWExDVGREVmpBR1hQWjZuWFVQUFZjRExMYkFpUHh4dw?oc=5
+
+- Stock Market News, Dec. 31, 2026: Oil, Treasury Yields Jump on Prospect of Attack on Iran - WSJ
+  The WSJ looks at the potential impact of an attack on Iran.
+  🔗 https://news.google.com/rss/articles/CBMihwFBVV95cUxNcUFaeWkzNHh1cHlpOXFOb2RNMVJBU0xWRmpXeVlOY0FZdXVMQ2ZwYlJzc1lIMkhLZEFxR2tKNDFqZTlOYjRKR3htNXpmam4xenFqVHhjN3dnV2lTaHgwamN5UC1PQmpGTkVfRU4zNGlhMTNVQkh2WFJOOE1sTnpxQTRDdFZIVVE?oc=5
+
+- Stock market today: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump - Yahoo Finance
+  Yahoo Finance: Dow, S&amp;P 500, Nas
+  🔗 https://news.google.com/rss/articles/CBMi4AFBVV95cUxOOFFncjJ5U2JfaGlOaFYtcGhXZzNfRmdWWHVacm9WMU9mVVo3eXA1SW1sNHd1NWo3c0prRnlGN3NmbS10YTJ1c1J3cThzMG9MOHhpUWpXM3RxVnVCemxZQWhDNm9FVGF4NDRUUmVhTTdYUVhMaXROVjlvZWJxM0RaUU5KVjZ3UHo0VmJ4T2Nhb3ZiSUxlRUJqN2JvZFlIM0stNE9jWmE5TjExS3pYRmNGOC1JUlVtb0NtQk15RkQ2NXdESlUtNXZqcWdQcGR6cFNXX3E5dVdzcXBMeGl0bTZGQQ?oc=5
+
+- US and Israel launch major new round of strikes on Iran, raising prospect of renewed market disruption - Yahoo Finance
+  Yahoo Finance reports that the U.S. and Israel have launched new strikes
+  🔗 https://news.google.com/rss/articles/CBMi7wFBVV95cUxNb3MyUkF3M1ptbmx5WVpDXzZlcVU0LWNFZEJXd0hKUlpaQWtPbHRzcTVDRnlZSnNqUGZtbGZJLV83SDFZQURJV09BQkl4MVFIWkZnWmF1Z3BVajRNajNkc1llM0VNX0pZNURvbjhSUVNfenI2RjEzTmFtdWk4LVRSTk9Wb21IOExSa2xob1otaUVkSU5Nc1pIMUdnV0p4S19oVHUtaVRha2tLLUhOS2ZfX0tMMmxHUGZ4bEUwY2hkUUVnRXJPNGp6d2lsdktFY0hXWHowRU01a3NzZ2VxZ05RZ0lNLWpJMFY5NWw0RlJESQ?oc=5
+
+- Sensex today | Stock Market Highlights: Markets end first trading session of 2027 on bearish note - BusinessLine
+  Sensex today | Stock Market Highlights: Markets end first trading session of
+  🔗 https://news.google.com/rss/articles/CBMixAFBVV95cUxPZWF0V2g5VDlES3MybC0yWnh3ODJPR3p1R2FCZFVIUjZwQ2dFSFRiUF9NaGZxbXhUMFJWVm1RdFpua0VyLW5UQnZfamxjMUE1cTMxbWVtbmVBbWRzQUVjZTJPM1Y3Q0k0bFZmenE0Y0FNRmFaVC13dVJERmp4SUNRT3ZaYjViSjhQcVdIUEhneTZkRHdNVkoxQ3JoSm1SNjFOT1kzWjBWZGV0ZmlqNDgzU19CUFJWdk1UeVZ1Y3pRd01ibGNT0gHLAUFVX3lxTE4zZ2g0aFZlU1B4VjN6OFJTNjRPQWN2UXpoUERpYWo5Vm1Pc3dQLTBrVDZpRUlXd0dPQjZTbkNnWFkyWmRENVNSSm1Id2RoV3BBMHY4Q3VJLTl0ODZ2UGtKeDliMUlOYlJWZDBKVjM5N3paUmtDd0dRLWN0aF9JUmxkOHVxVkxFMDg0b0tTblZLbi1obHBWa19QU1FEbHlPMlFVS2tiUzBCTUJWRENqRXZweXNWbUM4eEVtSUJ3aFVlMlhpY2U1eE14Vk5n?oc=5
+
+- Sebi clears Rs 1,500-cr IPOs of Royal Chain, Shreejikrupa Project
+  Sebi approved IPO plans for Royal Chain and Shreejikrupa Project, together seeking Rs 1,500 crore. Royal Chain will raise Rs 850 crore in fresh capital and Rs 150 crore through an offer for sale. Sh
+  🔗 https://economictimes.indiatimes.com/markets/ipos/fpos/sebi-clears-rs-1500-cr-ipos-of-royal-chain-shreejikrupa-project/articleshow/137228060.cms
+
+- Wall Street's 2026 report card: Fourth straight year of gains, but a rocky finish
+  Wall Street's major indices posted a fourth straight year of gains in 2026. But ended the year on
+  🔗 https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/wall-streets-2026-report-card-fourth-straight-year-of-gains-but-a-rocky-finish/slideshow/137226460.cms
+
+- How Nifty, Sensex and 12 other major global indices performed in 2026
+  Taiwan, South Korea and Japan led gains in 2026. Indian, Chinese and Hong Kong indices declined.
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/how-nifty-sensex-and-12-other-indices-performed-in-2026/slideshow/137226273.cms
+
+- US Treasury selloff drags India bonds to 2-month low
+  The benchmark 2036 yield climbed to 7.3418%, a two-month high, from Thursday’s 7.3040% close. Brent gained 3.8% to $91.30 a barrel, reviving inflation
+  🔗 https://economictimes.indiatimes.com/markets/bonds/us-treasury-selloff-drags-india-bonds-to-2-month-low/articleshow/137224571.cms
+
+- Eternal among 5 stocks hitting 52-week low; slipped up to 11% in a month
+  Five BSE 200 stocks, including Eternal, Eicher Motors and Meesho, hit fresh
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/eternal-among-5-stocks-hitting-52-week-low-slipped-up-to-11-in-a-month/slideshow/137224171.cms
+
 - India Ends Boarding Pass Stamping At Immigration: What Changes For Flyers? - NDTV
   India Ends Boarding Pass Stamping At Immigration
   🔗 https://news.google.com/rss/articles/CBMirgFBVV95cUxNRGttNFV5Qy1LZTJtVDRyR0lsdTlPRDJkN1BUOUtUNXRpV2VwampUaE1wR0tqVThFOU1KeTRRdU8xWTFXeExSemlJY0g3azNyelBudGJLRzk3MFl3ODNmSnhkVHQ1RWNYcmVKRlZDMU9iT3U0c1JoMGtERWlLRVBnaGpTbkJNRVNNX0FLMUVsVkNBTTFLMm02TURtbFBzemNWZzNZX2lEUGtGLWwtbWfSAbYBQVVfeXFMT1R3Sk1aQ2RxcEN0eU5MZmJ0d3R1a2gxMV9NUURWLWoxb1BURXBmV09xRE16b1d0V190ekxYY3llZC1SWlJJaGViNHN1eUlmaUwxMEx5a1BxRkRjRVZCSU45Z3pqRWhES2I0cEhmdWc2cFRuM0VFNm10Y3hHd3RsOFRiR2lPeS1aekJqUzZteDV6N2M5clYwVC1LUWdCRE02REZnMkhpTWctbVowek5jaGZiU3p1SWc?oc=5
 
-- ‘Stop picking fights with India’: Why Maldives President Muizzu is facing backlash - The Indian Express
-  Maldives President Muizzu is facing backlash over his
-  🔗 https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZTVvZmk3NDJJZHVmZzZvZk1RbDZGZnliX3paSEFTUXB4ZlY5dlRCZjdic3J3Y0k0THJqTWxHQ1NWeGxWZ3kyMDVURFhmV3hBLVBjYzc1U0tfYWkwU0FRN21LU0I1R2tkQlJxM1pNWXVMWUEyZHYzQTg2MkZiQXdxX0Q5T0pNZFRUTUZaQzJOVVhmMnl1VEJodUhGOEM1V1dnSW4wX1hQWVFjSW9BUTdUUGFHZUxncXRWekNDNmFwYjRTV1BsSTRvNHBxVUllZDlRandKMThZSUVhcmc5MnB0ZGY3OGTSAesBQVVfeXFMTzRFUFM5Um45TzdVdFNmNW9KMTVFLXhVZ3hZbk0ya0tpQmlIU2V5Q2RyM2gtTUJZTVpWMUpxaUhOR1JJN0djOHB2RXNld25qbXh1Z3UyZ2JLV1JDTWdVLUZ3OUFUc0M5aS1FbmtuSHkxWFBTV2YzMEVEMHJZWmVjNEZ2aU82c1NleC1SaEgxVW5FSG5UOGxzNWZMM3hrSk1uNTNNY1lyalpMeTE0VnJzRzJXb0FjY1N6bWt3NDg3Wk1NZDRQYzN4NDRLSnh2ZEMxblluRGJ1N2JXcW43LVZNNHFaMm9ucC1NeGp5Zw?oc=5
+- Preview 2027: India’s foreign policy navigates turbulence on multiple fronts | India News - Hindustan Times
+  India's foreign policy navigates turbulence on multiple fronts.
+  🔗 https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOGlYWWRCMWFtWDBDekRBcVo5SGhLUndnZVdqQzFIU0E2NjNGdGp6b0hKZEgzS21XRUU4RnRUNUhQUDVIUWVjQTdsaGU3bW8tOE9ldE82MklzZ0xVYW9SdndiM192el83czZxdzNTMTY2ZERoZ3ZJODFULUdGUzBOTjE0VDZpNFpSWHMySmtzVFBKYXozUnlpZ0ViU3k5VXQyNjlKcXNXZDRKblNqLUJXNGxKckIxdDJUbV80ejVoYmhFQ0lnN1RWVTJvbDBENkE0b0lId9IB2gFBVV95cUxQXzN4T29tYXc1dG41WGNBNTdGWnh4T1hMTVBvT2IxbHNSMHB2aEVhdEdhdDViQUxwLVVlNzBlOTlqQ3duVkpIMXE4WGdiVTVPVm04dC1ZZmRTVldUZERvcnI2TkY1d25zbnpHS3R4X1R5YTd5TjBjMU5pQzZWQ2dyelk5SkFaSHBlSlpoMFVSanVuM0hBdktvQi0zTkJDbTVzMjZPbkhSZDRqVHBsNEl2Unhnek83YUE5TzUydXhQX0w3RVY5R1FrTnVyQVNYS0xHQjVsV3dSV016Zw?oc=5
 
-- Maldives has important place in India’s Neighbourhood First policy: MEA - The Hindu
-  Maldives has important place in India�
-  🔗 https://news.google.com/rss/articles/CBMixwFBVV95cUxORkVMWUdIazVPcmIxdklpdkw1amp1V21IN0FtTklHRHpfY3l5YWwxQTlvTHF3TEhuc0JoNjU0M0JQUkhlVUxnaWF0RGtQbC1mbEN5NFd4MWdxd0cwcG1uTTd1RW5QMmdmcjBTb0ZmUjVHVlF0X2dJeWlxQmw4WXpqWVJKU1RGVkV5TzlNRjhOU0plZ1FhNUtWa2ZMaDV6R3hJQTJCMnVUc1N1bGhYMW1SVUIwblhGMWRZbnAtOXV4WUY3d0NMN3lZ0gHOAUFVX3lxTE5Nb1k2MUFCdmFWRUdYbEZ0UFVmbmJxNFFRQ2xUNnRxUVBqazgybFNoVmJmb3NQUVUzT3R0UmRBYzZJek1YdF9HeE5yWk40SzFMOHk1TGlaRkNQT2dmbTVERTFzYmFEUWk4SWJ1RW9aRUxDcFMyRDNlSTFWZXlna212ZWwzd3pIRzdlNDMwRldFN1ZEdmxpMThTYXZnVXNlTE5WVjVMOUZPUDhyc3VvbXo2eEg4WkZ6NkdWSDRnZlR4VExGdXQ5STFreWhGNkxn?oc=5
+- Trump lists India-US trade deal among achievements in 2026 - BusinessLine
+  &nbsp; &nbsp
+  🔗 https://news.google.com/rss/articles/CBMivAFBVV95cUxQZzFQd01PTnEyUFZ1dTc4SmxYakNmbmZqbXBkMllvUUNrX0Y4Rm5DSEh0d2FscHhBRHhxako0R1lKb0tUWEIyQjhXNGFodXJYeENtUmxsdG1ybnZXa1FyY3RNczJ2NlJTTkRvUGlGTHpxSlZpcHhoNWVNR0hDTG5jTE9NTGhpWlNXTlFENEpXY0lmTzdseDN4MjFmUG1VQXBGZkV4b1VDVDNHTW95NTB0aldNQlpsVUhzaDhTMtIBwwFBVV95cUxPbzBYcENmMi0tVXkxUzNSUXpUUHVkYm1nRFE4aldhN2pudm0yRTRVSThVakVBcjUzdXB4bWcyMnVNZjBNa2FRcUtSS0pfNko1OTJPNS0xMFVfSFZ3RzhEUjdRakx2VXA5OHBtX1VQeDBqNEJ5dGZNSDNNSnRHU2k5dm1iUGY3bHJzZjhZeHhpQjNTWGpDSW9xMDd3TklzLVdsVEhkQXFXSjlCaFZyR29sb3J2MHlHX1BlY3JIc1c0LUtUbDg?oc=5
 
-- "Not In People's Interest": Ex-Maldives President Slams Muizzu's India Remarks - NDTV
-  "Not In People's Interest": Ex
-  🔗 https://news.google.com/rss/articles/CBMi6gFBVV95cUxQNkxyUnZrRkltelkxUDRSN3lMUzBYejZGZ1ZYU3p3M1NVSHBsYTJJd1VLZ3Qya2RCMnAtSkswTVNFYTlxUHFkaEpzSjd4NkhNeTAwRFMxN0o4cDkyNXJIYUVzSGd3bXJRdzBYR2VJTXVLU3JDanhfN1g5UERBb0JkSzRTOWFuN2ZwWVhmMlBqVDM4NXctWWRkQ1RsYi01SUp6czUyeTFtNE1IMURMN19KVGxwRV9ILWUyNzdKb0U5OEhGTEZEMEhlbkZpZVNZbEpNQ0tOM1lndHk0VWtNWnh1MkpaUUt1QVpKTGfSAfIBQVVfeXFMTmg1WmlfbnNLSDlfM3l3ZFc2VjllVGExT2V6eG9McTVHZU9idDBxeHZ3VHMxNXBxSWRTNDFLblFYc1NhVGo4VktyRVNJZzVqVy1WVjVEQWdwTnBIcjd3UjZ6TnY4Tnp2NVNfZzFodC1JS1B0YlNHUk44UzZSU3dFbGprUE9MeXJsejItd0ZXQjdJa0I1emlFVlNkS1h0LTFZeWtjX0JfRG4zMWdnbzBfRmpONXloWTktM1gtVXVzTnlsWFlGYzM3Q1hmYXZDY0FIWklvSVVvdE1zSl80OUFfNkNWaVRjR3VvUU1BaERaX3Y2RFE?oc=5
+- J&K Minister Admits To "Lapse" After Gurez Villagers' Warning Video Resurfaces - NDTV
+  " target="_blank">J&amp
+  🔗 https://news.google.com/rss/articles/CBMi6wFBVV95cUxPaTlVTG9JY1FMZ2xJN25salVFMHNtZ3Q1RlFPUGZDd2dST3piV1d6UG80eUFydmJnUWF1U0Rac2pmYndPYjdKYTJHQnRoY1FfNWxGVTV3cjhsQkpyclR6UHR2NllQREE2ajJkblR5OF9tV0VCa18xTFVWMms1Mk4yQjlpXzB3M2xyWVNkZDhKNjVKeVdJMTNoMW1qQks5bGVmUElGWlAwSFlDZzhnQlMzV3U5X3BDTkNacHdGaG02OVh2VWJlWEg0MFQxWjdtZlljOXppYm15QjY1b0UxT0doTUIwVjNzNGYxMk9v0gHzAUFVX3lxTE90UmxCdHhoWWNlRHJIUnVRWVRJcWJ2eTJ0YTlfd2V0ME45eWlPUnlNVjROY3JQQ0taeEpuU1Ixd3pYa3FKaEdXLXBhQ2czbFRneWxGUFNiaUgybktiRXk5MUhMYnhTUjloekdyR2h5Tk45SmxzeVpnTHJISEhEbFdVbnRyOTF0b0pfRzIxQlpzeDN5WXd3dTBFZnBJM3hEMGJDcnllTjBFM1dGbzVsZURsbkpHYW81eUFwWjYycUFRamI5ekc1UEZaUldleVZtUFoya0Z0TVRGb2VINW9aUGJ4akJkV0RxdlRxY0gxWmhHWjRwMA?oc=5
 
-- India brings Iron and Steel Sector under Carbon Credit Trading Scheme to accelerate decarbonisation of most emission intensive Industries - News On AIR
-  India brings Iron and Steel Sector under Carbon Credit Trading Scheme to accelerate decarbonisation of most emission
-  🔗 https://news.google.com/rss/articles/CBMi9gFBVV95cUxONWN6ZWpsTXhLVkRoSHE4Uk9mbWhoTnJUNHZWM1pLelNWb0wwcjZyMXAwTmhJUjc2WkFFM3JZSFZmeld1UTBRZE9wQ2JGOXEwdXlFWEczRVlHNlozaWlkVlFBRW15NUhwX3hvVFU0WGx5T3NqdGdTUEdkR1JPZjY1SkpzaThOR0FBZmg0SFZOVGZ6VFNlRHFzcUV5a1JNQm1ONFZIWXBlLU55V3ZFT0V4N3k2YVhVVTYxZHJCVU5hc0lqSnpiYlpVSXo0RHhRNE5lY0lXT3JkUHp4MkNGdGdCb2VGSW9UVGxHTlFzYjJPbnBqck9nN0E?oc=5
+- ‘Avoid unnecessary travel’: IMD snowfall forecast for next 3 days - The Indian Express
+  ‘Avoid unnecessary travel’: IMD
+  🔗 https://news.google.com/rss/articles/CBMisgFBVV95cUxQZlotbTMyT2JMcENhdTNMdmFTOUF0OEo1c3NVZnhyRjAyeEJrNVdyY0w2V2Nyb09MS0pVVVd6SlRaV0dmZUdzeTJlZ0RrUnRDR25rVmJFaFk0SWhKUDd4UFFaTTRsRHQ5TmFEQWpRYng1UDFVYjd4Y0c4Vm1jTUZBR0gySmlMVHhldGJCdTU5TUplZnJpZWVFcGxGOUpRek9OS0MzVmFHMlRjY1Bta21HUkdB?oc=5
+
+- From UNMANND To Drivers4Me — Indian Startups Raised About $12.1 Mn This Week
+  With the onset of the New Year and festive celebrations, the funding flow remained subdued.
+  🔗 https://inc42.com/buzz/from-unmannd-to-drivers4me-indian-startups-raised-about-12-1-mn-this-week/
 
 - Zepto Raises ₹444 Cr In Glade Brook-Led Pre-IPO Placement
   Quick commerce major Zepto has raised ₹444.4 Cr from 10 investors.
@@ -96,29 +180,45 @@
   India’s startup funding reached a four-year high of $11.1 Bn in 2026.
   🔗 https://inc42.com/buzz/from-3one4-to-antler-who-backed-the-most-startups-in-2026/
 
-- MoveInSync: A Look At Shareholding Pattern & Key Personnel
-  Earlier this week, employee commute solutions provider MoveInSync Technology Solutions filed its draft red herring prospectus (DRHP) with SEBI.
-  🔗 https://inc42.com/buzz/moveinsync-a-look-at-shareholding-pattern-key-personnel/
+- India Ends Boarding Pass Stamping At Immigration: What Changes For Flyers? - NDTV
+  India Ends Boarding Pass Stamping At Immigration
+  🔗 https://news.google.com/rss/articles/CBMirgFBVV95cUxNRGttNFV5Qy1LZTJtVDRyR0lsdTlPRDJkN1BUOUtUNXRpV2VwampUaE1wR0tqVThFOU1KeTRRdU8xWTFXeExSemlJY0g3azNyelBudGJLRzk3MFl3ODNmSnhkVHQ1RWNYcmVKRlZDMU9iT3U0c1JoMGtERWlLRVBnaGpTbkJNRVNNX0FLMUVsVkNBTTFLMm02TURtbFBzemNWZzNZX2lEUGtGLWwtbWfSAbYBQVVfeXFMT1R3Sk1aQ2RxcEN0eU5MZmJ0d3R1a2gxMV9NUURWLWoxb1BURXBmV09xRE16b1d0V190ekxYY3llZC1SWlJJaGViNHN1eUlmaUwxMEx5a1BxRkRjRVZCSU45Z3pqRWhES2I0cEhmdWc2cFRuM0VFNm10Y3hHd3RsOFRiR2lPeS1aekJqUzZteDV6N2M5clYwVC1LUWdCRE02REZnMkhpTWctbVowek5jaGZiU3p1SWc?oc=5
+
+- Preview 2027: India’s foreign policy navigates turbulence on multiple fronts | India News - Hindustan Times
+  India's foreign policy navigates turbulence on multiple fronts.
+  🔗 https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOGlYWWRCMWFtWDBDekRBcVo5SGhLUndnZVdqQzFIU0E2NjNGdGp6b0hKZEgzS21XRUU4RnRUNUhQUDVIUWVjQTdsaGU3bW8tOE9ldE82MklzZ0xVYW9SdndiM192el83czZxdzNTMTY2ZERoZ3ZJODFULUdGUzBOTjE0VDZpNFpSWHMySmtzVFBKYXozUnlpZ0ViU3k5VXQyNjlKcXNXZDRKblNqLUJXNGxKckIxdDJUbV80ejVoYmhFQ0lnN1RWVTJvbDBENkE0b0lId9IB2gFBVV95cUxQXzN4T29tYXc1dG41WGNBNTdGWnh4T1hMTVBvT2IxbHNSMHB2aEVhdEdhdDViQUxwLVVlNzBlOTlqQ3duVkpIMXE4WGdiVTVPVm04dC1ZZmRTVldUZERvcnI2TkY1d25zbnpHS3R4X1R5YTd5TjBjMU5pQzZWQ2dyelk5SkFaSHBlSlpoMFVSanVuM0hBdktvQi0zTkJDbTVzMjZPbkhSZDRqVHBsNEl2Unhnek83YUE5TzUydXhQX0w3RVY5R1FrTnVyQVNYS0xHQjVsV3dSV016Zw?oc=5
+
+- Trump lists India-US trade deal among achievements in 2026 - BusinessLine
+  &nbsp; &nbsp
+  🔗 https://news.google.com/rss/articles/CBMivAFBVV95cUxQZzFQd01PTnEyUFZ1dTc4SmxYakNmbmZqbXBkMllvUUNrX0Y4Rm5DSEh0d2FscHhBRHhxako0R1lKb0tUWEIyQjhXNGFodXJYeENtUmxsdG1ybnZXa1FyY3RNczJ2NlJTTkRvUGlGTHpxSlZpcHhoNWVNR0hDTG5jTE9NTGhpWlNXTlFENEpXY0lmTzdseDN4MjFmUG1VQXBGZkV4b1VDVDNHTW95NTB0aldNQlpsVUhzaDhTMtIBwwFBVV95cUxPbzBYcENmMi0tVXkxUzNSUXpUUHVkYm1nRFE4aldhN2pudm0yRTRVSThVakVBcjUzdXB4bWcyMnVNZjBNa2FRcUtSS0pfNko1OTJPNS0xMFVfSFZ3RzhEUjdRakx2VXA5OHBtX1VQeDBqNEJ5dGZNSDNNSnRHU2k5dm1iUGY3bHJzZjhZeHhpQjNTWGpDSW9xMDd3TklzLVdsVEhkQXFXSjlCaFZyR29sb3J2MHlHX1BlY3JIc1c0LUtUbDg?oc=5
+
+- J&K Minister Admits To "Lapse" After Gurez Villagers' Warning Video Resurfaces - NDTV
+  " target="_blank">J&amp
+  🔗 https://news.google.com/rss/articles/CBMi6wFBVV95cUxPaTlVTG9JY1FMZ2xJN25salVFMHNtZ3Q1RlFPUGZDd2dST3piV1d6UG80eUFydmJnUWF1U0Rac2pmYndPYjdKYTJHQnRoY1FfNWxGVTV3cjhsQkpyclR6UHR2NllQREE2ajJkblR5OF9tV0VCa18xTFVWMms1Mk4yQjlpXzB3M2xyWVNkZDhKNjVKeVdJMTNoMW1qQks5bGVmUElGWlAwSFlDZzhnQlMzV3U5X3BDTkNacHdGaG02OVh2VWJlWEg0MFQxWjdtZlljOXppYm15QjY1b0UxT0doTUIwVjNzNGYxMk9v0gHzAUFVX3lxTE90UmxCdHhoWWNlRHJIUnVRWVRJcWJ2eTJ0YTlfd2V0ME45eWlPUnlNVjROY3JQQ0taeEpuU1Ixd3pYa3FKaEdXLXBhQ2czbFRneWxGUFNiaUgybktiRXk5MUhMYnhTUjloekdyR2h5Tk45SmxzeVpnTHJISEhEbFdVbnRyOTF0b0pfRzIxQlpzeDN5WXd3dTBFZnBJM3hEMGJDcnllTjBFM1dGbzVsZURsbkpHYW81eUFwWjYycUFRamI5ekc1UEZaUldleVZtUFoya0Z0TVRGb2VINW9aUGJ4akJkV0RxdlRxY0gxWmhHWjRwMA?oc=5
+
+- ‘Avoid unnecessary travel’: IMD snowfall forecast for next 3 days - The Indian Express
+  ‘Avoid unnecessary travel’: IMD
+  🔗 https://news.google.com/rss/articles/CBMisgFBVV95cUxQZlotbTMyT2JMcENhdTNMdmFTOUF0OEo1c3NVZnhyRjAyeEJrNVdyY0w2V2Nyb09MS0pVVVd6SlRaV0dmZUdzeTJlZ0RrUnRDR25rVmJFaFk0SWhKUDd4UFFaTTRsRHQ5TmFEQWpRYng1UDFVYjd4Y0c4Vm1jTUZBR0gySmlMVHhldGJCdTU5TUplZnJpZWVFcGxGOUpRek9OS0MzVmFHMlRjY1Bta21HUkdB?oc=5
 
 - India Ends Boarding Pass Stamping At Immigration: What Changes For Flyers? - NDTV
   India Ends Boarding Pass Stamping At Immigration
   🔗 https://news.google.com/rss/articles/CBMirgFBVV95cUxNRGttNFV5Qy1LZTJtVDRyR0lsdTlPRDJkN1BUOUtUNXRpV2VwampUaE1wR0tqVThFOU1KeTRRdU8xWTFXeExSemlJY0g3azNyelBudGJLRzk3MFl3ODNmSnhkVHQ1RWNYcmVKRlZDMU9iT3U0c1JoMGtERWlLRVBnaGpTbkJNRVNNX0FLMUVsVkNBTTFLMm02TURtbFBzemNWZzNZX2lEUGtGLWwtbWfSAbYBQVVfeXFMT1R3Sk1aQ2RxcEN0eU5MZmJ0d3R1a2gxMV9NUURWLWoxb1BURXBmV09xRE16b1d0V190ekxYY3llZC1SWlJJaGViNHN1eUlmaUwxMEx5a1BxRkRjRVZCSU45Z3pqRWhES2I0cEhmdWc2cFRuM0VFNm10Y3hHd3RsOFRiR2lPeS1aekJqUzZteDV6N2M5clYwVC1LUWdCRE02REZnMkhpTWctbVowek5jaGZiU3p1SWc?oc=5
 
-- ‘Stop picking fights with India’: Why Maldives President Muizzu is facing backlash - The Indian Express
-  Maldives President Muizzu is facing backlash over his
-  🔗 https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZTVvZmk3NDJJZHVmZzZvZk1RbDZGZnliX3paSEFTUXB4ZlY5dlRCZjdic3J3Y0k0THJqTWxHQ1NWeGxWZ3kyMDVURFhmV3hBLVBjYzc1U0tfYWkwU0FRN21LU0I1R2tkQlJxM1pNWXVMWUEyZHYzQTg2MkZiQXdxX0Q5T0pNZFRUTUZaQzJOVVhmMnl1VEJodUhGOEM1V1dnSW4wX1hQWVFjSW9BUTdUUGFHZUxncXRWekNDNmFwYjRTV1BsSTRvNHBxVUllZDlRandKMThZSUVhcmc5MnB0ZGY3OGTSAesBQVVfeXFMTzRFUFM5Um45TzdVdFNmNW9KMTVFLXhVZ3hZbk0ya0tpQmlIU2V5Q2RyM2gtTUJZTVpWMUpxaUhOR1JJN0djOHB2RXNld25qbXh1Z3UyZ2JLV1JDTWdVLUZ3OUFUc0M5aS1FbmtuSHkxWFBTV2YzMEVEMHJZWmVjNEZ2aU82c1NleC1SaEgxVW5FSG5UOGxzNWZMM3hrSk1uNTNNY1lyalpMeTE0VnJzRzJXb0FjY1N6bWt3NDg3Wk1NZDRQYzN4NDRLSnh2ZEMxblluRGJ1N2JXcW43LVZNNHFaMm9ucC1NeGp5Zw?oc=5
+- Preview 2027: India’s foreign policy navigates turbulence on multiple fronts | India News - Hindustan Times
+  India's foreign policy navigates turbulence on multiple fronts.
+  🔗 https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOGlYWWRCMWFtWDBDekRBcVo5SGhLUndnZVdqQzFIU0E2NjNGdGp6b0hKZEgzS21XRUU4RnRUNUhQUDVIUWVjQTdsaGU3bW8tOE9ldE82MklzZ0xVYW9SdndiM192el83czZxdzNTMTY2ZERoZ3ZJODFULUdGUzBOTjE0VDZpNFpSWHMySmtzVFBKYXozUnlpZ0ViU3k5VXQyNjlKcXNXZDRKblNqLUJXNGxKckIxdDJUbV80ejVoYmhFQ0lnN1RWVTJvbDBENkE0b0lId9IB2gFBVV95cUxQXzN4T29tYXc1dG41WGNBNTdGWnh4T1hMTVBvT2IxbHNSMHB2aEVhdEdhdDViQUxwLVVlNzBlOTlqQ3duVkpIMXE4WGdiVTVPVm04dC1ZZmRTVldUZERvcnI2TkY1d25zbnpHS3R4X1R5YTd5TjBjMU5pQzZWQ2dyelk5SkFaSHBlSlpoMFVSanVuM0hBdktvQi0zTkJDbTVzMjZPbkhSZDRqVHBsNEl2Unhnek83YUE5TzUydXhQX0w3RVY5R1FrTnVyQVNYS0xHQjVsV3dSV016Zw?oc=5
 
-- Maldives has important place in India’s Neighbourhood First policy: MEA - The Hindu
-  Maldives has important place in India�
-  🔗 https://news.google.com/rss/articles/CBMixwFBVV95cUxORkVMWUdIazVPcmIxdklpdkw1amp1V21IN0FtTklHRHpfY3l5YWwxQTlvTHF3TEhuc0JoNjU0M0JQUkhlVUxnaWF0RGtQbC1mbEN5NFd4MWdxd0cwcG1uTTd1RW5QMmdmcjBTb0ZmUjVHVlF0X2dJeWlxQmw4WXpqWVJKU1RGVkV5TzlNRjhOU0plZ1FhNUtWa2ZMaDV6R3hJQTJCMnVUc1N1bGhYMW1SVUIwblhGMWRZbnAtOXV4WUY3d0NMN3lZ0gHOAUFVX3lxTE5Nb1k2MUFCdmFWRUdYbEZ0UFVmbmJxNFFRQ2xUNnRxUVBqazgybFNoVmJmb3NQUVUzT3R0UmRBYzZJek1YdF9HeE5yWk40SzFMOHk1TGlaRkNQT2dmbTVERTFzYmFEUWk4SWJ1RW9aRUxDcFMyRDNlSTFWZXlna212ZWwzd3pIRzdlNDMwRldFN1ZEdmxpMThTYXZnVXNlTE5WVjVMOUZPUDhyc3VvbXo2eEg4WkZ6NkdWSDRnZlR4VExGdXQ5STFreWhGNkxn?oc=5
+- Trump lists India-US trade deal among achievements in 2026 - BusinessLine
+  &nbsp; &nbsp
+  🔗 https://news.google.com/rss/articles/CBMivAFBVV95cUxQZzFQd01PTnEyUFZ1dTc4SmxYakNmbmZqbXBkMllvUUNrX0Y4Rm5DSEh0d2FscHhBRHhxako0R1lKb0tUWEIyQjhXNGFodXJYeENtUmxsdG1ybnZXa1FyY3RNczJ2NlJTTkRvUGlGTHpxSlZpcHhoNWVNR0hDTG5jTE9NTGhpWlNXTlFENEpXY0lmTzdseDN4MjFmUG1VQXBGZkV4b1VDVDNHTW95NTB0aldNQlpsVUhzaDhTMtIBwwFBVV95cUxPbzBYcENmMi0tVXkxUzNSUXpUUHVkYm1nRFE4aldhN2pudm0yRTRVSThVakVBcjUzdXB4bWcyMnVNZjBNa2FRcUtSS0pfNko1OTJPNS0xMFVfSFZ3RzhEUjdRakx2VXA5OHBtX1VQeDBqNEJ5dGZNSDNNSnRHU2k5dm1iUGY3bHJzZjhZeHhpQjNTWGpDSW9xMDd3TklzLVdsVEhkQXFXSjlCaFZyR29sb3J2MHlHX1BlY3JIc1c0LUtUbDg?oc=5
 
-- "Not In People's Interest": Ex-Maldives President Slams Muizzu's India Remarks - NDTV
-  "Not In People's Interest": Ex
-  🔗 https://news.google.com/rss/articles/CBMi6gFBVV95cUxQNkxyUnZrRkltelkxUDRSN3lMUzBYejZGZ1ZYU3p3M1NVSHBsYTJJd1VLZ3Qya2RCMnAtSkswTVNFYTlxUHFkaEpzSjd4NkhNeTAwRFMxN0o4cDkyNXJIYUVzSGd3bXJRdzBYR2VJTXVLU3JDanhfN1g5UERBb0JkSzRTOWFuN2ZwWVhmMlBqVDM4NXctWWRkQ1RsYi01SUp6czUyeTFtNE1IMURMN19KVGxwRV9ILWUyNzdKb0U5OEhGTEZEMEhlbkZpZVNZbEpNQ0tOM1lndHk0VWtNWnh1MkpaUUt1QVpKTGfSAfIBQVVfeXFMTmg1WmlfbnNLSDlfM3l3ZFc2VjllVGExT2V6eG9McTVHZU9idDBxeHZ3VHMxNXBxSWRTNDFLblFYc1NhVGo4VktyRVNJZzVqVy1WVjVEQWdwTnBIcjd3UjZ6TnY4Tnp2NVNfZzFodC1JS1B0YlNHUk44UzZSU3dFbGprUE9MeXJsejItd0ZXQjdJa0I1emlFVlNkS1h0LTFZeWtjX0JfRG4zMWdnbzBfRmpONXloWTktM1gtVXVzTnlsWFlGYzM3Q1hmYXZDY0FIWklvSVVvdE1zSl80OUFfNkNWaVRjR3VvUU1BaERaX3Y2RFE?oc=5
+- J&K Minister Admits To "Lapse" After Gurez Villagers' Warning Video Resurfaces - NDTV
+  " target="_blank">J&amp
+  🔗 https://news.google.com/rss/articles/CBMi6wFBVV95cUxPaTlVTG9JY1FMZ2xJN25salVFMHNtZ3Q1RlFPUGZDd2dST3piV1d6UG80eUFydmJnUWF1U0Rac2pmYndPYjdKYTJHQnRoY1FfNWxGVTV3cjhsQkpyclR6UHR2NllQREE2ajJkblR5OF9tV0VCa18xTFVWMms1Mk4yQjlpXzB3M2xyWVNkZDhKNjVKeVdJMTNoMW1qQks5bGVmUElGWlAwSFlDZzhnQlMzV3U5X3BDTkNacHdGaG02OVh2VWJlWEg0MFQxWjdtZlljOXppYm15QjY1b0UxT0doTUIwVjNzNGYxMk9v0gHzAUFVX3lxTE90UmxCdHhoWWNlRHJIUnVRWVRJcWJ2eTJ0YTlfd2V0ME45eWlPUnlNVjROY3JQQ0taeEpuU1Ixd3pYa3FKaEdXLXBhQ2czbFRneWxGUFNiaUgybktiRXk5MUhMYnhTUjloekdyR2h5Tk45SmxzeVpnTHJISEhEbFdVbnRyOTF0b0pfRzIxQlpzeDN5WXd3dTBFZnBJM3hEMGJDcnllTjBFM1dGbzVsZURsbkpHYW81eUFwWjYycUFRamI5ekc1UEZaUldleVZtUFoya0Z0TVRGb2VINW9aUGJ4akJkV0RxdlRxY0gxWmhHWjRwMA?oc=5
 
-- India brings Iron and Steel Sector under Carbon Credit Trading Scheme to accelerate decarbonisation of most emission intensive Industries - News On AIR
-  India brings Iron and Steel Sector under Carbon Credit Trading Scheme to accelerate decarbonisation of most emission
-  🔗 https://news.google.com/rss/articles/CBMi9gFBVV95cUxONWN6ZWpsTXhLVkRoSHE4Uk9mbWhoTnJUNHZWM1pLelNWb0wwcjZyMXAwTmhJUjc2WkFFM3JZSFZmeld1UTBRZE9wQ2JGOXEwdXlFWEczRVlHNlozaWlkVlFBRW15NUhwX3hvVFU0WGx5T3NqdGdTUEdkR1JPZjY1SkpzaThOR0FBZmg0SFZOVGZ6VFNlRHFzcUV5a1JNQm1ONFZIWXBlLU55V3ZFT0V4N3k2YVhVVTYxZHJCVU5hc0lqSnpiYlpVSXo0RHhRNE5lY0lXT3JkUHp4MkNGdGdCb2VGSW9UVGxHTlFzYjJPbnBqck9nN0E?oc=5
+- ‘Avoid unnecessary travel’: IMD snowfall forecast for next 3 days - The Indian Express
+  ‘Avoid unnecessary travel’: IMD
+  🔗 https://news.google.com/rss/articles/CBMisgFBVV95cUxQZlotbTMyT2JMcENhdTNMdmFTOUF0OEo1c3NVZnhyRjAyeEJrNVdyY0w2V2Nyb09MS0pVVVd6SlRaV0dmZUdzeTJlZ0RrUnRDR25rVmJFaFk0SWhKUDd4UFFaTTRsRHQ5TmFEQWpRYng1UDFVYjd4Y0c4Vm1jTUZBR0gySmlMVHhldGJCdTU5TUplZnJpZWVFcGxGOUpRek9OS0MzVmFHMlRjY1Bta21HUkdB?oc=5
 
 - Buy HDFC Bank; target of Rs 1,850: ICICI Securities
   ICICI Securities is bullish on HDFC Bank has recommended buy rating on the stock with a target price of Rs 1,850.
@@ -140,25 +240,13 @@
   Emkay Global Financial recommended reduce rating on Persistent Systems with a target price of Rs 3700.
   🔗 https://www.moneycontrol.com/news/recommendations/reduce-persistent-systems-targetrs-3700-emkay-global-financial_17531581.html
 
-- RBI to hire AI, cybersecurity and technology chiefs amid rising cyber threats to banks - Moneycontrol.com
-  RBI to hire AI, cybersecurity and technology chiefs amid rising
-  🔗 https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTTlkX3VpbDlSWTJhZzlxSy1VSnpaeVIySlFtTFlVWUVwV3hpMFlZTHhzVFJ4emdmTHFZSW9iTUVyRUFIal85LTc0cDlWczh0aEpUTzlkdzYtd21HcTluTXVOR0toQUZxZjZmMEZKYkltUVJ4Tmp0VlQ3Y04zNXdybU0tb05qNVoxaTVxUVBXdGZrVFc2UThsM0lqTXVDbHMtNzRNQnNxRW1QQWl6Zlg3MEtVOHFBblJhMmFoSUZnbnNMRzRXeTFwQVBoalBFdG90OVQ2UDFaU2MwOVRS0gHiAUFVX3lxTE0xWDVGQUpwWlpGMnROMFVQaU5sSHB4N0RMSmJHcXZmSVQ5NDlRbEdabkQ5YlNMcW1GZDZDdFJjZXdVRXZ0aUlRNkxrbnpSbWtoUTJhaVJacXNiMUprNjNCSlBpWW9xa0h2OS1iT3VaMGd2NkYyYkpfdVhrRHE5THNLVHRFUmo3U2xBQnJ0YllNU2pDUE9IQ2kxaTE3TWJqSFUtNmc2SkphRWcyM3lDWkJiN2pqeVhDdXluZmJnZUlWNlNGSXk3X1h2aldEb0FsOTdQTXlHYlhOdjNVdWN3TGtrb2c?oc=5
+- Theatres stare at another weak quarter, PVR Inox likely to report loss in Q4 due to dull content
+  PVR Inox#39;s performance in the March quarter will remain muted due to decline in ticket prices because of discounts. Big-budget movies not doing as per expectations including Fighter; and lower ad revenue as well as occupancy levels
+  🔗 https://www.moneycontrol.com/news/technology/theatres-stare-at-another-weak-quarter-pvr-inox-likely-to-report-lossq4-due-to-dull-content_17530321.html
 
-- Google says cutting-edge AI code stolen in Christmas hack - BBC
-  Google says cutting-edge AI code
-  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE03TXVwM3VPLVZpYkVoclRnNWxxMzlTVkIwdDEzRVNVZ2dqaGZfQXlsMzh6bEJHUWNuYU1BdEZ1UDFZZFMwMUcwN1c3TmR0QzhTQXhWa1JDNHdFX1E?oc=5
-
-- AI could upend cybersecurity; online world will 'never be the same again': Vaishnaw - The Pioneer
-  The Pioneer looks at how AI is changing the online world.
-  🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxOTU5vcTJLcFZZc3dFR2Rjc0RlR09RcTJKV1pvMFdWTHhOS2tfT1ZHZkZFZV93LXRNblFzMUllNFRPRFd2azhzVnRvVkhnOHNscnNYcktCY3B4X2hidWlhZTJFckxwZ2xNS3ZRR1hqbGhYdmlFQklDUTVtbTZTLVBxbnFjV0Y3Z0d1RFZXZ1oyS3J5aEdCVnR3UjZmZ3RWeUxSYmlSR25xSUNTbUFSWl9OWmRTclFNQdIBwwFBVV95cUxQZXRPSGhHNlRYcDZwbUxwU1pkQWxRbHV1YmhnekVkSzVsbEM4bVBwOFRHYW5CZjRrWlZxRjVBMVR4NERNZDZoUjFTbEtCMm9oMk12Z3lGS2E0M2tRZW0wT1NHZHdabjF2Yi1aM2g4eXdvTGFEZFA2Z1AwQUZma3hDc2VKME1pMlMyZFg4VTBkT2JfUkNoMjZqUS1WbVZqWVdsVmVZdVFucmFpNUhoNHgtS2duWk5yU2xKQzR6bUpWQ1BFdlE?oc=5
-
-- 'They invest in technology for profits; why not for user safety?' Vaishnaw says new law must come in 2027 - The New Indian Express
-  'They invest in technology for profits; why not for user safety?' Vaishnaw says new
-  🔗 https://news.google.com/rss/articles/CBMi5wFBVV95cUxNbFdhRHhkVzdiR1NKeF9PZlV1UXh6ajlPQ1N2SUFtc3k3UWFmRndLNzJUSUlRdUhBcnBQbGEtSDZ6azIwRE8yWnFJYlNqMkJiV3o2elhycWVPck9FNFR4enJDNk9oR2VfVTlsQVpUeGJDT3FCQ2hsSzJnU1VUUWJnTU8yMHZuc0dNYVBIOF9aRlRHTkg2V2hrZFVuZTZjaDRLMjhtRkhXZGFGOXUyTGtzZGgwRFNiM3ZLa0JKejNnWERIV1FkMHBpa1plTzZXYjdhaE9jMVo5ME5BdFJQdUlwU19OUlYyVXPSAfQBQVVfeXFMTWhIbDIwbmVPeWY4WnlLdFFHMlQxNHk5NTNSZnRNTWJROWZnWTVQLXNlZGg2WHZXWDVLWTBadHBXT2FvbzJFby1ZVnRYQnVxQ1FPRF9pSTNVQ2RaQ0NiRk1FN0N4OGRUQUQweDYzcWF3bHlfb1AybTVqZk9QXzkwVVN6MWlPZ0hVa1RoVlFjR2FPNTV3c0tJWW5nSElXbndmS2M4d1FQQm0yZEtXWjlpb3Z2MzN0WFVSN2hMbEVsM2lLXzIwT3NvdjBQb1pldGZCaVNWaGZNMC1SZ3hmRjlCNXBLSHR3NjlfWEoxbnNfVklrZ3JDUQ?oc=5
-
-- SCTIMST tops national ranking for translating research into technology - The Hindu
-  SCTIMST tops national ranking for
-  🔗 https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZHJPM0VOWFpTUjYtb2xQeHRuVm9FM1p1a2pXODRpeUVudzJxZjlseFRoX3ZVMUhZNE9FZFNmX1hMc0g0ZUo4MHMwTHNEZGx3NXJlNXN5TXpzSUM5cU5OalFrMlNNSnRUZGE2M19DVkFESzFTMWJNbWI4YURFNlNwcU9CVkR1WHVLNzNIVXpKdmlnSGNDb09OQnlLU0pnWElqeGhoN2dqaXdaY0VpZGRtbl9YcG1ub0k0U1RjYXFhdDZyQV9Na3E0N2M0LUdsOG83bFHSAdgBQVVfeXFMTVdNWG1Hd2NKT2NobE1oZHUyWG9WZjlxUGJpTlhCS3JOeVZBWmhoTllkSmZaWFNQRmVrckVzSUlRM1g2VzNYUmJ2c0l2cWdmZjBYbmxVWTJqM3RrdmYwRUZQVEpZWHNubFhocHlLcF9BVjNWaFNEV001eUNMeXJFcjJpdnRTT3IxT0NabHFBaXJyc1NzdGxXV25oalFrbnVMZDl5aGxCRV8wTWRNQXdGdUt6MEpXellpVFhaX21sUWVxTG9FS3AyOTJ3eGVPSnUxRDNZVmxMQWVR?oc=5
+- India travel trends: Search for spiritual destinations surges 97%, Delhi scores high in inquiries
+  People taking more than three trips per year has grown by 25 percent in 2023 as compared to 2019.
+  🔗 https://www.moneycontrol.com/news/technology/india-travel-trends-search-for-spiritual-destinations-surges-97-delhi-scores-highinquiries_17530161.html
 
 
-_Last updated: 2027-01-01 23:12:20 UTC_
+_Last updated: 2027-01-02 04:34:09 UTC_
