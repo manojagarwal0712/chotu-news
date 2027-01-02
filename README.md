@@ -1,84 +1,76 @@
 # 📰 Daily News Summaries
 
-- Iran war escalation: Air India, IndiGo warn of flight delays, cancellations
-  
-  🔗 https://indianexpress.com/article/india/iran-war-air-india-indigo-flight-delays-cancellations-passenger-advisory-11030223/
+- Indian national killed in Dubai after missile debris fall on building - The Hindu
+  Indian national killed in Dubai after missile debris fall on
+  🔗 https://news.google.com/rss/articles/CBMizgFBVV95cUxOOVZGenFOWTF1QU1YNk1OVnZWRkhtN1lISHBLVTNUV1Q0Sk5iZVRTUVZfT3BRS054SkZBYk1HTXJnQko3ZjBWUmRoUVo2dzlTUnFDT2xxakhycktBQ1dkX2lROVhyYU5tQW9aOThrMkhNZUI3T2FVTl9TZ1NTNUpHNDlPdjNIc0JOUUlYeFlqN3lTN0xKTHRtVkZTRFFKRjJFVXoyZHBYV3RTWl9Mcldsdm5CYXZ0ak9JN2tUaXBSSERXaGVRV3dGT0oxa3RVQdIB1AFBVV95cUxPaFNRenptT2t3X3F1NUtiNGVWU0pWR29fOE5MbUF0V1k3NkdxenhCRndYaFRxN2VXSUN2YVRxZHcySnYzR1FfdHFFSm9fdU5hSllzNkktMzMyT1BBOVF3NGZVQTVURDRtSm9kUmNuNnBZU1lBLWJxT2RrcjN5OTJXRUdITzBrUVdsN2RUZ2kyVUxiSy1OaXYyVlEtVHdvV1ZjVklFWHhXSHJ2UXlNOHdneXE4c3hLX1NWQmFLaXpfaDZHT0x4M3NPelJhY2FyZm5TUEttWQ?oc=5
 
-- Were avalanche barriers delayed in Gurez village? Dozens of deaths later, a probe
-  
-  🔗 https://indianexpress.com/article/india/were-avalanche-barriers-delayed-in-gurez-village-dozens-of-deaths-later-a-probe-11030000/
+- Indian national dies after air defence interception debris hits building in Dubai | India News - Hindustan Times
+  Indian national dies after air defence interception debris hits building in Dubai.
+  🔗 https://news.google.com/rss/articles/CBMi0gFBVV95cUxNR2xZS2YyUVJ6MDlGdkxUQVA4Q1JiZnRoYWl6Nkd6OWR2Qkx4dzRjbDVJcHlxWHA5d0VyclVtQVQteWlSR1RWbmJoUmNxZVFoblJYclUtMnppMEZLTU5uTF9xWkNzZ2g4N3Y5MVM3NG5oanNpZER0TGx4UFpGc0VoaW8zMlhTOERIcWFBbk83WXI0SlZQZ05vdTctSU0wVHdPWmZFYkUzVEU1YW1tVXdkQ3hESGVqVDg2ZnRZcjlVY1N1Mm1Ccnh0bG15cDFIMldRS0HSAdcBQVVfeXFMTlo0cUNaa2RXMExnV0w1LVUzN2lCb0lHeVBKc0hUMk5RNGd2LW9lTkhxNmVta0VnUmFWbWdUZWVHWmpfMVNGVHZkNDZCUzBmU1pyNzZNa3dZVEdpVVQxUU9SLU5yc2tXSkEybFJsLWdfZkU1R1FUZ3YzVDdFR3RtcVhieG9MYUZ2bVhZUzdPS2c3VC1NLXBzNmkxZmhiLXNKa29DVG9aV2pBR0EyQzRtNmFqcDc0QTcybWdDd19OSzJFQ1doVzJzdFlUQzctdmphbzBldTJLUUE?oc=5
 
-- ‘Avoid unnecessary travel’: IMD snowfall forecast for next 3 days
-  
-  🔗 https://indianexpress.com/article/india/avoid-unnecessary-travel-imd-snowfall-forecast-for-next-3-days-11030055/
+- Indian killed in Dubai by missile debris, another injured in Abu Dhabi - Rediff.com
+  Indian killed in Dubai by missile debris, another injured
+  🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxNSkU1bFRnLWZYQUtLbmtzZ3FnU190QS1BbGFaNzZCbUxOaXVPZXhlQnZsOU1nNzVuTS1HYzJwOF9nWnlGUHFacGtQcG5hZEtGNG9HRl92OWJNWVlPbUpkeHhmcXRPNXpidjhFSGxmczQwS2Y0T0RjQnJheW5pdmZBamQwOXUxSWRxUVoydURzUjBGclp6Qy14Z2RJcGN3Q0prNGJsR2huTVdhQ2xvdkRBN3FFY9IBtgFBVV95cUxQLUZGOE92S2xDQkV3bWptWVcxMG9nMks5dUZuMzJfSlVNb1oxZ3hKbm1aaS1YUFppUTFtcGpjR0gxTUJ1ZE5wXzMxNVoxMVVrMFlzWmpCX0JsUjJfZTBYekhZUXJ0d2pZOFFKZnhmbmxSck5NQzJzWjdFU3FjOXQtMTd4aFA2RjY0RHpDV24wdzJ5QjB3QmZpckdRZFpsc1FYUmdlSEx0T2ZNR0tOZTdCYUdwaE1yUQ?oc=5
 
-- Five cubs born at MP’s Kuno National Park, country’s cheetah population rises to 68
-  
-  🔗 https://indianexpress.com/article/india/five-cubs-born-at-mps-kuno-national-park-countrys-cheetah-population-rises-to-68-11030057/
+- India To Get Its Own Mobile Phone Brand In 2027, 5 Firms Begin Chip Production, Says Ashwini Vaishnaw - NDTV
+  India To Get Its Own Mobile Phone Brand In 2027, 5 Firms Begin
+  🔗 https://news.google.com/rss/articles/CBMiugFBVV95cUxNREhTUlRDbVFXWjJ6NGM1NmprQ01KdzBEdjY2RlptT2swYkFiQ3hPbXJ2aHZZMVNYZ3pod2Y0ZlpnWkp1ZWFSZ2xleXQ2NGxBTDR1NVNfdGUzakdySV9mTkx1dkFPQUEwREc3V241TnhSUlJRUzlYSTExdmpGWG5Bd1dINUtMMGVMWV9fb1UxX09TbWNfdE5IVDg3QUh1VWZyYlNrWExKWTFpM3A5MkdfZk8yOFNlbnM0d0HSAcIBQVVfeXFMTkVjendOODNHTE1aWDVDdVQtaWdlWXRUelZGYy1GaF9KbUJNTUtHSVpGSTVqbFVTcnFzeVhEWFZ1VUZNY09PMFkyWC1EQWxYOWNDWU1ZWkVoOFgwbWVVTmt5cnREb0dhY2paMzFpNWtMMGg4Ul9EeERzMF9wZDRMUHd6S1ZjTEU5azlYUU9VOEE2ZnpLbEJLQTJWanZoRmdqTE1RMTZmcVlRZGdrcFBIVmdjRzBXUDRCTGhod1FEMU9yNWc?oc=5
 
-- Govt notifies simplified regulatory framework to enhance ‘ease of doing business’ in TV, radio-broadcasting sector
-  
-  🔗 https://indianexpress.com/article/india/govt-notifies-simplified-regulatory-framework-to-enhance-ease-of-doing-business-in-tv-radio-broadcasting-sector-11030059/
+- India’s first LED dome planetarium in Mysuru to open to public on January 3 - The Hindu
+  India’s first LED dome planetarium in Mysuru
+  🔗 https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQmJteVpiR3pnQ2hQMVIxd2ZpRlRCdnRmaEhGaEk3LWtQUVNaSFktd0VlMndDalB2LXBobktQZ2FLRXFSNGhyWVZ4SUtrM2hFS09la1lFYmdVUDY2Zzl3ZXg0alFMenVLMFI4cUt6M1hIYU53UXJLMW9qVGRvd1ZPZjJIclFyOEs4NzE2STBzV3JoSF9VY2JNU1B2ZS1kY1lzSnplM1RCVXRRdU40VFFodUxHY25zVjJSVGhIQVlBZEZtUl85QWtRUXpCUXBrQmN1dmhBb3FRbHMzQVXSAeIBQVVfeXFMUEhjalRCWFpVOEdoRjRUSTVBd1doeTlmdjVEUmthSmNyQjBmTjE2eEt6UXd1NUxCYjJjRU1vUk1UZ1h2dXM5NmZNSV9LQnI5UlJWdEs0RmNDMFNLRHRmRGVvZE8yV04xV0EweDh4T1JySlRiQlBOaUtXS0dybHV4LWI3cEdVVWZfQ2xRUTA4Q1hwWF9SWFBZUmZxbS11RVBmYXgtQ0lHeXJXam42U1BfbXZiUloxc1NHT2c4VVZsbkZIYWVJUjJEcmtuR25ZQTl4cC1tVmdRLWZ5RzctWVI2WlFidw?oc=5
 
-- Anthropic to audit data practices, vendor ties after privacy incidents
-  
-  🔗 https://indianexpress.com/article/technology/artificial-intelligence/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents-11030125/
+- Air India  ₹7.72 crore payroll fraud: What is the case against two ex-employees and their spouses?
+  Both accused staffers had already resigned within days of each other, citing “
+  🔗 https://www.livemint.com/companies/news/air-india-7-72-crore-payroll-fraud-what-is-the-case-against-two-ex-employees-and-their-spouses-11798892987843.html
 
-- Which cryptographic algorithms could advanced AI crack first? US agency flags key risks
-  
-  🔗 https://indianexpress.com/article/technology/tech-news-technology/us-nsa-cryptographic-algorithms-at-risk-future-ai-11028606/
+- Do you know Tata Group owns a stake in Zara through Trent? Check shareholding pattern
+  Tata Group's retail company, Trent Ltd, owns a stake in Zara. Trent has an association with Inditex. Zara India has a total of
+  🔗 https://www.livemint.com/companies/do-you-know-tata-group-owns-a-stake-in-zara-through-trent-check-shareholding-pattern-11798884872592.html
 
-- What Makes a Smartphone Processor Matter? Understanding the Technology Behind the POCO C85x 5G
-  
-  🔗 https://indianexpress.com/article/technology/sponsored/what-makes-a-smartphone-processor-matter-understanding-the-technology-behind-the-poco-c85x-5g-11028505/
+- Harrods to Start Removing Fayed Sculptures From London Store
+  Harrods is set to begin dismantling its Egyptian-themed escalators and sculptures. Some of the most prominent reminders of disgr
+  🔗 https://www.livemint.com/companies/harrods-to-start-removing-fayed-sculptures-from-london-store-11798882105542.html
 
-- Google and Anthropic targeted in cyber attacks: Why AI model weights, other IP are at risk
-  
-  🔗 https://indianexpress.com/article/technology/artificial-intelligence/google-gemini-4-breach-anthropic-cyberattack-ai-espionage-11028178/
+- Tata Sons listing: RBI governor Sanjay Malhotra says ‘5 years is enough’ as Tata Trusts oppose IPO | What happens next?
+  RBI Governor Sanjay Malhotra defended the mandatory listing requirement for upper
+  🔗 https://www.livemint.com/companies/news/tata-sons-listing-rbi-governor-sanjay-malhotra-says-5-years-is-enough-as-tata-trusts-oppose-ipo-what-happens-next-11798875378506.html
 
-- Judge rejects Google, Meta, TikTok bid to block California youth social media law
-  
-  🔗 https://indianexpress.com/article/technology/tech-news-technology/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law-11027888/
+- Air India CEO Tewolde Gebremariam admits ‘much to accomplish’ on customer experience | What you can expect in 2027
+  Air India says it has more work to do to improve customer experience. Air India says
+  🔗 https://www.livemint.com/companies/people/air-india-ceo-tewolde-gebremariam-admits-much-to-accomplish-on-customer-experience-what-you-can-expect-in-2027-11798872849190.html
 
-- BYD logs weakest sales growth in 6 years as China EV price war intensifies, overseas expansion slows
-   BYD’s global sales rose just a little in 2026, reaching
-  🔗 https://www.livemint.com/companies/news/byd-logs-weakest-sales-growth-in-6-years-as-china-ev-price-war-intensifies-overseas-expansion-slows-11798858131955.html
+- Stocks to buy next week with up to 17% upside potential - Milky Mist, Urban Co, Bajaj Auto | Check target, stop loss
+  Indian markets ended largely flat on the first trading day of 2027. Nifty down 0.14% and Sensex losing 94 points. Analyst Vishnu Kant Upadhyay recommended Milky Mist, Urban
+  🔗 https://www.livemint.com/market/stock-market-news/stocks-to-buy-next-week-with-up-to-17-upside-potential-milky-mist-urban-co-bajaj-auto-check-target-stop-loss-11798882592353.html
 
-- Mumbai brothers eye  ₹1,000 crore revenue, IPO by expanding their fashion business that has stayed profitable every year
-  Brothers Amar and Raghav Pawar founded Mumbai-
-  🔗 https://www.livemint.com/companies/mumbai-brothers-eye-1-000-crore-revenue-ipo-by-expanding-their-fashion-business-that-has-stayed-profitable-every-year-11798859103169.html
+- Honasa nearly doubles; Lenskart, Meesho, Nykaa gain up to 64%: What’s next for new-age stocks in 2027? Jefferies decodes
+  Jefferies expects India’s new-age internet companies to see more moderate returns in 2027 after a strong 2026 rally. Profitability and execution will increasingly distinguish
+  🔗 https://www.livemint.com/market/stock-market-news/honasa-nearly-doubles-lenskart-meesho-nykaa-gain-up-to-64-what-s-next-for-new-age-stocks-in-2027-jefferies-decodes-11798888550175.html
 
-- Cash-strapped SpiceJet delays June quarterly results to January 30 amid mounting challenges
-  SpiceJet has pushed its June quarter results deadline to January 30, 2027. The delay comes amid mounting financial woes, flight cancellations and
-  🔗 https://www.livemint.com/companies/news/cashstrapped-spicejet-delays-june-quarterly-results-to-january-30-amid-mounting-challenges-11798856723186.html
+- Nifty prediction for Monday: Experts see bearish trend continuing, flag downside risk to 24,300
+  Experts said that Nifty trend remains bearish and that 25,000 is a crucial support level. Nifty's 20 DMA range of 25,450–25,500 is a strong resistance
+  🔗 https://www.livemint.com/market/stock-market-news/nifty-prediction-for-monday-experts-see-bearish-trend-continuing-flag-downside-risk-to-24300-11798890848009.html
 
-- Cupid says FY27 revenue could exceed  ₹880 crore guidance, PAT to beat  ₹275 crore target
-  Cupid shares fell as much as 26% after the stock joined India’s derivatives market. The decline followed a roughly 126-
-  🔗 https://www.livemint.com/companies/news/cupid-says-fy27-revenue-could-exceed-880-crore-guidance-pat-to-beat-275-crore-target-11798851944549.html
+- US-Iran war, Dubai strikes rattle oil markets: Will higher crude prices hurt OMC stocks? What do experts say?
+  Rising crude prices amid escalating US-Iran tensions could pressure IOC, BPCL and HPCL. The impact will depend on supply disruptions, rupee movements
+  🔗 https://www.livemint.com/market/stock-market-news/usiran-war-dubai-strikes-rattle-oil-markets-will-higher-crude-prices-hurt-omc-stocks-what-do-experts-say-11798883432338.html
 
-- Adani bets  ₹2.5 lakh cr on nuclear energy, commits $100 bn to AI data centres in 5-pronged expansion: Details here
-  Adani Group Chairman Gautam Adani outlined an ambitious expansion into five strategic sectors. Adani Group
-  🔗 https://www.livemint.com/companies/news/adani-bets-rs-2-5-lakh-cr-on-nuclear-energy-commits-100-bn-to-ai-data-centres-in-5-pronged-expansion-details-here-11798852253577.html
+- Merger news: Yes Bank important meeting on this date; SMBC merger, capital infusion on agenda - Info for shareholders
+  Yes Bank will hold an extraordinary general meeting on January 23, 2027. Shareholders eligible to vote can do so remotely from January 20 to 22 or at the meeting.
+  🔗 https://www.livemint.com/market/stock-market-news/merger-news-yes-bank-important-meeting-on-this-date-smbc-merger-capital-infusion-on-agenda-info-for-shareholders-11798887858430.html
 
-- Bitcoin’s 2027 comeback: What could revive crypto markets after a bruising year | Experts flag 3 triggers to watch for
-  Crypto’s 2027 recovery may depend on interest-rate expectations, Bitcoin regaining key price thresholds, and credible upgrades to counter quantum and
-  🔗 https://www.livemint.com/market/cryptocurrency/bitcoins-2027-comeback-what-could-revive-crypto-markets-after-a-bruising-year-experts-flag-3-triggers-to-watch-for-11798860746958.html
+- Suryoday Small Finance Bank suspends internet banking after cybersecurity incident; says no impact on customer accounts
+  Internet banking services have been suspended as a precautionary step. A detailed assessment is underway and remedial
+  🔗 https://www.livemint.com/technology/suryoday-small-finance-bank-suspends-internet-banking-after-cybersecurity-incident-says-no-impact-on-customer-accounts-11798887982795.html
 
-- Urban Co, Eternal shares: Top 2 stocks to buy on Mon; check expected returns, stop loss, target price by Chandan Taparia
-  Nifty 50, Sensex edged lower as Brent crude jumped 7% above $90 a barrel amid heightened Iran war tensions. Analyst Chandan Taparia recommended Urban Company and Eternal, with targets of
-  🔗 https://www.livemint.com/market/stock-market-news/urban-co-eternal-shares-top-2-stocks-to-buy-on-mon-check-expected-returns-stop-loss-target-price-by-chandan-taparia-11798860709607.html
+- From Xiaomi 18 Pro to Redmi’s special edition Note 17: Here’s a list of smartphones expected to launch next week
+  The first week of January will see several smartphone launches in India. From the Redmi Note 17 Aura Edition and OPPO Reno 17 series to premium devices such as the iQOO 16 and
+  🔗 https://www.livemint.com/technology/tech-news/from-xiaomi-18-pro-to-redmi-s-special-edition-note-17-here-s-a-list-of-smartphones-expected-to-launch-next-week-11798879833258.html
 
-- Bitcoin Stalls Below $50,000 as Geopolitical Tensions Escalate
-  Bitcoin drops below $50,000 on Monday after US airstrike on military sites in Cuba.
-  🔗 https://www.livemint.com/market/bitcoin-stalls-below-50-000-as-geopolitical-tensions-escalate-11798858351525.html
-
-- The Iran war reignites. Markets face a rocky start to 2027.
-  Investors have already begun pricing in the
-  🔗 https://www.livemint.com/market/stock-market-news/the-iran-war-reignites-markets-face-a-rocky-start-to-2027-11798855097578.html
-
-- Five defence stocks to watch ahead of Budget 2027
-  Last year, defence stocks fell across the board as the Budget delivered a smaller-than-expected increase in spending. What will this year bring?
-  🔗 https://www.livemint.com/market/stock-market-news/defence-stocks-india-defence-stocks-budget-2027-11798806985236.html
+- We would have 10 solutions ready if Twitter pulls out of India: Union IT Minister
+  Even if a major foreign social media platform like Twitter were to shut down operations in the country, India holds the capacity to immediately develop at least 10 new alternatives.
+  🔗 https://www.livemint.com/technology/we-would-have-10-solutions-ready-if-twitter-pulls-out-of-india-union-it-minister-11798870872718.html
 
 - AI-driven cyber threats, DPDP compliance deadline to accelerate Indias cybersecurity spending in 2027
   Rising artificial intelligence-driven cyber threats and the approaching May 2027 deadline for compliance with India's data protection rules are expected to accelerate cybersecurity spending.
@@ -88,77 +80,29 @@
   RBI starts hiring chiefs for AI
   🔗 https://www.livemint.com/technology/amid-cyber-threats-rbi-starts-hiring-chiefs-for-ai-tech-information-security-11798814639399.html
 
-- WhatsApp rolls out SIM binding on Android and iPhone: Why is India enforcing it and how does it work?
-  The government has introduced the measure to curb the misuse of messaging services.
-  🔗 https://www.livemint.com/technology/whatsapp-rolls-out-sim-binding-on-android-and-iphone-why-is-india-enforcing-it-and-how-does-it-work-11798807274011.html
+- Concurrent Gainers: 9 stocks that gain for 5 days in a row
+  Nine BSE 500 stocks advanced in each of the five trading sessions between December 24 and January 1. Emami
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-9-stocks-that-gain-for-5-days-in-a-row/slideshow/137244292.cms
 
-- Use MS Office on a Mac? Microsoft sets January 31 deadline to update AutoUpdate: What you need to know
-  Microsoft has set a January 31 deadline for Mac users to update Microsoft AutoUpdate to version 4.87 or later. Older versions may fail to install future updates after Apple's February
-  🔗 https://www.livemint.com/technology/use-ms-office-on-a-mac-microsoft-sets-january-31-deadline-to-update-autoupdate-what-you-need-to-know-11798804527300.html
+- Binance Wallet suspends crypto relay services after security incident
+  Relay Protocol has paused operations across blockchains. Binance Wallet suspended its route and blacklisted Relay's contracts. Relay has not confirmed when services will resume.
+  🔗 https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/binance-wallet-suspends-crypto-relay-services-after-security-incident/articleshow/137242652.cms
 
-- CERT-In flags critical Adobe Photoshop flaws and Windows security bug, warns of data theft and hacker attacks
-  CERT-In has flagged critical vulnerabilities in Adobe Photoshop, Experience Manager and DNG SDK. Microsoft Windows SMB
-  🔗 https://www.livemint.com/technology/tech-news/certin-flags-critical-adobe-photoshop-flaws-and-windows-security-bug-warns-of-data-theft-and-hacker-attacks-11798799425404.html
+- Beyond the Nifty: 10 numbers that tell India's stock market story
+  India's stock market crossed Rs 500 lakh crore in market capitalisation in 2026. Here are 10 numbers capturing the market's
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/beyond-the-nifty-10-numbers-that-tell-indias-stock-market-story/slideshow/137242451.cms
 
-- Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6% - CNBC
-  Stocks end 2026 on 4-day losing streak, cutting S
-  🔗 https://news.google.com/rss/articles/CBMid0FVX3lxTE8wVEFBeTRRTjBtc0dGbE41VVBQM1JGUWFNTGVScmNyQ3hnTlZPclA5TmpGSzVCQi1Ub0JQMldCZEVuMVBMUkh1WjA2UUpTNDhYRGxxYjVDWXZ1Z0VBVjdTSk5pbmpzRVpDelFOdlJwQ0x4cjF3VkdF0gF8QVVfeXFMT0c5ajZKYWhLR2NZN0xvaG9uZ1V3ZnBrdkhDOTFLaWp5UDU4STdzcmJTcDJvbXM4M2hkT2Z2TUFFUVlYS1ZhNUtJTVBwRldXN2VndlNhNTBMTmhySXVRWExDVGREVmpBR1hQWjZuWFVQUFZjRExMYkFpUHh4dw?oc=5
+- Groww, MCX and Lenskart among 7 midcap stocks to gain over 60% in 2026. Check details
+  Seven midcap stocks delivered gains of nearly 60% or more in 2026. Laurus Labs with a 142.
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/groww-mcx-and-lenskart-among-7-midcap-stocks-to-gain-over-60-in-2026-check-details/slideshow/137241873.cms
 
-- Stock Market News, Dec. 31, 2026: Oil, Treasury Yields Jump on Prospect of Attack on Iran - WSJ
-  The WSJ looks at the potential impact of an attack on Iran.
-  🔗 https://news.google.com/rss/articles/CBMihwFBVV95cUxNcUFaeWkzNHh1cHlpOXFOb2RNMVJBU0xWRmpXeVlOY0FZdXVMQ2ZwYlJzc1lIMkhLZEFxR2tKNDFqZTlOYjRKR3htNXpmam4xenFqVHhjN3dnV2lTaHgwamN5UC1PQmpGTkVfRU4zNGlhMTNVQkh2WFJOOE1sTnpxQTRDdFZIVVE?oc=5
+- BSE, Groww poised to benefit from stronger volumes, MTF expansion and retail participation: Siddhartha Khemka
+  Motilal Oswal sees stronger earnings prospects for BSE and Groww. Motilal
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/bse-groww-poised-to-benefit-from-stronger-volumes-mtf-expansion-and-retail-participation-siddhartha-khemka/articleshow/137241329.cms
 
-- Stock market today: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump - Yahoo Finance
-  Yahoo Finance: Dow, S&amp;P 500, Nas
-  🔗 https://news.google.com/rss/articles/CBMi4AFBVV95cUxOOFFncjJ5U2JfaGlOaFYtcGhXZzNfRmdWWHVacm9WMU9mVVo3eXA1SW1sNHd1NWo3c0prRnlGN3NmbS10YTJ1c1J3cThzMG9MOHhpUWpXM3RxVnVCemxZQWhDNm9FVGF4NDRUUmVhTTdYUVhMaXROVjlvZWJxM0RaUU5KVjZ3UHo0VmJ4T2Nhb3ZiSUxlRUJqN2JvZFlIM0stNE9jWmE5TjExS3pYRmNGOC1JUlVtb0NtQk15RkQ2NXdESlUtNXZqcWdQcGR6cFNXX3E5dVdzcXBMeGl0bTZGQQ?oc=5
-
-- US and Israel launch major new round of strikes on Iran, raising prospect of renewed market disruption - Yahoo Finance
-  Yahoo Finance reports that the U.S. and Israel have launched new strikes
-  🔗 https://news.google.com/rss/articles/CBMi7wFBVV95cUxNb3MyUkF3M1ptbmx5WVpDXzZlcVU0LWNFZEJXd0hKUlpaQWtPbHRzcTVDRnlZSnNqUGZtbGZJLV83SDFZQURJV09BQkl4MVFIWkZnWmF1Z3BVajRNajNkc1llM0VNX0pZNURvbjhSUVNfenI2RjEzTmFtdWk4LVRSTk9Wb21IOExSa2xob1otaUVkSU5Nc1pIMUdnV0p4S19oVHUtaVRha2tLLUhOS2ZfX0tMMmxHUGZ4bEUwY2hkUUVnRXJPNGp6d2lsdktFY0hXWHowRU01a3NzZ2VxZ05RZ0lNLWpJMFY5NWw0RlJESQ?oc=5
-
-- Sensex today | Stock Market Highlights: Markets end first trading session of 2027 on bearish note - BusinessLine
-  Sensex today | Stock Market Highlights: Markets end first trading session of
-  🔗 https://news.google.com/rss/articles/CBMixAFBVV95cUxPZWF0V2g5VDlES3MybC0yWnh3ODJPR3p1R2FCZFVIUjZwQ2dFSFRiUF9NaGZxbXhUMFJWVm1RdFpua0VyLW5UQnZfamxjMUE1cTMxbWVtbmVBbWRzQUVjZTJPM1Y3Q0k0bFZmenE0Y0FNRmFaVC13dVJERmp4SUNRT3ZaYjViSjhQcVdIUEhneTZkRHdNVkoxQ3JoSm1SNjFOT1kzWjBWZGV0ZmlqNDgzU19CUFJWdk1UeVZ1Y3pRd01ibGNT0gHLAUFVX3lxTE4zZ2g0aFZlU1B4VjN6OFJTNjRPQWN2UXpoUERpYWo5Vm1Pc3dQLTBrVDZpRUlXd0dPQjZTbkNnWFkyWmRENVNSSm1Id2RoV3BBMHY4Q3VJLTl0ODZ2UGtKeDliMUlOYlJWZDBKVjM5N3paUmtDd0dRLWN0aF9JUmxkOHVxVkxFMDg0b0tTblZLbi1obHBWa19QU1FEbHlPMlFVS2tiUzBCTUJWRENqRXZweXNWbUM4eEVtSUJ3aFVlMlhpY2U1eE14Vk5n?oc=5
-
-- Sebi clears Rs 1,500-cr IPOs of Royal Chain, Shreejikrupa Project
-  Sebi approved IPO plans for Royal Chain and Shreejikrupa Project, together seeking Rs 1,500 crore. Royal Chain will raise Rs 850 crore in fresh capital and Rs 150 crore through an offer for sale. Sh
-  🔗 https://economictimes.indiatimes.com/markets/ipos/fpos/sebi-clears-rs-1500-cr-ipos-of-royal-chain-shreejikrupa-project/articleshow/137228060.cms
-
-- Wall Street's 2026 report card: Fourth straight year of gains, but a rocky finish
-  Wall Street's major indices posted a fourth straight year of gains in 2026. But ended the year on
-  🔗 https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/wall-streets-2026-report-card-fourth-straight-year-of-gains-but-a-rocky-finish/slideshow/137226460.cms
-
-- How Nifty, Sensex and 12 other major global indices performed in 2026
-  Taiwan, South Korea and Japan led gains in 2026. Indian, Chinese and Hong Kong indices declined.
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/how-nifty-sensex-and-12-other-indices-performed-in-2026/slideshow/137226273.cms
-
-- US Treasury selloff drags India bonds to 2-month low
-  The benchmark 2036 yield climbed to 7.3418%, a two-month high, from Thursday’s 7.3040% close. Brent gained 3.8% to $91.30 a barrel, reviving inflation
-  🔗 https://economictimes.indiatimes.com/markets/bonds/us-treasury-selloff-drags-india-bonds-to-2-month-low/articleshow/137224571.cms
-
-- Eternal among 5 stocks hitting 52-week low; slipped up to 11% in a month
-  Five BSE 200 stocks, including Eternal, Eicher Motors and Meesho, hit fresh
-  🔗 https://economictimes.indiatimes.com/markets/stocks/news/eternal-among-5-stocks-hitting-52-week-low-slipped-up-to-11-in-a-month/slideshow/137224171.cms
-
-- India Ends Boarding Pass Stamping At Immigration: What Changes For Flyers? - NDTV
-  India Ends Boarding Pass Stamping At Immigration
-  🔗 https://news.google.com/rss/articles/CBMirgFBVV95cUxNRGttNFV5Qy1LZTJtVDRyR0lsdTlPRDJkN1BUOUtUNXRpV2VwampUaE1wR0tqVThFOU1KeTRRdU8xWTFXeExSemlJY0g3azNyelBudGJLRzk3MFl3ODNmSnhkVHQ1RWNYcmVKRlZDMU9iT3U0c1JoMGtERWlLRVBnaGpTbkJNRVNNX0FLMUVsVkNBTTFLMm02TURtbFBzemNWZzNZX2lEUGtGLWwtbWfSAbYBQVVfeXFMT1R3Sk1aQ2RxcEN0eU5MZmJ0d3R1a2gxMV9NUURWLWoxb1BURXBmV09xRE16b1d0V190ekxYY3llZC1SWlJJaGViNHN1eUlmaUwxMEx5a1BxRkRjRVZCSU45Z3pqRWhES2I0cEhmdWc2cFRuM0VFNm10Y3hHd3RsOFRiR2lPeS1aekJqUzZteDV6N2M5clYwVC1LUWdCRE02REZnMkhpTWctbVowek5jaGZiU3p1SWc?oc=5
-
-- Preview 2027: India’s foreign policy navigates turbulence on multiple fronts | India News - Hindustan Times
-  India's foreign policy navigates turbulence on multiple fronts.
-  🔗 https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOGlYWWRCMWFtWDBDekRBcVo5SGhLUndnZVdqQzFIU0E2NjNGdGp6b0hKZEgzS21XRUU4RnRUNUhQUDVIUWVjQTdsaGU3bW8tOE9ldE82MklzZ0xVYW9SdndiM192el83czZxdzNTMTY2ZERoZ3ZJODFULUdGUzBOTjE0VDZpNFpSWHMySmtzVFBKYXozUnlpZ0ViU3k5VXQyNjlKcXNXZDRKblNqLUJXNGxKckIxdDJUbV80ejVoYmhFQ0lnN1RWVTJvbDBENkE0b0lId9IB2gFBVV95cUxQXzN4T29tYXc1dG41WGNBNTdGWnh4T1hMTVBvT2IxbHNSMHB2aEVhdEdhdDViQUxwLVVlNzBlOTlqQ3duVkpIMXE4WGdiVTVPVm04dC1ZZmRTVldUZERvcnI2TkY1d25zbnpHS3R4X1R5YTd5TjBjMU5pQzZWQ2dyelk5SkFaSHBlSlpoMFVSanVuM0hBdktvQi0zTkJDbTVzMjZPbkhSZDRqVHBsNEl2Unhnek83YUE5TzUydXhQX0w3RVY5R1FrTnVyQVNYS0xHQjVsV3dSV016Zw?oc=5
-
-- Trump lists India-US trade deal among achievements in 2026 - BusinessLine
-  &nbsp; &nbsp
-  🔗 https://news.google.com/rss/articles/CBMivAFBVV95cUxQZzFQd01PTnEyUFZ1dTc4SmxYakNmbmZqbXBkMllvUUNrX0Y4Rm5DSEh0d2FscHhBRHhxako0R1lKb0tUWEIyQjhXNGFodXJYeENtUmxsdG1ybnZXa1FyY3RNczJ2NlJTTkRvUGlGTHpxSlZpcHhoNWVNR0hDTG5jTE9NTGhpWlNXTlFENEpXY0lmTzdseDN4MjFmUG1VQXBGZkV4b1VDVDNHTW95NTB0aldNQlpsVUhzaDhTMtIBwwFBVV95cUxPbzBYcENmMi0tVXkxUzNSUXpUUHVkYm1nRFE4aldhN2pudm0yRTRVSThVakVBcjUzdXB4bWcyMnVNZjBNa2FRcUtSS0pfNko1OTJPNS0xMFVfSFZ3RzhEUjdRakx2VXA5OHBtX1VQeDBqNEJ5dGZNSDNNSnRHU2k5dm1iUGY3bHJzZjhZeHhpQjNTWGpDSW9xMDd3TklzLVdsVEhkQXFXSjlCaFZyR29sb3J2MHlHX1BlY3JIc1c0LUtUbDg?oc=5
-
-- J&K Minister Admits To "Lapse" After Gurez Villagers' Warning Video Resurfaces - NDTV
-  " target="_blank">J&amp
-  🔗 https://news.google.com/rss/articles/CBMi6wFBVV95cUxPaTlVTG9JY1FMZ2xJN25salVFMHNtZ3Q1RlFPUGZDd2dST3piV1d6UG80eUFydmJnUWF1U0Rac2pmYndPYjdKYTJHQnRoY1FfNWxGVTV3cjhsQkpyclR6UHR2NllQREE2ajJkblR5OF9tV0VCa18xTFVWMms1Mk4yQjlpXzB3M2xyWVNkZDhKNjVKeVdJMTNoMW1qQks5bGVmUElGWlAwSFlDZzhnQlMzV3U5X3BDTkNacHdGaG02OVh2VWJlWEg0MFQxWjdtZlljOXppYm15QjY1b0UxT0doTUIwVjNzNGYxMk9v0gHzAUFVX3lxTE90UmxCdHhoWWNlRHJIUnVRWVRJcWJ2eTJ0YTlfd2V0ME45eWlPUnlNVjROY3JQQ0taeEpuU1Ixd3pYa3FKaEdXLXBhQ2czbFRneWxGUFNiaUgybktiRXk5MUhMYnhTUjloekdyR2h5Tk45SmxzeVpnTHJISEhEbFdVbnRyOTF0b0pfRzIxQlpzeDN5WXd3dTBFZnBJM3hEMGJDcnllTjBFM1dGbzVsZURsbkpHYW81eUFwWjYycUFRamI5ekc1UEZaUldleVZtUFoya0Z0TVRGb2VINW9aUGJ4akJkV0RxdlRxY0gxWmhHWjRwMA?oc=5
-
-- ‘Avoid unnecessary travel’: IMD snowfall forecast for next 3 days - The Indian Express
-  ‘Avoid unnecessary travel’: IMD
-  🔗 https://news.google.com/rss/articles/CBMisgFBVV95cUxQZlotbTMyT2JMcENhdTNMdmFTOUF0OEo1c3NVZnhyRjAyeEJrNVdyY0w2V2Nyb09MS0pVVVd6SlRaV0dmZUdzeTJlZ0RrUnRDR25rVmJFaFk0SWhKUDd4UFFaTTRsRHQ5TmFEQWpRYng1UDFVYjd4Y0c4Vm1jTUZBR0gySmlMVHhldGJCdTU5TUplZnJpZWVFcGxGOUpRek9OS0MzVmFHMlRjY1Bta21HUkdB?oc=5
+- Edtech’s Tumble Continues: Funding Falls 39% YoY In 2026 To $91 Mn
+  Indian edtech startups missed the broader funding recovery in 2026, raising $91.1 Mn, down 39% from $149.5 Mn in 2025.
+  🔗 https://inc42.com/buzz/edtechs-tumble-continues-funding-falls-39-yoy-in-2026-to-91-mn/
 
 - From UNMANND To Drivers4Me — Indian Startups Raised About $12.1 Mn This Week
   With the onset of the New Year and festive celebrations, the funding flow remained subdued.
@@ -176,49 +120,45 @@
   SaaS Funding Slumps 60% YoY To $520 Mn In 2026. According to Inc42’s Annual Indian Tech &#38; Startup Trends Report.
   🔗 https://inc42.com/buzz/saas-funding-slumps-60-yoy-to-520-mn-in-2026/
 
-- From 3one4 To Antler: Who Backed The Most Startups In 2026
-  India’s startup funding reached a four-year high of $11.1 Bn in 2026.
-  🔗 https://inc42.com/buzz/from-3one4-to-antler-who-backed-the-most-startups-in-2026/
+- Indian national killed in Dubai after missile debris fall on building - The Hindu
+  Indian national killed in Dubai after missile debris fall on
+  🔗 https://news.google.com/rss/articles/CBMizgFBVV95cUxOOVZGenFOWTF1QU1YNk1OVnZWRkhtN1lISHBLVTNUV1Q0Sk5iZVRTUVZfT3BRS054SkZBYk1HTXJnQko3ZjBWUmRoUVo2dzlTUnFDT2xxakhycktBQ1dkX2lROVhyYU5tQW9aOThrMkhNZUI3T2FVTl9TZ1NTNUpHNDlPdjNIc0JOUUlYeFlqN3lTN0xKTHRtVkZTRFFKRjJFVXoyZHBYV3RTWl9Mcldsdm5CYXZ0ak9JN2tUaXBSSERXaGVRV3dGT0oxa3RVQdIB1AFBVV95cUxPaFNRenptT2t3X3F1NUtiNGVWU0pWR29fOE5MbUF0V1k3NkdxenhCRndYaFRxN2VXSUN2YVRxZHcySnYzR1FfdHFFSm9fdU5hSllzNkktMzMyT1BBOVF3NGZVQTVURDRtSm9kUmNuNnBZU1lBLWJxT2RrcjN5OTJXRUdITzBrUVdsN2RUZ2kyVUxiSy1OaXYyVlEtVHdvV1ZjVklFWHhXSHJ2UXlNOHdneXE4c3hLX1NWQmFLaXpfaDZHT0x4M3NPelJhY2FyZm5TUEttWQ?oc=5
 
-- India Ends Boarding Pass Stamping At Immigration: What Changes For Flyers? - NDTV
-  India Ends Boarding Pass Stamping At Immigration
-  🔗 https://news.google.com/rss/articles/CBMirgFBVV95cUxNRGttNFV5Qy1LZTJtVDRyR0lsdTlPRDJkN1BUOUtUNXRpV2VwampUaE1wR0tqVThFOU1KeTRRdU8xWTFXeExSemlJY0g3azNyelBudGJLRzk3MFl3ODNmSnhkVHQ1RWNYcmVKRlZDMU9iT3U0c1JoMGtERWlLRVBnaGpTbkJNRVNNX0FLMUVsVkNBTTFLMm02TURtbFBzemNWZzNZX2lEUGtGLWwtbWfSAbYBQVVfeXFMT1R3Sk1aQ2RxcEN0eU5MZmJ0d3R1a2gxMV9NUURWLWoxb1BURXBmV09xRE16b1d0V190ekxYY3llZC1SWlJJaGViNHN1eUlmaUwxMEx5a1BxRkRjRVZCSU45Z3pqRWhES2I0cEhmdWc2cFRuM0VFNm10Y3hHd3RsOFRiR2lPeS1aekJqUzZteDV6N2M5clYwVC1LUWdCRE02REZnMkhpTWctbVowek5jaGZiU3p1SWc?oc=5
+- Indian national dies after air defence interception debris hits building in Dubai | India News - Hindustan Times
+  Indian national dies after air defence interception debris hits building in Dubai.
+  🔗 https://news.google.com/rss/articles/CBMi0gFBVV95cUxNR2xZS2YyUVJ6MDlGdkxUQVA4Q1JiZnRoYWl6Nkd6OWR2Qkx4dzRjbDVJcHlxWHA5d0VyclVtQVQteWlSR1RWbmJoUmNxZVFoblJYclUtMnppMEZLTU5uTF9xWkNzZ2g4N3Y5MVM3NG5oanNpZER0TGx4UFpGc0VoaW8zMlhTOERIcWFBbk83WXI0SlZQZ05vdTctSU0wVHdPWmZFYkUzVEU1YW1tVXdkQ3hESGVqVDg2ZnRZcjlVY1N1Mm1Ccnh0bG15cDFIMldRS0HSAdcBQVVfeXFMTlo0cUNaa2RXMExnV0w1LVUzN2lCb0lHeVBKc0hUMk5RNGd2LW9lTkhxNmVta0VnUmFWbWdUZWVHWmpfMVNGVHZkNDZCUzBmU1pyNzZNa3dZVEdpVVQxUU9SLU5yc2tXSkEybFJsLWdfZkU1R1FUZ3YzVDdFR3RtcVhieG9MYUZ2bVhZUzdPS2c3VC1NLXBzNmkxZmhiLXNKa29DVG9aV2pBR0EyQzRtNmFqcDc0QTcybWdDd19OSzJFQ1doVzJzdFlUQzctdmphbzBldTJLUUE?oc=5
 
-- Preview 2027: India’s foreign policy navigates turbulence on multiple fronts | India News - Hindustan Times
-  India's foreign policy navigates turbulence on multiple fronts.
-  🔗 https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOGlYWWRCMWFtWDBDekRBcVo5SGhLUndnZVdqQzFIU0E2NjNGdGp6b0hKZEgzS21XRUU4RnRUNUhQUDVIUWVjQTdsaGU3bW8tOE9ldE82MklzZ0xVYW9SdndiM192el83czZxdzNTMTY2ZERoZ3ZJODFULUdGUzBOTjE0VDZpNFpSWHMySmtzVFBKYXozUnlpZ0ViU3k5VXQyNjlKcXNXZDRKblNqLUJXNGxKckIxdDJUbV80ejVoYmhFQ0lnN1RWVTJvbDBENkE0b0lId9IB2gFBVV95cUxQXzN4T29tYXc1dG41WGNBNTdGWnh4T1hMTVBvT2IxbHNSMHB2aEVhdEdhdDViQUxwLVVlNzBlOTlqQ3duVkpIMXE4WGdiVTVPVm04dC1ZZmRTVldUZERvcnI2TkY1d25zbnpHS3R4X1R5YTd5TjBjMU5pQzZWQ2dyelk5SkFaSHBlSlpoMFVSanVuM0hBdktvQi0zTkJDbTVzMjZPbkhSZDRqVHBsNEl2Unhnek83YUE5TzUydXhQX0w3RVY5R1FrTnVyQVNYS0xHQjVsV3dSV016Zw?oc=5
+- Indian killed in Dubai by missile debris, another injured in Abu Dhabi - Rediff.com
+  Indian killed in Dubai by missile debris, another injured
+  🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxNSkU1bFRnLWZYQUtLbmtzZ3FnU190QS1BbGFaNzZCbUxOaXVPZXhlQnZsOU1nNzVuTS1HYzJwOF9nWnlGUHFacGtQcG5hZEtGNG9HRl92OWJNWVlPbUpkeHhmcXRPNXpidjhFSGxmczQwS2Y0T0RjQnJheW5pdmZBamQwOXUxSWRxUVoydURzUjBGclp6Qy14Z2RJcGN3Q0prNGJsR2huTVdhQ2xvdkRBN3FFY9IBtgFBVV95cUxQLUZGOE92S2xDQkV3bWptWVcxMG9nMks5dUZuMzJfSlVNb1oxZ3hKbm1aaS1YUFppUTFtcGpjR0gxTUJ1ZE5wXzMxNVoxMVVrMFlzWmpCX0JsUjJfZTBYekhZUXJ0d2pZOFFKZnhmbmxSck5NQzJzWjdFU3FjOXQtMTd4aFA2RjY0RHpDV24wdzJ5QjB3QmZpckdRZFpsc1FYUmdlSEx0T2ZNR0tOZTdCYUdwaE1yUQ?oc=5
 
-- Trump lists India-US trade deal among achievements in 2026 - BusinessLine
-  &nbsp; &nbsp
-  🔗 https://news.google.com/rss/articles/CBMivAFBVV95cUxQZzFQd01PTnEyUFZ1dTc4SmxYakNmbmZqbXBkMllvUUNrX0Y4Rm5DSEh0d2FscHhBRHhxako0R1lKb0tUWEIyQjhXNGFodXJYeENtUmxsdG1ybnZXa1FyY3RNczJ2NlJTTkRvUGlGTHpxSlZpcHhoNWVNR0hDTG5jTE9NTGhpWlNXTlFENEpXY0lmTzdseDN4MjFmUG1VQXBGZkV4b1VDVDNHTW95NTB0aldNQlpsVUhzaDhTMtIBwwFBVV95cUxPbzBYcENmMi0tVXkxUzNSUXpUUHVkYm1nRFE4aldhN2pudm0yRTRVSThVakVBcjUzdXB4bWcyMnVNZjBNa2FRcUtSS0pfNko1OTJPNS0xMFVfSFZ3RzhEUjdRakx2VXA5OHBtX1VQeDBqNEJ5dGZNSDNNSnRHU2k5dm1iUGY3bHJzZjhZeHhpQjNTWGpDSW9xMDd3TklzLVdsVEhkQXFXSjlCaFZyR29sb3J2MHlHX1BlY3JIc1c0LUtUbDg?oc=5
+- India To Get Its Own Mobile Phone Brand In 2027, 5 Firms Begin Chip Production, Says Ashwini Vaishnaw - NDTV
+  India To Get Its Own Mobile Phone Brand In 2027, 5 Firms Begin
+  🔗 https://news.google.com/rss/articles/CBMiugFBVV95cUxNREhTUlRDbVFXWjJ6NGM1NmprQ01KdzBEdjY2RlptT2swYkFiQ3hPbXJ2aHZZMVNYZ3pod2Y0ZlpnWkp1ZWFSZ2xleXQ2NGxBTDR1NVNfdGUzakdySV9mTkx1dkFPQUEwREc3V241TnhSUlJRUzlYSTExdmpGWG5Bd1dINUtMMGVMWV9fb1UxX09TbWNfdE5IVDg3QUh1VWZyYlNrWExKWTFpM3A5MkdfZk8yOFNlbnM0d0HSAcIBQVVfeXFMTkVjendOODNHTE1aWDVDdVQtaWdlWXRUelZGYy1GaF9KbUJNTUtHSVpGSTVqbFVTcnFzeVhEWFZ1VUZNY09PMFkyWC1EQWxYOWNDWU1ZWkVoOFgwbWVVTmt5cnREb0dhY2paMzFpNWtMMGg4Ul9EeERzMF9wZDRMUHd6S1ZjTEU5azlYUU9VOEE2ZnpLbEJLQTJWanZoRmdqTE1RMTZmcVlRZGdrcFBIVmdjRzBXUDRCTGhod1FEMU9yNWc?oc=5
 
-- J&K Minister Admits To "Lapse" After Gurez Villagers' Warning Video Resurfaces - NDTV
-  " target="_blank">J&amp
-  🔗 https://news.google.com/rss/articles/CBMi6wFBVV95cUxPaTlVTG9JY1FMZ2xJN25salVFMHNtZ3Q1RlFPUGZDd2dST3piV1d6UG80eUFydmJnUWF1U0Rac2pmYndPYjdKYTJHQnRoY1FfNWxGVTV3cjhsQkpyclR6UHR2NllQREE2ajJkblR5OF9tV0VCa18xTFVWMms1Mk4yQjlpXzB3M2xyWVNkZDhKNjVKeVdJMTNoMW1qQks5bGVmUElGWlAwSFlDZzhnQlMzV3U5X3BDTkNacHdGaG02OVh2VWJlWEg0MFQxWjdtZlljOXppYm15QjY1b0UxT0doTUIwVjNzNGYxMk9v0gHzAUFVX3lxTE90UmxCdHhoWWNlRHJIUnVRWVRJcWJ2eTJ0YTlfd2V0ME45eWlPUnlNVjROY3JQQ0taeEpuU1Ixd3pYa3FKaEdXLXBhQ2czbFRneWxGUFNiaUgybktiRXk5MUhMYnhTUjloekdyR2h5Tk45SmxzeVpnTHJISEhEbFdVbnRyOTF0b0pfRzIxQlpzeDN5WXd3dTBFZnBJM3hEMGJDcnllTjBFM1dGbzVsZURsbkpHYW81eUFwWjYycUFRamI5ekc1UEZaUldleVZtUFoya0Z0TVRGb2VINW9aUGJ4akJkV0RxdlRxY0gxWmhHWjRwMA?oc=5
+- India’s first LED dome planetarium in Mysuru to open to public on January 3 - The Hindu
+  India’s first LED dome planetarium in Mysuru
+  🔗 https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQmJteVpiR3pnQ2hQMVIxd2ZpRlRCdnRmaEhGaEk3LWtQUVNaSFktd0VlMndDalB2LXBobktQZ2FLRXFSNGhyWVZ4SUtrM2hFS09la1lFYmdVUDY2Zzl3ZXg0alFMenVLMFI4cUt6M1hIYU53UXJLMW9qVGRvd1ZPZjJIclFyOEs4NzE2STBzV3JoSF9VY2JNU1B2ZS1kY1lzSnplM1RCVXRRdU40VFFodUxHY25zVjJSVGhIQVlBZEZtUl85QWtRUXpCUXBrQmN1dmhBb3FRbHMzQVXSAeIBQVVfeXFMUEhjalRCWFpVOEdoRjRUSTVBd1doeTlmdjVEUmthSmNyQjBmTjE2eEt6UXd1NUxCYjJjRU1vUk1UZ1h2dXM5NmZNSV9LQnI5UlJWdEs0RmNDMFNLRHRmRGVvZE8yV04xV0EweDh4T1JySlRiQlBOaUtXS0dybHV4LWI3cEdVVWZfQ2xRUTA4Q1hwWF9SWFBZUmZxbS11RVBmYXgtQ0lHeXJXam42U1BfbXZiUloxc1NHT2c4VVZsbkZIYWVJUjJEcmtuR25ZQTl4cC1tVmdRLWZ5RzctWVI2WlFidw?oc=5
 
-- ‘Avoid unnecessary travel’: IMD snowfall forecast for next 3 days - The Indian Express
-  ‘Avoid unnecessary travel’: IMD
-  🔗 https://news.google.com/rss/articles/CBMisgFBVV95cUxQZlotbTMyT2JMcENhdTNMdmFTOUF0OEo1c3NVZnhyRjAyeEJrNVdyY0w2V2Nyb09MS0pVVVd6SlRaV0dmZUdzeTJlZ0RrUnRDR25rVmJFaFk0SWhKUDd4UFFaTTRsRHQ5TmFEQWpRYng1UDFVYjd4Y0c4Vm1jTUZBR0gySmlMVHhldGJCdTU5TUplZnJpZWVFcGxGOUpRek9OS0MzVmFHMlRjY1Bta21HUkdB?oc=5
+- Indian national killed in Dubai after missile debris fall on building - The Hindu
+  Indian national killed in Dubai after missile debris fall on
+  🔗 https://news.google.com/rss/articles/CBMizgFBVV95cUxOOVZGenFOWTF1QU1YNk1OVnZWRkhtN1lISHBLVTNUV1Q0Sk5iZVRTUVZfT3BRS054SkZBYk1HTXJnQko3ZjBWUmRoUVo2dzlTUnFDT2xxakhycktBQ1dkX2lROVhyYU5tQW9aOThrMkhNZUI3T2FVTl9TZ1NTNUpHNDlPdjNIc0JOUUlYeFlqN3lTN0xKTHRtVkZTRFFKRjJFVXoyZHBYV3RTWl9Mcldsdm5CYXZ0ak9JN2tUaXBSSERXaGVRV3dGT0oxa3RVQdIB1AFBVV95cUxPaFNRenptT2t3X3F1NUtiNGVWU0pWR29fOE5MbUF0V1k3NkdxenhCRndYaFRxN2VXSUN2YVRxZHcySnYzR1FfdHFFSm9fdU5hSllzNkktMzMyT1BBOVF3NGZVQTVURDRtSm9kUmNuNnBZU1lBLWJxT2RrcjN5OTJXRUdITzBrUVdsN2RUZ2kyVUxiSy1OaXYyVlEtVHdvV1ZjVklFWHhXSHJ2UXlNOHdneXE4c3hLX1NWQmFLaXpfaDZHT0x4M3NPelJhY2FyZm5TUEttWQ?oc=5
 
-- India Ends Boarding Pass Stamping At Immigration: What Changes For Flyers? - NDTV
-  India Ends Boarding Pass Stamping At Immigration
-  🔗 https://news.google.com/rss/articles/CBMirgFBVV95cUxNRGttNFV5Qy1LZTJtVDRyR0lsdTlPRDJkN1BUOUtUNXRpV2VwampUaE1wR0tqVThFOU1KeTRRdU8xWTFXeExSemlJY0g3azNyelBudGJLRzk3MFl3ODNmSnhkVHQ1RWNYcmVKRlZDMU9iT3U0c1JoMGtERWlLRVBnaGpTbkJNRVNNX0FLMUVsVkNBTTFLMm02TURtbFBzemNWZzNZX2lEUGtGLWwtbWfSAbYBQVVfeXFMT1R3Sk1aQ2RxcEN0eU5MZmJ0d3R1a2gxMV9NUURWLWoxb1BURXBmV09xRE16b1d0V190ekxYY3llZC1SWlJJaGViNHN1eUlmaUwxMEx5a1BxRkRjRVZCSU45Z3pqRWhES2I0cEhmdWc2cFRuM0VFNm10Y3hHd3RsOFRiR2lPeS1aekJqUzZteDV6N2M5clYwVC1LUWdCRE02REZnMkhpTWctbVowek5jaGZiU3p1SWc?oc=5
+- Indian national dies after air defence interception debris hits building in Dubai | India News - Hindustan Times
+  Indian national dies after air defence interception debris hits building in Dubai.
+  🔗 https://news.google.com/rss/articles/CBMi0gFBVV95cUxNR2xZS2YyUVJ6MDlGdkxUQVA4Q1JiZnRoYWl6Nkd6OWR2Qkx4dzRjbDVJcHlxWHA5d0VyclVtQVQteWlSR1RWbmJoUmNxZVFoblJYclUtMnppMEZLTU5uTF9xWkNzZ2g4N3Y5MVM3NG5oanNpZER0TGx4UFpGc0VoaW8zMlhTOERIcWFBbk83WXI0SlZQZ05vdTctSU0wVHdPWmZFYkUzVEU1YW1tVXdkQ3hESGVqVDg2ZnRZcjlVY1N1Mm1Ccnh0bG15cDFIMldRS0HSAdcBQVVfeXFMTlo0cUNaa2RXMExnV0w1LVUzN2lCb0lHeVBKc0hUMk5RNGd2LW9lTkhxNmVta0VnUmFWbWdUZWVHWmpfMVNGVHZkNDZCUzBmU1pyNzZNa3dZVEdpVVQxUU9SLU5yc2tXSkEybFJsLWdfZkU1R1FUZ3YzVDdFR3RtcVhieG9MYUZ2bVhZUzdPS2c3VC1NLXBzNmkxZmhiLXNKa29DVG9aV2pBR0EyQzRtNmFqcDc0QTcybWdDd19OSzJFQ1doVzJzdFlUQzctdmphbzBldTJLUUE?oc=5
 
-- Preview 2027: India’s foreign policy navigates turbulence on multiple fronts | India News - Hindustan Times
-  India's foreign policy navigates turbulence on multiple fronts.
-  🔗 https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOGlYWWRCMWFtWDBDekRBcVo5SGhLUndnZVdqQzFIU0E2NjNGdGp6b0hKZEgzS21XRUU4RnRUNUhQUDVIUWVjQTdsaGU3bW8tOE9ldE82MklzZ0xVYW9SdndiM192el83czZxdzNTMTY2ZERoZ3ZJODFULUdGUzBOTjE0VDZpNFpSWHMySmtzVFBKYXozUnlpZ0ViU3k5VXQyNjlKcXNXZDRKblNqLUJXNGxKckIxdDJUbV80ejVoYmhFQ0lnN1RWVTJvbDBENkE0b0lId9IB2gFBVV95cUxQXzN4T29tYXc1dG41WGNBNTdGWnh4T1hMTVBvT2IxbHNSMHB2aEVhdEdhdDViQUxwLVVlNzBlOTlqQ3duVkpIMXE4WGdiVTVPVm04dC1ZZmRTVldUZERvcnI2TkY1d25zbnpHS3R4X1R5YTd5TjBjMU5pQzZWQ2dyelk5SkFaSHBlSlpoMFVSanVuM0hBdktvQi0zTkJDbTVzMjZPbkhSZDRqVHBsNEl2Unhnek83YUE5TzUydXhQX0w3RVY5R1FrTnVyQVNYS0xHQjVsV3dSV016Zw?oc=5
+- Indian killed in Dubai by missile debris, another injured in Abu Dhabi - Rediff.com
+  Indian killed in Dubai by missile debris, another injured
+  🔗 https://news.google.com/rss/articles/CBMiswFBVV95cUxNSkU1bFRnLWZYQUtLbmtzZ3FnU190QS1BbGFaNzZCbUxOaXVPZXhlQnZsOU1nNzVuTS1HYzJwOF9nWnlGUHFacGtQcG5hZEtGNG9HRl92OWJNWVlPbUpkeHhmcXRPNXpidjhFSGxmczQwS2Y0T0RjQnJheW5pdmZBamQwOXUxSWRxUVoydURzUjBGclp6Qy14Z2RJcGN3Q0prNGJsR2huTVdhQ2xvdkRBN3FFY9IBtgFBVV95cUxQLUZGOE92S2xDQkV3bWptWVcxMG9nMks5dUZuMzJfSlVNb1oxZ3hKbm1aaS1YUFppUTFtcGpjR0gxTUJ1ZE5wXzMxNVoxMVVrMFlzWmpCX0JsUjJfZTBYekhZUXJ0d2pZOFFKZnhmbmxSck5NQzJzWjdFU3FjOXQtMTd4aFA2RjY0RHpDV24wdzJ5QjB3QmZpckdRZFpsc1FYUmdlSEx0T2ZNR0tOZTdCYUdwaE1yUQ?oc=5
 
-- Trump lists India-US trade deal among achievements in 2026 - BusinessLine
-  &nbsp; &nbsp
-  🔗 https://news.google.com/rss/articles/CBMivAFBVV95cUxQZzFQd01PTnEyUFZ1dTc4SmxYakNmbmZqbXBkMllvUUNrX0Y4Rm5DSEh0d2FscHhBRHhxako0R1lKb0tUWEIyQjhXNGFodXJYeENtUmxsdG1ybnZXa1FyY3RNczJ2NlJTTkRvUGlGTHpxSlZpcHhoNWVNR0hDTG5jTE9NTGhpWlNXTlFENEpXY0lmTzdseDN4MjFmUG1VQXBGZkV4b1VDVDNHTW95NTB0aldNQlpsVUhzaDhTMtIBwwFBVV95cUxPbzBYcENmMi0tVXkxUzNSUXpUUHVkYm1nRFE4aldhN2pudm0yRTRVSThVakVBcjUzdXB4bWcyMnVNZjBNa2FRcUtSS0pfNko1OTJPNS0xMFVfSFZ3RzhEUjdRakx2VXA5OHBtX1VQeDBqNEJ5dGZNSDNNSnRHU2k5dm1iUGY3bHJzZjhZeHhpQjNTWGpDSW9xMDd3TklzLVdsVEhkQXFXSjlCaFZyR29sb3J2MHlHX1BlY3JIc1c0LUtUbDg?oc=5
+- India To Get Its Own Mobile Phone Brand In 2027, 5 Firms Begin Chip Production, Says Ashwini Vaishnaw - NDTV
+  India To Get Its Own Mobile Phone Brand In 2027, 5 Firms Begin
+  🔗 https://news.google.com/rss/articles/CBMiugFBVV95cUxNREhTUlRDbVFXWjJ6NGM1NmprQ01KdzBEdjY2RlptT2swYkFiQ3hPbXJ2aHZZMVNYZ3pod2Y0ZlpnWkp1ZWFSZ2xleXQ2NGxBTDR1NVNfdGUzakdySV9mTkx1dkFPQUEwREc3V241TnhSUlJRUzlYSTExdmpGWG5Bd1dINUtMMGVMWV9fb1UxX09TbWNfdE5IVDg3QUh1VWZyYlNrWExKWTFpM3A5MkdfZk8yOFNlbnM0d0HSAcIBQVVfeXFMTkVjendOODNHTE1aWDVDdVQtaWdlWXRUelZGYy1GaF9KbUJNTUtHSVpGSTVqbFVTcnFzeVhEWFZ1VUZNY09PMFkyWC1EQWxYOWNDWU1ZWkVoOFgwbWVVTmt5cnREb0dhY2paMzFpNWtMMGg4Ul9EeERzMF9wZDRMUHd6S1ZjTEU5azlYUU9VOEE2ZnpLbEJLQTJWanZoRmdqTE1RMTZmcVlRZGdrcFBIVmdjRzBXUDRCTGhod1FEMU9yNWc?oc=5
 
-- J&K Minister Admits To "Lapse" After Gurez Villagers' Warning Video Resurfaces - NDTV
-  " target="_blank">J&amp
-  🔗 https://news.google.com/rss/articles/CBMi6wFBVV95cUxPaTlVTG9JY1FMZ2xJN25salVFMHNtZ3Q1RlFPUGZDd2dST3piV1d6UG80eUFydmJnUWF1U0Rac2pmYndPYjdKYTJHQnRoY1FfNWxGVTV3cjhsQkpyclR6UHR2NllQREE2ajJkblR5OF9tV0VCa18xTFVWMms1Mk4yQjlpXzB3M2xyWVNkZDhKNjVKeVdJMTNoMW1qQks5bGVmUElGWlAwSFlDZzhnQlMzV3U5X3BDTkNacHdGaG02OVh2VWJlWEg0MFQxWjdtZlljOXppYm15QjY1b0UxT0doTUIwVjNzNGYxMk9v0gHzAUFVX3lxTE90UmxCdHhoWWNlRHJIUnVRWVRJcWJ2eTJ0YTlfd2V0ME45eWlPUnlNVjROY3JQQ0taeEpuU1Ixd3pYa3FKaEdXLXBhQ2czbFRneWxGUFNiaUgybktiRXk5MUhMYnhTUjloekdyR2h5Tk45SmxzeVpnTHJISEhEbFdVbnRyOTF0b0pfRzIxQlpzeDN5WXd3dTBFZnBJM3hEMGJDcnllTjBFM1dGbzVsZURsbkpHYW81eUFwWjYycUFRamI5ekc1UEZaUldleVZtUFoya0Z0TVRGb2VINW9aUGJ4akJkV0RxdlRxY0gxWmhHWjRwMA?oc=5
-
-- ‘Avoid unnecessary travel’: IMD snowfall forecast for next 3 days - The Indian Express
-  ‘Avoid unnecessary travel’: IMD
-  🔗 https://news.google.com/rss/articles/CBMisgFBVV95cUxQZlotbTMyT2JMcENhdTNMdmFTOUF0OEo1c3NVZnhyRjAyeEJrNVdyY0w2V2Nyb09MS0pVVVd6SlRaV0dmZUdzeTJlZ0RrUnRDR25rVmJFaFk0SWhKUDd4UFFaTTRsRHQ5TmFEQWpRYng1UDFVYjd4Y0c4Vm1jTUZBR0gySmlMVHhldGJCdTU5TUplZnJpZWVFcGxGOUpRek9OS0MzVmFHMlRjY1Bta21HUkdB?oc=5
+- India’s first LED dome planetarium in Mysuru to open to public on January 3 - The Hindu
+  India’s first LED dome planetarium in Mysuru
+  🔗 https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQmJteVpiR3pnQ2hQMVIxd2ZpRlRCdnRmaEhGaEk3LWtQUVNaSFktd0VlMndDalB2LXBobktQZ2FLRXFSNGhyWVZ4SUtrM2hFS09la1lFYmdVUDY2Zzl3ZXg0alFMenVLMFI4cUt6M1hIYU53UXJLMW9qVGRvd1ZPZjJIclFyOEs4NzE2STBzV3JoSF9VY2JNU1B2ZS1kY1lzSnplM1RCVXRRdU40VFFodUxHY25zVjJSVGhIQVlBZEZtUl85QWtRUXpCUXBrQmN1dmhBb3FRbHMzQVXSAeIBQVVfeXFMUEhjalRCWFpVOEdoRjRUSTVBd1doeTlmdjVEUmthSmNyQjBmTjE2eEt6UXd1NUxCYjJjRU1vUk1UZ1h2dXM5NmZNSV9LQnI5UlJWdEs0RmNDMFNLRHRmRGVvZE8yV04xV0EweDh4T1JySlRiQlBOaUtXS0dybHV4LWI3cEdVVWZfQ2xRUTA4Q1hwWF9SWFBZUmZxbS11RVBmYXgtQ0lHeXJXam42U1BfbXZiUloxc1NHT2c4VVZsbkZIYWVJUjJEcmtuR25ZQTl4cC1tVmdRLWZ5RzctWVI2WlFidw?oc=5
 
 - Buy HDFC Bank; target of Rs 1,850: ICICI Securities
   ICICI Securities is bullish on HDFC Bank has recommended buy rating on the stock with a target price of Rs 1,850.
@@ -249,4 +189,4 @@
   🔗 https://www.moneycontrol.com/news/technology/india-travel-trends-search-for-spiritual-destinations-surges-97-delhi-scores-highinquiries_17530161.html
 
 
-_Last updated: 2027-01-02 04:34:09 UTC_
+_Last updated: 2027-01-02 12:58:46 UTC_
